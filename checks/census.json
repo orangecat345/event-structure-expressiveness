@@ -1,0 +1,284 @@
+{
+  "a": {
+    "counts": {
+      "BES": 2,
+      "CDES": 2,
+      "DES": 2,
+      "EBES": 2,
+      "SES": 2,
+      "all": 2,
+      "dynamic": 2,
+      "grow": 2
+    },
+    "ordered_set_differences": {
+      "BES": {
+        "BES": 0,
+        "CDES": 0,
+        "DES": 0,
+        "EBES": 0,
+        "SES": 0,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 0
+      },
+      "CDES": {
+        "BES": 0,
+        "CDES": 0,
+        "DES": 0,
+        "EBES": 0,
+        "SES": 0,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 0
+      },
+      "DES": {
+        "BES": 0,
+        "CDES": 0,
+        "DES": 0,
+        "EBES": 0,
+        "SES": 0,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 0
+      },
+      "EBES": {
+        "BES": 0,
+        "CDES": 0,
+        "DES": 0,
+        "EBES": 0,
+        "SES": 0,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 0
+      },
+      "SES": {
+        "BES": 0,
+        "CDES": 0,
+        "DES": 0,
+        "EBES": 0,
+        "SES": 0,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 0
+      },
+      "all": {
+        "BES": 0,
+        "CDES": 0,
+        "DES": 0,
+        "EBES": 0,
+        "SES": 0,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 0
+      },
+      "dynamic": {
+        "BES": 0,
+        "CDES": 0,
+        "DES": 0,
+        "EBES": 0,
+        "SES": 0,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 0
+      },
+      "grow": {
+        "BES": 0,
+        "CDES": 0,
+        "DES": 0,
+        "EBES": 0,
+        "SES": 0,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 0
+      }
+    }
+  },
+  "ab": {
+    "counts": {
+      "BES": 7,
+      "CDES": 9,
+      "DES": 7,
+      "EBES": 9,
+      "SES": 7,
+      "all": 9,
+      "dynamic": 9,
+      "grow": 9
+    },
+    "ordered_set_differences": {
+      "BES": {
+        "BES": 0,
+        "CDES": 0,
+        "DES": 0,
+        "EBES": 0,
+        "SES": 0,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 0
+      },
+      "CDES": {
+        "BES": 2,
+        "CDES": 0,
+        "DES": 2,
+        "EBES": 0,
+        "SES": 2,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 0
+      },
+      "DES": {
+        "BES": 0,
+        "CDES": 0,
+        "DES": 0,
+        "EBES": 0,
+        "SES": 0,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 0
+      },
+      "EBES": {
+        "BES": 2,
+        "CDES": 0,
+        "DES": 2,
+        "EBES": 0,
+        "SES": 2,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 0
+      },
+      "SES": {
+        "BES": 0,
+        "CDES": 0,
+        "DES": 0,
+        "EBES": 0,
+        "SES": 0,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 0
+      },
+      "all": {
+        "BES": 2,
+        "CDES": 0,
+        "DES": 2,
+        "EBES": 0,
+        "SES": 2,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 0
+      },
+      "dynamic": {
+        "BES": 2,
+        "CDES": 0,
+        "DES": 2,
+        "EBES": 0,
+        "SES": 2,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 0
+      },
+      "grow": {
+        "BES": 2,
+        "CDES": 0,
+        "DES": 2,
+        "EBES": 0,
+        "SES": 2,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 0
+      }
+    }
+  },
+  "abc": {
+    "counts": {
+      "BES": 60,
+      "CDES": 560,
+      "DES": 63,
+      "EBES": 182,
+      "SES": 63,
+      "all": 1000,
+      "dynamic": 502,
+      "grow": 355
+    },
+    "ordered_set_differences": {
+      "BES": {
+        "BES": 0,
+        "CDES": 0,
+        "DES": 0,
+        "EBES": 0,
+        "SES": 0,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 3
+      },
+      "CDES": {
+        "BES": 500,
+        "CDES": 0,
+        "DES": 497,
+        "EBES": 378,
+        "SES": 497,
+        "all": 0,
+        "dynamic": 157,
+        "grow": 205
+      },
+      "DES": {
+        "BES": 3,
+        "CDES": 0,
+        "DES": 0,
+        "EBES": 3,
+        "SES": 0,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 6
+      },
+      "EBES": {
+        "BES": 122,
+        "CDES": 0,
+        "DES": 122,
+        "EBES": 0,
+        "SES": 122,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 3
+      },
+      "SES": {
+        "BES": 3,
+        "CDES": 0,
+        "DES": 0,
+        "EBES": 3,
+        "SES": 0,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 6
+      },
+      "all": {
+        "BES": 940,
+        "CDES": 440,
+        "DES": 937,
+        "EBES": 818,
+        "SES": 937,
+        "all": 0,
+        "dynamic": 498,
+        "grow": 645
+      },
+      "dynamic": {
+        "BES": 442,
+        "CDES": 99,
+        "DES": 439,
+        "EBES": 320,
+        "SES": 439,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 147
+      },
+      "grow": {
+        "BES": 298,
+        "CDES": 0,
+        "DES": 298,
+        "EBES": 176,
+        "SES": 298,
+        "all": 0,
+        "dynamic": 0,
+        "grow": 0
+      }
+    }
+  }
+}

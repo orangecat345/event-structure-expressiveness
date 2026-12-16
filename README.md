@@ -1,0 +1,37 @@
+# What can a guarded event model express?
+
+[中文说明](README.zh-CN.md) · [Paper (PDF)](expressiveness.pdf) · [LaTeX](paper/main.tex) · [Model review](SURVEY.md) · [Lean 4](lean/) · [Finite checks](checks/)
+
+A research draft with reproducible proofs and finite experiments. No arXiv submission or peer review is claimed.
+
+## Main result
+
+For a finite nonempty prefix-closed occurrence language without repeated identities, full context tables suffice exactly when histories with the same occurred set have the same possible future. A one-step comparison suffices. For a fixed positive-support history summary and a terminating law, conditional next-token rows, including stopping, must also agree. This is a claim about a closed observation contract, not preservation of all true-concurrency semantics.
+
+A useful separation follows. An edge added and dropped by different modifiers can remember the order of those modifiers. Set-based contexts cannot. Conversely, all distinct words of length at most two over three events are realized by a context table. A singleton dynamic add/drop model that admits all pairs cannot enforce this capacity bound. See the paper for the exact edition and order convention. [Pinna](https://lmcs.episciences.org/6470/pdf) explicitly distinguishes the single-state restriction from [Arbach et al.](https://arxiv.org/abs/1801.02857).
+
+## Reproduce
+
+Use Lean 4.34.1 and its bundled Lake and Std, Python 3.10+ with no extra packages, and pdfLaTeX for typesetting. Run from the repository root.
+
+~~~sh
+cd lean
+lake build
+lake env lean Audit.lean
+cd ..
+python -B checks/census.py
+python -B checks/verify.py
+cd paper
+pdflatex -halt-on-error main.tex
+pdflatex -halt-on-error main.tex
+~~~
+
+The Lean audit covers 22 declarations. Compare its output with [axioms.txt](lean/axioms.txt). It should report at most propext, Classical.choice and Quot.sound. No external Lean library is needed. The paper's machine-checking section maps statements to formal declarations and identifies the limits of the formalization. In particular, the arithmetic tensor geometry theorem is an external input. Lean checks the finite decoder identity and a latent-support lower bound, not that external theorem.
+
+## Reading the census
+
+There are 1,000 possible prefix-closed one-shot languages containing the empty history on three named occurrences. We enumerate languages rather than count syntax trees. Dead occurrences are permitted. The observed singleton-language counts are BES 60, DES 63, SES 63, EBES 182, growing 355, ordered dynamic 502 and CDES 560. [Full difference matrix](checks/census.json). Ordered dynamic has 99 languages outside the context class. The reverse difference has size 157. These are finite cardinalities, not a global ranking.
+
+[Quantitative examples](checks/results.json) use exact fractions. They include synthetic timeout laws, rational deadline tests, waiting-time matrices and distributed joint records. They are independent of physical circuit measurements.
+
+This repository contains no compiled Lean object cache. The pinned sources and audit permit rebuilding in a fresh checkout. The review is organized by mathematical definition and explicitly flags changes of observation. It is not a claim to cover every publication or a mechanization of all surveyed models.

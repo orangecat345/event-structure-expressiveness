@@ -1,0 +1,279 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1.03in,headheight=14pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype,fancyhdr,xcolor}
+\definecolor{ink}{RGB}{24,64,91}
+\usepackage[colorlinks,linkcolor=ink,citecolor=ink,urlcolor=ink,pdfauthor={},pdftitle={What can a guarded event model express?}]{hyperref}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\pagestyle{fancy}\fancyhf{}\lhead{\small\textcolor{ink}{Guarded event models}}\rhead{\small Working note \quad\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newtheorem{claim}{Proposition}
+\newtheorem{thm}[claim]{Theorem}
+\newcommand{\Obs}{\mathsf{Obs}}
+\newcommand{\Law}{\mathsf{Law}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\ds}{\displaystyle}
+\begin{document}
+\thispagestyle{empty}
+{\sffamily\color{ink}\small RESEARCH NOTE\quad / \quad DISCUSSION DRAFT\par}
+\vspace{5pt}
+{\LARGE\bfseries What can a guarded event model express?\par}
+{\large Clocks, conditional laws and a reduction to shared indices\par}
+\medskip
+\textbf{Abstract.}
+A state variable can record a deadline or a probability parameter. We ask which observations a model can reproduce under specified rules for time, random choice and memory. We characterize full-context realization of occurrence languages, compare two dynamic semantics and separate context tables from ordered causal edits. We give an exact test for a fixed deterministic history summary to carry a finite stochastic law, and a dense-time separation by finite cuts. We construct a three-site law whose time and output marginals hide a shared index. Local decoding transfers a planar tensor bound to a restricted class of joint observations. We distinguish the published background, elementary deductions and computational examples. A Lean 4 development checks selected discrete statements. We make no priority claim.
+
+\section{An observation contract}
+A finite one-shot system has occurrences $E$, a static eligibility test $B_e(C)$ on the set $C$ of past occurrences, a Boolean store $\nu$, guards $g_e$ and deterministic updates $F_e$. Its qualitative step is
+\[
+ (C,\nu)\xrightarrow{e}(C\cup\{e\},F_e(\nu))
+ \quad\text{if }e\notin C,\ B_e(C),\ g_e(\nu).
+\]
+The initial store is fixed. The static tests may implement stable bundles and directed disabling. The rule supplies possible occurrences. There is no canonical elapsed time or probability measure on its executions.
+
+Fix the input experiments, observations, free resources, and equality of answers. A model family $\mathcal M$ expresses the set
+\[
+ \mathcal B_{\Obs}(\mathcal M)=
+ \{(u\mapsto\Obs(M,u)): M\in\mathcal M\}.
+\]
+One implementation must answer all experiments. Under a fixed contract, inclusion is extensional expressibility. An effective compositional translation and preservation of true concurrency are stronger claims \cite{enc}. A separating experiment must rule out \emph{every} implementation in the target family. Equal erased observations only show that the erasure loses information.
+
+We use three contracts. A timed tester observes accepted delay words. A probabilistic tester observes a law on terminating words under a fixed policy. A distributed tester observes the joint law of time bins and output values at named sites. Hidden clocks, random seeds, schedulers and auxiliary occurrences must be declared. If arbitrary advice is provided by the environment, it contributes expressive power.
+
+\newpage
+\newpage
+\section{Main theorem. What can one forget?}
+Write $L$ for a finite, nonempty, prefix-closed language of words without repeated occurrences over $E$. Write $C(h)$ for the set underlying $h$, and $h^{-1}L$ for its possible continuations. No relabelling or auxiliary occurrences are allowed. For an observation $O$ on legal histories, $s$ is sufficient exactly when $O$ is constant on each reachable fibre of $s$. Indeed one can read $O$ from any representative of the fibre. The challenge is to identify the right observations and realize their reader in a specified syntax.
+
+\begin{thm}[Fixed-identity realization]\label{main}
+For the above $L$ the following are equivalent.
+\begin{enumerate}
+\item A finite context-dependent event structure (CDES) with the matching rule of \cite{coord} generates precisely $L$ on singleton executions.
+\item For all $h,k\in L$ with $C(h)=C(k)$, the legal next occurrences coincide.
+\item For every such pair, $h^{-1}L=k^{-1}L$.
+\end{enumerate}
+For a rational terminating law on $L$, realization by a kernel on this same summary additionally requires equal conditional rows, including stopping. Given free rational sampling and compatible steps, this condition suffices. The quantitative part applies to positive-mass histories under one fixed policy.
+\end{thm}
+\begin{proof}
+Context matching, dependency inclusion and conflict with the past all inspect the set alone. For $2\Rightarrow3$, induct on continuation length. After the same legal first occurrence the two enlarged sets still agree. The converse follows by singleton tests.
+
+For $2\Rightarrow1$, take empty conflict, and for each target $e$ a single table with one row $(X,Y_X)$ for every $X\subseteq E$. Set $Y_X=\varnothing$ if some legal history with set $X$ can next do $e$, and $Y_X=\{e\}$ otherwise. The union of row contexts is $E$, so exactly the current set matches. A fresh target cannot satisfy its own prerequisite. The table therefore has precisely the desired steps at every legal prefix. Induction from the empty word proves both inclusions. The kernel argument is given below.
+\end{proof}
+This specializes the event-automaton perspective of \cite{pinna}, notably Theorem 4.12. We allow dead identities and self-prerequisites. The full table is exponential. The result concerns words, not isomorphism of causal histories.
+
+\newpage
+\section{Two directions of separation}
+The dynamic model must be specified by edition. Arbach et al.\ \cite{akpn}, Definitions 6.1--6.2, store the current causal relation. With singleton steps, firing an event deletes and adds designated edges. In contrast, the single-state variant used in \cite{pinna}, Definitions 3.15--3.17, excludes opposite edits to one dependency. Its cause test depends only on the occurrence set.
+
+\begin{claim}[Incomparability on singleton languages]
+Full-context CDES and the ordered add/drop model of \cite{akpn} each admit a finite occurrence language the other cannot generate on the same alphabet.
+\end{claim}
+\begin{proof}
+Use the order-sensitive witness of \cite[Fig.~9]{akpn}. Initially no edge is required. Event $a$ adds $c\to t$ and $d$ removes it. After $ad$, $t$ can fire. After $da$, $t$ cannot fire until $c$ occurs. Both histories have the same set. Theorem~\ref{main} excludes CDES.
+
+In the opposite direction, allow all distinct words of length at most two on three events. This satisfies the set test. Suppose a dynamic model realizes it. Each target $t$ can occur first, so has no initial cause. If any modifier $a$ adds $c\to t$, its required distinctness from both $c$ and $t$ makes the pair $at$ impossible. Thus no incoming edge can be added. All triples of distinct events would then be possible, a contradiction. This direction needs no restriction on the droppers.
+\end{proof}
+The witnesses share neither a hidden scheduler nor auxiliary events. Padding with unused independent occurrences gives a common four-identity comparison. Neither direction contradicts a translation for single-state dynamic structures.
+
+\textbf{Corollary for guarded stores.}
+A single edge bit, set by $a$ and cleared by $d$, plus the test that $c$ has occurred or the edge is absent, implements the order test. Occurrence flags implement capacity two. More generally, with arbitrary Boolean updates and guards, coding a bounded prefix as a store value realizes any such finite $L$. A prefix code can serialize independent work. This construction establishes an extensional language result only.
+
+\textbf{Predictive memory.}
+At a fixed set $C$ every distinct residual language requires a different deterministic predictive state. Keeping $(C,h^{-1}L)$ achieves the bound since the successor residual is a left quotient. For a fixed policy replace residual languages by conditional laws, as in the kernel proposition.
+
+\newpage
+\section{Stable bundles and a finite census}
+Write $e\rightsquigarrow f$ if a prior $f$ blocks $e$. A bundle $X\to e$ requires a member of $X$ to have occurred. Different members of a bundle block each other in both directions. Occurrences are fresh. We keep all identities, including dead ones.
+\begin{claim}[Least EBES overlanguage]
+Take the union of the constraints of all extended bundle structures on $E$ admitting every word of $L$. The result is a valid EBES whose language is the intersection of all these overlanguages. Its equality to $L$ is necessary and sufficient for exact EBES realization.
+\end{claim}
+\begin{proof}
+A union of irreflexive blockers is irreflexive. The contributor of any bundle also contributes its stability blockers. Each required word satisfies every constraint, and each word of the union model satisfies the constraints of each contributor. This proves both inclusions.
+\end{proof}
+For capacity two every singleton rules out prerequisites on its event and every ordered pair rules out the corresponding blocker. Hence a triple is forced. This separates EBES from context tables even when past sets suffice.
+
+\textbf{Finite comparison.} We generated all distinct occurrence languages on a named three-event alphabet. There are $A_0=1$ and $A_n=(1+A_{n-1})^n$ possibilities by independent first-letter subtrees. The following are counts of languages among $A_3=1000$, not counts of syntactic models.
+\begin{center}
+\begin{tabular}{lr@{\qquad}lr}
+\toprule
+Family & Count & Family & Count\\\midrule
+Stable symmetric bundle &60& Growing causes &355\\
+Dual bundle &63& Ordered edits &502\\
+Shrinking causes &63& Full context &560\\
+Extended bundle &182& Arbitrary prefix store &1000\\\bottomrule
+\end{tabular}
+\end{center}
+For each target the program enumerates its legal predecessor words, then combines rows. Symmetric conflict is shared across targets where required. Cause may equal target, modifiers must differ from both, and opposing edits by distinct modifiers follow the convention of Fig.~9 of \cite{akpn}. In the three-event census exactly 157 context languages are absent from ordered edits and 99 go the other way. Equal counts alone do not prove equivalence. The exhaustive script checks that shrinking and dual agree as sets at this size.
+
+A broader, source-linked review is in \texttt{SURVEY.md}. Reversal, joint steps, symmetry, strategic control and continuous time need explicit observation changes. This is a scoped comparison, not a catalogue of every variant.
+
+\newpage\section{When is a stored state sufficient?}
+Fix a finite law $P$ on complete words, with each token carrying the observed occurrence and, optionally, a discrete delay. A complete word may be a prefix of another. At every positive-mass prefix $h$, let $K_h$ give the conditional distribution of the next token or stop. For a deterministic state map $s$, assume $s(ha)=U(s(h),a)$ for every positive continuation.
+
+\begin{claim}[Fixed-state realization]
+A time-homogeneous next-token kernel using just $s(h)$ generates $P$ exactly if and only if
+\[
+ s(h)=s(h')\ \Longrightarrow\ K_h=K_{h'}.
+\]
+If the skeleton restricts actions, every positive token must also be permitted at its state. Stop is treated as a separate action.
+\end{claim}
+\begin{proof}
+The kernel has one row per reachable state, which proves necessity. For sufficiency assign each row its common conditional law. Starting with mass one, induction on prefixes reproduces their masses, and the conditional stop probabilities recover the masses of complete words. No positive path escapes the finite prefix tree.
+\end{proof}
+The update hypothesis propagates equality to all future tests. When $s$ must retain $C$, the minimal deterministic predictive refinement of $C$ groups histories by $(C,\Law(\text{remaining word}\mid h))$. Equality propagates after each positive token by conditioning. A hidden stochastic state need not be determined by the history, so counting such classes need not bound the number of hidden states.
+
+\textbf{A constructive upper bound.}
+For bounded, one-shot observations on a finite grid with rational probabilities, take $s(h)=h$. A finite Boolean store can encode the prefix index. A rational kernel samples the next occurrence and delay jointly, or stops. The update appends the token and the clock advances by that delay. Equivalently, draw the entire schedule from a finite rational seed at initialization and replay it privately. Both constructions reproduce the law under a closed, fixed experiment. They may serialize concurrency and presuppose the specified timing and sampling primitives. A random seed cannot be chosen with knowledge of future external inputs in an online translation.
+
+\textbf{A negative result for a specified random source.}
+With deterministic scheduling and no randomness except at most $k$ fair bits, even adaptive consumption can be padded to $k$ flips. Each event probability is an integer multiple of $2^{-k}$. Exact probability $1/3$ is impossible for every finite $k$. With unbounded almost-sure termination, repeat a two-bit draw after $11$ and accept only $00$ among the remaining outcomes. The success probability is $1/3$. This changes the resource contract. A rational branch of weight $1/3$ also suffices directly.
+
+\newpage
+\section{Separating experiments at a cut}
+Let $h_i$ be histories and $T_j$ continuation tests. If past and future interact only through one of $m$ discrete states, conditional answers factor as
+\[
+ M_{ij}=\Pr(T_j\mid h_i)=\sum_{s=1}^{m} A_{is}B_{sj}.
+\]
+Here $A$ is the posterior over states, and $B$ gives the state-conditioned tests. Thus $\rk_{\mathbb R} M\le m$. This is a necessary condition. General stochastic realization requires consistency and positivity beyond linear rank \cite{hmm}. For nondeterministic acceptance replace sums and products by disjunctions and conjunctions. Ordinary real rank is then not a general bound. An identity submatrix still needs one rectangle per diagonal entry.
+
+\subsection*{Time. A single deadline separates all finite memories}
+The first event occurs after $t\in(0,1)$, then a second event occurs after an additional delay $u>0$. Accept exactly when $t+u=1$. One rate-one clock initialized at zero and never reset suffices, using $0<x<1$ at the first event and $x=1$ at the second \cite{ad}. No urgency assumption is needed for this language-recognition test.
+
+For any $n$ distinct $t_i$, test continuations $u_j=1-t_j$. Acceptance is $I_n$. A clockless tester with finitely many discrete states may inspect the current delay, but has no retained absolute time or external timer. Even allowing nondeterminism, any state serving two diagonal entries would accept a cross entry. Thus $m\ge n$ for every $n$. With just $n$ allowed first delays, remembering the index attains this cut bound. This argument concerns exact delay words. A finite region graph used for reachability addresses a different observation.
+
+\subsection*{Probability. A timeout with a lossy summary}
+Ticks occur at 1 and 2. A response $r$ arrives at $0.2,1.2,2.4$ with probabilities $0.4,0.4,0.2$. Independent service takes $0.4,1,1.9$ with probabilities $0.5,0.4,0.1$. Commit $d$ before 2, otherwise time out at 2. Observe event order. The two histories $rk_1,k_1r$ have the same occurrences and tick count. The conditional matrix for success and timeout is
+\[
+ M=\begin{pmatrix}4/5&1/5\\1/2&1/2\end{pmatrix},\qquad
+ \det M=3/10.
+\]
+After $rk_1$ short service has already been excluded. After $k_1r$ only short service succeeds. A single common state fails. Assigning both rows success probability $3/5$ still gives the correct unconditional success probability $14/25$. Agreement at the start misses the error.
+
+\newpage
+\section{A joint time and probability test at a waiting event}
+Suppose one transaction is waiting for a response of duration $X$. A test at age $t$ observes that it has not yet completed. Write $S(t)=\Pr(X>t)$. The probability of surviving another $u$ units, given this observation, is
+\[
+ H(t,u)=S(t+u)/S(t),\qquad S(t)>0 .
+\]
+Assume the future experiment sees $u$ but cannot consult $t$ except through a discrete hidden state. The posterior at the cut may depend on the age. A pending timer, an accessible timestamp and a scheduler retaining age would all be extra memory under this contract. No external actions arrive during the wait.
+
+\begin{claim}[Three distinct memory requirements]
+The following are exact bounds on the number of discrete predictive states \emph{while waiting}, with local exponential rates allowed as primitives.
+\begin{enumerate}
+\item For $S(t)=\exp(-\alpha t)$ with $\alpha>0$, one state suffices.
+\item For $S(t)=\sum_{j=1}^m w_j\exp(-\alpha_jt)$ with positive weights summing to one and distinct positive rates, exactly $m$ states are needed.
+\item A strictly positive deterministic duration cannot be represented through any fixed finite number of such states, even if arbitrary age-independent future test functions are allowed.
+\end{enumerate}
+\end{claim}
+\begin{proof}
+In the first case the age cancels. In the second case draw the type $j$ once with probability $w_j$, then run its exponential wait. Conditional on survival, the posterior of type $j$ is $w_j\exp(-\alpha_jt)/S(t)$. Memorylessness within each type gives the desired upper bound. For the lower bound take $t_i=u_i=i\delta$, $0\le i<m$, $\delta>0$. Multiplying each row by $S(t_i)$ gives
+\[
+ V\operatorname{diag}(w_j)V^\top,\qquad V_{ij}=(e^{-\alpha_j\delta})^i .
+\]
+The Vandermonde matrix is nonsingular, so the conditional table has rank $m$. Finally let $X=1$ by rescaling. For any $n$, take $t_i=i/(n+1)$ and $u_j=1-(j+1/2)/(n+1)$ for $1\le i,j\le n$. The test $t_i+u_j<1$ holds exactly for $i\le j$. The upper triangular table has rank $n$.
+\end{proof}
+All three examples have one pending occurrence and the same untimed success trace. A single clock can enforce a deterministic deadline under a rule requiring completion there. A rate primitive supplies a different capability. Finite tests can refute a proposed memory bound without recovering the entire duration law.
+
+\newpage
+\section{An index hidden in the time--output coupling}
+Place three sites at the vertices of a unit equilateral triangle. Each emits one value $B_i$ in one time bin $T_i$ relative to a common start. Both coordinates range over $\Z/d\Z$ with $d\ge2$. Modular arithmetic codes bins and does not wrap physical time. The experiment records site names, times and values, not a serialization of events.
+
+Let $U$ be uniform on all $d^6$ records. To generate $P$, draw an independent uniform shared symbol $Z$ and three independent uniform $T_i$, then set
+\[
+ B_i=T_i+Z\pmod d.
+\]
+A finite probabilistic timed event model can initialize these registers, wait for the indicated bins and emit each local value once. Ties across sites are allowed. This construction uses a free shared source. Below we charge for such dependence in another model class.
+
+\begin{thm}[A joint observation separates the models]
+For $P_\lambda=(1-\lambda)U+\lambda P$, $0<\lambda\le1$, the entire time marginal, the entire output marginal and every single-site pair law agree with $U$. For $\lambda<1$ even the joint supports coincide. Yet each one-site versus two-site flattening of $P_\lambda$ has real rank $d$, whereas that of $U$ has rank one.
+\end{thm}
+\begin{proof}
+Conditional on $Z$, the translation preserves the uniform product law of the outputs. At one site $(T_i,B_i)$ is uniform by the independent uniform shift. Decode $z_i=B_i-T_i$ locally. The decoded law is
+\[
+ (1-\lambda)d^{-3}\mathbf 1^{\otimes3}+
+ \lambda d^{-1}\sum_{z=0}^{d-1} e_z^{\otimes3}.
+\]
+Keep only columns with $z_2=z_3$ in the first flattening. This gives $(\lambda/d)I_d+((1-\lambda)/d^3)J_d$, where $J_d$ is all ones. The matrix is invertible. Conversely each original row depends only on its local difference, giving the upper bound. Symmetry gives the other cuts.
+\end{proof}
+For $d=2,\lambda=1/2$ both laws have 64 positive records. All three differences agree with probability $5/8$ under $P_\lambda$ and $1/4$ under $U$. No test of either entire marginal alone detects this gap.
+
+If the only nonlocal resource is a common random variable with conditionally independent sites, at least $d$ values are necessary by the rank bound. For $P$ this is tight. For $0<\lambda<1$, the mixture gives an upper bound of $d+1$. We do not claim tightness there.
+
+\newpage
+\section{What arithmetic tensor geometry adds}
+Use the planar wire model of \cite{atg}. A dimension-$r$ wire joining two sites contributes $\sum_{j=1}^r e_j\otimes e_j$ and costs its Euclidean length times $\log_2 r$. A summand is a product of wires followed by site-local linear maps. These maps may use signed or complex coefficients. This is an algebraic relaxation, not a physical gate model. For a fixed pairwise network with independent edge sources and local stochastic responses, summing over edge labels gives exactly such a contraction, with edge probabilities absorbed at one endpoint. A free shared seed, an uncharged clock signal carrying data or external advice would invalidate that reduction.
+
+For a single exact summand on the three vertices, each site's incident log dimensions sum to at least $n\log_2 d$ for $P_\lambda^{\otimes n}$ by the three flattenings. Summing counts each wire twice. This elementary bound does not by itself control sums whose expensive cuts differ.
+
+\begin{thm}[Transfer of the two-error bound, conditional on \cite{atg}]
+Write $P=P_1$ and suppose
+\[
+ P^{\otimes n}=A_n+G_n+L_n .
+\]
+Assume $A_n$ is a sum of $2^{o(n)}$ planar wire summands, with entries in $2^{-b_n}\Z$, and $G_n$ has entries in $2^{q_n}\Z$. Here $b_n\ge0$, $q_n\ge1$ are integers, $b_n/q_n\to0$, and $\|L_n\|_F/\|P\|_F^n\to0$. Then some summand costs at least
+\[
+ \tfrac32 n\log_2 d-o(n).
+\]
+\end{thm}
+\begin{proof}
+At each site let $D e_{(t,b)}=e_{b-t}$. Write $\Delta_d=\sum_z e_z^{\otimes3}$. Then $dD^{\otimes3}P=\Delta_d$. The factor $d$ can be absorbed at one site. The decoder is integral, so both arithmetic lattice conditions survive. Grouping copies by site, the transformed summands remain local restrictions of the same wires. Since $DD^\top=dI$, $\|D\|_2=\sqrt d$. Also $\|P\|_F=d^{-2}$ and $\|\Delta_d\|_F=\sqrt d$. Consequently
+\[
+ \frac{\|(dD^{\otimes3})^{\otimes n}L_n\|_F}{\|\Delta_d\|_F^n}
+ \le \frac{d^{5n/2}\|L_n\|_F}{d^{n/2}}
+ =\frac{\|L_n\|_F}{\|P\|_F^n}.
+\]
+Apply the planar two-error bound to the product of shared indices. The half-perimeter of the triangle is $3/2$.
+\end{proof}
+
+\newpage
+\section{Scope, checks and open problems}
+The transfer theorem is an application of the cited preprint, conditional on its mathematical result. It does not assert independent verification of that result. In the purely exact case take both errors zero for an exact dyadic representation and choose $q_n$ sufficiently large. With $G_n=0$ one can also choose $q_n$ arbitrarily large for dyadic approximants. A small total variation error alone need not be small relative Frobenius error as the dimension increases.
+
+For the full-support mixture, an exact local restriction also exists for $d\ge3$. After difference decoding, send the last basis vector to minus the sum of the other basis vectors at the first site, and to zero at the other two sites. Keep the remaining basis vectors. This kills the uniform term and leaves $(\lambda/d)\Delta_{d-1}$. For $\lambda=1/2$ rescaling by $2d$ is integral. The relative error estimate on the previous page was proved only for the unmixed law. We do not extrapolate it to this restriction.
+
+\textbf{Circuit interpretation.}
+In a bundled-data transaction one can ask for the joint law of a response bin and a sampled output. Measuring timing and data in separate runs can miss the coupling. The examples are synthetic. No claim on silicon area, metastability, interconnect length or timing closure follows without a model of noise, scheduling and a cost-preserving reduction. A PVT corner is an experiment index unless a distribution over corners has been justified.
+
+\textbf{Reproduction.}
+Run \texttt{python -B checks/verify.py} from the source package root. Exact fractions check the six terminal words, the deadline cuts through size 64, waiting-time matrices through size 8, and all three site cuts, marginals and decoders for $d=2,3,4$ with $\lambda=0,1/2,1$. These computations illustrate finite instances. They do not prove the asymptotic theorem. A remaining question is how to preserve causal independence when translating timed probabilistic event models, beyond equality of observed laws \cite{kat,vvw}.
+
+\newpage
+\section{Machine-checking boundary}
+The accompanying Lean 4 project uses only the standard library. Build it with \texttt{lake build} and run \texttt{lake env lean Audit.lean} inside \texttt{lean/}. The declarations below are grouped by mathematical obligation.
+
+\begin{center}
+\small
+\begin{tabular}{@{}p{.35\linewidth}p{.60\linewidth}@{}}
+\toprule
+Obligation & Main Lean declarations\\\midrule
+Fibre factorization & \texttt{observation\_factor}\\
+Future and full context & \texttt{next\_iff\_future}, \texttt{context\_realization}\\
+Ordered edit separation & \texttt{no\_context\_for\_add\_drop}, \texttt{pair\_rigidity}, \texttt{no\_capacity\_two}, \texttt{cap\_table}\\
+Stable bundles & \texttt{hull\_contains}, \texttt{hull\_minimal}, \texttt{eb\_exact}, \texttt{forced\_triple}\\
+Prefix masses & \texttt{kernel\_realization}, \texttt{replay\_exact}\\
+Cut separation & \texttt{diagonal\_cut}, \texttt{deadline\_cut}, \texttt{timeout\_separation}\\
+Local decoding & \texttt{decoded\_diagonal}, \texttt{shared\_seed\_bound}\\
+\bottomrule
+\end{tabular}
+\end{center}
+The context theorem formalizes the full table. The reduction of arbitrary CDES entries to a set test follows from their source definition. The dynamic witness uses the single-edge program directly. The converse obstruction is proved for a superclass of singleton updates. Rational mass consistency and the finite probability space are application premises. Lean proves the row equations and their replay, not the construction of an infinite measure. The deadline proof yields an injection for any family of distinct rational delays. The shared-index proof counts unnormalized records given a local left inverse. Analytic norm estimates, the external arithmetic theorem, the survey and numerical census are outside the Lean proof.
+\newpage
+\begingroup\small
+\begin{thebibliography}{9}\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+\bibitem{enc} R. van Glabbeek. \href{https://arxiv.org/abs/1802.09182}{On the validity of encodings of the synchronous in the asynchronous $\pi$-calculus}. 2018.
+\bibitem{hmm} M. Vidyasagar. \href{https://skoge.folk.ntnu.no/prost/proceedings/cdc-ecc05/pdffiles/papers/0862.pdf}{The realization problem for hidden Markov models}. CDC--ECC, 2005.
+\bibitem{ad} R. Alur and D. Dill. \href{https://doi.org/10.1016/0304-3975(94)90010-8}{A theory of timed automata}. TCS 126, 1994.
+\bibitem{atg} OpenAI. \href{https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex}{Arithmetic tensor geometry}. Preprint, December 11, 2026 edition. See the introduction and the theorem on planar spectral functionals and the two-error bound.
+\bibitem{kat} J.-P. Katoen. \href{https://doi.org/10.3990/1.9789036507998}{Quantitative and qualitative extensions of event structures}. PhD thesis, University of Twente, 1996.
+\bibitem{vvw} D. Varacca, H. V\"olzer and G. Winskel. \href{https://www.cl.cam.ac.uk/~gw104/VVW-TCS05.pdf}{Probabilistic event structures and domains}. TCS 358, 2006.
+\bibitem{akpn} Y. Arbach, D. S. Karcher, K. Peters and U. Nestmann. \href{https://arxiv.org/abs/1801.02857}{Dynamic causality in event structures}. LMCS 14(1:17), 2018.
+\bibitem{pinna} G. M. Pinna. \href{https://lmcs.episciences.org/6470/pdf}{Representing dependencies in event structures}. LMCS 16(2:3), 2020.
+\bibitem{coord} G. M. Pinna. \href{https://dl.ifip.org/db/conf/coordination/coordination2020/Pinna20.pdf}{Operational representation of dependencies in context-dependent event structures}. COORDINATION, 2020.
+\end{thebibliography}
+\endgroup
+\end{document}

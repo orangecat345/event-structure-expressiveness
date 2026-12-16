@@ -1,0 +1,137 @@
+{
+  "clock_ranks": [
+    2,
+    3,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "tensors": [
+    {
+      "agreement": "1/4",
+      "cut_ranks": [
+        1,
+        1,
+        1
+      ],
+      "d": 2,
+      "mix": "0",
+      "support": 64
+    },
+    {
+      "agreement": "5/8",
+      "cut_ranks": [
+        2,
+        2,
+        2
+      ],
+      "d": 2,
+      "mix": "1/2",
+      "support": 64
+    },
+    {
+      "agreement": "1",
+      "cut_ranks": [
+        2,
+        2,
+        2
+      ],
+      "d": 2,
+      "mix": "1",
+      "support": 16
+    },
+    {
+      "agreement": "1/9",
+      "cut_ranks": [
+        1,
+        1,
+        1
+      ],
+      "d": 3,
+      "mix": "0",
+      "support": 729
+    },
+    {
+      "agreement": "5/9",
+      "cut_ranks": [
+        3,
+        3,
+        3
+      ],
+      "d": 3,
+      "mix": "1/2",
+      "support": 729
+    },
+    {
+      "agreement": "1",
+      "cut_ranks": [
+        3,
+        3,
+        3
+      ],
+      "d": 3,
+      "mix": "1",
+      "support": 81
+    },
+    {
+      "agreement": "1/16",
+      "cut_ranks": [
+        1,
+        1,
+        1
+      ],
+      "d": 4,
+      "mix": "0",
+      "support": 4096
+    },
+    {
+      "agreement": "17/32",
+      "cut_ranks": [
+        4,
+        4,
+        4
+      ],
+      "d": 4,
+      "mix": "1/2",
+      "support": 4096
+    },
+    {
+      "agreement": "1",
+      "cut_ranks": [
+        4,
+        4,
+        4
+      ],
+      "d": 4,
+      "mix": "1",
+      "support": 256
+    }
+  ],
+  "timeout": {
+    "law": {
+      "12z": "1/5",
+      "1r2z": "1/5",
+      "1rd": "1/5",
+      "r12z": "1/25",
+      "r1d": "4/25",
+      "rd": "1/5"
+    },
+    "rank": 2,
+    "success": [
+      "4/5",
+      "1/2"
+    ]
+  },
+  "wait_ranks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ]
+}

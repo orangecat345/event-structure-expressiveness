@@ -1,0 +1,18 @@
+name = "event_structure_expressiveness"
+version = "0.1.0"
+defaultTargets = ["Expressiveness", "Closure", "Dynamic", "Sharing"]
+
+[[lean_lib]]
+name = "Expressiveness"
+
+
+[[lean_lib]]
+name = "Closure"
+
+
+[[lean_lib]]
+name = "Dynamic"
+
+
+[[lean_lib]]
+name = "Sharing"
