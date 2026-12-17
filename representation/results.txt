@@ -1,0 +1,18 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'GuardCover.representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuardCover.split_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuardCover.set_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuardCover.product_edge' depends on axioms: [propext]
+'GuardCover.coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuardCover.fibre_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuardTensor.pack_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Cross-checked 8000 cases, 24000 exact minima.
+propagation (3, {'': 0, 'b': 1, 'c': 2, 'bc': 0, 'ca': 1}) (3, {'': 0, 'b': 1, 'c': 2, 'bc': 0, 'ca': 1})
+cover_gap (3, {'': 0, 'b': 1, 'c': 1, 'ba': 2, 'ca': 2, 'cab': 0}) (3, {'': 0, 'b': 1, 'c': 1, 'ba': 2, 'ca': 2, 'cab': 0})
+split (2, {'': 0, 'b': 0, 'c': 1, 'ba': 1, 'bc': 1, 'ca': 0, 'cb': 0, 'cab': 0, 'cba': 1}) (3, {'': 0, 'b': 0, 'c': 1, 'ba': 1, 'bc': 1, 'ca': 0, 'cb': 2, 'cab': 0, 'cba': 0})
+Set determined {'total': 4480, 'split': 6}
+Set witness (2, {'': 0, 'b': 1, 'c': 1, 'ba': 0, 'ca': 0, 'cb': 1, 'bac': 1, 'cab': 1, 'cba': 0}) (3, {'': 0, 'b': 1, 'c': 1, 'ba': 0, 'ca': 0, 'cb': 2, 'bac': 1, 'cab': 1, 'cba': 1})
+Independent d extension verified.
+26 single quota parameter triples verified.
+1099 labeled graphs checked.
+256 reachable pairs, 816 specified local guard entries, 8 codes.

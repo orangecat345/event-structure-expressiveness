@@ -4,6 +4,14 @@
 
 A research draft with reproducible proofs and finite experiments. No arXiv submission or peer review is claimed.
 
+## Follow-up studies
+
+**[When must a controller remember event order?](ORDER.md)** A four-event example forces a minimum-size controller to retain order. We prove an observation criterion for eliminating this record and check all 4,096 raw read masks. The notes also give a positive asymptotic storage cost under restricted updates.
+
+[Representation theorem](representation/README.md) · [Chinese research notes](concurrency/README.md) · [Lean sensor proof](concurrency/Sensors.lean) · [Reproduction log](concurrency/results.txt)
+
+Run `python -B verify_research.py` with Python 3.10+, Lean 4.34.1 and g++ with C++17 support. The original paper and its build instructions follow below.
+
 ## Main result
 
 For a finite nonempty prefix-closed occurrence language without repeated identities, full context tables suffice exactly when histories with the same occurred set have the same possible future. A one-step comparison suffices. For a fixed positive-support history summary and a terminating law, conditional next-token rows, including stopping, must also agree. This is a claim about a closed observation contract, not preservation of all true-concurrency semantics.

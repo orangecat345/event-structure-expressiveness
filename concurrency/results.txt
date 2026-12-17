@@ -1,0 +1,67 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'OrderRecord.recover_all' depends on axioms: [propext, Quot.sound]
+'OrderRecord.separate' depends on axioms: [propext, Quot.sound]
+'OrderRecord.fourAnchors' depends on axioms: [propext, Quot.sound]
+'RecordGrowth.two_images' depends on axioms: [propext, Quot.sound]
+'RecordGrowth.amplification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Persistent.lift_apart' does not depend on any axioms
+'Persistent.three_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Amplify.disjoint' depends on axioms: [propext, Quot.sound]
+'Amplify.averaged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sensors.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+face.cpp [[9, 225, 9], [10, 1283, 9], [11, 10556, 8], [12, 84887, 6]]
+recheck.cpp [[9, 225, 9], [10, 1283, 9], [11, 10556, 8], [12, 84887, 6]]
+C++ width exclusion (n,k,w,feasible,nodes) 2 5 3 0 85
+C++ width exclusion (n,k,w,feasible,nodes) 3 11 7 0 31993
+C++ width exclusion (n,k,w,feasible,nodes) 3 14 3 0 23397428
+A3 lower bound 27 upper bound 27
+n 3 zero-record bounds 27 27
+n 4 zero-record bounds 68 81
+n 5 zero-record bounds 170 243
+n 6 zero-record bounds 425 729
+n 7 zero-record bounds 1063 2187
+n 8 zero-record bounds 2658 6561
+n 9 zero-record bounds 6645 19683
+n 10 zero-record bounds 16613 59049
+n 11 zero-record bounds 41533 177147
+n 12 zero-record bounds 103833 531441
+audit.py
+local 1 min 3 by two algorithms
+local 2 min 9 by two algorithms
+global 1 min 3 by two algorithms
+global 2 min 9 by two algorithms
+census.py
+{'total': 8000, 'partition_gap': 203, 'local_gap': 105, 'global_gap': 0, 'local_vs_partition': 98, 'local_vs_global': 105, 'global_eligible': 2192, 'local_eligible': 4504}
+examples.py
+local guard/update tables OK
+global guard/update tables OK
+65 (n,r) constructions OK
+FIFO states 10 words 8 squares 0
+WaitMerge states 257 words 40320 squares 1792
+NatSplit states 257 words 40320 squares 1792
+SelSplit states 17 words 8 squares 0
+ConfMerge states 17 words 8 squares 0
+40 protocol graphs checked
+rigidity.py
+unrooted ['', 'a', 'ab', 'ac', 'b', 'ba', 'bac', 'bc', 'c', 'ca', 'cab', 'cb', 'cba'] ['a', 'b'] [('cab', 'cba', 'ab', 'ba')]
+unrooted ['', 'a', 'ab', 'ac', 'b', 'ba', 'bac', 'bc', 'bca', 'c', 'ca', 'cab', 'cb'] ['a', 'c'] [('bac', 'bca', 'ac', 'ca')]
+unrooted ['', 'a', 'ab', 'ac', 'b', 'ba', 'bac', 'bc', 'bca', 'c', 'ca', 'cab', 'cb', 'cba'] ['a'] [('bac', 'bca', 'ab', 'a')]
+unrooted ['', 'a', 'ab', 'ac', 'acb', 'b', 'ba', 'bac', 'bc', 'bca', 'c', 'ca', 'cb'] ['a', 'c'] [('bac', 'bca', 'ac', 'ca')]
+unrooted ['', 'a', 'ab', 'abc', 'ac', 'b', 'ba', 'bc', 'c', 'ca', 'cab', 'cb', 'cba'] ['a', 'b'] [('cab', 'cba', 'ab', 'ba')]
+unrooted ['', 'a', 'ab', 'abc', 'ac', 'acb', 'b', 'ba', 'bc', 'c', 'ca', 'cb', 'cba'] ['b', 'c'] [('abc', 'acb', 'bc', 'cb')]
+unrooted ['', 'a', 'ab', 'abc', 'ac', 'acb', 'b', 'ba', 'bc', 'c', 'ca', 'cab', 'cb', 'cba'] ['b'] [('abc', 'acb', 'ba', 'b')]
+unrooted ['', 'a', 'ab', 'abc', 'ac', 'acb', 'b', 'ba', 'bc', 'bca', 'c', 'ca', 'cb'] ['b', 'c'] [('abc', 'acb', 'bc', 'cb')]
+unrooted ['', 'a', 'ab', 'abc', 'ac', 'acb', 'b', 'ba', 'bac', 'bc', 'bca', 'c', 'ca', 'cb'] ['c'] [('acb', 'abc', 'ca', 'c')]
+{'total': 8000, 'saturated': 7818, 'root': 6964, 'unique': 1029, 'eligible': 4396, 'split': 105, 'root_split': 96, 'common_split': 99, 'root_common': 90, 'exact_root': 90, 'exact_two': 90, 'pairs_only': 66, 'prefix_proof': 24, 'unique_split': 12, 'mixed': 6, 'unrooted_exact': 6, 'one_pinned': 3}
+abc 1 {'': 0, 'b': 1, 'c': 1, 'ba': 0, 'ca': 0, 'cb': 1, 'bac': 1, 'cab': 1, 'cba': 0}
+abcd 1 {'': 0, 'b': 1, 'c': 1, 'd': 1, 'ca': 0, 'cb': 1, 'da': 0, 'cab': 1, 'cba': 0, 'dac': 1}
+obstruction.py
+Counter({(2, 0): 51, (3, 0): 42, (2, 3): 12})
+(('', 'd'), ['c', 'ca', 'cb'])
+width.py
+Independent width exclusion 2 5 3 95
+Independent width exclusion 3 11 7 49885
+sensors.py
+Repairable observation partitions 44 of 50 for both guard interfaces
+Repairable raw masks 3968 of 4096. Successful single reads (flag, updater) [('a', 'b'), ('b', 'a'), ('c', 'a'), ('c', 'b'), ('d', 'a')]
+Joint Boolean observation witness verified
