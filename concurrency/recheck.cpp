@@ -5,7 +5,11 @@
 #include <algorithm>
 #include <cstdlib>
 using namespace std;
+#ifdef PROFILE14
+constexpr int lim=14;
+#else
 constexpr int lim=12;
+#endif
 const char *names[]={"","b","c","cb","ca","cab","d","da"};
 const int edge[8][4]={{-1,1,2,6},{-1,-1,-1,-1},{4,3,-1,-1},{5,-1,-1,-1},
                      {-1,5,-1,-1},{-1,-1,-1,-1},{7,-1,-1,-1},{-1,-1,-1,-1}};
@@ -32,7 +36,53 @@ struct State {
    return true;
  }
 };
-long long hist[13][13]={},nodes=0;
+long long nodes=0;
+#ifdef PROFILE14
+// Every edge on the partial quotient persists through all legal mergers.
+// Fixed blocks are never merged with each other.
+bool reject(const State& s){
+ int k=0,id[64],roots[64];
+ for(int i=0;i<64;i++)if(i==s.p[i]){roots[k]=i;id[i]=k++;}
+
+ bool bad[64][64]={};
+ for(int i=0;i<k;i++)for(int j=0;j<k;j++) {
+    auto &x=s.r[roots[i]], &y=s.r[roots[j]];
+    bad[i][j]=(x.yes&y.no)||(y.yes&x.no);
+ }
+ bool more=true;
+ while(more){
+   more=false;
+   for(int i=0;i<k;i++)for(int j=0;j<i;j++)if(!bad[i][j])
+     for(int e=0;e<8;e++){
+       int x=s.r[roots[i]].out[e],y=s.r[roots[j]].out[e];
+       if(x>=0&&y>=0&&bad[id[s.p[x]]][id[s.p[y]]]){
+         bad[i][j]=bad[j][i]=more=true;break;
+       }
+     }
+ }
+ unsigned badfix[lim]={};
+ int cnt=0;
+ for(int i=0;i<k;i++)if(s.r[roots[i]].fixed){
+   int l=0;
+   for(int j=0;j<k;j++)if(s.r[roots[j]].fixed){
+     if(bad[i][j]) badfix[cnt]|=1u<<l;
+     ++l;
+   }
+   ++cnt;
+ }
+ auto clique=[&](auto&& self,unsigned vertices,int need)->bool{
+   if(need==0)return true;
+   while(__builtin_popcount(vertices)>=need){
+     int a=__builtin_ctz(vertices);vertices&=vertices-1;
+     if(self(self, vertices&badfix[a],need-1))return true;
+   }
+   return false;
+ };
+ if(cnt!=s.count)abort();
+ return clique(clique,(1u<<cnt)-1,cnt==14?5:6);
+}
+#else
+long long hist[13][13]={};
 void leaf(const State& s){
  int k=0,id[64],roots[12];
  for(int i=0;i<64;i++)if(i==s.p[i]){roots[k]=i;id[i]=k++;}
@@ -64,12 +114,18 @@ void leaf(const State& s){
  }
  hist[k][best]++;
 }
+#endif
 int orderBy[64],score[64];
 void dfs(const State& s){
  nodes++;
  int x=-1;
  for(auto j:orderBy)if(!s.r[s.p[j]].fixed){x=s.p[j];break;}
+#ifdef PROFILE14
+ if(s.count>=5 && reject(s))return;
+ if(x<0){printf("counterexample %d\n",s.count);exit(1);}
+#else
  if(x<0){leaf(s);return;}
+#endif
  for(int i=0;i<64;i++)if(s.p[i]==i&&s.r[i].fixed){
    if((s.r[x].yes&s.r[i].no)||(s.r[x].no&s.r[i].yes))continue;
    State t=s;
@@ -100,9 +156,13 @@ int main(){
  }
  stable_sort(orderBy,orderBy+64,[](int i,int j){return score[i]>score[j];});
  dfs(s);
+#ifdef PROFILE14
+ printf("profile verified 13 6 14 5 nodes %lld\n",nodes);
+#else
  for(int k=0;k<=12;k++){
    int l=13;long long total=0;
    for(int i=0;i<=k;i++)if(hist[k][i]){total+=hist[k][i];l=min(l,i);}
    if(total)printf("%d %lld %d\n",k,total,l);
  }
+#endif
 }

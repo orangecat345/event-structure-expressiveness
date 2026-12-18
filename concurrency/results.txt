@@ -9,22 +9,31 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Amplify.disjoint' depends on axioms: [propext, Quot.sound]
 'Amplify.averaged' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Sensors.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profile.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profile.alternative' depends on axioms: [propext]
+'Profile.slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profile.step' depends on axioms: [propext, Quot.sound]
+'Profile.bound3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profile.bound4' depends on axioms: [propext, Quot.sound]
 face.cpp [[9, 225, 9], [10, 1283, 9], [11, 10556, 8], [12, 84887, 6]]
+face.cpp profile verified 13 6 14 5 nodes 391535
 recheck.cpp [[9, 225, 9], [10, 1283, 9], [11, 10556, 8], [12, 84887, 6]]
+recheck.cpp profile verified 13 6 14 5 nodes 154864
 C++ width exclusion (n,k,w,feasible,nodes) 2 5 3 0 85
 C++ width exclusion (n,k,w,feasible,nodes) 3 11 7 0 31993
 C++ width exclusion (n,k,w,feasible,nodes) 3 14 3 0 23397428
 A3 lower bound 27 upper bound 27
-n 3 zero-record bounds 27 27
-n 4 zero-record bounds 68 81
-n 5 zero-record bounds 170 243
-n 6 zero-record bounds 425 729
-n 7 zero-record bounds 1063 2187
-n 8 zero-record bounds 2658 6561
-n 9 zero-record bounds 6645 19683
-n 10 zero-record bounds 16613 59049
-n 11 zero-record bounds 41533 177147
-n 12 zero-record bounds 103833 531441
+Three-copy lower profile ((27, 18), (28, 16), (29, 15), (30, 14), (31, 13), (32, 12), (33, 11), (34, 10), (36, 9), (37, 8))
+n 3 zero-record bounds 27 27 min sum bound 44 profile points 10
+n 4 zero-record bounds 71 81 min sum bound 107 profile points 21
+n 5 zero-record bounds 183 243 min sum bound 259 profile points 45
+n 6 zero-record bounds 465 729 min sum bound 627 profile points 99
+n 7 zero-record bounds 1179 2187 min sum bound 1520 profile points 214
+n 8 zero-record bounds 2980 6561 min sum bound 3695 profile points 460
+n 9 zero-record bounds 7507 19683 min sum bound 9009 profile points 991
+n 10 zero-record bounds 18899 59049 min sum bound 22029 profile points 2107
+n 11 zero-record bounds 47469 177147 min sum bound 54021 profile points 4505
+n 12 zero-record bounds 119146 531441 min sum bound 132802 profile points 9561
 audit.py
 local 1 min 3 by two algorithms
 local 2 min 9 by two algorithms

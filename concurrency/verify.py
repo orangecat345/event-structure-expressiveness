@@ -15,7 +15,7 @@ def execute(args):
 
 if __name__=='__main__':
     execute([lean,'--version'])
-    for source in ('Record.lean','Growth.lean','Lift.lean','Amplify.lean','Sensors.lean'):
+    for source in ('Record.lean','Growth.lean','Lift.lean','Amplify.lean','Sensors.lean','Profile.lean'):
         execute([lean,source])
     expected=[[9,225,9],[10,1283,9],[11,10556,8],[12,84887,6]]
     with tempfile.TemporaryDirectory() as temp:
@@ -28,6 +28,12 @@ if __name__=='__main__':
             if rows!=expected or any(e+w<18 for e,_,w in rows):
                 raise ValueError((source,rows))
             print(source,rows,flush=True)
+            subprocess.run(['g++','-O3','-std=c++17','-Wall','-Wextra','-DPROFILE14',
+                            source,'-o',exe],cwd=root,check=True)
+            report=subprocess.check_output([exe],text=True,cwd=root).strip()
+            if report.split()[:-1]!=['profile','verified','13','6','14','5','nodes'] or int(report.split()[-1])<=0:
+                raise ValueError((source,report))
+            print(source,report,flush=True)
         exe=str(Path(temp)/'width.exe')
         subprocess.run(['g++','-O3','-std=c++17','-Wall','-Wextra','width.cpp','-o',exe],
                        cwd=root,check=True)
@@ -37,10 +43,7 @@ if __name__=='__main__':
                 raise ValueError(output)
             print('C++ width exclusion (n,k,w,feasible,nodes)',output.strip(),flush=True)
     print('A3 lower bound',min(e+9+w for e,_,w in expected),'upper bound',3**3)
-    a=27
-    for n in range(3,13):
-        print('n',n,'zero-record bounds',a,3**n)
-        a=(5*a+1)//2
+    execute([sys.executable,'-B','profile_bounds.py'])
     for f in ('audit.py','census.py','examples.py','rigidity.py','obstruction.py','width.py','sensors.py'):
         print(f,flush=True)
         execute([sys.executable,'-B',f])

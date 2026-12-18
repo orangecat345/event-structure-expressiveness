@@ -8,7 +8,7 @@ A research draft with reproducible proofs and finite experiments. No arXiv submi
 
 **[When must a controller remember event order?](ORDER.md)** A four-event example forces a minimum-size controller to retain order. We prove an observation criterion for eliminating this record and check all 4,096 raw read masks. The notes also give a positive asymptotic storage cost under restricted updates.
 
-[Representation theorem](representation/README.md) · [Chinese research notes](concurrency/README.md) · [Lean sensor proof](concurrency/Sensors.lean) · [Reproduction log](concurrency/results.txt)
+[Representation theorem](representation/README.md) · [Chinese research notes](concurrency/README.md) · [Storage bounds and flag reads](concurrency/profile.md) · [Lean sensor proof](concurrency/Sensors.lean) · [Reproduction log](concurrency/results.txt)
 
 Run `python -B verify_research.py` with Python 3.10+, Lean 4.34.1 and g++ with C++17 support. The original paper and its build instructions follow below.
 

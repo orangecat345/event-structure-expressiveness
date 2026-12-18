@@ -4,7 +4,7 @@
 
 ## 研究续稿
 
-[表示与渐近记忆](representation/README.md) · [并发记录与交换代价](concurrency/README.md) · [更新观察充要条件](concurrency/sensors.md) · [英文摘要](ORDER.md)
+[表示与渐近记忆](representation/README.md) · [并发记录与交换代价](concurrency/README.md) · [零记录下界与读线预算](concurrency/profile.md) · [更新观察充要条件](concurrency/sensors.md) · [英文摘要](ORDER.md)
 
 四事件例中，最小预算下的顺序记录可以随副本数线性增长。12 种单条标志读取中，5 种可以让两个次序在二值码上汇合。一般的零记录最优值仍未解出。续稿与下方原论文分别维护。
 

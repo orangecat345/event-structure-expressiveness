@@ -4,7 +4,12 @@
 #include <algorithm>
 #include <cstdint>
 using namespace std;
-constexpr int N=2, V=64, K=12;
+constexpr int N=2, V=64;
+#ifdef PROFILE14
+constexpr int K=14;
+#else
+constexpr int K=12;
+#endif
 int slot[8][4]={{-1,1,3,2},{-1,-1,-1,-1},{4,-1,-1,-1},{5,6,-1,-1},
 {-1,-1,-1,-1},{-1,7,-1,-1},{7,-1,-1,-1},{-1,-1,-1,-1}};
 // epsilon,b,d,c,da,ca,cb,cab (drop dac, an unconstrained terminal)
@@ -54,10 +59,47 @@ bool smallClique(int k,int colors) {
  };
  return !rec(rec,(1u<<k)-1,colors+1);
 }
+#ifdef PROFILE14
+// Use tentative singleton vertices for every unlabelled point. Backward
+// separation is sound even before forced equalities have been propagated.
+bool partialClique(int k){
+ int a[V]={},b[V]={},g[V][8]={},idx[V],m=k;
+ uint64_t bad[V]={};
+ for(int i=0;i<V;i++){
+   int r=idx[i]=label[i]<0?m++:label[i];
+   a[r]|=pos[i]; b[r]|=neg[i];
+ }
+ for(int i=0;i<V;i++)for(int l=0;l<8;l++)if(nxt[i][l]>=0)
+   g[idx[i]][l]=1+idx[nxt[i][l]];
+ for(int i=0;i<m;i++)for(int j=0;j<m;j++)
+   if((a[i]&b[j])||(a[j]&b[i])) bad[i]|=1ULL<<j;
+ bool changed=true;
+ while(changed){
+   changed=false;
+   for(int i=0;i<m;i++)for(int j=0;j<i;j++)if(!(bad[i]>>j&1))
+    for(int l=0;l<8;l++)if(g[i][l]&&g[j][l]&&(bad[g[i][l]-1]>>(g[j][l]-1)&1)){
+      changed=true;bad[i]|=1ULL<<j;bad[j]|=1ULL<<i;break;
+    }
+ }
+ // Any such clique survives all subsequent identifications.
+ auto find=[&](auto&& self,uint64_t mask,int need)->bool{
+   if(need==0)return true;
+   while(__builtin_popcountll(mask)>=need){
+     int v=__builtin_ctzll(mask);mask&=mask-1;
+     if(self(self,mask&bad[v],need-1))return true;
+   }
+   return false;
+ };
+ return find(find,~uint64_t(0)>>(64-m),k==14?5:6);
+}
+#endif
 unsigned long long cases[K+1]={}; int lo[K+1];
 // Enumerate all codes up to renaming, adding a fresh label only at index used.
 void go(int used){
  if(++calls>cap){printf("UNKNOWN at %llu nodes\n",cap);exit(2);}
+#ifdef PROFILE14
+ if(used>=5 && partialClique(used))return;
+#endif
  int x=-1,few=100;unsigned mask=0;
  for(int k=0;k<V;k++){
   int i=ord[k];if(label[i]>=0)continue;
@@ -72,7 +114,11 @@ void go(int used){
   }
   if(used<K)options|=1u<<used;
   int l=__builtin_popcount(options);
-  if(l<few) {few=l;x=i;mask=options;if(!l)return;if(l==1)break;}
+  if(l<few) {few=l;x=i;mask=options;if(!l)return;if(l==1)break;
+#ifdef PROFILE14
+      break; // Prefer high outdegree, to expose backward conflicts.
+#endif
+    }
  }
  if(x<0){
   cases[used]++;
@@ -119,8 +165,17 @@ int main(int argc,char**argv){
  for(int i=0;i<V;i++)if((i&~9)==0)if(!mark(i,m++))return 3;
  go(m);
  for(int i=0;i<=K;i++)if(cases[i]){
+#ifdef PROFILE14
+   printf("counterexample %d\n",i);return 4;
+#else
    printf("%d %llu %d\n",i,cases[i],lo[i]);
    if(i<9||i+lo[i]<18)return 4;
+#endif
  }
+#ifdef PROFILE14
+ printf("profile verified 13 6 14 5 nodes %llu\n",calls);
+ return 0;
+#else
  return cases[9]?0:5;
+#endif
 }

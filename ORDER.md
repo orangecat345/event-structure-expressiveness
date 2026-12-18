@@ -23,6 +23,14 @@ $$
 
 The lower bound for three copies uses two independent enumerators on 96,951 partitions of a relaxed two-copy slice. The general recurrence gives an asymptotic overhead between $\log_2(5/4)$ and $\log_2(3/2)$ bits per copy. Equality $A_n=3^n$ for all $n$ remains open. For three copies the best width with 15 through 17 values is unresolved.
 
+## Storage and flag reads beyond the minimum budget
+
+The [joint recurrence](concurrency/profile.md) tracks both the number of codes and the size of a clique of codes that stay distinguishable when another copy is added. It gives $71\le A_4\le81$ and $183\le A_5\le243$. The lower bounds produced by this recurrence have growth factor $5/2$. The growth factor of the actual optimum remains open.
+
+For five copies and a budget of 162 through 182 values, exactly one new local flag read is necessary and sufficient for width one. Blind updates need at least 183 values. Letting one copy's `b` updater see its own `a` flag gives a construction with $2\cdot3^4=162$ values. Each read is counted as one permission, without a physical wiring cost model.
+
+[Lean](concurrency/Profile.lean) checks the local separation alternative, the counting lemma and arithmetic implications. The [first enumerator](concurrency/face.cpp) and an [independent implementation](concurrency/recheck.cpp) check the finite premises. The [recurrence script](concurrency/profile_bounds.py) compares two calculation orders through eight copies.
+
 ## Which observations remove the record?
 
 Allow updates to see deterministic functions of the local pre-event flags. Write $A_h$ for the observation of the `a` updater after history $h$, and $B_h$ for that of `b`. A two-value controller can converge exactly when
