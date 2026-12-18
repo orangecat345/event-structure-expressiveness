@@ -31,6 +31,16 @@ For five copies and a budget of 162 through 182 values, exactly one new local fl
 
 [Lean](concurrency/Profile.lean) checks the local separation alternative, the counting lemma and arithmetic implications. The [first enumerator](concurrency/face.cpp) and an [independent implementation](concurrency/recheck.cpp) check the finite premises. The [recurrence script](concurrency/profile_bounds.py) compares two calculation orders through eight copies.
 
+## How much can a shared table save?
+
+Consider a new system $Y_m$. A first event selects either the original four-event branch or one vertex of one of $m$ five-cycles. Fresh queries distinguish branch types and adjacent vertices. A guard cannot in general recover the chosen vertex. Before both copies have selected, keeping all five vertex identities instead of three colors costs two additional codes per cycle. Once both select cycles, a joint eight-color cover can save one code per pair of cycles.
+
+The [branch theorem](concurrency/branches.md) gives the entire two-copy width curve. For $Y_p$ and $Y_q$, let $u,v$ denote permissions for vertex selection events to read one Boolean predicate of the other copy, one direction per permission. Put $D=\max(0,pq-2p(1-u)-2q(1-v))$. The minimum budget for correct execution is $(3p+3)(3q+3)-D$. Three more codes suffice and are necessary to reach width at most three or at most two. Width one requires $(3p+4)(3q+4)-D$.
+
+For $p=q=5$, blind convergence costs 356 codes compared with 361 for the direct product. A one-way read reduces the minimum to 346 and two directions give 336. These savings occur in the cycle sectors. Multiplicativity for the original four-event branch is still open.
+
+[Lean](concurrency/BranchCost.lean) checks factorization and arithmetic lemmas. The [executable checks](concurrency/branches.py) cover 72 constructions and exclude a six-code interior with two binary entrances at width at most three. The finite search and event semantics are outside the Lean proof.
+
 ## Which observations remove the record?
 
 Allow updates to see deterministic functions of the local pre-event flags. Write $A_h$ for the observation of the `a` updater after history $h$, and $B_h$ for that of `b`. A two-value controller can converge exactly when

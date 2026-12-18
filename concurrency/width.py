@@ -23,7 +23,7 @@ def build(n):
         tests.append((pos,neg));steps.append(edges)
     return states,steps,tests
 
-def solve(n,K,width):
+def solve(n,K,width,entrance=None):
     states,steps,tests=build(n)
     visits=0
     def rec(reach,rows,U,front):
@@ -64,7 +64,12 @@ def solve(n,K,width):
             if not mask>>j&1:continue
             ans=rec(reach[:],rows+[(0,0)]*(j==len(rows)),U|{key:j},[(t,j) for t in T])
             if ans:return ans
-    ans=rec([0]*len(states),[(0,0)],{},[(0,0)])
+    # A boundary experiment may force several states to be reachable at entry.
+    # All unassigned codes remain interchangeable.
+    seeds=[(0,0)] if entrance is None else list(entrance)
+    size=1+max(k for _,k in seeds)
+    assert size<=K and {k for _,k in seeds}==set(range(size))
+    ans=rec([0]*len(states),[(0,0)]*size,{},seeds)
     return bool(ans),visits,ans
 
 if __name__=='__main__':

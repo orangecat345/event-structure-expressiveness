@@ -15,6 +15,10 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Profile.step' depends on axioms: [propext, Quot.sound]
 'Profile.bound3' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Profile.bound4' depends on axioms: [propext, Quot.sound]
+'BranchCost.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BranchCost.corner' depends on axioms: [propext, Quot.sound]
+'BranchCost.combine' depends on axioms: [propext, Quot.sound]
+'BranchCost.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
 face.cpp [[9, 225, 9], [10, 1283, 9], [11, 10556, 8], [12, 84887, 6]]
 face.cpp profile verified 13 6 14 5 nodes 391535
 recheck.cpp [[9, 225, 9], [10, 1283, 9], [11, 10556, 8], [12, 84887, 6]]
@@ -74,3 +78,30 @@ sensors.py
 Repairable observation partitions 44 of 50 for both guard interfaces
 Repairable raw masks 3968 of 4096. Successful single reads (flag, updater) [('a', 'b'), ('b', 'a'), ('c', 'a'), ('c', 'b'), ('d', 'a')]
 Joint Boolean observation witness verified
+branches.py
+C5 proper partitions by size [(3, 5), (4, 5), (5, 1)] 8 rectangles checked
+No width <= 3 with two binary entrances and six interior codes 15 partitions 514 nodes
+branches 0 0 reads (0, 0) width 4/2/1 budgets [9, 12, 16] swap classes 361
+branches 0 0 reads (0, 1) width 4/2/1 budgets [9, 12, 16] swap classes 361
+branches 0 0 reads (1, 0) width 4/2/1 budgets [9, 12, 16] swap classes 361
+branches 0 0 reads (1, 1) width 4/2/1 budgets [9, 12, 16] swap classes 361
+branches 1 1 reads (0, 0) width 4/2/1 budgets [36, 39, 49] swap classes 1521
+branches 1 1 reads (0, 1) width 4/2/1 budgets [36, 39, 49] swap classes 1521
+branches 1 1 reads (1, 0) width 4/2/1 budgets [36, 39, 49] swap classes 1521
+branches 1 1 reads (1, 1) width 4/2/1 budgets [35, 38, 48] swap classes 1521
+branches 3 6 reads (0, 0) width 4/2/1 budgets [252, 255, 286] swap classes 10981
+branches 3 6 reads (0, 1) width 4/2/1 budgets [240, 243, 274] swap classes 10981
+branches 3 6 reads (1, 0) width 4/2/1 budgets [246, 249, 280] swap classes 10981
+branches 3 6 reads (1, 1) width 4/2/1 budgets [234, 237, 268] swap classes 10981
+branches 4 4 reads (0, 0) width 4/2/1 budgets [225, 228, 256] swap classes 9801
+branches 4 4 reads (0, 1) width 4/2/1 budgets [217, 220, 248] swap classes 9801
+branches 4 4 reads (1, 0) width 4/2/1 budgets [217, 220, 248] swap classes 9801
+branches 4 4 reads (1, 1) width 4/2/1 budgets [209, 212, 240] swap classes 9801
+branches 5 5 reads (0, 0) width 4/2/1 budgets [319, 322, 356] swap classes 14161
+branches 5 5 reads (0, 1) width 4/2/1 budgets [309, 312, 346] swap classes 14161
+branches 5 5 reads (1, 0) width 4/2/1 budgets [309, 312, 346] swap classes 14161
+branches 5 5 reads (1, 1) width 4/2/1 budgets [299, 302, 336] swap classes 14161
+branches 3 7 reads (0, 0) width 4/2/1 budgets [287, 290, 324] swap classes 12561
+branches 3 7 reads (0, 1) width 4/2/1 budgets [273, 276, 310] swap classes 12561
+branches 3 7 reads (1, 0) width 4/2/1 budgets [281, 284, 318] swap classes 12561
+branches 3 7 reads (1, 1) width 4/2/1 budgets [267, 270, 304] swap classes 12561

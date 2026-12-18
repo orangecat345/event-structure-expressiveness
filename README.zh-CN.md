@@ -6,6 +6,8 @@
 
 [表示与渐近记忆](representation/README.md) · [并发记录与交换代价](concurrency/README.md) · [零记录下界与读线预算](concurrency/profile.md) · [更新观察充要条件](concurrency/sensors.md) · [英文摘要](ORDER.md)
 
+[联合编码与观察的精确预算曲线](concurrency/branches.md)给出一族严格次乘的例子。每份有五个五环分支时，盲更新下两份完全汇合恰需 356 个码，逐份编码需要 361 个码。
+
 四事件例中，最小预算下的顺序记录可以随副本数线性增长。12 种单条标志读取中，5 种可以让两个次序在二值码上汇合。一般的零记录最优值仍未解出。续稿与下方原论文分别维护。
 
 在根目录运行 `python -B verify_research.py`。需要 Python 3.10+、Lean 4.34.1 和支持 C++17 的 g++。详见[验证记录](concurrency/results.txt)和[尚未判定的预算区间](concurrency/frontier.md)。

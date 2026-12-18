@@ -2,6 +2,12 @@
 
 [联合编码下界与读线预算](profile.md) · [渐近下界和三份精确值](growth.md) · [主定理与证明](theorem.md) · [普查、结构子与验证边界](evidence.md) · [Lean 4](Record.lean) · [运行记录](results.txt) · [第八阶段主定理](../representation/README.md)
 
+## 什么时候联合编码能节省码值
+
+[分支系统的精确预算定理](branches.md) · [Lean 引理](BranchCost.lean) · [构造与有限排除](branches.py)
+
+给原四事件系统增加可选择的五环分支后，两份系统可以严格节省码值。在每份有五个环的例子中，全盲更新的三个门槛分别为 319、322、356 码，对应最优宽度 4、2、1。逐份使用最小零记录表需要 361 码。先多记一些顶点身份，能让两份同时选完后复用更多码。原四事件系统自身的乘法性仍待解决。
+
 ## 把码数与持久分离的团大小一起递推
 
 [新证明](profile.md) · [Lean 4](Profile.lean) · [计算](profile_bounds.py) · [枚举一](face.cpp) · [枚举二](recheck.cpp)

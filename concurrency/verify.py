@@ -15,7 +15,7 @@ def execute(args):
 
 if __name__=='__main__':
     execute([lean,'--version'])
-    for source in ('Record.lean','Growth.lean','Lift.lean','Amplify.lean','Sensors.lean','Profile.lean'):
+    for source in ('Record.lean','Growth.lean','Lift.lean','Amplify.lean','Sensors.lean','Profile.lean','BranchCost.lean'):
         execute([lean,source])
     expected=[[9,225,9],[10,1283,9],[11,10556,8],[12,84887,6]]
     with tempfile.TemporaryDirectory() as temp:
@@ -44,6 +44,6 @@ if __name__=='__main__':
             print('C++ width exclusion (n,k,w,feasible,nodes)',output.strip(),flush=True)
     print('A3 lower bound',min(e+9+w for e,_,w in expected),'upper bound',3**3)
     execute([sys.executable,'-B','profile_bounds.py'])
-    for f in ('audit.py','census.py','examples.py','rigidity.py','obstruction.py','width.py','sensors.py'):
+    for f in ('audit.py','census.py','examples.py','rigidity.py','obstruction.py','width.py','sensors.py','branches.py'):
         print(f,flush=True)
         execute([sys.executable,'-B',f])
