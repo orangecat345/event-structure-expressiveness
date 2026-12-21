@@ -13,6 +13,13 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Static.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Static.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Static.clean_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Projection.rectangle' does not depend on any axioms
+'Projection.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Projection.fixed_direction' depends on axioms: [propext]
+'Projection.length_order' depends on axioms: [propext, Quot.sound]
+'Projection.extra_edge' depends on axioms: [propext]
+'Projection.separated' depends on axioms: [propext]
+'Projection.shared_successors' depends on axioms: [propext]
 B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
 B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
 B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
@@ -40,6 +47,19 @@ X prefix pairs 3100 guard keys 12805 update keys 855 codes 97
 Y prefix pairs 2790 guard keys 11135 update keys 737 codes 66
 Z prefix pairs 2790 guard keys 11357 update keys 760 codes 87
 The four-layer sample checks local rules, not the forcing property for three labels.
+unordered negative control, da contacts the empty class
+projection PES 2 columns 62 words 21 classes 18 marks 14 components 26 incidences
+projection PES 3 columns 226 words 66 classes 68 marks 54 components 108 incidences
+X 648 ordered rows 23 four-corner templates, largest contact 3
+X projection joint pairs 2260 guard keys 9056 update keys 812 codes 96
+Y 648 ordered rows 15 four-corner templates, largest contact 2
+Y projection joint pairs 2034 guard keys 7954 update keys 725 codes 87
+Z 648 ordered rows 7 four-corner templates, largest contact 3
+Z projection joint pairs 2034 guard keys 8022 update keys 715 codes 84
+projection binary tables through 10 columns
+forcing three, 169 layers, 1014 edges, independent capacity 156, 1691 events 18759 static components
+three induced column-pair types, one start 4, width two 3, four starts 12
+polynomial estimates checked for 1..1000 labels
 graph selectors 1 vertices 1 oriented graphs, 3 tree prefixes, 3 original prefixes, 0 compact prefixes
 graph selectors 2 vertices 3 oriented graphs, 14 tree prefixes, 21 original prefixes, 11 compact prefixes
 graph selectors 3 vertices 27 oriented graphs, 189 tree prefixes, 423 original prefixes, 153 compact prefixes

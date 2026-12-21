@@ -1,5 +1,7 @@
 # 把单起点谱测试放进事件结构、CSP 和进程代数
 
+**进一步结果。** [四角测试](projection.md)同时保留素结构、五步上界和原始标志投影。下列两种测试及新测试均有[多项式规模存在性证明](graphs.md)。
+
 [表示定理](README.md) · [五步背景原型](device.md) · [静态翻译判据](../translation/README.md) · [Lean 4](Static.lean) · [复核](results.txt)
 
 **定理。** 在[单起点背景定理](README.md)中，可以将整族 $B_N$ 统一替换成以下任意一族。以下 $N\ge3$。
