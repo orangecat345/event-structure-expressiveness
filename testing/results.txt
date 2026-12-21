@@ -1,0 +1,15 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Testing.pair' does not depend on any axioms
+'Testing.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Testing.prefixBound' depends on axioms: [propext, Quot.sound]
+'Testing.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Testing.extraImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Testing.askGuard' does not depend on any axioms
+'Testing.askUpdate' does not depend on any axioms
+'Testing.refinement' does not depend on any axioms
+'Testing.priceTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+blind_census {"anchored": 1045, "distinct": 2369, "square": 4200, "word": 30585}
+with_views {"contracts_with_view": 4738, "queries": 228030, "solved": 236}
+explicit {"Y_prefix_blocks": 448, "full_marks": 94, "full_prefixes": 3220}
+16 bundles of simultaneous permission requirements, exact prices verified
+Y {"different_profiles": 2048, "evaluated_read_menus": 26, "masks": 4096, "requirements": 19}

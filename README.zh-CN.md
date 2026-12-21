@@ -20,6 +20,8 @@
 
 ## 研究续稿
 
+**[同步测试下的完全抽象](testing/README.md)** 即使所有独立背景的资源价格都相同，也可能有指数多个不同的连通偏序。增加同步测试后可以从标量成本恢复合法词、局部方形及联合观察需求的最低价格。全盲严格汇合只需[一个新事件](testing/one.md)。[有限正价格证明](testing/entropy.md) · [Lean](testing/Testing.lean) · [实验](testing/results.txt)。
+
 **[事件结构与 CSP、进程代数的双向表示](translation/README.md)** 对静态同步和无通信嵌套项给出精确判据，证明在相同观察接口下保留并发方形与资源谱。[四事件 EBES](translation/separation.md) 展示普通强互模拟下的严格汇合成本分离，多起点成本恰为 $\lceil7k/2\rceil$。[双向工具](translation/roundtrip.py) · [Lean 引理](translation/Translation.lean) · [复跑记录](translation/results.txt)。
 
 **[五类控制结构的最优构造](construction/README.md)** 包含两类收集协议的通式、三步协议的 24 组完整前沿及[43 张可执行表](construction/fronts.json)。五路选择与合并每步只翻一位时，最小位宽恰为 7。

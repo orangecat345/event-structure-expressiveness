@@ -44,3 +44,4 @@ if __name__=='__main__':
     compare('spectrum',run('spectrum',*py,'verify.py'),True)
     compare('construction',run('construction',*py,'verify.py'),True)
     compare('translation',run('translation',*py,'verify.py'),True)
+    compare('testing',run('testing',*py,'verify.py'),True)

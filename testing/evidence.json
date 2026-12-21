@@ -1,0 +1,440 @@
+{
+  "Y": {
+    "alphabet": "abc",
+    "language": [
+      "",
+      "a",
+      "ab",
+      "abc",
+      "ac",
+      "acb",
+      "b",
+      "bc",
+      "bca"
+    ],
+    "log": [
+      {
+        "K": 2,
+        "marks": [],
+        "maximal": [
+          "a!"
+        ]
+      },
+      {
+        "K": 2,
+        "marks": [],
+        "maximal": [
+          "b!"
+        ]
+      },
+      {
+        "K": 1,
+        "marks": [],
+        "maximal": [
+          "c!"
+        ]
+      },
+      {
+        "K": 1,
+        "marks": [],
+        "maximal": [
+          "ba!"
+        ]
+      },
+      {
+        "K": 3,
+        "marks": [],
+        "maximal": [
+          "bc!"
+        ]
+      },
+      {
+        "K": 4,
+        "marks": [],
+        "maximal": [
+          "bca!"
+        ]
+      },
+      {
+        "K": 3,
+        "marks": [],
+        "maximal": [
+          "ab!"
+        ]
+      },
+      {
+        "K": 3,
+        "marks": [],
+        "maximal": [
+          "ac!"
+        ]
+      },
+      {
+        "K": 4,
+        "marks": [],
+        "maximal": [
+          "acb!"
+        ]
+      },
+      {
+        "K": 4,
+        "marks": [],
+        "maximal": [
+          "abc!"
+        ]
+      },
+      {
+        "K": 4,
+        "marks": [
+          [
+            "a!",
+            "b",
+            "c"
+          ]
+        ],
+        "maximal": [
+          "a!bc",
+          "a!cb",
+          "abc!"
+        ]
+      }
+    ],
+    "marks": [
+      [
+        "a",
+        "b",
+        "c"
+      ]
+    ],
+    "queries": {
+      "square": 1,
+      "word": 10
+    }
+  },
+  "Y_masks": {
+    "different_profiles": 2048,
+    "evaluated_read_menus": 26,
+    "masks": 4096,
+    "requirements": 19
+  },
+  "Z": {
+    "alphabet": "abcd",
+    "language": [
+      "",
+      "b",
+      "d",
+      "da",
+      "dab",
+      "db",
+      "dba",
+      "dbc",
+      "dc"
+    ],
+    "log": [
+      {
+        "K": 1,
+        "marks": [],
+        "maximal": [
+          "a!"
+        ]
+      },
+      {
+        "K": 2,
+        "marks": [],
+        "maximal": [
+          "b!"
+        ]
+      },
+      {
+        "K": 1,
+        "marks": [],
+        "maximal": [
+          "c!"
+        ]
+      },
+      {
+        "K": 2,
+        "marks": [],
+        "maximal": [
+          "d!"
+        ]
+      },
+      {
+        "K": 3,
+        "marks": [],
+        "maximal": [
+          "da!"
+        ]
+      },
+      {
+        "K": 3,
+        "marks": [],
+        "maximal": [
+          "db!"
+        ]
+      },
+      {
+        "K": 3,
+        "marks": [],
+        "maximal": [
+          "dc!"
+        ]
+      },
+      {
+        "K": 2,
+        "marks": [],
+        "maximal": [
+          "dca!"
+        ]
+      },
+      {
+        "K": 2,
+        "marks": [],
+        "maximal": [
+          "dcb!"
+        ]
+      },
+      {
+        "K": 4,
+        "marks": [],
+        "maximal": [
+          "dba!"
+        ]
+      },
+      {
+        "K": 4,
+        "marks": [],
+        "maximal": [
+          "dbc!"
+        ]
+      },
+      {
+        "K": 3,
+        "marks": [],
+        "maximal": [
+          "dbca!"
+        ]
+      },
+      {
+        "K": 3,
+        "marks": [],
+        "maximal": [
+          "dbac!"
+        ]
+      },
+      {
+        "K": 4,
+        "marks": [],
+        "maximal": [
+          "dab!"
+        ]
+      },
+      {
+        "K": 2,
+        "marks": [],
+        "maximal": [
+          "dac!"
+        ]
+      },
+      {
+        "K": 3,
+        "marks": [],
+        "maximal": [
+          "dabc!"
+        ]
+      },
+      {
+        "K": 1,
+        "marks": [],
+        "maximal": [
+          "ba!"
+        ]
+      },
+      {
+        "K": 1,
+        "marks": [],
+        "maximal": [
+          "bc!"
+        ]
+      },
+      {
+        "K": 1,
+        "marks": [],
+        "maximal": [
+          "bd!"
+        ]
+      },
+      {
+        "K": 4,
+        "marks": [
+          [
+            "d!",
+            "a",
+            "b"
+          ]
+        ],
+        "maximal": [
+          "d!ab",
+          "d!ba",
+          "dab!"
+        ]
+      }
+    ],
+    "marks": [
+      [
+        "d",
+        "a",
+        "b"
+      ]
+    ],
+    "queries": {
+      "square": 1,
+      "word": 19
+    }
+  },
+  "blind_census": {
+    "anchored": 1045,
+    "distinct": 2369,
+    "square": 4200,
+    "word": 30585
+  },
+  "explicit": {
+    "Y_prefix_blocks": 448,
+    "full_marks": 94,
+    "full_prefixes": 3220
+  },
+  "menus": [
+    {
+      "base": 1,
+      "recovered": 0,
+      "requirements": []
+    },
+    {
+      "base": 4,
+      "recovered": 2,
+      "requirements": [
+        0
+      ]
+    },
+    {
+      "base": 4,
+      "recovered": null,
+      "requirements": [
+        2
+      ]
+    },
+    {
+      "base": 5,
+      "recovered": 3,
+      "requirements": [
+        1
+      ]
+    },
+    {
+      "base": 5,
+      "recovered": null,
+      "requirements": [
+        3
+      ]
+    },
+    {
+      "base": 7,
+      "recovered": null,
+      "requirements": [
+        0,
+        2
+      ]
+    },
+    {
+      "base": 8,
+      "recovered": 7,
+      "requirements": [
+        0,
+        1
+      ]
+    },
+    {
+      "base": 8,
+      "recovered": null,
+      "requirements": [
+        0,
+        3
+      ]
+    },
+    {
+      "base": 8,
+      "recovered": null,
+      "requirements": [
+        1,
+        2
+      ]
+    },
+    {
+      "base": 8,
+      "recovered": null,
+      "requirements": [
+        2,
+        3
+      ]
+    },
+    {
+      "base": 9,
+      "recovered": null,
+      "requirements": [
+        1,
+        3
+      ]
+    },
+    {
+      "base": 11,
+      "recovered": null,
+      "requirements": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "base": 11,
+      "recovered": null,
+      "requirements": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "base": 12,
+      "recovered": null,
+      "requirements": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "base": 12,
+      "recovered": null,
+      "requirements": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "base": 15,
+      "recovered": null,
+      "requirements": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "with_views": {
+    "contracts_with_view": 4738,
+    "queries": 228030,
+    "solved": 236
+  }
+}
