@@ -16,9 +16,11 @@
 
 [中文分离证明与有理数估计器](spectrum/selector.md) · [Lean 离散引理](spectrum/Selector.lean) · [复核记录](spectrum/results.txt)
 
-五环结果解决了严格分离的存在性问题。四事件系统 $X$ 的无条件区间仍为 $[5/2,3]$。第三篇中的熵论证是纸面证明。三篇稿件均为讨论稿。使用 Python 和 pdfLaTeX 在根目录运行 `python -B paper/check_series.py` 重建，`--exact` 要求 PDF 逐字节一致。
+五环和四事件系统都存在严格分离。四事件系统 $X$ 的单起点增长率现已证明大于 **2.5627**，上界为 3。熵论证是纸面证明。三篇稿件均为讨论稿。使用 Python 和 pdfLaTeX 在根目录运行 `python -B paper/check_series.py` 重建，`--exact` 要求 PDF 逐字节一致。
 
 ## 研究续稿
+
+**[四事件系统突破 5/2](recovery/README.md)** 固定待恢复位置数，随机选择先恢复的坐标。两条互补的熵界给出无条件分离。[一般定理](recovery/general.md)也适用于三事件 $Y$ 及同步 CSP、扩展束事件结构、进程代数共同表示的 $Z$。[加强常数](recovery/sharpen.md) · [Lean](recovery/Recovery.lean) · [验证记录](recovery/results.txt)。
 
 **[最低存储附近的稳定性](stability/README.md)** 全盲四事件系统即使有 $n+o(n)$ 位额外控制存储，仍有一个交换类留下至少 $2^{n-o(n)}$ 种顺序记录。对数价格在零点的右导数恰为 1。[有限常数](stability/one.md) · [Lean](stability/Stability.lean) · [复核记录](stability/results.txt)。
 

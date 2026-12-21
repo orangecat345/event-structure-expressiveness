@@ -16,11 +16,13 @@ A research draft with reproducible proofs and finite experiments. No arXiv submi
 | II. When must a controller remember event order? | Saturated budgets amplify internal records. For the four-event witness we characterize effective observations and certify the three-copy cost. | [PDF](paper/records.pdf) · [Source](paper/records.tex) |
 | III. Single-start and multi-start memory rates | Nonintegral fractional chromatic number forces a strict gap for blind graph selectors. On the pentagon the lower endpoint is 3.5, while the upper endpoint exceeds 3.554. | [PDF](paper/spectrum.pdf) · [Source](paper/spectrum.tex) |
 
-The pentagon proves existence of a gap. The separate four-event rate remains between 2.5 and 3. The entropy proof is on paper. [Lean](spectrum/Selector.lean) checks the fixed-completion implication and finite arithmetic. [Chinese proof and estimator](spectrum/selector.md) · [Reproduction log](spectrum/results.txt).
+The pentagon and the four-event system both exhibit a gap. For the four-event system the one-start rate now exceeds **2.5627** and is at most 3. The entropy proofs are on paper. [Pentagon](spectrum/selector.md) · [Four-event proof](recovery/README.md) · [Rational certificate](recovery/certificate.py).
 
 Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to require byte-identical output with the same fonts and compiler. Run `python -B spectrum/rate.py spectrum/pentagon.json` for the general rational estimate. The specialized predictor in Article III gives a stronger pentagon bound. Each article includes the repository licence.
 
 ## Follow-up studies
+
+**[Strict separation via recovery](recovery/README.md)**. A random order of choosing witnesses resolves the open $5/2$ endpoint for the four-event example. A [general theorem](recovery/general.md) applies to mixtures with a synchronising CSP example and its event-structure and process-algebra presentations. [Sharper bounds](recovery/sharpen.md) · [Lean](recovery/Recovery.lean) · [Checks](recovery/results.txt).
 
 **[Stability near minimum memory](stability/README.md)**. Even $n+o(n)$ bits force $n-o(n)$ bits of worst-case order distinction in the blind four-event example. The normalized log price has right derivative 1 at zero. [Finite constants](stability/one.md) · [Lean](stability/Stability.lean) · [Checks](stability/results.txt).
 

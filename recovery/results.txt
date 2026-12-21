@@ -1,0 +1,22 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Recovery.same_background' depends on axioms: [propext]
+'Recovery.same_background_Z' depends on axioms: [propext]
+'Recovery.sandwich' does not depend on any axioms
+'Recovery.decode' depends on axioms: [propext, Quot.sound]
+'Recovery.split' depends on axioms: [propext, Quot.sound]
+'Recovery.one_line_X' does not depend on any axioms
+'Recovery.one_line_Z' does not depend on any axioms
+one line, anchors 2 factor 87659409079/34359738368
+one line, anchors 3 factor 243650874405/68719476736
+segments 50 checks 98 slope monotonicity OK
+min line slack > 51693 * 10^-12 nats
+anchors 2 factor > 41/16 log slack > 103405 * 10^-9 nats
+anchors 2 factor > 25627/10000 log slack > 2678 * 10^-9 nats
+anchors 3 factor > 7111/2000 log slack > 13750 * 10^-9 nats
+segments 50 checks 98 slope monotonicity OK
+min line slack > 70995 * 10^-12 nats
+anchors 3 factor > 35573/10000 log slack > 17230 * 10^-9 nats
+rejected three invalid certificates
+tables 18 label/order experiments 1676
+XX codes 79 trials/hidden/paired (10, 1, 0)
+XXX codes 713 trials/hidden/paired (38, 2, 1)

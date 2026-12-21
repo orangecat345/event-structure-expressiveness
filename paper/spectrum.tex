@@ -8,7 +8,7 @@
 \newcommand{\supp}{\operatorname{supp}}
 \newcommand{\cl}{\mathcal C}
 \begin{document}
-\opening{We study deterministic controllers for independent finite systems whose concurrent actions must converge to the same internal code. Allowing several initial codes and requiring at least $k$ distinct images after every history gives a multiplicative lower bound after normalization. We identify it as the least point of a contextual spectrum. A graph selector with nonintegral fractional chromatic number has strictly larger single-start growth. For the pentagon the least value is $3.5$, while the single-start rate exceeds $3.554$. The gap follows from consistency of partial colourings under common completions.}
+\opening{Allowing several initial codes and requiring $k$ distinct images after each history yields a multiplicative lower bound for deterministic controllers with strict convergence. We identify it as the least point of a contextual spectrum. The single-start rate is strictly larger for graph selectors with nonintegral fractional chromatic number. A second separation follows from recovering endpoints in a random coordinate order. On a four-event system the least point is $5/2$, but the single-start rate exceeds $2.5627$ even with unrestricted joint encoding.}
 
 \head{1. One table, several possible starts}
 A system is a finite prefix-closed language of visible one-use events containing the empty word. The environment screens repeated events. On fresh queries, a guard must answer exactly. Every accepted event has a deterministic atomic update. The two operations see the code, the event identity and their respective prescribed views of the occurred set. There is no other internal memory. All reachable code values count, including those at the root and leaves.
@@ -174,8 +174,8 @@ Thus two points in the same all-$k$ spectrum disagree on this one object. In par
 \end{tikzpicture}
 \end{center}
 \newpage
-\head{7. Boundaries and reproducibility}
-\lead{Why one example does not decide another.}
+\head{7. Two starts on four events}
+\lead{The cost of retaining possible starts.}
 For the four-event system $X$ of Article II, the two-position recovery argument applies to a multi-start table by varying its start in place of the background. It gives $5k\le2M_k(X)$. To see sharpness, use starts 0 and 1 with the following outputs in order of old code $0,\ldots,4$.
 \begin{center}\small
 \begin{tabular}{@{}lll@{}}\toprule
@@ -193,10 +193,112 @@ $01,23,23,23,04,23,04,42,20,20$. Every pair has distinct entries. Each start giv
  M_k(X)=\lceil 5k/2\rceil,\qquad b(X)=5/2,\qquad
  M_{2^n}(X^n)=5^n .
 \]
-The last equality follows from Theorem 1 and the product table. A lower bound valid after this relaxation cannot establish a larger normalized factor. The selector proof uses disjoint active subsets and independent-set projections. We have not established their analogues for $X$. The \src{spectrum/slice-loss.md}{conditional bound} of $2.548$ for injective endpoint maps leaves the general interval $[5/2,3]$ open.
+The last equality follows from Theorem 1 and the product table. A bound valid under this relaxation cannot establish a larger normalized factor. We now exploit the fact that the background itself must run from one fixed initial code.
+
+\lead{A witness on the same background.}
+For clarity, $X$ has maximal words $b,dac,cab,cba$ with the last two required to converge. The guards on $a,b$ may read local flags. The guard on $c$ sees only the code, and $d$ also sees the local $a$ flag. Updates see no flags. All actions in different copies commute in the implementation.
+
+For each coordinate write $s(h,y)$ for the unique joint code at local history $h$ and background $y$. Let $E,D$ be the images of $\eps,d$ over all backgrounds. They are disjoint by the fresh $c$ query. Let $U$ be the complement of their union. Write $\alpha,\beta$ for the updates of $a,b$. On each background put
+\[
+ x=s(c,y),\quad z=\beta(x),\quad v=\alpha(x),\quad f=\alpha(z)=\beta(v).
+\]
+The fresh $d$ test excludes $x,z$ from $E$. The fresh $c$ test separates $\alpha(D)$ from $D\cup\beta(E)$. Define
+\[
+ P(u)=\alpha(u),\qquad Q(u)=
+ \begin{cases}\beta(\alpha(u))&\beta(u)\in D,\\ \beta(u)&\text{otherwise}.\end{cases}
+\]
+If $z\in U$, then $P(z)=f$. Otherwise $z\in D$, so $f\in\alpha(D)$ and $v\notin E$. If $v\in D$ then $x\in U$ and $Q(x)=f$. Otherwise $v\in U$ and $Q(v)=f$. In every case there is a local word $w\in\{cb,c,ca\}$ with $u=s(w,y)\in U$ and $f=s(cab,y)\in\{P(u),Q(u)\}$. The background $y$ has stayed fixed.
+
+\newpage
+\head{8. Recovering coordinates in random order}
+\begin{thm}
+For the four-event system $X$, put $t=9/16$. Every single-start implementation of $n$ copies with strict convergence uses at least $(2+t-2t^9)^n$ codes. In particular $\rho(X)>2.551>5/2=b(X)$.
+\end{thm}
+\begin{proof}
+Fix a table and integers $r+k=n$. Generate a random vector $L$ of local labels with $k$ special positions and $r$ ordinary ones, uniform among the $\binom nk 2^r$ possibilities. Each ordinary label is $\eps$ or $d$. We also generate actual histories and their code $Z$.
+
+For $k=0$ run the anchors. Otherwise choose a uniform first position $I$, label it special and freeze it at $cab$. Running this word first gives a single-start table for the remaining positions. Recursively generate labels, histories $y$ and a code $Z'$ there, with $k-1$ special positions. In the original table output the histories $(w,y)$ and code $Z$ for the witness of section 7. This produces the stated uniform law of $L$. We are selecting a history, with no requirement to undo any execution in hardware.
+
+At the current table define $V(Z)$ as the positions whose local tag at $Z$ is $U$. The first position lies in $V(Z)$. Every ordinary position has exactly its indicated anchor history and therefore its indicated tag. Hence
+\[
+ I\in V(Z)\subseteq\{i:L_i\text{ is special}\}.
+\]
+Some recursively selected positions may disappear from $V(Z)$. Write $u=\EE|V(Z)|$ and $B=r+\log_2\binom nk-\HH(Z)$. At $k=0$ we have $B=0$. For $k>0$, the two candidates give $\HH(Z'\mid I,Z)\le1$. Also $\HH(I\mid Z)\le\log_2 u$. Expanding $\HH(I,Z)$ both ways and subtracting from the label entropy gives
+\[
+ B\le\EE B_{\rm child}+1+\log_2(u/k). \tag{4}
+\]
+Given $Z$ one need only specify the hidden special positions to recover $L$. Predict each position outside $V(Z)$ to be special independently with probability $z\in(0,1)$. Its expected log loss gives
+\[
+ B\le\HH(L\mid Z)\le(k-u)\log_2(1/z)+r\log_2(1/(1-z)). \tag{5}
+\]
+Set $a=8/9$, $z=t^9$, $\alpha=\log_2(2a)$ and $\gamma=\log_2(1/(1-z))$. By induction $B\le k\alpha+r\gamma$. For $u\le ak$ use (4), and otherwise use (5) with $(1-a)\log_2(1/z)=\alpha$. The $K$ codes therefore satisfy $K\ge\binom nk[2(1-z)]^r t^k$. Sum over $k$ to obtain $(n+1)K\ge(2+t-2t^9)^n$. Apply this to $m$ independent copies of the table and take $m$th roots. The factor $(mn+1)^{1/m}$ tends to 1.
+\end{proof}
+
+\lead{A hidden position really can occur.}
+The \src{recovery/checks.md}{three-copy example} has the following two outputs. Both give the same code $q$, with visible set $\{1\}$. Even knowing $I=1$ leaves two possible child codes.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+  \node[ink] at (0,1.1) {Labels};
+  \node[ink] at (3.2,1.1) {Histories};
+  \node[ink] at (6.5,1.1) {Readout at $q$};
+  \node[ink] at (10.2,1.1) {Child histories};
+  \node (a) at (0,.55) {$(\star,\star,d)$};
+  \node (b) at (0,-.45) {$(\star,d,\star)$};
+  \node (c) at (3.2,.55) {$(cb,cb,d)$};
+  \node (d) at (3.2,-.45) {$(ca,d,cb)$};
+  \node[draw=teal,rounded corners,inner sep=5pt] (q) at (6.5,.05) {$(U,D,D)$};
+  \node (e) at (10.2,.55) {$(cab,cb,d)$};
+  \node (f) at (10.2,-.45) {$(cab,d,cb)$};
+  \foreach \s/\t in {a/c,b/d,c/q,d/q,q/e,q/f} \draw[->,teal,thick] (\s)--(\t);
+\end{tikzpicture}
+\end{center}
+
+\newpage
+\head{9. A recovery criterion for mixed systems}
+Suppose each coordinate $i$ has $m_i$ anchors with disjoint code sets. For each fixed background there must be a local word whose code lies outside these sets and determines the code of a specified target up to a list of $d$ candidates. The list depends only on the code, table and coordinate. Assume these properties in every frozen slice and independent power.
+
+\begin{prop}
+For $d\ge2$, $1/d<a<1$ and $z=(da)^{-1/(1-a)}$, every single-start implementation with strict convergence satisfies
+\[
+ K\ge\prod_i \big[m_i(1-z)+(da)^{-1}\big].
+\]
+For repeated copies with $m_i=m$ and least value $m+1/d$, the single-start rate is strictly larger.
+\end{prop}
+\begin{proof}
+At level $k$ draw a uniform label vector among the $N_k=\sum_{|S|=k}\prod_{i\notin S}m_i$ possibilities and choose the first index uniformly among its special positions. Conditional on $I=i$, the other labels are uniform at level $k-1$ on the remaining coordinates. Equivalently draw $I$ first, with this marginal, then recurse. In particular
+\[
+ \HH(I)+\EE\log_2 N_{k-1}^{(-I)}=\log_2 N_k+\log_2 k .
+\]
+With $B=\log_2 N_k-\HH(Z)$, (4) now reads $B\le\EE B_{\rm child}+\log_2(du/k)$, while (5) is unchanged. Use the same induction and sum over $k$. The product expansion and the power argument prove the first claim. As $a$ tends to 1 from below, $z=o(1-a)$ while $(da)^{-1}-1/d=(1-a)/(da)$.
+\end{proof}
+
+\lead{A synchronising example.}
+The \src{translation/separation.md}{common presentation} by an extended bundle event structure, CSP and process algebra has maximal words $b,dab,dba,dbc,dc$, with $dab,dba$ converging. All guards and updates are blind. Use $\eps,dc,d$ as anchors and $dab$ as target. Call the code sets at $\eps,dc,d,b,da,db$ respectively $E,C,D,B,A,T$.
+
+At $da,db$ let the two codes be $x,t$. The target code is $f=\beta(x)=\alpha(t)$. If $x\notin E$ use $x$ with $\beta$, and if $t\notin D$ use $t$ with $\alpha$. Both witnesses avoid the remaining anchors by fresh queries. Otherwise $f\in B\cap A$, disjoint from all anchors. Use $f$ itself. As $B$ and $T$ disagree on $c$, the identity and $\alpha$ share a single candidate column, using $\alpha$ on $T$. This yields $m=3,d=2$. The \src{translation/storage.py}{seven-code table} for two starts makes the least value $7/2$. Section 10 raises the one-start bound above $3.5573$.
+
+\newpage
+\head{10. Sharpening and reproducibility}
+Work in nats in this section. Keep $d=2$ and let $B$ be the deficit in the proof of section 9. For $r>0$ seek $B\le rP(k/r)$, with a continuous concave piecewise linear function $P$ starting at zero. On segment $j$ take slope $s_j=\ln(2a_j)$, where $1=a_1\ge a_2\ge\cdots\ge a_m>1/2$. Extend the last segment to infinity. For $j>1$ require throughout that segment
+\[
+ P(x)\ge(1-a_j)x\ln(1/z_j)+\ln(1/(1-z_j)). \tag{6}
+\]
+Induct on $k$. For $u\le a_j k$ the increment in (4) is at most $s_j$, and concavity gives $r[P(k/r)-P((k-1)/r)]\ge s_j$. Otherwise $j>1$ and (5) with (6) suffices. Let $\gamma$ be the intercept of the last segment. Its line bounds $P$ from above everywhere, so $B\le ks_m+r\gamma$. This also holds for $r=0$, since the label vector is then unique. As before,
+\[
+ K\ge\prod_i [m_i\exp(-\gamma)+1/(2a_m)].
+\]
+The \src{recovery/certificate.py}{rational certificate} uses 50 segments with $x_j=R(j/50)^2$ and $z_j=y/(1+y)$ for $y=(1-a_j)x_{j-1}$. It checks both ends of (6), the last slope and each final constant. Range reduction and the positive series for $\ln((1+v)/(1-v))$ with $0\le v\le1/3$ give rigorous log intervals.
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+Certificate & $R$ & Factor for two anchors & Factor for three anchors\\\midrule
+A & $29/100$ & $>2.5627$ & $>3.5555$\\
+C & $19/100$ & & $>3.5573$\\\bottomrule
+\end{tabular}
+\end{center}
+Only factors from the same row can be multiplied in this estimate. No part of the induction assumes that the map from background codes to target codes is injective.
 
 \lead{What was checked.}
-The \src{spectrum/Multi.lean}{multi-start file} checks the five-code witness and the two-slice counting step at the level of class diagrams. The \src{spectrum/Selector.lean}{selector file} checks the fixed-completion implication, the 32 majority assignments, scaled linear arithmetic and both integer powers. The \src{spectrum/selector.py}{finite audit} also tests the two-copy selector threshold. Run \texttt{python -B verify.py} in \texttt{spectrum/} with Lean 4.34.1. The semantic reductions, entropy inequalities, limits and application of spectral duality are mathematical proofs. No priority claim or exact pentagon growth rate is asserted.
+Run \texttt{python -B verify.py} in \texttt{spectrum/} and \texttt{recovery/} with Lean 4.34.1. Lean checks the \src{spectrum/Multi.lean}{five-code table}, \src{spectrum/Selector.lean}{selector lemmas}, \src{recovery/Recovery.lean}{same-background witnesses}, hidden-label decoding and selected arithmetic. The \src{recovery/experiment.py}{finite audit} includes examples with genuinely hidden positions. Semantic reductions, entropy arguments, limits and spectral duality are on paper. The exact single-start rates remain open.
 
 \begin{thebibliography}{9}\small
 \bibitem{zuiddam} J. Zuiddam. \href{https://arxiv.org/pdf/1807.00169}{The asymptotic spectrum of graphs and the Shannon capacity}. arXiv:1807.00169, Section 2.

@@ -2,11 +2,11 @@
 
 **[Stability at zero price](../stability/README.md)** For the blind four-event system the log upper spectral value has right derivative 1 at zero. The cost of any positive record price exceeds the execution-only rate. Even subexponential width requires asymptotically more than 1.05 bits of control memory per copy.
 
-**[A strict gap for graph selectors](selector.md)** Nonintegral fractional chromatic number forces a strict gap between the least point and the single-start rate. On the pentagon these values are $3.5$ and strictly above $3.554$, respectively. The four-event problem remains separate.
+**[A strict gap for graph selectors](selector.md)** Nonintegral fractional chromatic number forces a strict gap between the least point and the single-start rate. On the pentagon these values are $3.5$ and strictly above $3.554$, respectively.
 
-**[Single-start estimates with merger losses](slice-loss.md)** A weighted conflict graph gives a factor of at least $2.548$ when the endpoint maps on a recursively selected chain of background slices are injective. If the optimal rate is $5/2$, some such chain must have asymptotic mean weight loss of at least about $7.69\%$. The unrestricted growth rate is open.
+**[Single-start recovery](../recovery/README.md)** The four-event single-start rate exceeds $2.5627$, even with mergers. The earlier [weighted conflict graph](slice-loss.md) sufficed under an injectivity assumption. Equality with the upper bound of 3 is open.
 
-**[Shared tables with multiple initial codes](multi.md)** Let $M_k$ count the fewest reachable codes when each history must retain at least $k$ distinct values across initial codes, with exact convergence for each start. The limit $b=\lim_k M_k/k$ is multiplicative and is the least point of the preorder testing all $k$ and all backgrounds. The upper spectral endpoint is unchanged. We obtain $M_k(X)=\lceil 5k/2\rceil$ while the single-start growth rate remains in $[5/2,3]$.
+**[Shared tables with multiple initial codes](multi.md)** Let $M_k$ count the fewest reachable codes when each history must retain at least $k$ distinct values across initial codes, with exact convergence for each start. The limit $b=\lim_k M_k/k$ is multiplicative and is the least point of the preorder testing all $k$ and all backgrounds. The upper spectral endpoint is unchanged. We obtain $M_k(X)=\lceil 5k/2\rceil$ while the single-start growth rate lies in $(2.5627,3]$.
 
 [Mathematical development](README.md) · [Certificates and worked estimates](estimates.md) · [Lean lemmas](Resource.lean) · [Reproduction log](results.txt)
 
