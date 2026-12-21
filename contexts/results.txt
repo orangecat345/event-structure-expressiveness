@@ -1,0 +1,24 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Context.collision' does not depend on any axioms
+'Context.free_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Context.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Context.no_chain' depends on axioms: [propext]
+'Context.different' depends on axioms: [propext]
+'Context.matching' does not depend on any axioms
+'Context.disjoint' depends on axioms: [propext]
+'Context.agrees' depends on axioms: [propext]
+'Context.glue' depends on axioms: [propext]
+B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
+B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
+B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
+B 3 3 prefixes 3272 events 167 swaps with suffixes 1620 strict 4 width two 3
+X starts 162 codes 405 pairs [(0, 11340), (1, 1134), (2, 486), (3, 81)] distinct matchings 34 auxiliary codes <= 851
+X 3-column joint replay, prefix pairs 4460 codes 99 guard keys 59391 update keys 1995 cross squares 4005
+Y starts 162 codes 405 pairs [(0, 11988), (1, 567), (2, 486)] distinct matchings 22 auxiliary codes <= 490
+Y 3-column joint replay, prefix pairs 4014 codes 90 guard keys 52687 update keys 1785 cross squares 3560
+Z starts 162 codes 567 pairs [(0, 12474), (1, 324), (2, 81), (3, 162)] distinct matchings 10 auxiliary codes <= 234
+Z 3-column joint replay, prefix pairs 4014 codes 87 guard keys 52771 update keys 1764 cross squares 3560
+shared B 2 starts 2 codes 6 root-prefix pairs 60
+shared B 3 starts 4 codes 12 root-prefix pairs 1784
+shared B 4 starts 8 codes 24 root-prefix pairs 24432
+binary layer injections and all matching endpoints n=2..12 checked

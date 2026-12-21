@@ -20,6 +20,8 @@
 
 ## 研究续稿
 
+**[只用普通单起点背景测出最低谱值](contexts/README.md)** 显式五步背景能同时测出保留所有起点的归一化成本。允许这些背景时，普通严格谱中有一个点同时在 $X,Y,Z$ 上取 $5/2,5/2,7/2$。这个[五步系统](contexts/device.md)严格汇合恰需 $N+1$ 码，宽度二只需三码。[异构节省实例](contexts/tag.md) · [Lean](contexts/Context.lean) · [复核](contexts/results.txt)。
+
 **[同步与独立实例的混合乘积](lift/mixed.md)** 四份以内严格汇合恰需 $3^p4^q$ 个码，其中 $p$ 是 $X,Y$ 总数，$q$ 是同步实例 $Z$ 的份数。两份 $Z$ 配一份 $X$ 和一份 $Y$ 时，保留或删除 $Z$ 的指定方形使最优值分别为 144 和 81。[Lean](lift/Mixed.lean) · [双枚举复核](lift/mixed.txt)。
 
 **[四份严格汇合恰好 81 码](lift/README.md)** 任意共享编码的 $X,Y$ 混合也适用。两个枚举器独立复核双份有限引理。[五份下界](lift/five.md)进一步提高到 223，直积上界 243。[Lean](lift/Lift.lean) · [常规检查](lift/results.txt) · [扩展复核](lift/extended.txt)。

@@ -50,3 +50,4 @@ if __name__=='__main__':
     compare('recovery',run('recovery',*py,'verify.py'),True)
     compare('lift',run('lift',*py,'verify.py'),True)
     compare('lift',run('lift',*py,'mixed.py'),True,'mixed.txt')
+    compare('contexts',run('contexts',*py,'verify.py'),True)
