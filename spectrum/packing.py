@@ -8,13 +8,14 @@ import json, sys
 ROOT=Path(__file__).resolve().parent
 
 
-def system(n, arcs, bad):
+def system(n, arcs, bad, *, metadata=False):
     """Minimize c.x subject to A.x >= rhs and x >= 0, using sparse rows."""
     assert n>=1 and all(0<=i<n and 0<=j<n for i,j in bad)
     assert all(0<=i<n and 0<=j<n for i,j,_ in arcs)
     supports=[s for s in range(1,1<<n)
               if all(not ((s>>i)&(s>>j)&1) for i,j in bad)]
     ids={s:k for k,s in enumerate(supports)}
+    flow={}
     cols=len(ids)
     rows=[]
     for i in range(n):
@@ -31,12 +32,14 @@ def system(n, arcs, bad):
             out={ids[s]:1}
             for t in supports:
                 if t & targets != targets: continue
+                flow[key,s,t]=cols
                 out[cols]=-1
                 for i in sources: incoming[i,t][cols]=1
                 cols+=1
             rows.append((0,out))
         rows.extend((0,row) for row in incoming.values())
-    return [1]*len(ids)+[0]*(cols-len(ids)),rows
+    result=([1]*len(ids)+[0]*(cols-len(ids)),rows)
+    return (*result,ids,flow) if metadata else result
 
 
 def propose(cost,rows):

@@ -10,6 +10,8 @@ A research draft with reproducible proofs and finite experiments. No arXiv submi
 
 ## Follow-up studies
 
+**[A least spectral point for multi-start comparisons](spectrum/multi.md)** The four-event example admits a shared five-code table with two initial codes. [Exact certificates](spectrum/transport.json) match its normalized lower bound of $5/2$. The ordinary single-start growth rate remains open.
+
 **[Resource estimation and the asymptotic spectrum](spectrum/SUMMARY.md)** A contextual cost preorder links storage, local observations and order recording. The [worked estimates](spectrum/estimates.md) include exact rational LP certificates and a ten-bit budget example.
 
 **[When must a controller remember event order?](ORDER.md)** A four-event example forces a minimum-size controller to retain order. We prove an observation criterion for eliminating this record and check all 4,096 raw read masks. The notes also give a positive asymptotic storage cost under restricted updates.

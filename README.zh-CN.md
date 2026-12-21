@@ -8,6 +8,8 @@
 
 ## 研究续稿
 
+**[多起点费用与最小谱点](spectrum/multi.md)** 同一张五码表可以从两个起点分别汇合。[有理数证书](spectrum/transport.json)证明归一化下界恰为 $5/2$。单起点的渐近成本仍待确定。
+
 [并发资源的渐近谱](spectrum/README.md) · [下界证书与预算估计](spectrum/estimates.md) · [Lean 引理](spectrum/Resource.lean)
 
 [表示与渐近记忆](representation/README.md) · [并发记录与交换代价](concurrency/README.md) · [零记录下界与读线预算](concurrency/profile.md) · [更新观察充要条件](concurrency/sensors.md) · [英文摘要](ORDER.md)

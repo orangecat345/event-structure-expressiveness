@@ -4,9 +4,27 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Resource.compare' depends on axioms: [propext, Quot.sound]
 'Resource.freeze' does not depend on any axioms
 'Resource.dual' depends on axioms: [propext, Quot.sound]
+'Multi.two_start' does not depend on any axioms
+'Multi.ancestor_inj' does not depend on any axioms
+'Multi.nested' does not depend on any axioms
+'Multi.product_price' depends on axioms: [propext]
+'Multi.rounded' depends on axioms: [propext, Quot.sound]
 X supports 87 rows 456 columns 4615 exact LP value 7/3
 X_read supports 87 rows 480 columns 6135 exact LP value 2
 C5 supports 10 rows 5 columns 10 exact LP value 5/2
+endpoint unsplit rows 6044 columns 9435 exact 7/3
+endpoint split_empty rows 6636 columns 11999 exact 12/5
+endpoint split_b rows 6636 columns 11999 exact 17/7
+endpoint split_d rows 6636 columns 11999 exact 17/7
+endpoint split_c rows 6636 columns 11999 exact 7/3
+endpoint split_da rows 6636 columns 11999 exact 5/2
+endpoint split_ca rows 6636 columns 11999 exact 7/3
+endpoint split_cb rows 6636 columns 11999 exact 7/3
+endpoint split_f rows 6044 columns 9435 exact 7/3
+endpoint read_split_da rows 7652 columns 14911 exact 2
+best one-bit split ['split_da'] 5/2
+shared tables X and cycle probes k=1..64 OK
+X product images n=1..4 k=2^n reachable=5^n OK
 n, Y5 any [lower,upper], Y5 exact convergence [lower,upper]
 1 (18, 18) (19, 19)
 2 (319, 319) (356, 356)
