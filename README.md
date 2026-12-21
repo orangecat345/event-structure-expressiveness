@@ -1,5 +1,9 @@
 # What can a guarded event model express?
 
+**[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)** · `LicenseRef-MITNC-1.0` · [Upstream template](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE)
+
+This license covers the project's original papers, proofs, code, documentation and research data. Section 2 excludes Anthropic and the other parties it defines, including specified uses for training and evaluation. Independent users may choose their tools under Section 2(c). Redistributors must preserve the notices and exclusion. Third-party material remains subject to its own terms.
+
 [中文说明](README.zh-CN.md) · [Paper (PDF)](expressiveness.pdf) · [LaTeX](paper/main.tex) · [Model review](SURVEY.md) · [Lean 4](lean/) · [Finite checks](checks/)
 
 A research draft with reproducible proofs and finite experiments. No arXiv submission or peer review is claimed.

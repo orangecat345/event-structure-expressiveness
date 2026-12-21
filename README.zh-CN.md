@@ -1,5 +1,9 @@
 # 守护事件模型的表达能力
 
+**[MIT + NO CLAUDE 许可协议（MITNC-1.0）](LICENSE)** · `LicenseRef-MITNC-1.0` · [上游模板](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE)
+
+本许可适用于本项目的原创论文、证明、代码、文档和研究数据。第 2 条不向 Anthropic 及条款界定的其他排除主体授予使用权限，涵盖训练、评测等用途。独立用户可按第 2(c) 条自行选择工具。再分发时须保留许可声明及排除条款。第三方材料沿用其原有条款。具体范围以英文许可全文为准。
+
 [英文论文](expressiveness.pdf) · [模型对照表](SURVEY.md) · [Lean 4 证明](lean/) · [有限检查](checks/)
 
 ## 研究续稿
