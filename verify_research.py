@@ -41,3 +41,4 @@ if __name__=='__main__':
         output+=run(d,*py,script)
     compare(d,output,True)
     compare('concurrency',run('concurrency',*py,'verify.py'),True)
+    compare('spectrum',run('spectrum',*py,'verify.py'),True)

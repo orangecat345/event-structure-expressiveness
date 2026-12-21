@@ -6,6 +6,8 @@ A research draft with reproducible proofs and finite experiments. No arXiv submi
 
 ## Follow-up studies
 
+**[Resource estimation and the asymptotic spectrum](spectrum/SUMMARY.md)** A contextual cost preorder links storage, local observations and order recording. The [worked estimates](spectrum/estimates.md) include exact rational LP certificates and a ten-bit budget example.
+
 **[When must a controller remember event order?](ORDER.md)** A four-event example forces a minimum-size controller to retain order. We prove an observation criterion for eliminating this record and check all 4,096 raw read masks. The notes also give a positive asymptotic storage cost under restricted updates.
 
 **[When sharing helps](concurrency/branches.md)** A tagged extension admits a smaller shared code even with blind updates. For two copies with five cycle branches each, the exact budgets for widths 4, 2 and 1 are 319, 322 and 356. The original four-event problem remains open beyond three copies.

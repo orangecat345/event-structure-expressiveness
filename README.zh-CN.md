@@ -4,6 +4,8 @@
 
 ## 研究续稿
 
+[并发资源的渐近谱](spectrum/README.md) · [下界证书与预算估计](spectrum/estimates.md) · [Lean 引理](spectrum/Resource.lean)
+
 [表示与渐近记忆](representation/README.md) · [并发记录与交换代价](concurrency/README.md) · [零记录下界与读线预算](concurrency/profile.md) · [更新观察充要条件](concurrency/sensors.md) · [英文摘要](ORDER.md)
 
 [联合编码与观察的精确预算曲线](concurrency/branches.md)给出一族严格次乘的例子。每份有五个五环分支时，盲更新下两份完全汇合恰需 356 个码，逐份编码需要 361 个码。

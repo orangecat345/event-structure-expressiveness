@@ -1,0 +1,23 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Resource.compatible' does not depend on any axioms
+'Resource.rank' does not depend on any axioms
+'Resource.compare' depends on axioms: [propext, Quot.sound]
+'Resource.freeze' does not depend on any axioms
+'Resource.dual' depends on axioms: [propext, Quot.sound]
+X supports 87 rows 456 columns 4615 exact LP value 7/3
+X_read supports 87 rows 480 columns 6135 exact LP value 2
+C5 supports 10 rows 5 columns 10 exact LP value 5/2
+n, Y5 any [lower,upper], Y5 exact convergence [lower,upper]
+1 (18, 18) (19, 19)
+2 (319, 319) (356, 356)
+3 (4947, 5742) (5696, 6764)
+4 (76681, 101761) (91390, 126736)
+5 (1188558, 1831698) (1469960, 2407984)
+6 (18422649, 32461759) (23693850, 45118016)
+7 (285551062, 584311662) (382583543, 857242304)
+8 (4426041461, 10355301121) (6186115566, 16062013696)
+X^8 strict budgets by opened copies [(2980, 6561), (2358, 4374), (1860, 2916), (1464, 1944), (1136, 1296), (864, 864), (576, 576), (384, 384), (256, 256)]
+Y5 pair width price 0 optimal (K,W) (319, 4)
+Y5 pair width price 1/16 optimal (K,W) (322, 2)
+Y5 pair width price 1/2 optimal (K,W) (356, 1)
+finite estimates checked
