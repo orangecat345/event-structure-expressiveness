@@ -6,9 +6,18 @@ SUCC=[[-1,1,3,2],[-1]*4,[4,-1,-1,-1],[5,6,-1,-1],
       [-1]*4,[-1,7,-1,-1],[7,-1,-1,-1],[-1]*4]
 YES=[3,0,0,0,1,0,0,0]
 NO=[0,3,1,2,0,0,2,0]
+X=SUCC,YES,NO,2
+ZWORDS=['','b','d','da','db','dc','dab','dbc']
+ZSUCC=[[-1,1,-1,2],[-1]*4,[3,4,5,-1],[-1,6,-1,-1],
+       [6,-1,7,-1],[-1]*4,[-1]*4,[-1]*4]
+ZY=[sum(1<<e for e,v in enumerate(row) if v>=0) for row in ZSUCC]
+ZN=[sum(1<<e for e,v in enumerate(row) if v<0 and 'abcd'[e] not in h)
+    for h,row in zip(ZWORDS,ZSUCC)]
+Z=ZSUCC,ZY,ZN,3
 
 
-def tables():
+def tables(spec=X):
+    SUCC,YES,NO,_=spec
     t=[]
     def visit(i,used,G,U):
         if i==8:
@@ -26,8 +35,9 @@ def tables():
     yield from visit(0,0,{},{})
 
 
-def incompatible(t,x,y,dual=True):
+def incompatible(t,x,y,dual=True,spec=X):
     """Try to identify x and y in two disjoint copies of this axis."""
+    SUCC,YES,NO,_=spec
     m=max(t)+1
     a=list(range(m*(2 if dual else 1)))
     pending=[(x,y+m if dual else y)]
@@ -50,19 +60,19 @@ def incompatible(t,x,y,dual=True):
     return False
 
 
-def mask(t):
+def mask(t,spec=X):
     v=sorted(set(t))
-    bad={(i,j) for i,j in combinations(v,2) if incompatible(t,i,j)}
-    if any(set(combinations(g,2))<=bad for g in combinations(v,3)):return None
+    bad={(i,j) for i,j in combinations(v,2) if incompatible(t,i,j,spec=spec)}
+    if any(set(combinations(g,2))<=bad for g in combinations(v,spec[3]+1)):return None
     return [sum(1<<j for j in v if (min(i,j),max(i,j)) in bad) for i in v]
 
 
-def survivors():
-    return [(t,m) for t in tables() if (m:=mask(t)) is not None]
+def survivors(spec=X):
+    return [(t,m) for t in tables(spec) if (m:=mask(t,spec)) is not None]
 
 
-def data():
-    rows=survivors()
+def data(spec=X):
+    rows=survivors(spec)
     lines=[str(len(rows))]
     for t,m in rows:
         lines.append(''.join(map(str,t))+' '+' '.join(map(str,[len(m)]+m)))

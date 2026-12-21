@@ -11,8 +11,14 @@ using namespace std;
 using Word=uint64_t;
 inline Word bit(int v){return Word(1)<<v;}
 inline int take(Word&w){int i=__builtin_ctzll(w);w&=w-1;return i;}
+#ifdef SYNCHRONOUS_Z
+// empty,b,d,da,db,dc,dab=dba,dbc
+const int S[8][4]={{-1,1,-1,2},{-1,-1,-1,-1},{3,4,5,-1},{-1,6,-1,-1},
+ {6,-1,7,-1},{-1,-1,-1,-1},{-1,-1,-1,-1},{-1,-1,-1,-1}};
+#else
 const int S[8][4]={{-1,1,3,2},{-1,-1,-1,-1},{4,-1,-1,-1},{5,6,-1,-1},
  {-1,-1,-1,-1},{-1,7,-1,-1},{7,-1,-1,-1},{-1,-1,-1,-1}};
+#endif
 struct Axis{
  char s[10]; int n,conflict[8],step[8][4];
  void read(){
@@ -75,10 +81,26 @@ struct State {
  }
  bool clique(Word cand,int goal)const{
     if(goal<=0)return true;
+#ifdef SYNCHRONOUS_Z
+    if(__builtin_popcountll(cand)<goal)return false;
+    // Cover part of cand by goal-1 independent sets. A goal-clique
+    // needs one of the remaining vertices.
+    Word left=cand;
+    for(int c=1;c<goal;++c){
+       Word row=left;
+       while(row){int i=take(row);left&=~bit(i);row&=~bad[i];}
+       if(!left)return false;
+    }
+    while(left){
+       int i=take(left);cand&=~bit(i);
+       if(clique(cand&bad[i],goal-1))return true;
+    }
+#else
     while(__builtin_popcountll(cand)>=goal){
        int i=take(cand);
        if(clique(cand&bad[i],goal-1))return true;
     }
+#endif
     return false;
  }
  // If two different frozen contexts could coalesce on i,j, all

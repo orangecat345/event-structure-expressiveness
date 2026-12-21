@@ -11,7 +11,7 @@
 | 研究问题 | 主要结论 | 论文与源码 |
 |---|---|---|
 | I　守护事件系统必须记住什么？ | 更新器可读完整配置时，单份最小成本为冲突图色数，渐近成本为分数色数。 | [PDF](paper/memory.pdf) · [TeX](paper/memory.tex) |
-| II　什么时候必须记住并发先后？ | 最小预算下的记录放大定理、观察充要条件，以及三份四事件系统完全汇合恰需 27 码的有限证明。 | [PDF](paper/records.pdf) · [TeX](paper/records.tex) |
+| II　什么时候必须记住并发先后？ | 最低预算附近的记录稳定性、三份宽度全曲线、四份以内混合系统的严格汇合成本。 | [PDF](paper/records.pdf) · [TeX](paper/records.tex) |
 | III　单起点与多起点的渐近成本是否会分离？ | 分数色数非整数的图选择器存在严格分离。五环的多起点值为 3.5，盲更新单起点增长率严格大于 3.554。 | [PDF](paper/spectrum.pdf) · [TeX](paper/spectrum.tex) |
 
 [中文分离证明与有理数估计器](spectrum/selector.md) · [Lean 离散引理](spectrum/Selector.lean) · [复核记录](spectrum/results.txt)
@@ -19,6 +19,8 @@
 五环和四事件系统都存在严格分离。四事件系统 $X$ 的单起点增长率现已证明大于 **2.5627**，上界为 3。熵论证是纸面证明。三篇稿件均为讨论稿。使用 Python 和 pdfLaTeX 在根目录运行 `python -B paper/check_series.py` 重建，`--exact` 要求 PDF 逐字节一致。
 
 ## 研究续稿
+
+**[同步与独立实例的混合乘积](lift/mixed.md)** 四份以内严格汇合恰需 $3^p4^q$ 个码，其中 $p$ 是 $X,Y$ 总数，$q$ 是同步实例 $Z$ 的份数。两份 $Z$ 配一份 $X$ 和一份 $Y$ 时，保留或删除 $Z$ 的指定方形使最优值分别为 144 和 81。[Lean](lift/Mixed.lean) · [双枚举复核](lift/mixed.txt)。
 
 **[四份严格汇合恰好 81 码](lift/README.md)** 任意共享编码的 $X,Y$ 混合也适用。两个枚举器独立复核双份有限引理。[五份下界](lift/five.md)进一步提高到 223，直积上界 243。[Lean](lift/Lift.lean) · [常规检查](lift/results.txt) · [扩展复核](lift/extended.txt)。
 

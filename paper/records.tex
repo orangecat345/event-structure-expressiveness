@@ -362,6 +362,54 @@ Nodes, search II&6,960&23,093&89,328&166,912&501,889\\\bottomrule
 
 It follows that $b_1,b_2,b_3$ are at least $6,18,54$, so $a_4\ge81$. The full product achieves equality. The \src{lift/verify.py}{checks} include a positive instance with 14 codes and separation number 8. \src{lift/Lift.lean}{Lean} checks the lifting and local lemmas and the arithmetic, with the finite search facts as hypotheses. A \src{lift/five.md}{further calculation} gives $223\le A_5\le243$.
 
+\newpage
+\head{13. Mixing synchronising and independent components}
+Let $Z$ have maximal words $b,dab,dba,dbc,dc$, the one square $dab\sim dba$ and no flag reads. Its \src{translation/separation.md}{extended bundle, CSP and process algebra presentations} induce this same contract. For example, synchronise on $c,d$ a component with maximal words $da,dc$ over $a,c,d$ and a component with maximal words $b,dbc,dc$ over $b,c,d$. Only $a,b$ after $d$ are independent.
+
+\begin{thm}
+Any product of $i$ factors from $X,Y$ and $j$ copies of $Z$, with $i+j\le4$, costs exactly $3^i4^j$ codes at width one.
+\end{thm}
+\begin{proof}
+Reduce $Y$ to the lower bound for $X$ as before. In a $Z$ extension let $E,D,C$ be the code sets at $\eps,d,dc$, pairwise separated by queries $c,b$. Let $U$ be the remaining codes. Write $A=\alpha(D)$, $B=\beta(E)$ and $T=\beta(D)$. Fresh queries separate $A$ from $D,C$, separate $B$ from $E,D,T$ and separate $T$ from $E,C,A$.
+
+Fix a background and take $x,t$ at $da,db$ with $f=\beta x=\alpha t$. A strong code separates from all three anchors. If $x\in E,t\in D$, then $f\in A\cap B$ is strong. If $x\in E,t\in U$, then $f\in B$. Either $f\in C$ makes $t$ strong by the $a$ step, or $f,t$ are distinct outside codes. If $x\in U,t\in D$, then $f\in A$. Now $f\in E$ makes $x$ strong by the $b$ step. For $f\in U$, equality $x=f$ makes $x$ strong by the loop argument applied to $b$ at $E$. Finally if both $x,t$ lie outside, they differ by the $c$ query.
+
+Write $e,d,c,u$ for cardinalities, $p\le q\le s$ for separation numbers along $E,D,C$ and $w$ for that of the full table. As in section 11, $r$ strong witnesses among $p$ separated backgrounds give $u\ge2p-r\ge p$. Taking $s$ separated codes in $C$ and successive preimages gives $w\ge3s+r$. Thus
+\[
+ k\ge(e+p)+d+c,\qquad k+w\ge(e+2p)+(d+q)+(c+2s).
+\]
+Using section 12's three minima $a,b,c$ on backgrounds, adjoining a factor with $m=2$ or $3$ anchors gives $a'\ge b+(m-1)a$, $b'\ge2c+(m-2)b$. For each single factor these minima are at least $(1,2,3)$ times its cost $m+1$. For $Z$, only 7 of 70 partitions lack a separated quadruple and they cost at least six. For $ZZ$, the \src{lift/mixed.md}{two searches} on the 28 remaining axis pairs exclude $k\le47-2h,\ w\le h$ for $9\le h\le15$. Hence $c\ge48$ there.
+
+The two recurrences give the product bound for $a,b/2$ on each pair and $a$ on each triple. Every triple contains a homogeneous pair after reduction. Use it as the background with $c$ at least three times its product cost. This gives the triple bound for $b/2$, hence the four-factor bound for $a$. Full tables attain equality by \src{lift/witness.py}{direct products}.
+\end{proof}
+
+\lead{Concrete difference.}
+With both $Z$ squares, $XYZZ$ costs 144 codes. Dropping those squares leaves the same visible transitions and costs 81 by the three anchors in each such component and the nine-code bound for $XY$. This changes the minimum fixed register width from eight bits to seven.
+
+\newpage
+\head{14. Which factors can be removed from every budget?}
+Let $K_w(H)$ be the least code count at width at most $w$. Put an edge between two histories of $S$ for a direct query conflict, or whenever a common legal step with equal update views leads to an edge. Take the least such relation $G_S$. No convergence assumption is used. A nonnegative weight on its vertices is feasible when every independent set has weight at most one.
+
+\begin{prop}
+If $S$ has a feasible weight of total mass $s$ and a width-one implementation using $s$ codes, then for every independent $H$ and every $w\ge1$,
+\[
+ K_w(SH)=sK_w(H).
+\]
+Every spectral point for the contextual price $\min K W^\lambda$ takes the value $s$ on $S$, as does every point for strict convergence.
+\end{prop}
+\begin{proof}
+For each history $x$ of $S$, run $x$ first, then run $H$. The resulting set $D_x$ of codes implements $H$ at width at most $w$, since a class of background histories stays in one joint class. Hence $|D_x|\ge K_w(H)$. Two adjacent histories of $S$ have disjoint sets even if the background histories differ. This follows by induction from local guard and update views. Thus each code occurs on a set of histories of total weight at most one. Summing $|D_x|$ with these weights gives the lower bound. The product with the width-one table attains it.
+
+Minimising over $w$ also multiplies the price by $s$ in every independent context, including any further product. This identifies $S$ in the cost preorder with a formal sum of $s$ units. Normalisation and additivity give the spectral statement.
+\end{proof}
+
+\lead{Arbitrarily many components.}
+Forget the local square of $Z$ to obtain $Z_0$. The three anchors have unit weight each, and the three-code table in the \src{translation/separation.md}{worked example} has width one for $Z_0$. Similarly $X_0,Y_0$ cost two each, with two incompatible prefixes. If a system contains $i$ marked $X,Y$ factors and $j$ marked $Z$ factors, plus $r$ unmarked $X,Y$ and $s$ unmarked $Z$, then
+\[
+ K_1=2^r3^s\,3^i4^j\qquad(i+j\le4).
+\]
+There is no limit on $r,s$. Each forgotten square leaves the ordinary visible transitions intact. Synchronising with another process is outside the independent-product hypothesis.
+
 \begin{thebibliography}{9}\small
 \bibitem{fsm} H. Higuchi and Y. Matsunaga. \href{https://www.cs.york.ac.uk/rts/docs/SIGDA-Compendium-1994-2004/papers/1996/dac96/pdffiles/30_3.pdf}{A fast state reduction algorithm for incompletely specified finite state machines}. DAC, 1996.
 \bibitem{entropy} J. Cardinal, S. Fiorini and G. Joret. \href{https://gjoret.be/papers/entropy-coloring.pdf}{Minimum entropy coloring}. J. Comb. Optim., 2008.

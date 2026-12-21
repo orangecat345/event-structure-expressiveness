@@ -13,7 +13,7 @@ A research draft with reproducible proofs and finite experiments. No arXiv submi
 | Question | Main result | Article |
 |---|---|---|
 | I. What must a guarded event system remember? | A configuration-aware update gives a chromatic one-shot cost and a fractional asymptotic rate, even when the joint graph loses edges. | [PDF](paper/memory.pdf) · [Source](paper/memory.tex) |
-| II. When must a controller remember event order? | Saturated budgets amplify internal records. For the four-event witness we characterize effective observations and certify the three-copy cost. | [PDF](paper/records.pdf) · [Source](paper/records.tex) |
+| II. When must a controller remember event order? | We prove stability near minimum storage, the three-copy width curve and exact strict costs for mixtures through four factors. | [PDF](paper/records.pdf) · [Source](paper/records.tex) |
 | III. Single-start and multi-start memory rates | Nonintegral fractional chromatic number forces a strict gap for blind graph selectors. On the pentagon the lower endpoint is 3.5, while the upper endpoint exceeds 3.554. | [PDF](paper/spectrum.pdf) · [Source](paper/spectrum.tex) |
 
 The pentagon and the four-event system both exhibit a gap. For the four-event system the one-start rate now exceeds **2.5627** and is at most 3. The entropy proofs are on paper. [Pentagon](spectrum/selector.md) · [Four-event proof](recovery/README.md) · [Rational certificate](recovery/certificate.py).
@@ -21,6 +21,8 @@ The pentagon and the four-event system both exhibit a gap. For the four-event sy
 Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to require byte-identical output with the same fonts and compiler. Run `python -B spectrum/rate.py spectrum/pentagon.json` for the general rational estimate. The specialized predictor in Article III gives a stronger pentagon bound. Each article includes the repository licence.
 
 ## Follow-up studies
+
+**[Mixed products with a synchronising component](lift/mixed.md)** For up to four factors the exact strict cost is $3^p4^q$ for $p$ copies of $X,Y$ combined and $q$ copies of $Z$. Preserving or dropping the two local squares of the synchronising components in $XYZZ$ costs 144 or 81 codes respectively. [Lean](lift/Mixed.lean) · [Independent checks](lift/mixed.txt).
 
 **[Four copies cost exactly 81 codes](lift/README.md)** The result holds for arbitrary joint encoding of $X,Y$ mixtures under strict convergence. Two independent searches test a two-copy inequality on the 741 remaining axis pairs. [Five copies](lift/five.md) need 223 to 243 codes. [Lean lemmas](lift/Lift.lean) · [Standard checks](lift/results.txt) · [Extended checks](lift/extended.txt).
 

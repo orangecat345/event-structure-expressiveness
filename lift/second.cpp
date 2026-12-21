@@ -16,17 +16,24 @@ Bits mark(int i){return Bits(1)<<i;}
 const int N=64;
 int pop(Bits& b){int a=__builtin_ctzll(b);b&=b-1;return a;}
 int src[8][4],yes[8],no[8];
+#ifdef SYNCHRONOUS_Z
+const string W[8]={"","b","d","da","db","dc","dab","dbc"};
+const int anchors=3, survivors=7;
+#else
 const string W[8]={"","b","d","c","da","ca","cb","cab"};
+const int anchors=2, survivors=38;
+#endif
 void rules(){
  for(int i=0;i<8;i++)for(int j=0;j<4;j++){
    char e='a'+j;
    string a=W[i]+e;
    if(a=="cba")a="cab";
+   if(anchors==3 && a=="dba")a="dab";
    int k=find(W,W+8,a)-W;
    src[i][j]=k==8?-1:k;
    if(W[i].find(e)!=string::npos)continue;
-   if(e=='c'|| (e=='d'&&W[i].find('a')==string::npos)){
-     int& code=(k<8||a=="dac")?yes[i]:no[i];
+   if(anchors==3||e=='c'|| (e=='d'&&W[i].find('a')==string::npos)){
+     int& code=(k<8||(anchors==2&&a=="dac"))?yes[i]:no[i];
      code|=1<<j;
    }
  }
@@ -105,6 +112,24 @@ struct Machine {
  bool large(int cap,Bits* adj)const{
     auto rec=[&](auto&& self,Bits c,int need)->bool{
        if(need<=0)return true;
+#ifdef SYNCHRONOUS_Z
+       if(need>=4){
+          // Greedy vertex colouring supplies only an upper bound.
+          // The ordinary clique branching below is unchanged.
+          Bits palette[N]={};
+          int count=0;
+          for(Bits rest=c;rest;){
+             int v=63-__builtin_clzll(rest);
+             rest&=~mark(v);
+             int j=0;
+             while(j<count && (palette[j]&adj[v]))++j;
+             palette[j]|=mark(v);
+             if(j==count)++count;
+             if(count>=need)break;
+          }
+          if(count<need)return false;
+       }
+#endif
        while(__builtin_popcountll(c)>=need){
           int a=63-__builtin_clzll(c);c-=mark(a);
           if(self(self,c&adj[a],need-1))return true;
@@ -144,7 +169,7 @@ void axis(int* a,int i,int k){
     }
  }
  ++one[k];
- if(t.g.large(2))return;
+ if(t.g.large(anchors))return;
  ++weak[k];axes.push_back(t);
 }
 Machine grid;
@@ -265,11 +290,12 @@ int main(int argc,char**argv){
  printf("single axis");
  for(int i=3;i<=8;++i)printf(" %d/%d",one[i],weak[i]);
  puts("");fflush(stdout);
- if(axes.size()!=38)return 3;
+ if(axes.size()!=survivors)return 3;
  if(argc>=4)maxcalls=strtoull(argv[3],nullptr,10);
- for(int t=8;t>=4;t--){
+ for(int t=(anchors+1)*(anchors+1)-1;t>=anchors*anchors;t--){
     if(argc>=3 && t!=atoi(argv[2]))continue;
-    limit=t;rankcap=argc>=2?atoi(argv[1]):26-2*t;calls=0;
+    limit=t;rankcap=argc>=2?atoi(argv[1]):3*(anchors+1)*(anchors+1)-1-2*t;calls=0;
+    if(anchors==3 && rankcap==36)reverse(axes.begin(),axes.end());
     int count=0;
     for(int i=int(axes.size())-1;i>=0;i--)for(int j=i;j>=0;j--){check(i,j);++count;}
     printf("DONE cap=%d clique<=%d cases=%d nodes=%llu\n",rankcap,limit,count,(unsigned long long)calls);fflush(stdout);

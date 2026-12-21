@@ -1,0 +1,28 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Mixed.strong_or_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.next' depends on axioms: [propext, Quot.sound]
+'Mixed.next_sum' depends on axioms: [propext, Quot.sound]
+'Mixed.repeated' depends on axioms: [propext, Quot.sound]
+rank, tables, no persistent quadruple [(3, 0, 0), (4, 4, 0), (5, 23, 0), (6, 31, 2), (7, 11, 4), (8, 1, 1)]
+full product upper bounds n=1..4, 20 mixtures, prefix tuples 78282
+grids control checked independently: 36 codes, persistent clique 9
+grids DONE cap=17 clique<=15 cases=28 nodes=3258
+grids DONE cap=19 clique<=14 cases=28 nodes=5012
+grids DONE cap=21 clique<=13 cases=28 nodes=11210
+grids DONE cap=23 clique<=12 cases=28 nodes=34620
+grids DONE cap=25 clique<=11 cases=28 nodes=17032
+grids DONE cap=27 clique<=10 cases=28 nodes=35419
+grids DONE cap=29 clique<=9 cases=28 nodes=105452
+second control checked independently: 36 codes, persistent clique 9
+second DONE cap=17 clique<=15 cases=28 nodes=3537
+second DONE cap=19 clique<=14 cases=28 nodes=5367
+second DONE cap=21 clique<=13 cases=28 nodes=12951
+second DONE cap=23 clique<=12 cases=28 nodes=41837
+second DONE cap=25 clique<=11 cases=28 nodes=21723
+second DONE cap=27 clique<=10 cases=28 nodes=46828
+second DONE cap=29 clique<=9 cases=28 nodes=165570
+two Z copies, code count + twice the persistent clique >= 48
+strict mixed products up to four factors: 3^p 4^q

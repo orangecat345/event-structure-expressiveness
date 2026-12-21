@@ -10,9 +10,9 @@ def run(folder, *argv):
     print('Checking',folder,*argv[1:],flush=True)
     return subprocess.check_output(argv,cwd=ROOT/folder,encoding='utf-8')
 
-def compare(folder, output, skip_version=False):
+def compare(folder, output, skip_version=False, filename='results.txt'):
     lines=output.splitlines()
-    reference=(ROOT/folder/'results.txt').read_text(encoding='utf8').splitlines()
+    reference=(ROOT/folder/filename).read_text(encoding='utf8').splitlines()
     if skip_version:
         if not lines[0].startswith('Lean (version 4.34.1,'):
             raise RuntimeError(lines[0])
@@ -49,3 +49,4 @@ if __name__=='__main__':
     compare('stability',run('stability',*py,'verify.py'),True)
     compare('recovery',run('recovery',*py,'verify.py'),True)
     compare('lift',run('lift',*py,'verify.py'),True)
+    compare('lift',run('lift',*py,'mixed.py'),True,'mixed.txt')
