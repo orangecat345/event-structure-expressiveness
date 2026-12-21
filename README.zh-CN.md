@@ -21,6 +21,8 @@
 
 ## 研究续稿
 
+**[分组表示定理](contexts/grouped.md)** 同一列单起点背景满足 $M(AC_s)/(s^2+1)\to b(A)$。在满足标签条件且包含这些背景的库中，$b$ 是普通严格谱的共同最小点。[15 事件顺序系统](contexts/surplus.md)满足 $b=4<\iota=17/4$，每个保留量的两种最优值都已求出。[有限分离核验](contexts/grouped_finite.py) · [Lean](contexts/Grouped.lean)。
+
 **[有限节省与普通背景增长率](contexts/compact.md)** 素事件结构测试在 16 列使 $X,Y$ 的联合上界为 50 码，分开相乘为 51。$Z$ 在 20 列为 83 对 84。多份混合系统用单指数规模、只读原始标志的测试可逼近最低边际成本，整体比值趋于 1。[核查](contexts/compact.py) · [Lean](contexts/Compact.lean)。
 
 **[静态 CSP、进程代数和事件结构的谱测试](contexts/static.md)** [五步素事件结构](contexts/projection.md)只读原始标志即可测得保留全部起点的归一化成本，并且[事件数可取多项式规模](contexts/graphs.md)。[顺序树最小性](contexts/minimum.md)给出严格谱分离的最短深度 2。在每个事件身份只标一条边、守护读原始标志子集的树中，任意深度至少 7 个事件，深度二至少 8 个，均可达。[Lean](contexts/Projection.lean) · [程序](contexts/projection.py) · [树枚举](contexts/small_tree.py)。

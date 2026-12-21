@@ -23,6 +23,8 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 ## Follow-up studies
 
+**[One family measuring the minimum](contexts/grouped.md)** For every tagged object $A$ the same ordinary contexts satisfy $M(AC_s)/(s^2+1)\to b(A)$. Hence $b$ is the least ordinary spectral point on the tagged library with these tests. [A sequential 15-event system](contexts/surplus.md) has $b=4<\iota=17/4$, with exact costs for every retained size. [Finite audit](contexts/grouped_finite.py) · [Lean](contexts/Grouped.lean).
+
 **[Finite savings and growing backgrounds](contexts/compact.md)** A 16-column prime test gives 50 codes for $X$ or $Y$ instead of the separate product of 51. For $Z$ the 20-column test uses 83 versus 84. Raw-flag tests also attain the normalized minimum for mixed powers up to a ratio tending to one. [Table audit](contexts/compact.py) · [Lean](contexts/Compact.lean).
 
 **[Spectrum tests in static CSP, process algebra and event structures](contexts/static.md)** [Prime structures of depth five](contexts/projection.md) suffice with raw occurrence projections and [polynomially many events](contexts/graphs.md). [Shortest sequential examples](contexts/minimum.md) separate the ordinary strict spectrum with seven events, or eight at depth two. The event minima concern trees with one distinct identity per edge and guards reading subsets of raw occurrence flags. [Lean](contexts/Projection.lean) · [Network audit](contexts/projection.py) · [Tree census](contexts/small_tree.py).
