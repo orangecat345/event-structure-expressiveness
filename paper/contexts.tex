@@ -327,7 +327,7 @@ For arbitrary depth through six edges, the finite check in section 15 produces b
 The event counts apply to the measured tree. They do not bound the size of an independent test. Reusable action names, concurrent branches and non-projection Boolean views are outside the minimization problem.
 
 \newpage
-\head{15. Verification and scope}
+\head{15. Verification of the tree census}
 A rooted tree shape is a multiset of smaller rooted subtrees. Generate all such multisets in canonical order. Give each edge a different name. For each event independently enumerate its possible read masks, omitting its own bit, which is zero at all fresh queries. Each mask contributes a star of edges from the unique enabling node to the other nodes sharing the view at a fresh query. At each step take all possible unions, discarding duplicate graphs. Future masks are independent of earlier choices, so this preserves the exact final set.
 
 \begin{center}\small
@@ -347,6 +347,85 @@ The \src{contexts/small_tree.py}{finite check} searches every one of the 297,168
 \lead{Reproduction.}
 Run \texttt{python -B verify.py} in \texttt{contexts/} with Lean 4.34.1. The \src{contexts/Projection.lean}{Lean lemmas} check the four-corner contradiction, direction, contact and separation claims. The \src{contexts/projection.py}{finite replay} checks the views, legal updates, participant marks and shared tables on small graphs. It examines 648 ordered rows each for $X,Y,Z$. The four-layer sample tests local rules. The separate \src{contexts/graphs.py}{169-layer construction} certifies the three-label forcing property. The semantic arguments, limits, graph existence bound and spectral duality are on paper. We have not assumed $b=\iota$ on arbitrary systems.
 
+\newpage
+\head{16. Smaller backgrounds for mixed powers}
+The general alphabet bound in section 10 leaves considerable room in the number of columns. We give smaller tests for the examples of section 11. The following two tables use words in the indicated order, with the other marked representative taking the same value. Each digit is one entry.
+\begin{center}\small
+\begin{tabular}{@{}llcc@{}}\toprule
+ & Word order & Two base rows & Two offsets\\\midrule
+$Y$ & $\eps,a,b,ab,ac,bc,abc,bca$ & \texttt{02224444} & \texttt{00010011}\\
+ & & \texttt{13341133} & \texttt{00001111}\\
+$Z$ & $\eps,b,d,da,db,dc,dbc,dab$ & \texttt{02405362} & \texttt{00011211}\\
+ & & \texttt{13524630} & \texttt{00001032}\\\bottomrule
+\end{tabular}
+\end{center}
+Group histories with equal pairs of base entries into cells. Number cells from zero on first appearance. For row $r$ and phase $t$ assign
+\[
+ z_{r,t}(x)=(q_r(x),t+p_r(x)\bmod d)
+\]
+using the displayed base $q$ and offset $p$, with $d=3$ for $Y$ and $d=4$ for $Z$. Each row is injective on cells. The six or eight rows are distinct at each cell, share all local keys and cost 15 or 28 codes. Give a cell weight $w$ equal to its word length, adding two for the presence of $b$ in $Z$.
+
+For each ordered pair of distinct rows form its contact $R$ on cells. In the graph of legal cell transitions, test $\dom R\cap\reach(\ran R)=\varnothing$. The \src{contexts/compact.py}{finite check} yields the following counts, including the empty contact.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+ & Cells & Contacts & Pass & Four-table codes & Other codes\\\midrule
+$Y$ &5&9&6&97&9\\
+$Z$ &8&11&8&222&13\\\bottomrule
+\end{tabular}
+\end{center}
+Each failing relation has $w(x)>w(y)$ for \emph{every} $xRy$. For a passing relation use the four tables in section 9. For any contact one of the following three rows $v$ satisfies $v(x)=v(y)$ on the contact. It can implement all four roles together in a coordinate where separation is unnecessary.
+\begin{center}
+\begin{tabular}{@{}lccc@{}}\toprule
+$Y$ & \texttt{01122}&\texttt{01201}&\texttt{01222}\\
+$Z$ & \texttt{01203111}&\texttt{01212331}&\texttt{01234100}\\\bottomrule
+\end{tabular}
+\end{center}
+Use distinct palettes between rows. The finite checks test the local keys on original histories, including the histories identified in the cells.
+
+\newpage
+\head{17. One coordinate separates the probe}
+\begin{prop}
+Let $A_n$ be any mixture of $p$ factors from $\{X,Y\}$ and $q$ copies of $Z$, with $p+q=n$. Put $N=n^2 6^p8^q$. The raw-flag tests of section 5 satisfy
+\[
+ \lim_{n\to\infty}
+ \frac{M(A_n J_N)}{(N+1)(5/2)^p(7/2)^q}=1.
+\]
+\end{prop}
+\begin{proof}
+Use $Y$ for all first-kind factors. Attach a single counter with $n^2$ possible initial values to the product rows in section 16. Accumulate the total weight without wraparound and order columns by decreasing initial value. The single-selection volume is at most $(n^2+5n)15^p28^q$. The root table has $5^p8^q$ codes.
+
+If two different columns meet, total weight on the first side of a contact cannot exceed that on the second. In any coordinate with identical underlying rows the two cells agree. Some coordinate has different rows, since otherwise the initial counters would agree as well. If all such coordinates failed the test in section 16, the total weights would have the opposite strict inequality. Choose one passing coordinate. For columns that never meet, take any coordinate with an empty constraint.
+
+Use a four-table assignment at the chosen coordinate and a single common row in each other coordinate. This assignment depends only on the column pair. The two gates identify the pair at the second choice. Products preserve the three required equalities, and the chosen coordinate separates $V$ from $T$. The terminal tables, including the choice of the separating coordinate, use at most
+\[
+ \left(\frac{97p}{9}+\frac{222q}{13}\right)9^p13^q
+\]
+codes. After division by $n^2 15^p28^q$, the root and terminal terms vanish and the single-selection term has upper limit one. The two-slice bound supplies the reverse inequality. Replacing a $Y$ by an $X$ preserves the upper bound by the \src{width3/README.md}{letter simulation of Article II}. The lower bound is unchanged.
+\end{proof}
+Let $\tau(A)$ be the infimum of $\limsup_n n^{-1}\log_2 M(C_n)$ over ordinary backgrounds for which the marginal $n$th root tends to $b(A)$. Combining the proposition with the necessary rates in Article III gives
+\[
+ 1/5\le\tau(X),\tau(Y)\le\log_2 6,\qquad
+ 1/7\le\tau(Z)\le3.
+\]
+The sufficient construction attains convergence of the full normalized ratio.
+
+\newpage
+\head{18. Finite savings and the second limit}
+The product estimates give a limiting scale. Smaller individual instances already give strict savings. The guard in the first two rows of the table below reads the predicate $[(a\land c)\lor(b\land e)]$ at its probe. In this variant of section 5, forbid $b,c$ together and drop the extra update bit. The remaining corners are $U,V,W$. The predicate is true precisely at $V,W$ when the probe is fresh. If both column collisions occur then $V=U=W$, which the probe excludes. The ordinary cost is still $N+1$ by using $U=j,V=i,W=j$ for an edge on $i<j$, with $i,j$ also the corresponding single-selection codes. The root has its own code.
+
+\begin{center}\small
+\begin{tabular}{@{}llrrrrrr@{}}\toprule
+Guard & Factor & $N$ & Root & Columns & Extra & Total & Separate\\\midrule
+Predicate & $X,Y$ &16&5&40&5&50&51\\
+Predicate & $Z$ &20&8&70&5&83&84\\
+Raw flags & $X,Y$ &50&5&129&18&152&153\\
+Raw flags & $Z$ &62&8&226&17&251&252\\\bottomrule
+\end{tabular}
+\end{center}
+Each $X,Y$ entry denotes one factor of either type. The joint costs are upper bounds. The two raw tests use the non-wrapping version of the offsets of section 16. The respective initial values run downwards from 24 and 30 to zero, with row zero first at equal values. A \src{contexts/raw_compact.py}{catalogue of four and six nonempty contacts} gives the four terminal assignments. The empty contact can use any one of these assignments. The check covers all 1,225 and 1,891 column pairs and verifies both single and second choices, including the extra bit on $b$. The predicate version uses \src{contexts/compact.py}{two disjoint cyclic blocks} and shares some terminal codes with the columns. Its checks cover all 120 and 190 pairs.
+
+\lead{Why preserving starts matters.}
+The five-step experiments measure $\iota$, which can strictly exceed $b$. A \src{contexts/prime_surplus.md}{three-step prime example} has $M=7$, $\iota=19/3$ and $b=6$. The \src{contexts/prime_grouped.md}{grouped experiments of Article V} measure $b$ even in this case. Their extra freedom is to test the number of distinct images without prescribing which starts must remain distinct.
 \begin{thebibliography}{9}\small
 \bibitem{zuiddam} J. Zuiddam. \href{https://arxiv.org/pdf/1807.00169}{The asymptotic spectrum of graphs and the Shannon capacity}. arXiv:1807.00169, Section 2.
 \bibitem{spgt} M. Chudnovsky, N. Robertson, P. Seymour and R. Thomas. \href{https://arxiv.org/abs/math/0212070}{The strong perfect graph theorem}. Annals of Mathematics 164, 2006.
