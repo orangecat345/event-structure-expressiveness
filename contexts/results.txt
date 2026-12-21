@@ -24,6 +24,8 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Compact.idle' does not depend on any axioms
 'Compact.compatible_joint' depends on axioms: [Quot.sound]
 'Compact.split_joint' does not depend on any axioms
+'Surplus.retained_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Surplus.odd_four' depends on axioms: [propext, Quot.sound]
 B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
 B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
 B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
@@ -73,6 +75,9 @@ weighted YZ distinct ordered pairs 2256 with an active coordinate 1944
 weighted ZZ distinct ordered pairs 4032 with an active coordinate 3520
 raw Y columns 50 pairs 1225 costs (5, 129, 18) combined 152 separate 153
 raw Z columns 62 pairs 1891 costs (8, 226, 17) combined 251 separate 252
+Surplus D(4,2): 15 events, 53 words, k=2 keep=False starts=4 codes=8 guard/update keys=1118/80
+Surplus D(4,2): 15 events, 53 words, k=4 keep=True starts=4 codes=17 guard/update keys=2200/145
+Surplus tables: 320 replays m=4..10, d=2..floor(m/2), k=1..10, both models
 graph selectors 1 vertices 1 oriented graphs, 3 tree prefixes, 3 original prefixes, 0 compact prefixes
 graph selectors 2 vertices 3 oriented graphs, 14 tree prefixes, 21 original prefixes, 11 compact prefixes
 graph selectors 3 vertices 27 oriented graphs, 189 tree prefixes, 423 original prefixes, 153 compact prefixes
