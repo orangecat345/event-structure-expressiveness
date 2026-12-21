@@ -8,6 +8,11 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Context.disjoint' depends on axioms: [propext]
 'Context.agrees' depends on axioms: [propext]
 'Context.glue' depends on axioms: [propext]
+'Static.start' depends on axioms: [propext]
+'Static.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Static.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Static.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Static.clean_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
 B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
 B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
 B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
@@ -22,3 +27,30 @@ shared B 2 starts 2 codes 6 root-prefix pairs 60
 shared B 3 starts 4 codes 12 root-prefix pairs 1784
 shared B 4 starts 8 codes 24 root-prefix pairs 24432
 binary layer injections and all matching endpoints n=2..12 checked
+forcing graph 1 labels 2 vertices 1 edges 1 assignments
+forcing graph 2 labels 12 vertices 14 edges 4096 assignments
+PES columns 2 layers 2 words 56 classes 20 marks 16 components 15 incidence 28
+PES columns 3 layers 4 words 202 classes 62 marks 60 components 58 incidence 116
+X prefix pairs 2020 guard keys 8287 update keys 721 codes 97
+Y prefix pairs 1818 guard keys 7131 update keys 617 codes 66
+Z prefix pairs 1818 guard keys 7340 update keys 641 codes 87
+BES columns 2 layers 2 words 83 classes 24 marks 22 components 19 incidence 37
+BES columns 3 layers 4 words 310 classes 78 marks 84 components 74 incidence 152
+X prefix pairs 3100 guard keys 12805 update keys 855 codes 97
+Y prefix pairs 2790 guard keys 11135 update keys 737 codes 66
+Z prefix pairs 2790 guard keys 11357 update keys 760 codes 87
+The four-layer sample checks local rules, not the forcing property for three labels.
+graph selectors 1 vertices 1 oriented graphs, 3 tree prefixes, 3 original prefixes, 0 compact prefixes
+graph selectors 2 vertices 3 oriented graphs, 14 tree prefixes, 21 original prefixes, 11 compact prefixes
+graph selectors 3 vertices 27 oriented graphs, 189 tree prefixes, 423 original prefixes, 153 compact prefixes
+graph selectors 4 vertices 729 oriented graphs, 7290 tree prefixes, 26325 original prefixes, 5697 compact prefixes
+C5 tree 11 events, 12 prefixes, 0 squares; original 26 prefixes, 5 squares
+C5 compact tree event counts across all orientations [(8, 10), (9, 20), (10, 2)]
+tree masks n 1 depth 1 shapes 1 graphs by odd obstruction [(0, 1)] clique=colour counts [(1, 1)]
+tree masks n 2 depth 2 shapes 2 graphs by odd obstruction [(0, 6)] clique=colour counts [(1, 2), (2, 4)]
+tree masks n 3 depth 3 shapes 4 graphs by odd obstruction [(0, 32)] clique=colour counts [(1, 4), (2, 25), (3, 3)]
+tree masks n 4 depth 4 shapes 9 graphs by odd obstruction [(0, 297)] clique=colour counts [(1, 9), (2, 171), (3, 114), (4, 3)]
+tree masks n 5 depth 5 shapes 20 graphs by odd obstruction [(0, 3867)] clique=colour counts [(1, 20), (2, 1200), (3, 2309), (4, 335), (5, 3)]
+tree masks n 6 depth 6 shapes 48 graphs by odd obstruction [(0, 78431)] clique=colour counts [(1, 48), (2, 9313), (3, 46783), (4, 21375), (5, 909), (6, 3)]
+tree masks n 7 depth 2 shapes 15 graphs by odd obstruction [(0, 214534)] clique=colour counts [(1, 15), (2, 10705), (3, 118584), (4, 82734), (5, 2496)]
+seven events, five-cycle plus root and two pendant vertices, k=1..12

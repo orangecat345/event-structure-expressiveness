@@ -22,6 +22,8 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 ## Follow-up studies
 
+**[Spectrum tests in static CSP, process algebra and event structures](contexts/static.md)** Prime event structures of depth five or stable bundle structures of depth six suffice. [Shortest sequential examples](contexts/minimum.md) separate the ordinary strict spectrum with seven events, or eight at depth two. The event minima concern trees with one distinct identity per edge and guards reading subsets of raw occurrence flags. [Lean](contexts/Static.lean) · [Network audit](contexts/static_test.py) · [Tree census](contexts/small_tree.py).
+
 **[The lower endpoint using only ordinary one-start contexts](contexts/README.md)** A common family of five-step backgrounds recovers the normalized cost of preserving all starts. In any independent product library containing these tests, one ordinary strict spectral point simultaneously takes values $5/2,5/2,7/2$ on $X,Y,Z$ when present. A [background](contexts/device.md) with strict cost $N+1$ needs just three codes at width two. [Finite examples](contexts/tag.md) · [Lean](contexts/Context.lean) · [Checks](contexts/results.txt).
 
 **[Mixed products with a synchronising component](lift/mixed.md)** For up to four factors the exact strict cost is $3^p4^q$ for $p$ copies of $X,Y$ combined and $q$ copies of $Z$. Preserving or dropping the two local squares of the synchronising components in $XYZZ$ costs 144 or 81 codes respectively. [Lean](lift/Mixed.lean) · [Independent checks](lift/mixed.txt).

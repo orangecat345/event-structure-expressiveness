@@ -20,6 +20,8 @@
 
 ## 研究续稿
 
+**[静态 CSP、进程代数和事件结构的谱测试](contexts/static.md)** 只用素事件结构或稳定束背景即可测得保留全部起点的归一化成本。[顺序树最小性](contexts/minimum.md)给出严格谱分离的最短深度 2。在每个事件身份只标一条边、守护读原始标志子集的树中，任意深度至少 7 个事件，深度二至少 8 个，均可达。[Lean](contexts/Static.lean) · [程序](contexts/static_test.py) · [树枚举](contexts/small_tree.py)。
+
 **[只用普通单起点背景测出最低谱值](contexts/README.md)** 显式五步背景能同时测出保留所有起点的归一化成本。允许这些背景时，普通严格谱中有一个点同时在 $X,Y,Z$ 上取 $5/2,5/2,7/2$。这个[五步系统](contexts/device.md)严格汇合恰需 $N+1$ 码，宽度二只需三码。[异构节省实例](contexts/tag.md) · [Lean](contexts/Context.lean) · [复核](contexts/results.txt)。
 
 **[同步与独立实例的混合乘积](lift/mixed.md)** 四份以内严格汇合恰需 $3^p4^q$ 个码，其中 $p$ 是 $X,Y$ 总数，$q$ 是同步实例 $Z$ 的份数。两份 $Z$ 配一份 $X$ 和一份 $Y$ 时，保留或删除 $Z$ 的指定方形使最优值分别为 144 和 81。[Lean](lift/Mixed.lean) · [双枚举复核](lift/mixed.txt)。
