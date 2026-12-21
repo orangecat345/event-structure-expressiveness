@@ -22,6 +22,8 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 ## Follow-up studies
 
+**[Four copies cost exactly 81 codes](lift/README.md)** The result holds for arbitrary joint encoding of $X,Y$ mixtures under strict convergence. Two independent searches test a two-copy inequality on the 741 remaining axis pairs. [Five copies](lift/five.md) need 223 to 243 codes. [Lean lemmas](lift/Lift.lean) · [Standard checks](lift/results.txt) · [Extended checks](lift/extended.txt).
+
 **[Two systems with two surviving starts](recovery/pair.md)** Arbitrary joint codes require 15, 20 and 28 states for $XX,XZ,ZZ$. [Residue bounds](recovery/residues.md) determine the two-copy costs of $X,Y$ mixtures at all odd multiplicities and all multiples of four.
 
 **[How many initial states must survive?](recovery/reserve.md)** Reaching a normalized cost of $5/2$ requires a retained information rate of at least $1/5$ bit per copy. With correlated starts and local updates the [exact curve](recovery/factor.md) reaches that cost at one bit. A [minimal 13-code example](recovery/patterns.md) rules out a direct count of all label patterns.
@@ -46,7 +48,7 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 **[When must a controller remember event order?](ORDER.md)** A four-event example forces a minimum-size controller to retain order. We prove an observation criterion for eliminating this record and check all 4,096 raw read masks. The notes also give a positive asymptotic storage cost under restricted updates.
 
-**[When sharing helps](concurrency/branches.md)** A tagged extension admits a smaller shared code even with blind updates. For two copies with five cycle branches each, the exact budgets for widths 4, 2 and 1 are 319, 322 and 356. The original four-event problem remains open beyond three copies.
+**[When sharing helps](concurrency/branches.md)** A tagged extension admits a smaller shared code even with blind updates. For two copies with five cycle branches each, the exact budgets for widths 4, 2 and 1 are 319, 322 and 356.
 
 [Representation theorem](representation/README.md) · [Chinese research notes](concurrency/README.md) · [Storage bounds and flag reads](concurrency/profile.md) · [Lean sensor proof](concurrency/Sensors.lean) · [Reproduction log](concurrency/results.txt)
 

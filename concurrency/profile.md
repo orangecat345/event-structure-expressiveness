@@ -1,5 +1,7 @@
 # 共享寄存器抹去并发次序需要多少码值
 
+**后续进展。** 这是较早的递推及其当时的界。[持续分离](../lift/README.md)已经证明四份恰需 81 码，[五份](../lift/five.md)至少 223 码。[随机恢复](../recovery/README.md)已排除真实增长率为 $5/2$，下文的极限结论仅用于本页定义的递推。
+
 [模型与单份码表](theorem.md) · [两张恢复表](growth.md) · [Lean 4](Profile.lean) · [递推](profile_bounds.py) · [运行记录](results.txt)
 
 ## 1. 结论

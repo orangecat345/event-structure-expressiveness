@@ -48,3 +48,4 @@ if __name__=='__main__':
     compare('width3',run('width3',*py,'verify.py'),True)
     compare('stability',run('stability',*py,'verify.py'),True)
     compare('recovery',run('recovery',*py,'verify.py'),True)
+    compare('lift',run('lift',*py,'verify.py'),True)

@@ -3,7 +3,7 @@
 \def\papertitle{When must a controller remember event order?}
 \input{series}
 \begin{document}
-\opening{We measure the number of codes retained within a prescribed swap class. For a four-event system, any blind controller using $n+o(n)$ bits on $n$ copies must retain at least $2^{n-o(n)}$ codes in one class. Two batches of random probes prove this stability bound without assuming convergence across copies. We characterize the local observations that remove the record at minimum memory, compute the full three-copy curve, and show that eliminating all records costs at least $(5/2)^n$ codes.}
+\opening{We measure the number of codes retained within a prescribed swap class. For a four-event system, any controller with blind updates and $n+o(n)$ bits on $n$ copies retains at least $2^{n-o(n)}$ codes in one class. Two batches of random probes prove this stability bound. We characterize the observations that remove the record at minimum memory and compute the three-copy curve. A separation test on two copies proves that full convergence on four copies costs exactly 81 codes, even with arbitrary joint encoding.}
 
 \head{1. A cost inside a class of equivalent histories}
 Consider a finite prefix-closed language of visible occurrence identities, including the empty history. No identity repeats. For each event, a guard sees the current shared code and a prescribed view of the occurred set. An accepted update sees that code, the event and a possibly different view. The environment suppresses repeated events. All other queries must be answered exactly. The code starts at a fixed value and changes deterministically and atomically. Denote the code after $h$ by $z(h)$.
@@ -113,7 +113,7 @@ For each $u\in U$ record the two candidate endpoints
 \]
 Complete unused inputs arbitrarily. When $z\in U$, use $P(z)$. Otherwise $z\in D$, whence $v\in\alpha(D)$ and $t\notin E$. If $t\in D$ then $x\notin D$ and $Q(x)=v$. If $t\in U$ then $\beta(t)=v\notin D$ and $Q(t)=v$. Thus $|F|\le2|U|$. Adding the two disjoint slices and the remainder proves the claim.
 \end{proof}
-The limiting extra cost of eliminating all records, relative to the minimum executable budget, lies between $\log_2(5/4)$ and $\log_2(3/2)$ bits per copy. Article III explains exactly why treating the background as a set of possible starts stops at the lower endpoint.
+The shared-start estimate gives an overhead of at least $\log_2(5/4)$ bits per copy. Article III improves the one-start lower bound to more than $\log_2(2.5627/2)$ bits, against the product upper bound $\log_2(3/2)$.
 
 \newpage
 \head{5. What finite certificates decide}
@@ -133,8 +133,8 @@ Blocks $e$ & Partitions up to renaming & Least clique $\omega$ & $e+9+\omega$\\\
 \end{center}
 The two enumerators \src{concurrency/face.cpp}{face} and \src{concurrency/recheck.cpp}{recheck} find no partition below nine. Thus $A_2=9$. If three copies cost at most 26, section 4 gives $|D|\ge9$ and $|U|\ge5$, so the restricted empty slice has $e\le12$. Every selected background contributes an image in $U$ by the case split on page 4. A clique contributes distinct such images by persistence. The last column excludes 26 and proves $A_3=27$ with the product upper bound. This step relies on finite computation.
 
-\lead{Limits.}
-The \src{concurrency/profile.md}{stronger recursion} gives $71\le A_4\le81$. The \src{concurrency/Sensors.lean}{sensor criterion} and \src{concurrency/Amplify.lean}{counting lemmas} have Lean checks. The language reduction and asymptotic arguments are on paper. The \src{concurrency/results.txt}{reproduction log} includes the two finite enumerations and the audit of all 4,096 raw read masks.
+\lead{From three to four.}
+The \src{concurrency/profile.md}{earlier recursion} gave $71\le A_4\le81$. Sections 10--12 close this gap with a stronger two-copy test. The \src{concurrency/Sensors.lean}{sensor criterion} and \src{concurrency/Amplify.lean}{counting lemmas} have Lean checks. The \src{concurrency/results.txt}{reproduction log} includes both enumerations and an audit of all 4,096 raw read masks.
 
 \lead{What does one more bit buy?}
 With three copies, moving from three to four bits doubles capacity from 8 to 16 codes, but the worst class still has at least four records. Another two code values are needed to reach two records. Section 6 proves each jump.
@@ -262,6 +262,105 @@ Write $f(\lambda)=\inf_{n,m}(1+s+\lambda r)$ over controllers on blind copies. T
 
 \lead{Scope.}
 History-independent concurrent objects \cite{hi} concern memory representations under progress and implementation constraints. Here a prescribed class of swaps and access to occurrence flags define the cost. The \src{stability/Stability.lean}{discrete probe lemmas} and \src{stability/bounds.py}{integer comparisons} have machine checks. The entropy argument is on paper.
+
+\newpage
+\head{10. Separation across two independent contexts}
+Use the eight-class relaxation of section 5. Each table $T$ defines a diagram on its codes. At a vertex collect every required guard answer and every labelled update edge contributed by its representatives. A representation of this diagram maps its vertices into another deterministic table, preserving all the answers and edges. Several vertices may map to the same code.
+
+\lead{Persistent separation.}
+Call $i,j$ separated if every pair of representations $\phi,\psi$ of $T$ into a common table satisfies $\phi(i)\ne\psi(j)$. Write $p(T)$ for the maximum size of a set with every pair separated and $k(T)$ for the code count. To test a pair take two disjoint copies, identify $i$ in the first with $j$ in the second and merge successors of equal labels out of a common block until stable. Opposite guard answers in a block preclude the identification. Otherwise the stable quotient itself represents both copies.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=.82cm,font=\sffamily\small]
+\node (x) at (0,1) [draw=teal,circle] {$x$};
+\draw[->,teal,thick] (x) edge[loop left] node[left] {$a$} (x);
+\node[ink] at (0,-.05) {First copy};
+\node (d) at (4,1) [draw=teal,circle] {$d$};
+\node (h) at (6,1) [draw=teal,circle] {$da$};
+\draw[->,teal,thick] (d)--node[above] {$a$} (h);
+\node[ink] at (4,-.05) {$c$ denied};
+\node[ink] at (6,-.05) {$c$ allowed};
+\draw[<->,dashed,ink] (x)--node[above] {Identify?} (d);
+\node[align=left,ink] at (10,.65) {Equality would force\\$d$ and $da$ to agree.};
+\end{tikzpicture}
+\end{center}
+
+\lead{Why two copies matter.}
+If $x$ has an $a$ loop, identifying it with a code reached at $d$ would identify the latter with its own $a$ successor. Their fresh $c$ answers differ. The contradiction can occur within one of the two copies, even when a direct comparison along common paths misses it.
+
+\begin{lem}[Lifting]
+In a larger independent system, take two separated codes in the slice where the added coordinates are empty. Append arbitrary, possibly different, histories of the new coordinates to the two codes. Their images remain separated.
+\end{lem}
+\begin{proof}
+Each fixed appended history defines a map on the old codes by determinism. Local guards and convergence under cross swaps preserve all old answers and edges. Composing any two representations of the larger system with the respective maps gives representations of the old slice into a common table. Separation therefore persists. Separation within any fixed slice also holds in the larger table by restriction.
+\end{proof}
+
+\lead{A useful product inequality.}
+For $\lambda\ge0$ let $L_\lambda(B)$ minimize $k(T)+\lambda p(T)$ for a background $B$. A separated set of $j$ codes in an initial slice gives $j$ mutually separated implementations of any added system $B$. Within each implementation choose a largest separated set. Both code counts and the selected set sizes add across the $j$ implementations. Thus the whole product has $k+\lambda p\ge jL_\lambda(B)$. Section 12 uses this inequality with $\lambda=2$ to avoid enumerating most pairs of axes.
+
+\newpage
+\head{11. One separated code or two outside codes}
+Add one copy of $X$ to a background. Retain $E,D,U$ from section 4, with sizes $e,d,u$. Write $p,q$ for the separation numbers of the two background diagrams at the empty history and at $d$, and $w$ for that of the whole system. Call a code strong when it is separated from all of $E\cup D$. It necessarily belongs to $U$.
+
+\begin{lem}
+At each background history the codes $x,z,t$ at $c,cb,ca$ contain a strong code or two distinct codes in $U$.
+\end{lem}
+\begin{proof}
+The fresh $d$ query separates $x,z$ from $E$. Write $z=\beta x$, $t=\alpha x$, and $v=\alpha z=\beta t$. A fresh $c$ separates $\alpha(D)$ from $D\cup\beta(E)$. Separation propagates backwards through common updates.
+
+If $t\in E$, then $v\in\beta(E)$, so $z$ separates from $D$ by the $a$ step. If $t\in D$, the same step separates $x$ from $D$. Suppose now that $t\in U$. If $x\in U$ differs from $t$, we are done. If $x=t$ the loop argument in section 10 separates $x$ from $D$.
+
+This leaves $x\in D$, so $t\in\alpha(D)$ separates from $D$. For $z\in D$ we have $\beta t\in\alpha(D)$, separating $t$ from $E$ by the $b$ step. If $z\in U$ equals $t$ then $t$ separates from $E$ as well. Otherwise $z,t$ are two different outside codes.
+\end{proof}
+
+\begin{prop}
+With $k=e+d+u$, every such extension satisfies
+\[
+ k\ge(e+p)+d,\qquad k+w\ge(e+2p)+(d+2q).
+\]
+\end{prop}
+\begin{proof}
+Use the lemma on a separated set of $p$ empty-slice codes. If $r$ have a strong witness, lifting gives $u\ge r+2(p-r)\ge p$. Next take $q$ separated codes of the $d$ slice. Their preimages in $E$ under the $d$ update are separated in the full diagram. These two sets and the $r$ strong witnesses together give $w\ge2q+r$, proving both inequalities.
+\end{proof}
+
+\lead{Adding the endpoint slice.}
+Let $f,s$ denote the size and separation number at the common endpoint. A separated set in this slice also lifts backwards to $E$. More precisely,
+\[
+ u\ge\max(p,\lceil f/2\rceil),\qquad
+ w\ge q+\max(p,q,s)+\max(0,2p-u,p+f-2u).
+\]
+For the last term, each of the $p-r$ backgrounds with no strong witness uses two distinct recovery slots from section 4. Indeed $t\in U$. When $z\in D$, we have $x\in U$, $x\ne t$, and $Q(x)=Q(t)=v$. When $z\in U$, we have $v\notin D$ (otherwise $z$ is strong), so $P(z)=Q(t)=v$. The $p$ endpoints are distinct. Each of the $f$ endpoints uses at least one slot, so $2u\ge f+p-r$.
+
+\newpage
+\head{12. Four copies cost exactly 81 codes}
+Let $a_n,b_n,c_n$ minimize $k,k+p(T),k+2p(T)$ respectively over $n$-copy tables in the relaxation. Section 11 gives
+\[
+ a_{n+1}\ge a_n+b_n,\qquad b_{n+1}\ge2c_n .
+\]
+The empty diagram with one reachable code gives $(a_0,b_0,c_0)=(1,2,3)$. At one copy $p(T)\ge2$ by the two anchors. The first finite check below gives $p(T)\ge3$ when $k\le4$, so $c_1\ge9$. The key finite inequality is $c_2\ge27$.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+One-copy code count &3&4&5&6&7&8\\\midrule
+Valid partitions &15&111&174&90&17&1\\
+Without a separated triple &0&0&8&20&9&1\\\bottomrule
+\end{tabular}
+\end{center}
+
+For two copies, first hold each coordinate empty in turn. If either resulting axis has three separated codes, then running the other coordinate from each gives three mutually separated one-copy systems. Their $k+2p$ values add to at least 27. Otherwise only $38\cdot39/2=741$ unordered axis pairs remain.
+
+The full table factors through the product of its two axes. Equality at one axis persists on appending any fixed history of the other, and cross swaps let us apply this in both directions. Thus one can enumerate quotients of these grids, enforcing both original axis partitions. Since $k\ge9$ and the four anchor pairs give $p(T)\ge4$, a counterexample lies in one of five rectangles. The \src{lift/grids.cpp}{first search} and \src{lift/second.cpp}{independent search} exclude them all.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+Upper bound on $p(T)$&8&7&6&5&4\\
+Upper bound on $k$&10&12&14&16&18\\\midrule
+Nodes, search I&6,715&20,992&62,477&128,687&660,131\\
+Nodes, search II&6,960&23,093&89,328&166,912&501,889\\\bottomrule
+\end{tabular}
+\end{center}
+
+It follows that $b_1,b_2,b_3$ are at least $6,18,54$, so $a_4\ge81$. The full product achieves equality. The \src{lift/verify.py}{checks} include a positive instance with 14 codes and separation number 8. \src{lift/Lift.lean}{Lean} checks the lifting and local lemmas and the arithmetic, with the finite search facts as hypotheses. A \src{lift/five.md}{further calculation} gives $223\le A_5\le243$.
 
 \begin{thebibliography}{9}\small
 \bibitem{fsm} H. Higuchi and Y. Matsunaga. \href{https://www.cs.york.ac.uk/rts/docs/SIGDA-Compendium-1994-2004/papers/1996/dac96/pdffiles/30_3.pdf}{A fast state reduction algorithm for incompletely specified finite state machines}. DAC, 1996.

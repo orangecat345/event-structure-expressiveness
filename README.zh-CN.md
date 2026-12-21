@@ -20,6 +20,8 @@
 
 ## 研究续稿
 
+**[四份严格汇合恰好 81 码](lift/README.md)** 任意共享编码的 $X,Y$ 混合也适用。两个枚举器独立复核双份有限引理。[五份下界](lift/five.md)进一步提高到 223，直积上界 243。[Lean](lift/Lift.lean) · [常规检查](lift/results.txt) · [扩展复核](lift/extended.txt)。
+
 **[两份系统保留两个起点像](recovery/pair.md)** 任意联合编码下 $XX,XZ,ZZ$ 恰需 15、20、28 码。[两份余数定理](recovery/residues.md)已给出 $X,Y$ 混合在所有奇数和 4 的倍数处的精确最优值。
 
 **[起点信息率的门槛](recovery/reserve.md)** 达到 $5/2$ 至少每份保留 $1/5$ 位起点信息。允许起点相关、各份独立更新时，[整条曲线](recovery/factor.md)在每份 1 位处首次到达平台。[13 码最小反例](recovery/patterns.md)说明不能直接按全部标签组合计数。
