@@ -20,6 +20,10 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Projection.extra_edge' depends on axioms: [propext]
 'Projection.separated' depends on axioms: [propext]
 'Projection.shared_successors' depends on axioms: [propext]
+'Compact.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Compact.idle' does not depend on any axioms
+'Compact.compatible_joint' depends on axioms: [Quot.sound]
+'Compact.split_joint' does not depend on any axioms
 B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
 B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
 B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
@@ -60,6 +64,15 @@ projection binary tables through 10 columns
 forcing three, 169 layers, 1014 edges, independent capacity 156, 1691 events 18759 static components
 three induced column-pair types, one start 4, width two 3, four starts 12
 polynomial estimates checked for 1..1000 labels
+Y folded classes 5 ordered contacts 9 usable 6 active codes 97 passive codes 9
+Y 16 columns, two-gate restrictions 120 local word pairs 90720 codes 50 separate 51
+Z folded classes 8 ordered contacts 11 usable 8 active codes 222 passive codes 13
+Z 20 columns, two-gate restrictions 190 local word pairs 157320 codes 83 separate 84
+weighted YY distinct ordered pairs 1260 with an active coordinate 1071
+weighted YZ distinct ordered pairs 2256 with an active coordinate 1944
+weighted ZZ distinct ordered pairs 4032 with an active coordinate 3520
+raw Y columns 50 pairs 1225 costs (5, 129, 18) combined 152 separate 153
+raw Z columns 62 pairs 1891 costs (8, 226, 17) combined 251 separate 252
 graph selectors 1 vertices 1 oriented graphs, 3 tree prefixes, 3 original prefixes, 0 compact prefixes
 graph selectors 2 vertices 3 oriented graphs, 14 tree prefixes, 21 original prefixes, 11 compact prefixes
 graph selectors 3 vertices 27 oriented graphs, 189 tree prefixes, 423 original prefixes, 153 compact prefixes

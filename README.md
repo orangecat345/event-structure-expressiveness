@@ -23,6 +23,8 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 ## Follow-up studies
 
+**[Finite savings and growing backgrounds](contexts/compact.md)** A 16-column prime test gives 50 codes for $X$ or $Y$ instead of the separate product of 51. For $Z$ the 20-column test uses 83 versus 84. Raw-flag tests also attain the normalized minimum for mixed powers up to a ratio tending to one. [Table audit](contexts/compact.py) · [Lean](contexts/Compact.lean).
+
 **[Spectrum tests in static CSP, process algebra and event structures](contexts/static.md)** [Prime structures of depth five](contexts/projection.md) suffice with raw occurrence projections and [polynomially many events](contexts/graphs.md). [Shortest sequential examples](contexts/minimum.md) separate the ordinary strict spectrum with seven events, or eight at depth two. The event minima concern trees with one distinct identity per edge and guards reading subsets of raw occurrence flags. [Lean](contexts/Projection.lean) · [Network audit](contexts/projection.py) · [Tree census](contexts/small_tree.py).
 
 **[The lower endpoint using only ordinary one-start contexts](contexts/README.md)** A common family of five-step backgrounds recovers the normalized cost of preserving all starts. In any independent product library containing these tests, one ordinary strict spectral point simultaneously takes values $5/2,5/2,7/2$ on $X,Y,Z$ when present. A [background](contexts/device.md) with strict cost $N+1$ needs just three codes at width two. [Finite examples](contexts/tag.md) · [Lean](contexts/Context.lean) · [Checks](contexts/results.txt).

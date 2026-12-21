@@ -9,11 +9,13 @@ import tree
 import small_tree
 import projection
 import graphs
+import compact
+import raw_compact
 
 
 def check():
     if not __debug__:raise RuntimeError('Enable assertions')
-    for arg in ['--version','Context.lean','Static.lean','Projection.lean']:
+    for arg in ['--version','Context.lean','Static.lean','Projection.lean','Compact.lean']:
         log=subprocess.check_output(['lean',arg],cwd=Path(__file__).resolve().parent,encoding='utf8')
         if 'sorryAx' in log or 'warning:' in log:raise RuntimeError(log)
         print(log,end='')
@@ -22,6 +24,8 @@ def check():
     static_test.main()
     projection.check()
     graphs.check()
+    compact.check()
+    raw_compact.check()
     tree.check()
     small_tree.check()
 

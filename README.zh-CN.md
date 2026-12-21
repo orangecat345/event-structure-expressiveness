@@ -21,6 +21,8 @@
 
 ## 研究续稿
 
+**[有限节省与普通背景增长率](contexts/compact.md)** 素事件结构测试在 16 列使 $X,Y$ 的联合上界为 50 码，分开相乘为 51。$Z$ 在 20 列为 83 对 84。多份混合系统用单指数规模、只读原始标志的测试可逼近最低边际成本，整体比值趋于 1。[核查](contexts/compact.py) · [Lean](contexts/Compact.lean)。
+
 **[静态 CSP、进程代数和事件结构的谱测试](contexts/static.md)** [五步素事件结构](contexts/projection.md)只读原始标志即可测得保留全部起点的归一化成本，并且[事件数可取多项式规模](contexts/graphs.md)。[顺序树最小性](contexts/minimum.md)给出严格谱分离的最短深度 2。在每个事件身份只标一条边、守护读原始标志子集的树中，任意深度至少 7 个事件，深度二至少 8 个，均可达。[Lean](contexts/Projection.lean) · [程序](contexts/projection.py) · [树枚举](contexts/small_tree.py)。
 
 **[只用普通单起点背景测出最低谱值](contexts/README.md)** 显式五步背景能同时测出保留所有起点的归一化成本。允许这些背景时，普通严格谱中有一个点同时在 $X,Y,Z$ 上取 $5/2,5/2,7/2$。这个[五步系统](contexts/device.md)严格汇合恰需 $N+1$ 码，宽度二只需三码。[异构节省实例](contexts/tag.md) · [Lean](contexts/Context.lean) · [复核](contexts/results.txt)。
