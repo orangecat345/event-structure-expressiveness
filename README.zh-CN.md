@@ -21,6 +21,8 @@
 
 ## 研究续稿
 
+**[记录并发先后恰好省一码](contexts/square.md)** 两份顺序系统独立并行，严格汇合恰用 25 码，允许记录先后恰用 24 码，宽度三已能达到。两个下界均有独立 RUP 重放。[控制表](contexts/loose24_3s.json) · [全部前缀核验](contexts/square_loose.py)。
+
 **[素事件结构的共同最小谱点](contexts/prime_grouped.md)** 同一列原始标志素结构测试能测出每个有限素事件结构的 $b$，也适用于保留并发与接口的静态 CSP 和进程代数表示。[三步、20 事件的例子](contexts/prime_surplus.md)满足 $6=b<\iota=19/3<M=7$。[联合复核](contexts/prime_joint.py) · [Lean](contexts/PrimeGrouped.lean)。
 
 **[分组表示定理](contexts/grouped.md)** 同一列单起点背景满足 $M(AC_s)/(s^2+1)\to b(A)$。在满足标签条件且包含这些背景的库中，$b$ 是普通严格谱的共同最小点。[15 事件顺序系统](contexts/surplus.md)满足 $b=4<\iota=17/4$，每个保留量的两种最优值都已求出。[有限分离核验](contexts/grouped_finite.py) · [Lean](contexts/Grouped.lean)。
