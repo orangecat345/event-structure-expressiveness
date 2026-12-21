@@ -22,6 +22,8 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 ## Follow-up studies
 
+**[How many initial states must survive?](recovery/reserve.md)** Reaching a normalized cost of $5/2$ requires a retained information rate of at least $1/5$ bit per copy. With correlated starts and local updates the [exact curve](recovery/factor.md) reaches that cost at one bit. A [minimal 13-code example](recovery/patterns.md) rules out a direct count of all label patterns.
+
 **[Strict separation via recovery](recovery/README.md)**. A random order of choosing witnesses resolves the open $5/2$ endpoint for the four-event example. A [general theorem](recovery/general.md) applies to mixtures with a synchronising CSP example and its event-structure and process-algebra presentations. [Sharper bounds](recovery/sharpen.md) · [Lean](recovery/Recovery.lean) · [Checks](recovery/results.txt).
 
 **[Stability near minimum memory](stability/README.md)**. Even $n+o(n)$ bits force $n-o(n)$ bits of worst-case order distinction in the blind four-event example. The normalized log price has right derivative 1 at zero. [Finite constants](stability/one.md) · [Lean](stability/Stability.lean) · [Checks](stability/results.txt).

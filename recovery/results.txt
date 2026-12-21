@@ -6,6 +6,8 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Recovery.split' depends on axioms: [propext, Quot.sound]
 'Recovery.one_line_X' does not depend on any axioms
 'Recovery.one_line_Z' does not depend on any axioms
+'LocalFactor.capacity' depends on axioms: [propext, Quot.sound]
+'LocalFactor.rectangle' depends on axioms: [propext, Quot.sound]
 one line, anchors 2 factor 87659409079/34359738368
 one line, anchors 3 factor 243650874405/68719476736
 segments 50 checks 98 slope monotonicity OK
@@ -20,3 +22,20 @@ rejected three invalid certificates
 tables 18 label/order experiments 1676
 XX codes 79 trials/hidden/paired (10, 1, 0)
 XXX codes 713 trials/hidden/paired (38, 2, 1)
+XX no UU, 13 codes, 8 patterns, trials/hidden/paired (10, 2, 0)
+retention 2 t 0.01 factor > 2.5387 log slack > 17134822869 * 10^-15 nats
+retention 2 t 0.05 factor > 2.5165 log slack > 26977075356 * 10^-15 nats
+retention 2 t 0.10 factor > 2.5053 log slack > 2691492785 * 10^-15 nats
+retention 2 t 0.15 factor > 2.50097 log slack > 989774047 * 10^-15 nats
+retention 2 t 0.19 factor > 2.500026 log slack > 349378715 * 10^-15 nats
+retention 2 t 0.199 factor > 2.50000020 log slack > 45385 * 10^-15 nats
+retention 3 t 0.01 factor > 3.5322 log slack > 5946668270 * 10^-15 nats
+retention 3 t 0.05 factor > 3.5099 log slack > 6861805795 * 10^-15 nats
+retention 3 t 0.10 factor > 3.50139 log slack > 596018669 * 10^-15 nats
+retention 3 t 0.13 factor > 3.500091 log slack > 199415316 * 10^-15 nats
+retention 3 t 0.14 factor > 3.5000036 log slack > 1092315 * 10^-15 nats
+rejected invalid slope and invalid rate
+symmetric X pair: two three-code supports, one common code
+capacity strict rational checks 1412
+binary incidence model, m 2 n 3 relations 2040 tight 125
+binary incidence model, m 3 n 3 relations 16320 tight 729
