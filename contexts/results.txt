@@ -37,6 +37,9 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'PrimeGrouped.clear' depends on axioms: [propext, Quot.sound]
 'PrimeGrouped.detect' depends on axioms: [propext]
 'PrimeGrouped.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Grid.square' depends on axioms: [propext, Quot.sound]
+'Grid.integer_total' depends on axioms: [propext, Quot.sound]
 B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
 B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
 B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
@@ -104,6 +107,9 @@ Prime grouped mixed restrictions: 48 patterns with a shared gate, all raw keys
 Joint prime test side 0 guard/update keys=9022/844
 Joint prime test side 1 guard/update keys=1670250/25938
 Prime surplus x mixed restriction: contact=4, net=(533, 603, 146012, 1852, 9), configurations=41*603=24723
+Surplus square: two relaxed 23-code matrices fail after 1 and 2 rounds
+Surplus square: direct 25-code table, 2809 pairs guard/update=5480/380
+Surplus square: 24 codes with width 3 ([(1, 1799), (2, 826), (3, 184)], 6877, 435)
 graph selectors 1 vertices 1 oriented graphs, 3 tree prefixes, 3 original prefixes, 0 compact prefixes
 graph selectors 2 vertices 3 oriented graphs, 14 tree prefixes, 21 original prefixes, 11 compact prefixes
 graph selectors 3 vertices 27 oriented graphs, 189 tree prefixes, 423 original prefixes, 153 compact prefixes
