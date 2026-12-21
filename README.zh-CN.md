@@ -6,17 +6,18 @@
 
 [英文论文](expressiveness.pdf) · [模型对照表](SURVEY.md) · [Lean 4 证明](lean/) · [有限检查](checks/)
 
-## 三篇英文研究稿
+## 四篇英文研究稿
 
 | 研究问题 | 主要结论 | 论文与源码 |
 |---|---|---|
 | I　守护事件系统必须记住什么？ | 更新器可读完整配置时，单份最小成本为冲突图色数，渐近成本为分数色数。 | [PDF](paper/memory.pdf) · [TeX](paper/memory.tex) |
 | II　什么时候必须记住并发先后？ | 最低预算附近的记录稳定性、三份宽度全曲线、四份以内混合系统的严格汇合成本。 | [PDF](paper/records.pdf) · [TeX](paper/records.tex) |
-| III　单起点与多起点的渐近成本是否会分离？ | 分数色数非整数的图选择器存在严格分离。五环的多起点值为 3.5，盲更新单起点增长率严格大于 3.554。 | [PDF](paper/spectrum.pdf) · [TeX](paper/spectrum.tex) |
+| III　单起点与多起点的渐近成本是否会分离？ | 严格分离、最低起点信息率的必要条件、局部更新下的精确曲线与两份 $X,Y$ 混合的全部保留成本。 | [PDF](paper/spectrum.pdf) · [TeX](paper/spectrum.tex) |
+| IV　素事件结构怎样测出存储谱？ | 用普通单起点背景测出一类系统的共同谱下端，给出五步静态网络和七边选择树的最小分离例。 | [PDF](paper/contexts.pdf) · [TeX](paper/contexts.tex) |
 
 [中文分离证明与有理数估计器](spectrum/selector.md) · [Lean 离散引理](spectrum/Selector.lean) · [复核记录](spectrum/results.txt)
 
-五环和四事件系统都存在严格分离。四事件系统 $X$ 的单起点增长率现已证明大于 **2.5627**，上界为 3。熵论证是纸面证明。三篇稿件均为讨论稿。使用 Python 和 pdfLaTeX 在根目录运行 `python -B paper/check_series.py` 重建，`--exact` 要求 PDF 逐字节一致。
+五环和四事件系统都存在严格分离。四事件系统 $X$ 的单起点增长率现已证明大于 **2.5627**，上界为 3。熵论证是纸面证明。四篇稿件均为讨论稿。使用 Python 和 pdfLaTeX 在根目录运行 `python -B paper/check_series.py` 重建，`--exact` 要求 PDF 逐字节一致。
 
 ## 研究续稿
 

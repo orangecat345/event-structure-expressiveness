@@ -71,7 +71,7 @@ Use the semiring duality in \cite[Corollary 2.4 and Remark 2.7]{zuiddam}. The sp
 One implication tests $k=1,C=1$. The reverse uses the rank bound on $F^n$ with multipliers $\max(1,\lceil(q/p)^nM(F^n)\rceil)$. Rational comparison gives the asserted maximum, including rate one. Zero is immediate.
 \end{proof}
 
-Testing only $k=1$ allows more comparisons. Its spectrum is contained in $\Delta_*$ and has the same upper endpoint by the same proof. We do not assume that $b$ belongs to this smaller spectrum.
+Testing only $k=1$ allows more comparisons. Its spectrum lies in $\Delta_*$ with the same upper endpoint. \src{paper/contexts.pdf}{Article IV} gives conditions for a common minimum on this smaller spectrum.
 
 \lead{A graph as an event system.}
 Let $G$ be a finite nonempty simple graph. In $T(G)$ one first selects a vertex by a distinct event. Selection guards see all local selection flags and permit no second choice. A code-only type probe becomes enabled after selection. Orient each edge arbitrarily and provide a probe enabled only at its tail. It reads every local selection flag except the two endpoint flags. Each probe may fire once. Enabled probes commute. All updates see only the old code and the labelled event, including its component index.
@@ -299,6 +299,150 @@ Only factors from the same row can be multiplied in this estimate. No part of th
 
 \lead{What was checked.}
 Run \texttt{python -B verify.py} in \texttt{spectrum/} and \texttt{recovery/} with Lean 4.34.1. Lean checks the \src{spectrum/Multi.lean}{five-code table}, \src{spectrum/Selector.lean}{selector lemmas}, \src{recovery/Recovery.lean}{same-background witnesses}, hidden-label decoding and selected arithmetic. The \src{recovery/experiment.py}{finite audit} includes examples with genuinely hidden positions. Semantic reductions, entropy arguments, limits and spectral duality are on paper. The exact single-start rates remain open.
+
+\newpage
+\head{11. How much initial information is necessary?}
+Let $l_n=\lceil 2^{tn}\rceil$ for $t\ge0$. Measure the guaranteed number of different images of the starts after each history by
+\[
+ g_A(t)=\lim_{n\to\infty}\frac1n\log_2\frac{M_{l_n}(A^n)}{l_n}.
+\]
+This limit exists since $l_{n+m}\le l_nl_m$ and the log of the numerator is subadditive. We have $g_A(0)=\log_2\rho(A)$. Extra starts above $l_n$ are allowed.
+
+\begin{thm}
+Suppose the recovery criterion of section 9 applies with $m$ anchors and $d\ge2$ candidates to every joint table, including all starts in the background. If $b(A)=m+1/d$, then
+\[
+ g_A(t)>\log_2 b(A)\quad\text{whenever}\quad t<\frac{\log_2 d}{md+1}.
+\]
+\end{thm}
+\begin{proof}
+Fix $l$, $L=\log_2 l$ and repeat the experiment of section 8. At the bottom choose the anchor vector uniformly, then sample uniformly from $l$ of its different images and take a representative start. On returning from a child, choose any parent start mapping to the chosen child start. Write $r=n-k$ and $B=r\log_2 m+\log_2\binom nk+L-\HH(Z)$. Then $B=0$ at $k=0$ and
+\[
+ B\le\EE B_{\rm child}+\log_2(du/k),\qquad
+ B\le L+(k-u)\log_2(1/z)+r\beta,\quad \beta=-\log_2(1-z).
+\]
+Indeed the list decoding is unchanged, while the label bound now pays $L$. Put $D=\log_2 d$, $\alpha=\log_2(da)$ and $\gamma=(1-a)\log_2(1/z)$, with $1/d<a<1$, $0<z<1$ and $\gamma\le\alpha$. Let $\omega=(D-\alpha)/(D-\gamma)$. First $B\le kD$ by induction. A second induction gives $B\le k\alpha+\omega(L+r\beta)$. For $u\le ak$ use the first inequality. Otherwise average the second with $kD$ using weights $\omega,1-\omega$. Summing levels and tensoring the same table removes the polynomial factor as before. Hence
+\[
+ M_l(A^n)/l\ \ge\ l^{-\omega}\,[m(1-z)^\omega+1/(da)]^n .
+\]
+Take $l=l_n$, then $a=1-\delta,z=\delta$ with $\delta>0$ small. As $\delta\to0$ we have $\omega=\delta/(D\ln2)+o(\delta)$, so the resulting bound on $g_A(t)$ is
+\[
+ \log_2(m+1/d)+\frac{\delta}{\ln 2}\left(\frac1{md+1}-\frac tD\right)+o(\delta).
+\]
+A fixed small $\delta$ now suffices.
+\end{proof}
+
+Thus $X$ requires at least $1/5$ and the synchronising system of section 9 at least $1/7$ bit per copy to reach the minimum. This also bounds independent backgrounds since $M(A^nC)\ge M_{M(C)}(A^n)$. Sufficiency at those thresholds is open.
+
+\newpage
+\head{12. Correlated starts and local updates}
+Suppose the joint code is a tuple up to bijection. Each local code follows its own table from its own start. Allow an arbitrary nonempty relation $R$ of start tuples. Let $H$ be $m$ disjoint anchors including $\eps$. Require every used local start to reach a code outside all local anchor images taken over all the used starts, as in sections 7 and 9. Set $c=m+1$ and $\eta=\log_2((2m+1)/c)$. Denote the images of $R$ at $h$ by $V_h(R)$.
+\begin{thm}
+If every joint history retains at least $l$ images, the reachable tuple count satisfies
+\[
+ K\ge(c/m)^n\sum_{h\in H^n}|V_h(R)|^\eta\ \ge\ c^n l^\eta.
+\]
+Equality with the last expression forces a product of one- or two-element start sets and locally optimal tables.
+\end{thm}
+\begin{proof}
+First, if $0\le d_q\le L$ and $\sum_q d_q=N\ge L>0$, then
+\[
+ L^\eta/m+\sum_q d_q^\eta\ge (c/m)N^\eta .
+\]
+Scale to $L=1$ and move mass from smaller to larger entries until one reaches 1. Every nonzero move strictly decreases the sum by strict concavity. The first full entry pays $c/m$ with the subsidy. Further increments $0<u\le1$ at total $v\ge1$ satisfy $((v+u)^\eta-v^\eta)/u^\eta\le2^\eta-1=m/c$. Equality requires one or two full entries and no other positive entries.
+
+Induct from zero coordinates. For each first-coordinate output $q$, let $R(q)$ be the remaining tuples of starts compatible with reaching $q$. The slice consists exactly of the outputs on $R(q)$. Induction reduces the claim to
+\[
+ \sum_q |V_y(R(q))|^\eta \ge (c/m)\sum_{a\in H}|V_{(a,y)}(R)|^\eta
+\]
+at each remaining anchor tuple $y$. Group the starts by their remaining output at $y$ into $L$ groups. For each $a$ count the groups giving each first-coordinate output $q$ at $a$. These counts are at most $|V_y(R(q))|$ and sum to $|V_{(a,y)}(R)|\ge L$. The outside outputs meet all $L$ groups, contributing at least $L^\eta$. Divide this contribution among the disjoint anchors and apply the inequality above.
+
+For equality all anchor images have size $l$. Thus $|R|=l$. Take $y$ and $a$ empty. One or two first-coordinate starts must each occur with every remaining tuple. Repeat for every coordinate. The support is a product, all local images retain all their starts, and the costs multiply. The single-coordinate bound forces local optimality.
+\end{proof}
+
+\newpage
+\head{13. A curve and an exact two-copy formula}
+For $X$ and the synchronising system $Z$ of section 9, the one- and two-start costs are $c$ and $2m+1$. With the factorization of section 12 the entire curve is therefore
+\[
+ g^{\rm loc}_A(t)=(1-\tau)\log_2 c+\tau\log_2(m+1/2),\qquad \tau=\min(t,1).
+\]
+For $t\le1$ use $\lceil nt\rceil$ two-start coordinates, the rest single-start. At $t\ge1$ put $\lceil l_n/2^n\rceil$ disjoint copies of the two-start table on the first coordinate and use two starts elsewhere. The lower bounds are section 12 and multiplicativity of $b$.
+
+\lead{Two copies with unrestricted joint encoding.}
+Let $Y$ have maximal words $abc,acb,bca$, with the first two marked to converge. Its guards and updates see no flags. Map $X$ into $Y$ letterwise by $(a,b,c,d)\mapsto(c,b,a,b)$. Each $X$ history maps to a legal word, and the two converging words map to the designated pair. For fresh $c$ ask the $Y$ guard of $a$. For fresh $d$ require that $a$ has not occurred and ask the $Y$ guard of $c$ with its answer inverted. The $a,b$ guards of $X$ can read local flags. Updates follow the displayed map. This \src{width3/README.md}{simulation} preserves the lower bounds of $X$ for $Y$ in all independent products.
+
+\begin{thm}
+For $A,B\in\{X,Y\}$, $k=4j+r>0$, $0\le r<4$, we have
+\[
+ M_k(AB)=25j+(0,9,15,21)_r .
+\]
+These costs can always be attained with exactly $k$ starts.
+\end{thm}
+\lead{Construction.}
+The following two-start tables give the ordered pair of codes at each word. Read each last square in either order.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+$X$&$\eps$&$b$&$c$&$d$&$ca$&$cb$&$da$&$dac$&$cab$\\
+&01&23&23&23&04&43&04&23&24\\\midrule
+$Y$&$\eps$&$a$&$b$&$ab$&$ac$&$bc$&$abc$&$bca$&\\
+&01&23&23&24&41&41&43&03&\\\bottomrule
+\end{tabular}
+\end{center}
+The \src{recovery/residues.py}{guard and update check} compares outputs at equal keys. Each start visits three codes with one shared. Thus a product of two tables costs 25. Removing a corner start saves $2\cdot2=4$ codes. One and two starts cost at most $3^2$ and $3\cdot5$. Combine disjoint blocks.
+
+\newpage
+\head{14. Lower bounds from saturated slices}
+It suffices to treat two copies $A,B$ of $X$. Write $s=\lceil k/2\rceil$, $f(l)=2l+\lceil l/2\rceil$, $h=f(k)$. Use $E_i,D_i,U_i$ from section 7 globally over all roots and backgrounds. Denote their sizes by $e_i,d_i,u_i$. At any fixed $A$ word the $B$ slice has at least $k,k,s$ codes in $E_B,D_B,U_B$ respectively, by the two recovery columns. Interchange the axes freely. In particular $e_i\ge d_i\ge h$ and $2u_i\ge h$ by freezing at the local target.
+
+If $e_B=h$, appending any $B$ word gives a bijection of this minimum $A$ table onto the new slice. It preserves both anchor images and their complement. Starting $B$ on the $s$ outside codes therefore costs at least $f(s)$ within $U_A$. Thus $K\ge2h+f(s)$. If $e_B>h$, then $K\ge f(h)+1\ge2h+f(s)$ since $2h+f(s)-f(h)=2s-k$. This settles residues 0, 1 and 3.
+
+\lead{The remaining case.}
+Let $k=2s$, $s=2j+1$, $t=j+1$. Suppose $K\le25j+14=2h+f(s)$. Then $d_i=h$, $h\le e_i\le h+1$, and $e_i=h+1$ implies $u_i=f(s)$. Each $D_i$ meets either opposite anchor in exactly $k$ codes, all realized by the actual anchor pairs.
+
+Whenever a slice has only $s$ outside codes, the $2s$ recovery positions must all give distinct targets in that slice. This holds even if there are more than $k$ starts. Any other slice using one of those positions recovers a target in the first slice too. Exactly $s$ different $cb$ codes are outside, as the first column is used precisely there.
+
+\lead{Case 1.}
+Suppose $|E_B\cap U_A|=s$, exchanging axes if necessary. Split the roots by whether $A$ uses column $P$ or $Q$ with $B$ empty. The $D_A$ codes there stay in $D_A$ along every $B$ word since they have representatives at $d$. The $U_A$ codes stay in $U_A$ as well. Each is a $P$ witness at $cb$, excluding $E_A$, and a $Q$ witness with the following constraint from section 7. If $v\in D_A$, the witness is $x$ with $\alpha x=v$. Otherwise the witness is $v$ with $x\in D_A$. Indeed $x,v\in U_A$ would give $Q(x)=Q(v)$ with $\beta x\in D_A$, $\beta v\notin D_A$, contradicting saturation. These links to actual $d$ codes survive every $B$ word, excluding $D_A$ by $\alpha(D_A)\cap D_A=\varnothing$. Thus group membership is invariant.
+
+\newpage
+\head{15. Pairing and the last missing code}
+Choose $k$ roots separated at $(d,d)$. At $(\eps,d)$ they are all the starts of the minimum $A$ slice, so saturation divides them equally between the two groups. At $(d,\eps)$ they start the minimum $B$ slice, so they remain distinct at $(d,y)$ and hence at $(\eps,y)$ for every $y$.
+
+Run $B$ from each group with $A$ empty. Their reachable sets are disjoint, since appending $A$'s $cb$ distinguishes them. They cost at least $2f(s)=h+1$ together and occupy at least $2t=s+1$ codes of $U_B$. This forces $e_A=h+1$ and $|E_A\cap E_B|\le e_A-k-2t=k$. Thus there are exactly $k$ roots, $e_B=h$, and each group costs $f(s)$ with exactly $s,s,t$ codes of the three $B$ labels.
+
+Match the roots across groups by their shared $A$ witness. These $s$ witnesses start a $B$ table inside $U_A$. At each $B$ word they are distinct by the $P$ roots' $cb$ images, so the table fills all $u_A=f(s)$ codes. Each group maps onto this same table. Append $cb$ in group $P$. In group $Q$ append $c$ if $ca$ lands in $D_A$, otherwise $ca$. This choice is stable by section 14. Both maps are well defined and bijective, carrying anchor images and their complements to the corresponding sets. Thus paired roots agree on the $B$ label of $cb$. Appending $A$'s $d$ to each group still retains $s$ images per word, so both maps remain bijective onto their respective images of size $f(s)$. In each group the counts $s,s,t$ force agreement of local and global labels. Paired roots still agree, but saturation at $A=d$ requires an odd number $s$ of outside $cb$ images, a contradiction.
+
+\lead{Case 2.}
+Both empty slices have $s+1$ outside codes. Then $e_i=h+1$, $u_i=f(s)$, there are exactly $k$ roots, and $|U_A\cap U_B|=f(s)-(s+1)-s=j$. At least $s$ roots have $cb$ in $U_A$ with $B$ empty, by appending $B$'s $d$. This lower bound holds at every $B$ word. If any such code loses its label, at most $s$ outside codes survive, since both anchors have actual representatives. Saturation restores the bound.
+
+At $B=cab$ choose $s$ such roots. Recover their $B$ targets with $A=cb$. No witness lies in $E_A$. If one lies in $D_A$, saturation at $A=d$ forces its target into $D_A$, a contradiction. The $s$ targets would therefore use only $2j=s-1$ positions in $U_A\cap U_B$. This proves the theorem. \hfill$\square$
+
+\newpage
+\head{16. What the bounds measure}
+For $X$, every independent background sequence with fewer than $2^{(1/5-\epsilon)n}$ codes for some fixed $\epsilon>0$ pays more than $5/2$ per added copy in the limit inferior. Indeed section 11 applies with $l=M(C_n)$, before passing to the limit. The estimate does not impose a fixed gap for arbitrarily large backgrounds. \src{paper/contexts.pdf}{Article IV} constructs ordinary backgrounds that recover the minimum for each fixed power.
+
+\begin{center}
+\begin{tikzpicture}[x=8.4cm,y=9.4cm,font=\small]
+\draw[->,ink] (0,1.287)--(1.16,1.287) node[below] {$t$};
+\draw[->,ink] (0,1.287)--(0,1.65) node[above] {$g_X$};
+\fill[teal!10] (0,1.321928)--(0,1.584963)--(1,1.321928)--cycle;
+\draw[teal,very thick] (0,1.584963)--(1,1.321928)--(1.1,1.321928);
+\draw[ink,dashed] (0,1.321928)--(1,1.321928);
+\draw[ink,dotted] (.2,1.287)--(.2,1.54);
+\draw[ink,dotted] (1,1.287)--(1,1.321928);
+\foreach \x/\a in {0/0,.2/{1/5},1/1} \node[below] at (\x,1.287) {$\a$};
+\node[left] at (0,1.321928) {$\log_2(5/2)$};
+\node[left] at (0,1.584963) {$\log_2 3$};
+\node[teal,anchor=west] at (.4,1.54) {Local tables, exact};
+\draw[teal,->] (.44,1.524)--(.44,1.473);
+\node[ink] at (.31,1.375) {Joint tables};
+\draw[ink,very thick] (0,1.321928)--(.196,1.321928);
+\draw[ink,fill=white] (.2,1.321928) circle[radius=1.8pt];
+\end{tikzpicture}
+\end{center}
+{\small The shaded region contains the joint curve. Its thick lower edge is excluded for $t<1/5$. The upper boundary is attained by factorized updates, even with the freedom to correlate initial states.}
+
+\lead{Verification.}
+In \texttt{recovery/}, \texttt{python -B verify.py} checks the rational certificates, constructions, finite tests and Lean files. \src{recovery/Saturation.lean}{Saturation} formalizes the counting, closure, second-column alternatives and parity lemmas. The \src{recovery/saturation.md}{slice reduction} and the asymptotic analysis are mathematical arguments. An independent \src{recovery/pair.md}{two-start check} also gives $M_2(XZ)=20$ and $M_2(ZZ)=28$. Neither the unrestricted curve nor the precise single-start rate follows from the two-copy formula.
 
 \begin{thebibliography}{9}\small
 \bibitem{zuiddam} J. Zuiddam. \href{https://arxiv.org/pdf/1807.00169}{The asymptotic spectrum of graphs and the Shannon capacity}. arXiv:1807.00169, Section 2.

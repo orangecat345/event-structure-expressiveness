@@ -1,4 +1,4 @@
-"""Rebuild the three articles without changing tracked files."""
+"""Rebuild the research articles without changing tracked files."""
 import argparse
 from hashlib import sha256
 from pathlib import Path
@@ -6,7 +6,7 @@ from subprocess import run, PIPE, STDOUT
 from tempfile import TemporaryDirectory
 
 HERE = Path(__file__).resolve().parent
-PAPERS = ("memory", "records", "spectrum")
+PAPERS = ("memory", "records", "spectrum", "contexts")
 
 
 def check(directory, name, exact):

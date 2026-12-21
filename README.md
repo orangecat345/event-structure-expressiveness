@@ -8,13 +8,14 @@ This license covers the project's original papers, proofs, code, documentation a
 
 A research draft with reproducible proofs and finite experiments. No arXiv submission or peer review is claimed.
 
-## Three research articles
+## Four research articles
 
 | Question | Main result | Article |
 |---|---|---|
 | I. What must a guarded event system remember? | A configuration-aware update gives a chromatic one-shot cost and a fractional asymptotic rate, even when the joint graph loses edges. | [PDF](paper/memory.pdf) · [Source](paper/memory.tex) |
 | II. When must a controller remember event order? | We prove stability near minimum storage, the three-copy width curve and exact strict costs for mixtures through four factors. | [PDF](paper/records.pdf) · [Source](paper/records.tex) |
-| III. Single-start and multi-start memory rates | Nonintegral fractional chromatic number forces a strict gap for blind graph selectors. On the pentagon the lower endpoint is 3.5, while the upper endpoint exceeds 3.554. | [PDF](paper/spectrum.pdf) · [Source](paper/spectrum.tex) |
+| III. Single-start and multi-start memory rates | We give strict gaps, initial information thresholds, the exact curve under local updates and all two-copy costs for mixtures of $X,Y$. | [PDF](paper/spectrum.pdf) · [Source](paper/spectrum.tex) |
+| IV. Testing memory spectra with prime event structures | A family of independent single-start tests recovers a common lower endpoint. A seven-edge choice tree witnesses a gap. | [PDF](paper/contexts.pdf) · [Source](paper/contexts.tex) |
 
 The pentagon and the four-event system both exhibit a gap. For the four-event system the one-start rate now exceeds **2.5627** and is at most 3. The entropy proofs are on paper. [Pentagon](spectrum/selector.md) · [Four-event proof](recovery/README.md) · [Rational certificate](recovery/certificate.py).
 
