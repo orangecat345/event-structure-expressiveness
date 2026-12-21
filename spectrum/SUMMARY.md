@@ -1,5 +1,7 @@
 # Estimating the resources of concurrent behaviour
 
+**[Stability at zero price](../stability/README.md)** For the blind four-event system the log upper spectral value has right derivative 1 at zero. The cost of any positive record price exceeds the execution-only rate. Even subexponential width requires asymptotically more than 1.05 bits of control memory per copy.
+
 **[A strict gap for graph selectors](selector.md)** Nonintegral fractional chromatic number forces a strict gap between the least point and the single-start rate. On the pentagon these values are $3.5$ and strictly above $3.554$, respectively. The four-event problem remains separate.
 
 **[Single-start estimates with merger losses](slice-loss.md)** A weighted conflict graph gives a factor of at least $2.548$ when the endpoint maps on a recursively selected chain of background slices are injective. If the optimal rate is $5/2$, some such chain must have asymptotic mean weight loss of at least about $7.69\%$. The unrestricted growth rate is open.

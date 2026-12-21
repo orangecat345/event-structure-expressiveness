@@ -20,6 +20,8 @@
 
 ## 研究续稿
 
+**[最低存储附近的稳定性](stability/README.md)** 全盲四事件系统即使有 $n+o(n)$ 位额外控制存储，仍有一个交换类留下至少 $2^{n-o(n)}$ 种顺序记录。对数价格在零点的右导数恰为 1。[有限常数](stability/one.md) · [Lean](stability/Stability.lean) · [复核记录](stability/results.txt)。
+
 **[三份系统的最优记录宽度](width3/README.md)** 预算门槛恰为 8、12、18、27 码，最优宽度依次为 8、4、2、1。独立检查器复核 17 码不能达到宽度 3。结论适用于四事件系统与三事件方形测试的任意三份混合。[复核入口](width3/proof.py) · [Lean](width3/Reach.lean)。
 
 **[同步测试下的完全抽象](testing/README.md)** 即使所有独立背景的资源价格都相同，也可能有指数多个不同的连通偏序。增加同步测试后可以从标量成本恢复合法词、局部方形及联合观察需求的最低价格。全盲严格汇合只需[一个新事件](testing/one.md)。[有限正价格证明](testing/entropy.md) · [Lean](testing/Testing.lean) · [实验](testing/results.txt)。

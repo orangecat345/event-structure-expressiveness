@@ -3,7 +3,7 @@
 \def\papertitle{When must a controller remember event order?}
 \input{series}
 \begin{document}
-\opening{Two histories can have identical observable futures yet require distinct internal codes at minimum memory. We study the number of codes retained inside one prescribed swap class. A saturation argument gives exponential growth of this number for a class of finite systems. On a four-event example we characterize exactly which local update observations remove the record at minimum memory. Eliminating all records under blind updates costs at least $(5/2)^n$ codes for $n$ copies. We separate analytic bounds from finite search certificates.}
+\opening{We measure the number of codes retained within a prescribed swap class. For a four-event system, any blind controller using $n+o(n)$ bits on $n$ copies must retain at least $2^{n-o(n)}$ codes in one class. Two batches of random probes prove this stability bound without assuming convergence across copies. We characterize the local observations that remove the record at minimum memory, compute the full three-copy curve, and show that eliminating all records costs at least $(5/2)^n$ codes.}
 
 \head{1. A cost inside a class of equivalent histories}
 Consider a finite prefix-closed language of visible occurrence identities, including the empty history. No identity repeats. For each event, a guard sees the current shared code and a prescribed view of the occurred set. An accepted update sees that code, the event and a possibly different view. The environment suppresses repeated events. All other queries must be answered exactly. The code starts at a fixed value and changes deterministically and atomically. Denote the code after $h$ by $z(h)$.
@@ -182,9 +182,91 @@ Number eight codes by the distinct corners reached by firing selected $d$ events
 To use a $Y$ controller for $X$, map $a,b,c,d$ to $c,b,a,b$, respectively. Legal words map to legal words and the marked square is reversed. Answer $c$ by the target $a$, and $d$ by the negation of target $c$ when $a$ is absent, rejecting it otherwise. The other guards use local flags. This works inside any independent background and cannot increase width. Thus the lower bounds transfer. For $Y$ itself the \src{width3/map_xy.py}{two- and three-code tables} attain the same upper bounds. Minimizing over the four entries gives the price formula.
 \end{proof}
 
+\newpage
+\head{7. Stability when memory is almost minimal}
+\begin{thm}
+For independent copies of $X$ with blind updates, put $s=(\log_2 K)/n-1$ and $r=(\log_2 W)/n$. For every sequence of exact controllers, $s\to0$ implies $r\to1$. The same holds for any mixture of $X$ and $Y$.
+\end{thm}
+The assertion concerns the largest class. No fixed interleaving distribution is required. The single-step projection in section 6 transfers the bound from $X$ to mixtures. We prove the pure case using base-two entropy.
+
+\lead{An identification bound.}
+Given auxiliary data $L$, suppose the marks on eligible positions are independent with probability $u$. If $(Q,L)$ identifies a subset $S$ all of whose positions are marked, then
+\[
+ I(\text{marks};Q\mid L)\ge {\mathbb E}|S|\ell(u),\qquad
+ \ell(u)=\log_2(1/u).
+\]
+Indeed, given $(Q,L)$ the posterior is supported on an event of prior mass $u^{|S|}$, so its relative entropy from the prior is at least $|S|\ell(u)$. Average over the auxiliary data and the readout. The eligible set may depend on $L$.
+
+\lead{Experiment.}
+Complete unused guard entries arbitrarily. Write $C=G_c(q)$ and $D=G_d(q,0)$ in each coordinate. Read $\tau=0$ if $C=D=1$, $\tau=1$ if $C=0$, and $\tau=*$ otherwise. The empty history reads 0 and $d$ reads 1. At $c,cb$ only 1 or $*$ is possible. At $da$ one has $C=1$.
+
+Fix $0<p<1$ and $b=p/2$. Draw independent $J_i\in\{0,1,2\}$ with probabilities $1-p,b,b$ and an independent uniform bit vector $V^0$. The zero group supplies controls. Process each column of actions in increasing coordinate order, first initializing all positions, then processing batches 1 and 2 in turn, then finishing all positions.
+\begin{center}\small
+\begin{tabular}{@{}ccclcc@{}}\toprule
+$J_i$ & $V_i^0$ & Initial word & In its batch & Finish & Final word\\\midrule
+0&0&$\eps$&skip&$b$&$b$\\
+0&1&$d$&skip&$a$&$da$\\
+1 or 2&0&$\eps$&$cb$&$a$&$cba$\\
+1 or 2&1&$c$&$a$&$b$&$cab$\\\bottomrule
+\end{tabular}
+\end{center}
+Write $Q_j$ for the code after batch $j$ and $Q_0$ for the initialised code. Flip the bit at each processed position to obtain $V_i^j=V_i^0\oplus{\bf1}_{1\le J_i\le j}$. Each $V^j$ is uniform and independent of $J$. Let $x_j=H(V^j\mid Q_j)/n$. The initial readout recovers $V^0$, so $x_0=0$. Also
+\[
+ I(J;Q_j\mid V^j)\le H(Q_j\mid V^j)\le n(s+x_j). \tag{1}
+\]
+Only the experimenter uses the random variables. The controller has its original interface.
+
+\newpage
+\head{8. One batch preserves near-perfect decoding}
+Write $V,Q$ for the bit vector and code just before batch $j$, and $V',Q'$ for their successors. Let $B=\{i:J_i=j\}$ and $A=\{i:0<J_i<j\}$. Put $a=(j-1)b$. Count two kinds of exceptional positions in a set $E$.
+
+\lead{Outside this batch.}
+Given $(V,B)$ and $Q$, replay the batch and flag each $i\notin B$ with $\tau_i(Q')\ne V_i$. A control would still read its bit. Each flag therefore identifies a noncontrol, with prior probability $(p-b)/(1-b)$ outside $B$.
+
+\lead{Inside this batch.}
+Flag $i\in B$ with $V_i=1$ and $C_i(Q')=0$. To bound their number, reveal $(V,A)$ instead. Every subset $S$ outside $A$ is a legal hypothetical batch. A zero bit denotes the empty word and accepts $cb$. A one bit denotes $c$ or $d$, both of which accept $a$. Starting at $Q$, replay each such batch and collect the union of all positions $i\in S$ with $V_i=1$ and resulting $C_i=0$. This contains every actual flag by taking $S=B$. Every collected position is a noncontrol, since a control at $d$ would reach $da$, forcing $C_i=1$. The prior probability outside $A$ is $(p-a)/(1-a)$.
+
+Revealing either set can only reduce the remaining conditional information in (1), by the chain rule since each is a function of $J$. Applying the identification bound twice gives, for $e=\mathbb E|E|/n$,
+\[
+ e\le(s+x_{j-1})\left(\frac{1}{\ell((p-b)/(1-b))}
+                      +\frac{1}{\ell((p-a)/(1-a))}\right). \tag{2}
+\]
+
+\lead{Stars.}
+Let $D_*=\{i\in B:\tau_i(Q')=*\}$ and $d_*=\mathbb E|D_*|/n$. Outside $E\cup D_*$ the readout equals $V'$. Indeed, a processed zero reaches $cb$ and a processed one reaches $ca$, with $C=1$ unless flagged. Deleting $E$ from all stars recovers $D_*$. Thus $Q',E$ and the bits on $E\cup D_*$ recover $V'$. For binary entropy $h$ we have $H(E)\le nh(e)$, hence $x_j\le h(e)+e+d_*$. Since $D_*$ identifies members of $B$ even given $V'$,
+\[
+ nd_*\ell(b)\le I(J;D_*\mid V')\le I(J;Q',E\mid V')
+       \le n(s+x_j+h(e)).
+\]
+Eliminating $d_*$ yields
+\[
+ x_j\le \frac{(\ell(b)+1)h(e)+\ell(b)e+s}{\ell(b)-1}. \tag{3}
+\]
+The denominator is positive for both batches. For fixed $p<1$, (2) and (3) carry $s\to0$ first to $x_1\to0$ and then to $x_2\to0$. One batch alone would fail this argument at $p\ge1/2$.
+
+\newpage
+\head{9. Reading order and pricing it}
+\lead{Completing the stability proof.}
+Let $X'=V^2$ and $M_i={\bf1}_{J_i\ne0}$. Finish with $b$ at zeros of $X'$ and $a$ at ones. The vector $Y'$ of final $C$ entries is determined by $(Q_2,X')$. Each control satisfies $Y'_i=X'_i$ by the opposite answers at $b,da$. The set of errors thus identifies marked positions. For mean error $d_f$ on marked positions, (1) gives $p d_f\ell(p)\le s+x_2$.
+
+Given $M$ and the control bits, all final words are in a single swap class, even as the batch assignments change. Thus $H(Y'\mid M,X'_{M=0})\le\log_2 W$. The marked bits have conditional entropy $np$ and can be recovered from $Y'$ and the error vector, which has conditional entropy at most $np h(d_f)$. Therefore
+\[
+ r\ge p(1-h(d_f)).
+\]
+For each fixed $p<1$, $d_f\to0$. Taking $p\uparrow1$ afterwards and using $r\le1+s$ proves the theorem. The decoder uses mathematical completions of stale queries, with no claim of external observability.
+
+\lead{Consequences.}
+If a fraction tending to $\theta$ of the copies of $X$ let $b$ see the local $a$ flag, freezing them at their binary anchors gives a blind slice with at most $K/2^j$ codes for $j$ such copies. For $\theta<1$ the remaining copies have vanishing normalized excess. Independent tables match the resulting minimum record rate $1-\theta$, including the trivial endpoint $\theta=1$.
+
+Write $f(\lambda)=\inf_{n,m}(1+s+\lambda r)$ over controllers on blind copies. Then $f(0)=1$ and $f'(0+)=1$. Indeed the binary product gives $f(\lambda)\le1+\lambda$. A controller within $\lambda^2$ of the infimum has $s\le\lambda+\lambda^2$, hence $r\to1$ by the uniform argument above. Now $f(\lambda)-1\ge\lambda r-\lambda^2$. The \src{stability/one.md}{single-batch calculation} also gives $f(\lambda)\ge1+\min(19,23\lambda)/1000$ and $\liminf (\log_2 K)/n>1.05$ for subexponential width.
+
+\lead{Scope.}
+History-independent concurrent objects \cite{hi} concern memory representations under progress and implementation constraints. Here a prescribed class of swaps and access to occurrence flags define the cost. The \src{stability/Stability.lean}{discrete probe lemmas} and \src{stability/bounds.py}{integer comparisons} have machine checks. The entropy argument is on paper.
+
 \begin{thebibliography}{9}\small
 \bibitem{fsm} H. Higuchi and Y. Matsunaga. \href{https://www.cs.york.ac.uk/rts/docs/SIGDA-Compendium-1994-2004/papers/1996/dac96/pdffiles/30_3.pdf}{A fast state reduction algorithm for incompletely specified finite state machines}. DAC, 1996.
 \bibitem{entropy} J. Cardinal, S. Fiorini and G. Joret. \href{https://gjoret.be/papers/entropy-coloring.pdf}{Minimum entropy coloring}. J. Comb. Optim., 2008.
+\bibitem{hi} H. Attiya, M. Bender, M. Farach-Colton, R. Oshman and N. Schiller. \href{https://doi.org/10.1145/3662158.3662814}{History-Independent Concurrent Objects}. PODC, 2024.
 \end{thebibliography}
 \rights
 \end{document}

@@ -1,0 +1,16 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Stability.initial' depends on axioms: [propext]
+'Stability.probe_legal' depends on axioms: [propext, Quot.sound]
+'Stability.probe_sound' depends on axioms: [propext]
+'Stability.exceptional_active' depends on axioms: [propext]
+'Stability.star_set' does not depend on any axioms
+'Stability.decode' depends on axioms: [propext]
+'Stability.end_legal' depends on axioms: [propext]
+'Stability.final_probe' depends on axioms: [propext]
+'Stability.replay' does not depend on any axioms
+'Stability.union_sound' depends on axioms: [propext, Quot.sound]
+finite: s > 19/1000 or r > 23/1000 scales 4000 4000 4000
+subexponential W: liminf s > 1/20 scales 100000 100000
+full X^3 controllers 54 one/two batch checks 108
+assignments, exceptions, active stars 15120 3888 9504
+extra-read negative control K=8 W=1 detected

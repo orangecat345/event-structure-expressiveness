@@ -1,5 +1,7 @@
 # 第九阶段　并发记录与交换代价
 
+**[允许次线性额外存储时的稳定性定理](../stability/README.md)** 即使全盲四事件系统能用 $2^{n+o(n)}$ 个码，仍需在一个交换类内保留 $2^{n-o(n)}$ 种记录。若指定比例 $\theta$ 的副本可让 $b$ 读取 $a$，这一预算范围的最优记录率恰为 $1-\theta$。
+
 [联合编码下界与读线预算](profile.md) · [渐近下界和三份精确值](growth.md) · [主定理与证明](theorem.md) · [普查、结构子与验证边界](evidence.md) · [Lean 4](Record.lean) · [运行记录](results.txt) · [第八阶段主定理](../representation/README.md)
 
 ## 什么时候联合编码能节省码值
