@@ -8,6 +8,8 @@
 
 ## 研究续稿
 
+**[真实单起点的渐近成本](spectrum/slice-loss.md)** 递归切片中若到达汇合终点时不合并背景码，可证明增长因子至少为 $2.548$。两张反例表说明正确性本身不保证这一条件。
+
 **[多起点费用与最小谱点](spectrum/multi.md)** 同一张五码表可以从两个起点分别汇合。[有理数证书](spectrum/transport.json)证明归一化下界恰为 $5/2$。单起点的渐近成本仍待确定。
 
 [并发资源的渐近谱](spectrum/README.md) · [下界证书与预算估计](spectrum/estimates.md) · [Lean 引理](spectrum/Resource.lean)

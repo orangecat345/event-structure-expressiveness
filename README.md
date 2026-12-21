@@ -10,6 +10,8 @@ A research draft with reproducible proofs and finite experiments. No arXiv submi
 
 ## Follow-up studies
 
+**[A conditional bound for single-start systems](spectrum/slice-loss.md)** Injective endpoint maps on a recursive chain of slices imply a growth factor of at least $2.548$. Two verified examples show why injectivity needs proof.
+
 **[A least spectral point for multi-start comparisons](spectrum/multi.md)** The four-event example admits a shared five-code table with two initial codes. [Exact certificates](spectrum/transport.json) match its normalized lower bound of $5/2$. The ordinary single-start growth rate remains open.
 
 **[Resource estimation and the asymptotic spectrum](spectrum/SUMMARY.md)** A contextual cost preorder links storage, local observations and order recording. The [worked estimates](spectrum/estimates.md) include exact rational LP certificates and a ten-bit budget example.

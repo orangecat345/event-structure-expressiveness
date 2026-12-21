@@ -1,5 +1,7 @@
 # Estimating the resources of concurrent behaviour
 
+**[Single-start estimates with merger losses](slice-loss.md)** A weighted conflict graph gives a factor of at least $2.548$ when the endpoint maps on a recursively selected chain of background slices are injective. If the optimal rate is $5/2$, some such chain must have asymptotic mean weight loss of at least about $7.69\%$. The unrestricted growth rate is open.
+
 **[Shared tables with multiple initial codes](multi.md)** Let $M_k$ count the fewest reachable codes when each history must retain at least $k$ distinct values across initial codes, with exact convergence for each start. The limit $b=\lim_k M_k/k$ is multiplicative and is the least point of the preorder testing all $k$ and all backgrounds. The upper spectral endpoint is unchanged. We obtain $M_k(X)=\lceil 5k/2\rceil$ while the single-start growth rate remains in $[5/2,3]$.
 
 [Mathematical development](README.md) · [Certificates and worked estimates](estimates.md) · [Lean lemmas](Resource.lean) · [Reproduction log](results.txt)

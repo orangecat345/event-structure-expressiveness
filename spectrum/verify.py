@@ -9,6 +9,7 @@ if __name__=='__main__':
     lean=shutil.which("lean")
     if not lean: raise RuntimeError("Put Lean 4.34.1 on PATH")
     for args in ([lean,'--version'],[lean,'Resource.lean'],[lean,'Multi.lean'],
+                 [lean,'SliceLoss.lean'],[sys.executable,'-B','slices.py'],
                  [sys.executable,'-B','packing.py'],[sys.executable,'-B','transport.py'],
                  [sys.executable,'-B','multistart.py'],[sys.executable,'-B','estimate.py']):
         out=check_output(args,cwd=ROOT,encoding="utf8")

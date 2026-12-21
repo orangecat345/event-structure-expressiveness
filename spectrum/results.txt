@@ -9,6 +9,12 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Multi.nested' does not depend on any axioms
 'Multi.product_price' depends on axioms: [propext]
 'Multi.rounded' depends on axioms: [propext, Quot.sound]
+'SliceLoss.alternative' depends on axioms: [propext]
+'SliceLoss.constants' does not depend on any axioms
+irreducible X^2 (K,E,C,F) (10, 4, 3, 3) pairs rejected 45
+irreducible X^2 (K,E,C,F) (11, 4, 4, 3) pairs rejected 55
+injective factor 637/250 8% loss factor 312917/125000
+critical average loss strictly between 76/1000 and 77/1000
 X supports 87 rows 456 columns 4615 exact LP value 7/3
 X_read supports 87 rows 480 columns 6135 exact LP value 2
 C5 supports 10 rows 5 columns 10 exact LP value 5/2
