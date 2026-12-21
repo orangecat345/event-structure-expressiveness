@@ -1,0 +1,107 @@
+\def\partid{I}
+\def\shorttitle{Representation and memory}
+\def\papertitle{What must a guarded event system remember?}
+\input{series}
+\begin{document}
+\opening{We separate the ability to describe a finite occurrence language from the cost of implementing it under local queries. When updates see all occurrence flags, a graph on pairs of configurations and residual languages characterizes the minimum number of extra control values. The conflict graph of a parallel composition can have fewer edges than the disjunctive product. We prove that its fractional chromatic number nevertheless multiplies exactly, which gives a single-copy formula for the asymptotic memory rate. A pentagon example isolates the role of update access.}
+
+\head{1. What can the occurred set predict?}
+Let $E$ be finite and let $L$ be a nonempty prefix-closed set of words without repeated letters over $E$. Letters are visible identities. Put $C(h)=\{e:e\text{ occurs in }h\}$ and $L_h=\{u:hu\in L\}$. A fresh query asks if a letter outside $C(h)$ can occur next. The environment screens repetitions before querying the controller. We test labelled one-step executions, without hidden moves or simultaneous batches.
+
+\begin{prop}
+The following are equivalent. A full table of set contexts realizes $L$. Histories with equal occurred sets have equal enabled sets. Histories with equal occurred sets have equal residual languages.
+\end{prop}
+\begin{proof}
+A set table gives the same answer on equal sets. If one-step answers agree, legal extensions by the same letter give equal new sets. Induction on suffix length proves residual equality, which implies one-step equality. Conversely fill each reachable row with its common answer. An unreachable row can reject everything. Induction from the empty set proves exact realization. In a context-dependent event structure with exact matching, use the entire occurred set as context, no extra dependency for acceptance and the queried event itself for rejection. Freshness makes this last dependency impossible. Dead identities are allowed.
+\end{proof}
+
+Pinna's construction for event automata supplies the context-table mechanism \cite{pinna}. The hypothesis is observable. For example, take the prefixes of $abcd$ and $bac$. At $ab$ and $ba$ the same single next letter $c$ is possible. At $abc$ and $bac$ the answers for $d$ differ. A one-step test must range over \emph{all} reachable equal-set pairs. Order-dependent changes of causality supply another source of such examples \cite{dynamic}.
+
+\lead{Different observations.}
+A visible language by itself does not specify probabilities, deadlines or which swaps should be invisible internally. Each requires an explicit contract. Section 4 treats finite probability laws. Article II specifies swaps.
+
+\newpage
+\head{2. A graph for a projected guard interface}
+A controller starts in one code. The guard for $e$ sees the code and a prescribed projection $v_e(C)$. An accepted update sees the code, the event and the entire pre-event set $C$. The update is atomic and deterministic. The environment supplies occurrence flags. We charge for all distinct reachable codes, including the initial and final ones. Let $M(L)$ be their minimum. This model allows arbitrary finite combinational logic.
+
+Use the finite semantic vertices
+\[
+ Q=\{(C(h),L_h):h\in L\}, \qquad \pi(C,R)=C .
+\]
+Acceptance of $e$ is membership of the one-letter word in $R$. The successor is $(C\cup\{e\},e^{-1}R)$, where $e^{-1}R=\{u:eu\in R\}$. Thus representative choices do not affect successors. Every deterministic semantic representation preserving the occurred set and predicting all futures maps onto $Q$ by its set and future. This identifies the smallest such semantic representation. Its cardinality can exceed the extra memory needed with free occurrence flags.
+
+Join distinct vertices by a guard edge $H$ if some letter fresh at both has the same projected input and opposite answers. Add every edge between different vertices in the same fibre of $\pi$, obtaining $G=H\cup\Delta_\pi$.
+
+\begin{thm}[One-copy representation]
+$M(L)=\chi(G)$.
+\end{thm}
+\begin{proof}
+Pick one reachable representative per vertex and use its code as a colour. Opposite answers on identical guard inputs are impossible. If the code and occurred set coincide, deterministic transitions and fresh queries coincide on every common suffix. A shortest distinguishing suffix is impossible. Hence distinct vertices in one fibre have different codes, even when the original implementation sometimes used several codes for a vertex.
+
+Conversely a proper colouring fills each guard row unambiguously by the definition of $H$. The current colour and $C$ determine the vertex by the fibre edges. The updater can therefore write the successor colour. Initializing with the root colour proves correctness by induction.
+\end{proof}
+
+\lead{How to build the graph.}
+From an explicit reachable acyclic transition system with occurrence labels, process states in decreasing order of $|C|$. Group equal sets with the same enabled letters and the same successor identifiers for each enabled letter. Induction on the number of unused letters proves that the resulting identifiers are exactly $Q$. This avoids generating the words when such a graph is already available. Its size and the cost of colouring can still be large.
+
+\begin{center}
+\begin{tikzpicture}[x=1.12cm,y=0.82cm,every node/.style={font=\small}]
+\node[draw=ink,rounded corners] (a) at (0,1) {$ab$};
+\node[draw=ink,rounded corners] (b) at (0,0) {$ba$};
+\node[draw=teal,rounded corners] (c) at (2.3,1) {$abc$};
+\node[draw=teal,rounded corners] (d) at (2.3,0) {$bac$};
+\draw[->,ink] (a)--node[above]{$c$}(c);
+\draw[->,ink] (b)--node[above]{$c$}(d);
+\node[anchor=west] at (3,1) {$d$ enabled};
+\node[anchor=west] at (3,0) {$d$ disabled};
+\node[anchor=west,align=left,text width=6.1cm] at (5.4,.5) {Both left histories enable only $c$. Their residuals differ, so their common fibre already needs two codes.};
+\end{tikzpicture}
+\end{center}
+\newpage
+\head{3. Parallel composition and the fractional rate}
+In $AB$ the alphabets are disjoint, all shuffles of legal words are allowed, guards have only their local projected inputs, and the updater sees the entire joint occurred set. Testing continuations from just one component recovers its residual. Conversely the joint residual is the shuffle of the two residuals. Consequently
+\[
+ Q_{AB}=Q_A\times Q_B,\qquad
+ G_{AB}=(H_A\vee H_B)\cup\Delta_{\pi_A\times\pi_B},
+\]
+where $\vee$ joins a pair if either coordinate is an edge. For the two-word example on page 1 with complete local guards, pair $ab$ with the empty history of a free letter $z$ and $ba$ with $z$. The two joint vertices have different configurations. They have no guard edge, but are adjacent in $G_A\vee G_B$. This precludes a direct identification of the two graphs.
+
+\begin{thm}[Memory rate]
+Writing $r(A)=\chi_f(G_A)$ and $N=|Q_A|$, one has
+\[
+ r(AB)=r(A)r(B),\qquad
+ r(A)^n\le M(A^n)\le \left\lceil r(A)^n(1+n\ln N)\right\rceil .
+\]
+Thus the limiting number of extra bits per copy is $\log_2 r(A)$.
+\end{thm}
+\begin{proof}
+A fractional colouring assigns nonnegative weights to independent sets so that each vertex receives at least one unit. The dual maximizes vertex weight subject to total weight at most one on every independent set. Both finite programs attain equal optima. Products of independent sets are independent in $G_{AB}$. Multiplying two fractional covers gives the upper bound.
+
+For the reverse bound let $u,v$ be dual feasible and $S$ jointly independent. Split $S$ into rows $S_C$ of fixed left configuration. Within each row the right projection is injective and uses each right configuration at most once, since repeated joint configurations force an edge. It is guard independent, hence independent in $G_B$. In each nonempty row choose a left representative $x_C$ maximizing $u$. The representatives have distinct configurations and no guard conflicts. Therefore
+\[
+ \sum_{(x,y)\in S}u_xv_y
+ \le\sum_C u_{x_C}\sum_{(x,y)\in S_C}v_y
+ \le\sum_C u_{x_C}\le1.
+\]
+This proves dual feasibility of the product. For $n$ copies normalize an optimal fractional cover by its mass $r^n$ and draw $t=\lceil r^n(1+n\ln N)\rceil$ sets independently. The expected number of uncovered vertices is at most $N^n e^{-t/r^n}<1$. A covering sample exists. Assign the first covering index as colour. The lower bound follows by relaxing integer colourings. Taking logarithms finishes the proof.
+\end{proof}
+
+\newpage
+\head{4. What changes when the observation changes?}
+\lead{A selection experiment.}
+At the root select a vertex of a graph $G$ by a distinct letter. A code-only type probe is enabled once a vertex has been selected. Orient each edge arbitrarily. Its probe is enabled only at its tail, and sees all selection flags except those at its endpoints. Selection guards see all selection flags and forbid another choice. Enabled probes fire at most once in either order and leave the code unchanged.
+
+The root and the five post-selection histories before probes for $C_5$ induce a root joined to a pentagon. In general the induced graph is the join of a point with $G$. All other vertices can inherit their selected vertex's colour, since fired probes are screened and no two histories at the same set have different futures. This also pulls a fractional colouring back to all vertices. The rate in Theorem 3 is therefore $1+\chi_f(G)$. On $C_5$ the five independent pairs with weight $1/2$ and the five vertex weights $1/2$ certify a rate of $7/2$. Article III proves a strictly higher rate with exactly the same guards when updates lose access to the flags.
+
+\lead{A finite probabilistic contract.}
+Give terminating words a probability distribution and let $m(h)$ be the mass of words beginning with $h$. A deterministic summary $s(h)$ must have a well-defined successor on the next letter. At each positive prefix form the row of $m(he)/m(h)$ for all $e$, with the remaining probability assigned to stopping. There is a kernel depending only on the summary that reproduces the law exactly if and only if these rows agree at equal summaries. Necessity follows by conditioning. For sufficiency use the common rows. Induction preserves each prefix mass, and the stopping entry then preserves each word mass. This criterion allows finite time symbols. A continuous clock requires a separate model.
+
+\lead{Verification and scope.}
+The \src{representation/Cover.lean}{representation lemmas} and \src{representation/Tensor.lean}{integer product certificate} check discrete steps. The row argument, linear programming duality and sampling proof above are mathematical arguments. The \src{expressiveness.pdf}{companion note} describes the finite census, time examples and the 22-declaration audit. Counting control values excludes flag storage, hazard constraints, physical delay and gate cost.
+
+\begin{thebibliography}{9}\small
+\bibitem{pinna} G. M. Pinna. \href{https://lmcs.episciences.org/6470/pdf}{Representing dependencies in event structures}. LMCS 16(2), 2020, Theorem 4.12.
+\bibitem{dynamic} Y. Arbach, D. S. Karcher, K. Peters and U. Nestmann. \href{https://arxiv.org/abs/1801.02857}{Dynamic causality in event structures}. LMCS 14(1), 2018, Figure 9.
+\end{thebibliography}
+\rights
+\end{document}

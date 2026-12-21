@@ -1,0 +1,36 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1.02in,headheight=15pt,headsep=18pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{tikz,fancyvrb,upquote}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype,fancyhdr,xcolor}
+\definecolor{ink}{RGB}{19,54,82}
+\definecolor{teal}{RGB}{0,104,101}
+\usepackage[colorlinks,linkcolor=ink,citecolor=teal,urlcolor=teal,pdfauthor={},pdftitle={\papertitle}]{hyperref}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\pagestyle{fancy}\fancyhf{}
+\lhead{\sffamily\small\color{ink}Concurrent behaviour \quad / \quad \partid}
+\rhead{\sffamily\small\color{teal}\shorttitle}
+\lfoot{\sffamily\footnotesize\color{ink}Discussion draft \quad / \quad \href{https://github.com/orangecat345/event-structure-expressiveness/blob/main/LICENSE}{MITNC-1.0}}
+\rfoot{\sffamily\small\color{ink}\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1.6em}
+\renewcommand{\headrulewidth}{0.4pt}
+\raggedbottom
+\newtheorem{thm}{Theorem}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\src}[2]{\href{https://github.com/orangecat345/event-structure-expressiveness/blob/main/#1}{#2}}
+\newcommand{\head}[1]{\section*{\sffamily\color{ink}#1}}
+\newcommand{\lead}[1]{\par{\sffamily\bfseries\color{teal}#1}\quad}
+\newcommand{\opening}[1]{{\noindent\sffamily\color{teal}\small RESEARCH ARTICLE\quad / \quad \partid\par}
+\vspace{4pt}{\noindent\sffamily\bfseries\color{ink}\LARGE \papertitle\par}\vspace{6pt}
+{\small\textbf{Abstract.} #1\par}\vspace{5pt}\hrule\vspace{3pt}}
+\newcommand{\rights}{\par\vfill{\footnotesize Copyright \textcopyright\ 2026 orangecat345. Distributed under the \src{LICENSE}{MIT + NO CLAUDE License, version 1.0}. The licence excludes the parties specified in Section 2. Full text follows.}
+\clearpage\begingroup\setlength{\parskip}{0pt}
+\VerbatimInput[fontsize=\fontsize{7.6}{7.18}\selectfont,xleftmargin=42pt]{../LICENSE}
+\endgroup}

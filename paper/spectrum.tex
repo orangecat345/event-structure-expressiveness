@@ -1,0 +1,206 @@
+\def\partid{III}
+\def\shorttitle{Spectral separation}
+\def\papertitle{Single-start and multi-start memory rates}
+\input{series}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\HH}{\mathrm H}
+\newcommand{\II}{\mathrm I}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\cl}{\mathcal C}
+\begin{document}
+\opening{We study deterministic controllers for independent finite systems whose concurrent actions must converge to the same internal code. Allowing several initial codes and requiring at least $k$ distinct images after every history gives a multiplicative lower bound after normalization. We identify it as the least point of a contextual spectrum. A graph selector with nonintegral fractional chromatic number has strictly larger single-start growth. For the pentagon the least value is $3.5$, while the single-start rate exceeds $3.554$. The gap follows from consistency of partial colourings under common completions.}
+
+\head{1. One table, several possible starts}
+A system is a finite prefix-closed language of visible one-use events containing the empty word. The environment screens repeated events. On fresh queries, a guard must answer exactly. Every accepted event has a deterministic atomic update. The two operations see the code, the event identity and their respective prescribed views of the occurred set. There is no other internal memory. All reachable code values count, including those at the root and leaves.
+
+We specify swaps of adjacent events with equal legal futures, closing them under common suffixes and equivalence. Equivalent histories must reach the same code from each fixed start. Independent products $AB$ use disjoint alphabets, permit all shuffles and all cross swaps, and forbid reading the other factor's flags. The joint code can have any encoding. Assume each object has a finite convergent implementation. All logarithms below have base two.
+
+Let $M(A)$ denote the smallest code count from one start. Let $M_k(A)$ minimize the total number of reachable codes of a \emph{single} table with a nonempty set $R$ of possible initial codes. Every start must work on the whole language and
+\[
+ |\{z_r(h):r\in R\}|\ge k\qquad\text{for every history }h .
+\]
+A start is chosen only once. Its identity cannot subsequently be read outside the current code. The set $R$ may contain more than $k$ codes. The empty object $1$ costs $M_k(1)=k$, and restriction to one start shows $M_1=M$.
+
+Disjoint unions of tables give $M_{i+j}\le M_i+M_j$ and $k\le M_k\le kM$. Direct products give $M(AB)\le M(A)M(B)$. Thus subadditivity, applied also to log costs, gives the limits
+\[
+ b(A)=\inf_k M_k(A)/k=\lim_k M_k(A)/k,\qquad
+ \rho(A)=\lim_n M(A^n)^{1/n}.
+\]
+
+\newpage
+\head{2. Two projections and the least point}
+\begin{thm}
+For all positive integers $i,j,k$,
+\[
+ M_k(AB)\ge M_{M_k(B)}(A),\qquad
+ M_{ij}(AB)\le M_i(A)M_j(B).
+\]
+Consequently $b(AB)=b(A)b(B)$ and $b(A)\le\rho(A)\le M(A)$.
+\end{thm}
+\begin{proof}
+Write $z_r(x,y)$ for the joint code, independent of the shuffle. Fix $x$ and let $B$ start from all $z_r(x,\eps)$. Its reachable set has size at least $M_k(B)$ since each $y$ retains at least $k$ codes. Now start $A$ from all $z_r(\eps,y)$ for all $r,y$. At every $x$ the image is precisely the previous reachable set, by cross convergence. Repeated starts can be identified since neither factor reads the other's flags. This proves the first bound. Cartesian products of tables and starts prove the second. Divide the lower bound $M_k(AB)\ge b(A)M_k(B)$ by $k$. For the upper bound divide the product inequality by $ij$ and take the two infima. Apply multiplicativity to powers for the rate bounds.
+\end{proof}
+
+Fix any set of objects closed under products and containing the unit. Identify permutations of factors and consistent renamings. Form the commutative semiring of finite formal lists, with addition by concatenation up to order and multiplication by distributivity. Price lists additively for every $M_k$ and for $b$. A list represents separately optimized experiments. Define
+\[
+ F\preceq_* G \quad\Longleftrightarrow\quad
+ M_k(FC)\le M_k(GC)\quad\text{for every object }C\text{ and every } k\ge1.
+\]
+Let $\Delta_*$ consist of normalized monotone semiring homomorphisms into the nonnegative reals.
+
+\begin{thm}
+For every list $F$,
+\[
+ \min_{\phi\in\Delta_*}\phi(F)=b(F),\qquad
+ \max_{\phi\in\Delta_*}\phi(F)=\lim_n M(F^n)^{1/n}.
+\]
+One point $b$ attains every minimum simultaneously.
+\end{thm}
+\begin{proof}
+Addition preserves comparisons and multiplication absorbs another background. Constants compare in their usual order. Every nonzero list dominates $1$ by freezing. Also $M_k(FC)\le M(F)M_k(C)$, so $F\preceq_* M(F)$, giving the boundedness axiom of a Strassen preorder. The unit test at $k=1$ shows that the rank is exactly $M(F)$. The homomorphism $b$ is monotone by taking the unit background and passing to the normalized limit. For $p/q\le b(F)$ with $p,q$ nonnegative integers and $q>0$, Theorem 1 yields $p\preceq_* qF$. Evaluate at any point and use density to obtain minimality.
+
+\newpage
+\head{3. The upper endpoint and a selector}
+\lead{Completion of Theorem 2.}
+Use the semiring duality in \cite[Corollary 2.4 and Remark 2.7]{zuiddam}. The spectrum is compact, nonempty, and $D\lesssim E$ holds exactly when all spectral values of $D$ are bounded by those of $E$. Here $\lesssim$ permits integer multipliers of subexponential growth on $E^n$. For positive integers $p,q$ and a nonzero list $F$,
+\[
+ qF\lesssim p
+ \quad\Longleftrightarrow\quad
+ \lim_n M(F^n)^{1/n}\le p/q .
+\]
+One implication tests $k=1,C=1$. The reverse uses the rank bound on $F^n$ with multipliers $\max(1,\lceil(q/p)^nM(F^n)\rceil)$. Rational comparison gives the asserted maximum, including rate one. Zero is immediate.
+\end{proof}
+
+Testing only $k=1$ allows more comparisons. Its spectrum is contained in $\Delta_*$ and has the same upper endpoint by the same proof. We do not assume that $b$ belongs to this smaller spectrum.
+
+\lead{A graph as an event system.}
+Let $G$ be a finite nonempty simple graph. In $T(G)$ one first selects a vertex by a distinct event. Selection guards see all local selection flags and permit no second choice. A code-only type probe becomes enabled after selection. Orient each edge arbitrarily and provide a probe enabled only at its tail. It reads every local selection flag except the two endpoint flags. Each probe may fire once. Enabled probes commute. All updates see only the old code and the labelled event, including its component index.
+
+\begin{prop}
+For $\tau=\chi_f(G)$ and the $k$-fold chromatic number $\chi_k(G)$,
+\[
+ M_k(T(G))=k+\chi_k(G),\qquad b(T(G))=1+\tau .
+\]
+\end{prop}
+\begin{proof}
+Use histories before any probe. The type probe separates all starts from all selected codes. Each vertex has at least $k$ codes and adjacent vertices have disjoint code sets by their edge probe. Conversely take $k$ separate root codes and biject them onto the $k$ colours of each vertex by the corresponding selection update. Probes preserve the code. The only ambiguous selected endpoints for an edge probe have different colours. Finally, dividing a multiple colouring by $k$ gives a fractional cover. Clearing denominators in a rational optimal independent-set cover and discarding surplus colours gives the converse infimum.
+\end{proof}
+
+With access to \emph{all} pre-event flags at updates, Article I instead gives a single-start rate $1+\tau$. Indeed, before probes the conflict graph is a root joined to $G$, and all later states inherit the selected vertex's colour sets. The next sections keep the blind updates.
+
+\newpage
+\head{4. Consistency across subsets of active components}
+\begin{thm}[Selector gap]
+If $\tau$ is nonintegral then $\rho(T(G))>1+\tau$. If some optimal fractional colouring dual has positive weight at every vertex, then
+\[
+ \rho(T(G))=1+\tau\quad\Longleftrightarrow\quad\chi(G)=\tau .
+\]
+\end{thm}
+\begin{proof}
+Fix a single-start table for $n$ copies. Look only at histories consisting of selections on a subset $S$ of coordinates. With all probes fresh, distinct subsets use disjoint code sets by type queries. The code $Z_S(v_S)$ depends only on the selected vertices, by cross convergence. The projection of any code class on any selected coordinate is an independent set by the edge queries.
+
+\emph{Completion constraint.} Fix values for all missing coordinates. Every member of the same partial class gives the same full code upon making these choices in a fixed order. Indeed each extra update sees just its old code and the same event. By convergence this is the full code regardless of selection order. Thus every coordinate projection of the partial class is contained in the corresponding projection of the resulting full class. Separate colourings of the subset levels would miss this constraint.
+
+Choose optimal nonnegative vertex weights $w$ of total mass $\tau$ with $w(J)\le1$ on independent sets. Restrict inputs to their positive support $D$. Draw independent $V_i$ of law $\pi=w/\tau$ on $D$. Independently include each coordinate in $S$ with probability $p=\tau/(1+\tau)$. The randomization only proves a worst-case lower bound. For fixed $S$ and $i\in S$ write
+\[
+ d_{i,S}=\II(V_i;Z_S)-\log\tau,\qquad
+ d_i=\mathbb E[d_{i,S}\mid i\in S].
+\]
+For an output whose $i$th projection is $J\subseteq D$, conditional relative entropy from $\pi$ is at least $-\log \pi(J)=\log\tau-\log w(J)$. This follows by normalizing $\pi$ on $J$ and using nonnegative relative entropy there. Averaging shows $d_{i,S}\ge0$. By type separation, independence of inputs and subadditivity of conditional entropy, the reachable code count satisfies
+\begin{align}
+ \log K&\ge \HH(S)+\mathbb E_S\HH(Z_S)\nonumber\\
+ &\ge n h_2(p)+\mathbb E_S\sum_{i\in S}\II(V_i;Z_S)
+ = n\log(1+\tau)+p\sum_i d_i .\label{eq:mass}
+\end{align}
+Here $\HH(Z_S)$ is computed with the subset fixed and $h_2$ is binary entropy. It remains to bound each $d_i$ away from zero under the claimed conditions.
+
+\newpage
+\head{5. A quantitative entropy bound}
+For each coordinate $i$, extend the corresponding projection of each full code class deterministically to a maximal independent set $A_i$ in $G[D]$. This label is a function of all inputs and contains $V_i$. Let $m$ count maximal independent sets in that graph. Let $c$ be the minimum of $-\log w(J)$ over nonempty independent sets in $D$ with weight strictly below one, or 1 if none exist. Finiteness implies $c>0$. If a partial projection $J$ already has weight one, positivity on $D$ and the completion constraint force $A_i=J$. Therefore
+\[
+ \HH(A_i\mid Z_S)\le (\log m)d_{i,S}/c. \tag{2}
+\]
+Indeed the probability of a projection of weight less than one is at most $d_{i,S}/c$.
+
+Set $a=\HH(A_i\mid V_i)$. Revealing an independent random subset of the other inputs gives
+\[
+ \mathbb E[\HH(A_i\mid V_S)\mid i\in S]\ge (1-p)a. \tag{3}
+\]
+To see this, expand the information about $A_i$ in the revealed inputs conditional on $V_i$, in a fixed order. Each included term can only increase when all earlier inputs are also conditioned on. Independence leaves the first entropy of the new input unchanged and additional conditioning reduces its entropy given $A_i$. Every term is included with probability $p$. The full chain sums to $a$, proving (3).
+
+Let $H_\chi$ be minimum colouring entropy on $G[D]$ with input law $\pi$, as in \cite{cardinal}. The channel $V_i\mapsto A_i$ is a mixture of deterministic assignments to independent sets containing the input. Sample a label independently for each possible input to see this. Every resulting assignment is a proper colouring. Concavity gives $\HH(A_i)\ge H_\chi$. Also
+\[
+ \HH(A_i)\le\II(V_i;Z_S)+a+\HH(A_i\mid Z_S)-\HH(A_i\mid V_i,Z_S).
+\]
+This follows by enlarging $\II(V_i;A_i)$ to $\II(V_i;Z_S,A_i)$. Both conditional entropies on the right dominate $\HH(A_i\mid V_S)$. Equations (2) and (3) first give $(1-p)a\le d_i\log(m)/c$. Using this in the averaged inequality gives
+\[
+ \boxed{d_i\ge\frac{H_\chi-\log\tau}{1+\log(m)/(c(1-p))}.}
+\]
+Every colour has mass at most $1/\tau$. Hence $H_\chi\ge\log\tau$, with equality only if all positive classes have mass $1/\tau$. This requires integral $\tau$ and a colouring of the support with $\tau$ classes. If the support is full and $\chi(G)=\tau$, direct products attain equality. Otherwise the stated strict cases follow by (\ref{eq:mass}).
+\end{proof}
+
+\newpage
+\head{6. A numerical separation for the pentagon}
+\begin{thm}
+For every positive $n$,
+\[
+ M(T(C_5)^n)^{1/n}\ \ge\ (7/2)\,2^{5d_*/7}>3.554,\qquad
+ d_*=\frac{4\log(3/2)}{5(4+7\log 3)} .
+\]
+Consequently $3.5=b(T(C_5))<3.554<\rho(T(C_5))\le4$.
+\end{thm}
+\begin{proof}
+The five independent pairs each of weight $1/2$, and the same weights on the five vertices, certify $\tau=5/2$. Use uniform inputs, $p=5/7$. Number vertices cyclically along the cycle of independent pairs. A maximal label $A_i$ is a pair. Each vertex has two potential partners. Choose a favourite partner at each vertex by conditional majority, breaking ties deterministically. Let $e$ be the probability that the full label uses the other partner. Binary entropy dominates twice the minority probability by concavity, so $a\ge2e$.
+
+A partial projection is either a singleton, paying one full bit of deficit, or a pair, determining $A_i$. At a singleton the vertex is known, so the conditional label entropy is at most one bit. Thus (3) gives $d_i\ge4e/7$.
+
+Now predict $V_i$ given the partial code. Predict a singleton with certainty. On a pair with exactly one endpoint favouring the other, assign that endpoint probability $3/4$ and its partner $1/4$. Otherwise use equal probabilities. Mutual favourites form a matching, so at most four vertices belong to such a pair. Charge those vertices a baseline loss of 1 and the others $\log(4/3)$. If the full partner is the favourite, the partial prediction has log loss at most this baseline. Otherwise it exceeds the baseline by at most $\log 3$. This remains true on singletons. Uniform inputs give mean baseline at most $1-\log(3/2)/5$. Conditional entropy is at most the expected log loss of this predictor, by nonnegative relative entropy. As $d_i=1-\mathbb E[\HH(V_i\mid Z_S)\mid i\in S]$, we obtain
+\[
+ d_i\ge\log(3/2)/5-e\log 3 .
+\]
+Together the two bounds imply $d_i\ge d_*$. The integer inequalities $3^{2915}>2^{4620}$ and $1777^{1400}<1750^{1400}2^{31}$ give $d_*>31/1000$ and $(7/2)2^{31/1400}>1777/500$. Equation (\ref{eq:mass}) proves the bound uniformly in $n$. A single three-colouring plus the root gives the upper bound.
+\end{proof}
+
+Thus two points in the same all-$k$ spectrum disagree on this one object. In particular the cost of losing flag access persists per copy even with an unrestricted joint code.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\small}]
+\foreach \i in {0,...,4} {\node[draw=ink,circle,inner sep=1.6pt] (p\i) at (90-72*\i:0.98) {\i};}
+\draw[teal,thick,<->] (p0)--(p1);
+\draw[teal,thick,<->] (p2)--(p3);
+\draw[ink,dashed] (p1)--(p2) (p3)--(p4);
+\draw[ink,->] (p4)--(p0);
+\node[anchor=west,align=left,text width=9cm] at (1.6,0) {Edges here are independent pairs. Arrows mark favourite partners. Even with two mutual pairs, vertex 4 cannot have its preference reciprocated. On the pair $\{4,0\}$ the predictor assigns $3/4$ to vertex 4.};
+\end{tikzpicture}
+\end{center}
+\newpage
+\head{7. Boundaries and reproducibility}
+\lead{Why one example does not decide another.}
+For the four-event system $X$ of Article II, the two-position recovery argument applies to a multi-start table by varying its start in place of the background. It gives $5k\le2M_k(X)$. To see sharpness, use starts 0 and 1 with the following outputs in order of old code $0,\ldots,4$.
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}\toprule
+Event&Update outputs&Condition on fresh queries\\\midrule
+$a$&$0,0,0,4,2$&$c$ or $d$ occurred\\
+$b$&$2,3,4,2,0$&$d$ absent\\
+$c$&$2,3,3,3,3$&code in $\{0,1,4\}$\\
+$d$&$2,3,3,3,3$&$a$ absent and code in $\{0,1\}$\\\bottomrule
+\end{tabular}
+\end{center}
+Starting from the two roots, the ordered pairs of codes for
+$\eps,b,d,c,da,dac,ca,cb,cab,cba$ are respectively
+$01,23,23,23,04,23,04,42,20,20$. Every pair has distinct entries. Each start gives convergence. Disjoint copies and a three-code table for an odd remainder prove
+\[
+ M_k(X)=\lceil 5k/2\rceil,\qquad b(X)=5/2,\qquad
+ M_{2^n}(X^n)=5^n .
+\]
+The last equality follows from Theorem 1 and the product table. A lower bound valid after this relaxation cannot establish a larger normalized factor. The selector proof uses disjoint active subsets and independent-set projections. We have not established their analogues for $X$. The \src{spectrum/slice-loss.md}{conditional bound} of $2.548$ for injective endpoint maps leaves the general interval $[5/2,3]$ open.
+
+\lead{What was checked.}
+The \src{spectrum/Multi.lean}{multi-start file} checks the five-code witness and the two-slice counting step at the level of class diagrams. The \src{spectrum/Selector.lean}{selector file} checks the fixed-completion implication, the 32 majority assignments, scaled linear arithmetic and both integer powers. The \src{spectrum/selector.py}{finite audit} also tests the two-copy selector threshold. Run \texttt{python -B verify.py} in \texttt{spectrum/} with Lean 4.34.1. The semantic reductions, entropy inequalities, limits and application of spectral duality are mathematical proofs. No priority claim or exact pentagon growth rate is asserted.
+
+\begin{thebibliography}{9}\small
+\bibitem{zuiddam} J. Zuiddam. \href{https://arxiv.org/pdf/1807.00169}{The asymptotic spectrum of graphs and the Shannon capacity}. arXiv:1807.00169, Section 2.
+\bibitem{cardinal} J. Cardinal, S. Fiorini and G. Joret. \href{https://gjoret.be/papers/entropy-coloring.pdf}{Minimum entropy coloring}. Journal of Combinatorial Optimization 16, 2008.
+\end{thebibliography}
+\rights
+\end{document}

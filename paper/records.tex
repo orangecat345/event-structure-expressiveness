@@ -1,0 +1,144 @@
+\def\partid{II}
+\def\shorttitle{Order records}
+\def\papertitle{When must a controller remember event order?}
+\input{series}
+\begin{document}
+\opening{Two histories can have identical observable futures yet require distinct internal codes at minimum memory. We study the number of codes retained inside one prescribed swap class. A saturation argument gives exponential growth of this number for a class of finite systems. On a four-event example we characterize exactly which local update observations remove the record at minimum memory. Eliminating all records under blind updates costs at least $(5/2)^n$ codes for $n$ copies. We separate analytic bounds from finite search certificates.}
+
+\head{1. A cost inside a class of equivalent histories}
+Consider a finite prefix-closed language of visible occurrence identities, including the empty history. No identity repeats. For each event, a guard sees the current shared code and a prescribed view of the occurred set. An accepted update sees that code, the event and a possibly different view. The environment suppresses repeated events. All other queries must be answered exactly. The code starts at a fixed value and changes deterministically and atomically. Denote the code after $h$ by $z(h)$.
+
+Specify legal swaps $hab\sim hba$ with the same legal continuations. Close under common suffixes and equivalence. Components in an independent product have disjoint alphabets, all cross-component swaps, every legal shuffle and only local views. The shared code may use any joint encoding. Define
+\[
+ K=|\operatorname{im}z|,\qquad
+ W=\max_{T\in L/{\sim}}|\{z(h):h\in T\}|,\qquad
+ R(k)=\min_{K\le k}\log_2 W.
+\]
+An infeasible budget has infinite cost. All prefixes count. Width one means exact internal convergence. This definition does not assume a distribution of schedules or an observer that can read the code.
+
+\lead{Finite realization test.}
+A colouring of histories is feasible precisely when equal colours give equal answers to every common fresh query with equal guard views, and equal successor colours on every common legal step with equal update views. Necessity follows from the two tables. For sufficiency fill their rows from these obligations and induct from the root. Width is then tested directly on the colouring. Equal colours at all generating squares suffice for width one, because a swap preserves the occurred set and common suffixes act deterministically.
+
+\lead{Related minimization problems.}
+Compatible covers in incompletely specified machines \cite{fsm} and graph colouring for coding with side information \cite{entropy} provide useful comparisons. Our width counts internal distinctions among prescribed equivalent histories. Combining the two views into a single input can change the optimum.
+
+\newpage
+\head{2. Amplification under a saturated budget}
+Call histories incompatible when a fresh query with equal guard views gives opposite answers. Propagate incompatibility backwards under common legal steps with equal update views. Different components cannot mask such a conflict. For a direct conflict this follows from local guards. For a propagated one, equality of joint codes would imply equality after the common step.
+
+Suppose $m$ pairwise incompatible histories, called anchors, match the least one-copy code count. Assume the empty history is an anchor. Let $\mathcal Z$ be all one-copy optimal history tables with codes named by their anchors. For a swap class $T$ let $d(z,T)$ count the codes used on it. Write
+\[
+ v=\max_{p}\min_{z\in\mathcal Z}\sum_T p_T d(z,T),\qquad
+ b_1=\min_{z\in\mathcal Z}\max_T d(z,T),
+\]
+where $p$ is a distribution on classes. These finite optimizations use only one-copy data.
+
+\begin{thm}[Amplification]
+The minimum code count for $n$ copies is $m^n$. At this budget the smallest width $B_n$ satisfies
+\[
+ s_n\le B_n\le b_1^n,\qquad
+ s_0=1,\quad s_{j+1}=\lceil v s_j\rceil.
+\]
+If every optimal one-copy table splits some class, the asymptotic number of recorded bits per copy is positive.
+\end{thm}
+\begin{proof}
+Every anchor tuple is reachable, and distinct tuples conflict. Products attain the bound. At equality each tuple names exactly one joint code, and a component sitting at an anchor forces that digit.
+
+Process components in blocks. Suppose $s$ distinct codes have been reached within one common class after processing the first $j$ components. All unused digits are the empty anchor. For each code replace the processed histories in a comparison run by the anchor tuple naming its digits. This preserves the code. While the next component runs, the others in the comparison run are frozen at anchors, so their digits cannot change. Locality and determinism give the same code sequence in the original run. Thus the next component follows some normalized one-copy table $z_i$ for each prefix code $i$. The $s$ output sets for a common choice of $T$ are disjoint in their old digits. Their total size has expectation at least $sv$ under an optimizing $p$. Some one choice attains the rounded lower bound, completing the induction. Products give the upper bound. If every table splits a class, a uniform distribution on the $q$ nonsingleton classes gives $v\ge1+1/q$. Submultiplicativity of $B_n$ gives existence of the root limit.
+\end{proof}
+
+\newpage
+\head{3. An exact observation criterion}
+Let $X$ have maximal words $b,dac,cab,cba$ and the swap $cab\sim cba$. Guards $a,b$ see all local flags, $c$ sees none and $d$ sees only the $a$ flag. Initially all updates are blind to flags. Write $A_h,B_h$ for the local views available to updates $a,b$ before they run at $h$. Different copies may have different views.
+
+\begin{thm}
+Two codes suffice to execute $X$. They also suffice for exact convergence if and only if
+\[
+ A_{cb}\ne A_d\quad\lor\quad B_{ca}\ne B_\eps\quad\lor\quad
+ (A_c\ne A_d\ \land\ B_{ca}\ne B_c).
+\]
+For $n$ copies with exactly $f$ failing this test, $R(2^n)=f$.
+\end{thm}
+\begin{proof}
+Name the root 0. The guard $c$ forces $b,d$ to 1 and $da$ to 0. The guard $d$ forces $c,cb$ to 1. Two codes are necessary. With update functions $\alpha,\beta$ this gives
+\[
+ \alpha(1,A_d)=0,\quad \beta(0,B_\eps)=1,\quad\beta(1,B_c)=1 .
+\]
+Convergence requires $\alpha(1,A_{cb})=\beta(\alpha(1,A_c),B_{ca})$. If the first two alternatives fail, both sides must be zero and the intermediate code after $ca$ must be 1. The third alternative follows.
+
+For the first alternative let $\beta$ always write 1 and $\alpha$ write 0 except at $(1,A_{cb})$, where it writes 1. For the second let $\alpha$ write 0 and let $\beta$ write 1 except at $(0,B_{ca})$, where it writes 0. If only the third holds use $\alpha=0$ except at $(1,A_c)$ and $\beta=1$ except at $(1,B_{ca})$, reversing the default at each exception. In every case $c,d$ write 1. On fresh queries enable $a$ if $c$ or $d$ has occurred, $b$ if $d$ has not occurred, $c$ at code 0 and $d$ at code 0 with $a$ absent. The blind defaults $\alpha=0,\beta=1$ are exact with width two.
+
+The empty and $d$ histories are anchors. In each failing copy every two-code table distinguishes the two orders. The block argument of Theorem 1 doubles the number of outputs for each such copy, using the very same class. Leave passing copies at the root. Independent tables give equality.
+\end{proof}
+Among the twelve directed raw flag reads exactly five work alone. Update $a$ can read $b,c$ or $d$, and $b$ can read $a$ or $c$. Arbitrary Boolean predicates may work jointly when neither works alone.
+
+\begin{center}\small
+\begin{tabular}{@{}lcccccccccc@{}}\toprule
+History&$\eps$&$b$&$d$&$da$&$dac$&$c$&$ca$&$cb$&$cab$&$cba$\\\midrule
+Blind, two codes&0&1&1&0&1&1&0&1&1&0\\
+$b$ reads $a$&0&1&1&0&1&1&0&1&0&0\\
+Blind, three codes&0&1&1&0&1&1&0&2&1&1\\\bottomrule
+\end{tabular}
+\end{center}
+The final two columns measure convergence. The middle row lets $b$ write 0 when $a$ has occurred. The last row uses the table on the next page.
+\newpage
+\head{4. Paying to eliminate every record}
+Now require width one. Let $A_n$ be the minimum code count on $n$ blind copies. A single three-code table starting at 0 uses updates
+\[
+ \alpha=(0,0,1),\quad\beta=(1,2,1),\quad
+ \gamma=\eta=(1,1,1)
+\]
+for $a,b,c,d$ in order, indexed by the old code. Use the guards on the preceding page. The two orders both end at 1.
+
+\begin{thm}[A background bound]
+Let $M(B)$ be the minimum width-one cost of any independent background $B$. Then
+\[
+ M(XB)\ge\lceil5M(B)/2\rceil,\qquad
+ (5/2)^n\le A_n\le3^n .
+\]
+\end{thm}
+\begin{proof}
+At a fixed local history $h$, let $V_h$ be the set of codes obtained by varying the background. Running $h$ first gives a background implementation, hence $|V_h|\ge M(B)$. Cross swaps give the same result if the background runs first. Write
+\[
+ E=V_\eps,\quad D=V_d,\quad F=V_{cab}=V_{cba},\quad
+ U=K_{\rm set}\setminus(E\cup D),
+\]
+where $K_{\rm set}$ denotes the full reachable code set. The fresh $c$ query separates $E$ from $D$, and $\alpha(D)$ from $D\cup\beta(E)$. For a fixed background let $x,z,t$ be the codes after local $c,cb,ca$. Then $z=\beta(x)$, $t=\alpha(x)$ and $v=\alpha(z)=\beta(t)$ is the final code. Neither $x$ nor $z$ lies in $E$, by the fresh $d$ query.
+
+For each $u\in U$ record the two candidate endpoints
+\[
+ P(u)=\alpha(u), \qquad
+ Q(u)=\begin{cases}\beta(\alpha(u))&\beta(u)\in D,\\
+ \beta(u)&\beta(u)\notin D.\end{cases}
+\]
+Complete unused inputs arbitrarily. When $z\in U$, use $P(z)$. Otherwise $z\in D$, whence $v\in\alpha(D)$ and $t\notin E$. If $t\in D$ then $x\notin D$ and $Q(x)=v$. If $t\in U$ then $\beta(t)=v\notin D$ and $Q(t)=v$. Thus $|F|\le2|U|$. Adding the two disjoint slices and the remainder proves the claim.
+\end{proof}
+The limiting extra cost of eliminating all records, relative to the minimum executable budget, lies between $\log_2(5/4)$ and $\log_2(3/2)$ bits per copy. Article III explains exactly why treating the background as a set of possible starts stops at the lower endpoint.
+
+\newpage
+\head{5. What finite certificates decide}
+\lead{Three copies.}
+Drop the terminal $dac$ and its incoming update, retaining the fresh $c$ answer at $da$. Keep eight classes per copy and only the $c$ queries and the $d$ queries with $a$ absent. Restricting a correct implementation gives a solution of this weaker problem. On the two-copy background, partition its 64 tuples by code, enforcing the retained guards and equal-key successors. Put a conflict edge on code blocks for a witnessed guard conflict and close backwards under common updates.
+
+An edge persists when arbitrary, possibly different, histories of an extra component are appended to its endpoints. Indeed, each old block has a unique image at each fixed extra history. A guard witness survives because it reads no extra flags. A propagated edge survives by performing its common step after the extra histories, using cross convergence and induction on edge derivation.
+
+\begin{center}\small
+\begin{tabular}{@{}rrrr@{}}\toprule
+Blocks $e$ & Partitions up to renaming & Least clique $\omega$ & $e+9+\omega$\\\midrule
+9&225&9&27\\
+10&1,283&9&28\\
+11&10,556&8&28\\
+12&84,887&6&27\\\bottomrule
+\end{tabular}
+\end{center}
+The two enumerators \src{concurrency/face.cpp}{face} and \src{concurrency/recheck.cpp}{recheck} find no partition below nine. Thus $A_2=9$. If three copies cost at most 26, section 4 gives $|D|\ge9$ and $|U|\ge5$, so the restricted empty slice has $e\le12$. Every selected background contributes an image in $U$ by the case split on page 4. A clique contributes distinct such images by persistence. The last column excludes 26 and proves $A_3=27$ with the product upper bound. This step relies on finite computation.
+
+\lead{Limits.}
+The \src{concurrency/profile.md}{stronger recursion} gives $71\le A_4\le81$. At three copies the optimum width for budgets 15 through 17 remains between 2 and 4. Exhausting a search budget proves no exclusion. The \src{concurrency/Sensors.lean}{sensor criterion} and \src{concurrency/Amplify.lean}{counting lemmas} have Lean checks. The language reduction and asymptotic arguments are on paper. The \src{concurrency/results.txt}{reproduction log} includes the two finite enumerations and the audit of all 4,096 raw read masks.
+
+\begin{thebibliography}{9}\small
+\bibitem{fsm} H. Higuchi and Y. Matsunaga. \href{https://www.cs.york.ac.uk/rts/docs/SIGDA-Compendium-1994-2004/papers/1996/dac96/pdffiles/30_3.pdf}{A fast state reduction algorithm for incompletely specified finite state machines}. DAC, 1996.
+\bibitem{entropy} J. Cardinal, S. Fiorini and G. Joret. \href{https://gjoret.be/papers/entropy-coloring.pdf}{Minimum entropy coloring}. J. Comb. Optim., 2008.
+\end{thebibliography}
+\rights
+\end{document}

@@ -6,6 +6,18 @@
 
 [英文论文](expressiveness.pdf) · [模型对照表](SURVEY.md) · [Lean 4 证明](lean/) · [有限检查](checks/)
 
+## 三篇英文研究稿
+
+| 研究问题 | 主要结论 | 论文与源码 |
+|---|---|---|
+| I　守护事件系统必须记住什么？ | 更新器可读完整配置时，单份最小成本为冲突图色数，渐近成本为分数色数。 | [PDF](paper/memory.pdf) · [TeX](paper/memory.tex) |
+| II　什么时候必须记住并发先后？ | 最小预算下的记录放大定理、观察充要条件，以及三份四事件系统完全汇合恰需 27 码的有限证明。 | [PDF](paper/records.pdf) · [TeX](paper/records.tex) |
+| III　单起点与多起点的渐近成本是否会分离？ | 分数色数非整数的图选择器存在严格分离。五环的多起点值为 3.5，盲更新单起点增长率严格大于 3.554。 | [PDF](paper/spectrum.pdf) · [TeX](paper/spectrum.tex) |
+
+[中文分离证明与有理数估计器](spectrum/selector.md) · [Lean 离散引理](spectrum/Selector.lean) · [复核记录](spectrum/results.txt)
+
+五环结果解决了严格分离的存在性问题。四事件系统 $X$ 的无条件区间仍为 $[5/2,3]$。第三篇中的熵论证是纸面证明。三篇稿件均为讨论稿。使用 Python 和 pdfLaTeX 在根目录运行 `python -B paper/check_series.py` 重建，`--exact` 要求 PDF 逐字节一致。
+
 ## 研究续稿
 
 **[真实单起点的渐近成本](spectrum/slice-loss.md)** 递归切片中若到达汇合终点时不合并背景码，可证明增长因子至少为 $2.548$。两张反例表说明正确性本身不保证这一条件。

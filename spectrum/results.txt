@@ -9,6 +9,18 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Multi.nested' does not depend on any axioms
 'Multi.product_price' depends on axioms: [propext]
 'Multi.rounded' depends on axioms: [propext, Quot.sound]
+selector complement C5 base 7/2 excess_bits >= 1/63 upper 4
+selector complement C7 base 9/2 excess_bits >= 1/99 upper 5
+selector complement C9 base 11/2 excess_bits >= 1/143 upper 6
+selector complement C11 base 13/2 excess_bits >= 1/195 upper 7
+selector certificate checks: 2 equality controls, 4 malformed certificates rejected
+'Selector.project' does not depend on any axioms
+'Selector.pentagon' depends on axioms: [propext]
+'Selector.combine' depends on axioms: [propext, Quot.sound]
+'Selector.powers' does not depend on any axioms
+independent partitions of complements C5,C7,C9,C11: [11, 29, 76, 199]
+pentagon: two starts cost 7, single-start powers M1=4 M2=16
+pentagon: 32 predictors checked, strict rate > 1777/500
 'SliceLoss.alternative' depends on axioms: [propext]
 'SliceLoss.constants' does not depend on any axioms
 irreducible X^2 (K,E,C,F) (10, 4, 3, 3) pairs rejected 45
