@@ -22,6 +22,8 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 ## Follow-up studies
 
+**[Exact order-record thresholds](width3/README.md)**. Three blind copies first reach widths 8, 4, 2 and 1 with 8, 12, 18 and 27 codes, respectively. The thresholds hold for every mixture of the four-event system and the marked three-event test. [Fresh proof replay](width3/proof.py) · [Independent checker](width3/rup.cpp) · [Lean](width3/Reach.lean).
+
 **[Full abstraction under synchronous cost tests](testing/README.md)**. Independent backgrounds leave exponentially many connected posets indistinguishable. Synchronous tests recover the word language, marked squares and the price of joint observation requirements. One fresh event is necessary and sufficient for strict testing of blind interfaces. [Finite positive prices](testing/entropy.md) · [Lean](testing/Testing.lean) · [Evidence](testing/results.txt).
 
 **[Representation across event structures, CSP and process algebra](translation/README.md)**. Exact tests for static synchronisation and nested interleaving preserve marked diamonds and the resource spectrum under matching observations. A [four-event extended bundle structure](translation/separation.md) separates ordinary strong bisimulation from strict convergence costs. Its multi-start cost is $\lceil 7k/2\rceil$. [Round trips](translation/roundtrip.py) · [Lean lemmas](translation/Translation.lean) · [Checks](translation/results.txt).

@@ -1,0 +1,27 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Width.least' does not depend on any axioms
+'Width.closed_iff' does not depend on any axioms
+'Width.relax' does not depend on any axioms
+'Width.slice_cost' depends on axioms: [propext, Quot.sound]
+X to Y legal projection and fresh-query simulation, both Y controllers OK
+restriction, fresh queries and local steps OK
+RUP checker controls: 1 accepted, 7 rejected
+full classes, pairs, K, W (729, 1000, 8, 8)
+variables 4936 clauses 16871
+positive assignment verified 8 8
+full classes, pairs, K, W (729, 900, 12, 4)
+variables 18651 clauses 104959
+positive assignment verified 12 4
+full classes, pairs, K, W (729, 810, 18, 2)
+variables 29647 clauses 329447
+positive assignment verified 18 2
+full classes, pairs, K, W (729, 729, 27, 1)
+variables 42849 clauses 907027
+positive assignment verified 27 1
+variables 8665 clauses 65379
+formula hash verified (11, 7)
+variables 28779 clauses 245615
+formula hash verified (16, 3)
+variables 31749 clauses 290279
+formula hash verified (17, 3)
+Long UNSAT proofs not run in this fast test. See proof.py.

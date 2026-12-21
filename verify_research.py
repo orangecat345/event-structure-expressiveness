@@ -45,3 +45,4 @@ if __name__=='__main__':
     compare('construction',run('construction',*py,'verify.py'),True)
     compare('translation',run('translation',*py,'verify.py'),True)
     compare('testing',run('testing',*py,'verify.py'),True)
+    compare('width3',run('width3',*py,'verify.py'),True)

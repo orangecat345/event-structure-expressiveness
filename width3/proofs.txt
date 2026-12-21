@@ -1,0 +1,7 @@
+RUP checker controls: 1 accepted, 7 rejected
+variables 8665 clauses 65379
+K=11 W<=7 sha256=7dfea928898918fd6ba9d74a77d5e741e674eff520c8f3434b7e13f02cfc81f6
+VERIFIED initial=65379 added=3637 hints=103016 empty=1 seconds=0.16
+variables 31749 clauses 290279
+K=17 W<=3 sha256=09138a6ca6d1b09ba25722a1974d07501ffa8786f476e3cf396488e3b55fed23
+VERIFIED initial=290279 added=4876012 hints=415262229 empty=1 seconds=583.43

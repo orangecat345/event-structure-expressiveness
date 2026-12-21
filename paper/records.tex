@@ -134,7 +134,53 @@ Blocks $e$ & Partitions up to renaming & Least clique $\omega$ & $e+9+\omega$\\\
 The two enumerators \src{concurrency/face.cpp}{face} and \src{concurrency/recheck.cpp}{recheck} find no partition below nine. Thus $A_2=9$. If three copies cost at most 26, section 4 gives $|D|\ge9$ and $|U|\ge5$, so the restricted empty slice has $e\le12$. Every selected background contributes an image in $U$ by the case split on page 4. A clique contributes distinct such images by persistence. The last column excludes 26 and proves $A_3=27$ with the product upper bound. This step relies on finite computation.
 
 \lead{Limits.}
-The \src{concurrency/profile.md}{stronger recursion} gives $71\le A_4\le81$. At three copies the optimum width for budgets 15 through 17 remains between 2 and 4. Exhausting a search budget proves no exclusion. The \src{concurrency/Sensors.lean}{sensor criterion} and \src{concurrency/Amplify.lean}{counting lemmas} have Lean checks. The language reduction and asymptotic arguments are on paper. The \src{concurrency/results.txt}{reproduction log} includes the two finite enumerations and the audit of all 4,096 raw read masks.
+The \src{concurrency/profile.md}{stronger recursion} gives $71\le A_4\le81$. The \src{concurrency/Sensors.lean}{sensor criterion} and \src{concurrency/Amplify.lean}{counting lemmas} have Lean checks. The language reduction and asymptotic arguments are on paper. The \src{concurrency/results.txt}{reproduction log} includes the two finite enumerations and the audit of all 4,096 raw read masks.
+
+\lead{What does one more bit buy?}
+With three copies, moving from three to four bits doubles capacity from 8 to 16 codes, but the worst class still has at least four records. Another two code values are needed to reach two records. Section 6 proves each jump.
+\begin{center}
+\begin{tikzpicture}[x=.56cm,y=.71cm,font=\sffamily\footnotesize]
+  \draw[->,ink] (7,0)--(30,0) node[right] {$K$};
+  \draw[->,ink] (7,0)--(7,4) node[right] {Worst order record in bits};
+  \foreach \y in {0,1,2,3} {
+    \draw[ink!40] (6.86,\y)--(7,\y) node[left,xshift=-3pt,text=ink] {\y};
+    \ifnum\y>0 \draw[ink!15] (7.08,\y)--(29,\y);\fi
+  }
+  \foreach \x in {8,12,16,18,27} {
+    \draw[ink] (\x,0)--(\x,-.12) node[below] {\x};
+  }
+  \draw[teal,very thick] (8,3)--(12,3) (12,2)--(18,2) (18,1)--(27,1) (27,0)--(29,0);
+  \foreach \x/\y in {8/3,12/2,18/1,27/0} \fill[teal] (\x,\y) circle (2pt);
+  \foreach \x/\y in {12/3,18/2,27/1} \draw[teal,fill=white] (\x,\y) circle (2pt);
+  \draw[ink,dashed] (16,0)--(16,2);
+  \fill[ink] (16,2) circle (2.4pt) node[above] {4-bit budget};
+\end{tikzpicture}
+\end{center}
+
+\newpage
+\head{6. The full three-copy curve}
+Let $Y$ have maximal words $abc,acb,bca$, with the swap after $a$ marked. Its guards and updates see no flags.
+\begin{thm}
+For three independent copies, each chosen from $X,Y$, with blind updates, the minimum width at each feasible budget is as follows.
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Budget & $8$--$11$ & $12$--$17$ & $18$--$26$ & $27$ or more\\
+Minimum width & $8$ & $4$ & $2$ & $1$\\\bottomrule
+\end{tabular}
+\end{center}
+In particular $\min KW^\lambda=\min\{2^{1+\lambda},3\}^3$ for $\lambda\ge 0$.
+\end{thm}
+\begin{proof}
+First take three $X$ copies. Use the eight classes of section 5, allowing several codes at each of the 512 tuples. Assign a type to each code in each coordinate. The pair of answers to $c$ and to $d$ with $a$ absent may be normalized to $(1,1),(0,0),(1,0)$, since a required positive answer to $d$ forces a positive answer to $c$. Call these types 0, 1 and 2. The allowed type sets in order $\eps,b,d,c,da,ca,cb,cab$ are
+\[
+ \{0\},\ \{1\},\ \{1\},\ \{1,2\},\ \{0,2\},\ \{0,1,2\},\ \{1,2\},\ \{0,1,2\}.
+\]
+Require tuples to have nonempty sets of at most $w$ compatible codes containing the initial code at the root. For each code and event choose one successor. Close the sets under every retained edge. Any genuine solution supplies these sets by reachability. Conversely any such sets bound reachable width in the relaxation, by induction on runs.
+
+Number eight codes by the distinct corners reached by firing selected $d$ events in increasing index order. Sort the remaining columns by types and tuple memberships. This only renames codes. The \src{width3/cnf.py}{encoding} at $K=17,w=3$ has 31,749 variables and 290,279 clauses. A \src{width3/rup.cpp}{separate checker} derives the empty clause by verifying each unit-propagation hint in a \src{width3/proof.py}{regenerated proof}. The same test excludes $K=11,w=7$. Section 5 excludes $K=26,w=1$. Direct products attain all four thresholds on the full language.
+
+To use a $Y$ controller for $X$, map $a,b,c,d$ to $c,b,a,b$, respectively. Legal words map to legal words and the marked square is reversed. Answer $c$ by the target $a$, and $d$ by the negation of target $c$ when $a$ is absent, rejecting it otherwise. The other guards use local flags. This works inside any independent background and cannot increase width. Thus the lower bounds transfer. For $Y$ itself the \src{width3/map_xy.py}{two- and three-code tables} attain the same upper bounds. Minimizing over the four entries gives the price formula.
+\end{proof}
 
 \begin{thebibliography}{9}\small
 \bibitem{fsm} H. Higuchi and Y. Matsunaga. \href{https://www.cs.york.ac.uk/rts/docs/SIGDA-Compendium-1994-2004/papers/1996/dac96/pdffiles/30_3.pdf}{A fast state reduction algorithm for incompletely specified finite state machines}. DAC, 1996.

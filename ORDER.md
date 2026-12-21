@@ -21,7 +21,9 @@ A_1=3,\quad A_2=9,\quad A_3=27,\qquad
 \left\lceil 5A_n/2\right\rceil\le A_{n+1}\le 3A_n .
 $$
 
-The lower bound for three copies uses two independent enumerators on 96,951 partitions of a relaxed two-copy slice. The general recurrence gives an asymptotic overhead between $\log_2(5/4)$ and $\log_2(3/2)$ bits per copy. Equality $A_n=3^n$ for all $n$ remains open. For three copies the best width with 15 through 17 values is unresolved.
+The lower bound for three copies uses two independent enumerators on 96,951 partitions of a relaxed two-copy slice. The general recurrence gives an asymptotic overhead between $\log_2(5/4)$ and $\log_2(3/2)$ bits per copy. Equality $A_n=3^n$ for all $n$ remains open.
+
+The [full three-copy curve](width3/README.md) is now exact. Widths 8, 4, 2 and 1 first become possible at 8, 12, 18 and 27 codes. A [fresh proof replay](width3/proof.py) excludes 17 codes even at width 3. The same thresholds apply if any copies are replaced by the three-event system with maximal words `abc,acb,bca` and a marked swap after `a`.
 
 ## Storage and flag reads beyond the minimum budget
 
