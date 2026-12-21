@@ -15,6 +15,16 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'TwoRoots.mixed_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TwoRoots.reverse_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TwoRoots.three_anchor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation.full_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation.no_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation.closed_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation.Q_link' does not depend on any axioms
+'Saturation.transported' does not depend on any axioms
+'Saturation.matching_parity' depends on axioms: [propext, Quot.sound]
+'Saturation.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation.split_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation.outside_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Saturation.last_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 one line, anchors 2 factor 87659409079/34359738368
 one line, anchors 3 factor 243650874405/68719476736
 segments 50 checks 98 slope monotonicity OK
@@ -59,3 +69,6 @@ XZ block costs for 1,2,3,4 retained images [12, 20, 33, 35]
 YZ block costs for 1,2,3,4 retained images [12, 20, 33, 35]
 ZZ block costs for 1,2,3,4 retained images [16, 28, 48, 49]
 two-coordinate rounding identities l=1..1000
+tight local rows by empty-label count and Q witness [((2, 'c'), 88), ((2, 'ca'), 64), ((3, 'c'), 168), ((3, 'ca'), 96)]
+all slice slack branches checked for k=4j+2, j=0..159
+unsaturated negative control, Q(41)=5 outside the d slice

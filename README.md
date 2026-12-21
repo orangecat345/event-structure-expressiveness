@@ -30,7 +30,7 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 **[Four copies cost exactly 81 codes](lift/README.md)** The result holds for arbitrary joint encoding of $X,Y$ mixtures under strict convergence. Two independent searches test a two-copy inequality on the 741 remaining axis pairs. [Five copies](lift/five.md) need 223 to 243 codes. [Lean lemmas](lift/Lift.lean) · [Standard checks](lift/results.txt) · [Extended checks](lift/extended.txt).
 
-**[Two systems with two surviving starts](recovery/pair.md)** Arbitrary joint codes require 15, 20 and 28 states for $XX,XZ,ZZ$. [Residue bounds](recovery/residues.md) determine the two-copy costs of $X,Y$ mixtures at all odd multiplicities and all multiples of four.
+**[Two systems with two surviving starts](recovery/pair.md)** Arbitrary joint codes require 15, 20 and 28 states for $XX,XZ,ZZ$. The [exact formula](recovery/residues.md) for any pair from $X,Y$ is $M_{4j+r}=25j+(0,9,15,21)_r$. [Saturation and parity](recovery/saturation.md) rule out the last missing cost, even with extra starts.
 
 **[How many initial states must survive?](recovery/reserve.md)** Reaching a normalized cost of $5/2$ requires a retained information rate of at least $1/5$ bit per copy. With correlated starts and local updates the [exact curve](recovery/factor.md) reaches that cost at one bit. A [minimal 13-code example](recovery/patterns.md) rules out a direct count of all label patterns.
 
