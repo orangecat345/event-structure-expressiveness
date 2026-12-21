@@ -6,10 +6,12 @@ import experiment
 import pattern
 import reserve
 import factor
+import pairs
+import residues
 
 if __name__=='__main__':
     if not __debug__:raise RuntimeError('Enable assertions')
-    for arg in ('--version','Recovery.lean','Factor.lean'):
+    for arg in ('--version','Recovery.lean','Factor.lean','Pair.lean'):
         out=subprocess.check_output(['lean',arg],cwd=Path(__file__).parent,encoding='utf8')
         if 'warning:' in out or 'sorryAx' in out:raise RuntimeError(out)
         print(out,end='')
@@ -18,3 +20,5 @@ if __name__=='__main__':
     pattern.witness()
     reserve.verify()
     factor.verify()
+    pairs.verify()
+    residues.verify()

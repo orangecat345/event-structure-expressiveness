@@ -8,6 +8,13 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Recovery.one_line_Z' does not depend on any axioms
 'LocalFactor.capacity' depends on axioms: [propext, Quot.sound]
 'LocalFactor.rectangle' depends on axioms: [propext, Quot.sound]
+'TwoRoots.reverse_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRoots.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRoots.select_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRoots.two_anchor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRoots.mixed_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRoots.reverse_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoRoots.three_anchor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
 one line, anchors 2 factor 87659409079/34359738368
 one line, anchors 3 factor 243650874405/68719476736
 segments 50 checks 98 slope monotonicity OK
@@ -39,3 +46,16 @@ symmetric X pair: two three-code supports, one common code
 capacity strict rational checks 1412
 binary incidence model, m 2 n 3 relations 2040 tight 125
 binary incidence model, m 3 n 3 relations 16320 tight 729
+X axis cap 6 partitions 11904 minimum 152 match/overlap [((False, False), 4), ((False, True), 1752), ((True, True), 4)]
+Z axis cap 8 partitions 372 minimum 8 match/overlap [((False, True), 36)]
+XZ no compatible pair
+Z axis cap 9 partitions 4132 minimum 8 match/overlap [((False, True), 116), ((True, True), 8)]
+XX axis pairs up to exchange 20 closures rejected 20
+ZZ axis pairs up to exchange 36 closures rejected 144
+XX block costs for 1,2,3,4 retained images [9, 15, 21, 25]
+XY block costs for 1,2,3,4 retained images [9, 15, 21, 25]
+YY block costs for 1,2,3,4 retained images [9, 15, 21, 25]
+XZ block costs for 1,2,3,4 retained images [12, 20, 33, 35]
+YZ block costs for 1,2,3,4 retained images [12, 20, 33, 35]
+ZZ block costs for 1,2,3,4 retained images [16, 28, 48, 49]
+two-coordinate rounding identities l=1..1000

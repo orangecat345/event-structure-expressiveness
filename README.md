@@ -22,6 +22,8 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 ## Follow-up studies
 
+**[Two systems with two surviving starts](recovery/pair.md)** Arbitrary joint codes require 15, 20 and 28 states for $XX,XZ,ZZ$. [Residue bounds](recovery/residues.md) determine the two-copy costs of $X,Y$ mixtures at all odd multiplicities and all multiples of four.
+
 **[How many initial states must survive?](recovery/reserve.md)** Reaching a normalized cost of $5/2$ requires a retained information rate of at least $1/5$ bit per copy. With correlated starts and local updates the [exact curve](recovery/factor.md) reaches that cost at one bit. A [minimal 13-code example](recovery/patterns.md) rules out a direct count of all label patterns.
 
 **[Strict separation via recovery](recovery/README.md)**. A random order of choosing witnesses resolves the open $5/2$ endpoint for the four-event example. A [general theorem](recovery/general.md) applies to mixtures with a synchronising CSP example and its event-structure and process-algebra presentations. [Sharper bounds](recovery/sharpen.md) · [Lean](recovery/Recovery.lean) · [Checks](recovery/results.txt).

@@ -20,6 +20,8 @@
 
 ## 研究续稿
 
+**[两份系统保留两个起点像](recovery/pair.md)** 任意联合编码下 $XX,XZ,ZZ$ 恰需 15、20、28 码。[两份余数定理](recovery/residues.md)已给出 $X,Y$ 混合在所有奇数和 4 的倍数处的精确最优值。
+
 **[起点信息率的门槛](recovery/reserve.md)** 达到 $5/2$ 至少每份保留 $1/5$ 位起点信息。允许起点相关、各份独立更新时，[整条曲线](recovery/factor.md)在每份 1 位处首次到达平台。[13 码最小反例](recovery/patterns.md)说明不能直接按全部标签组合计数。
 
 **[四事件系统突破 5/2](recovery/README.md)** 固定待恢复位置数，随机选择先恢复的坐标。两条互补的熵界给出无条件分离。[一般定理](recovery/general.md)也适用于三事件 $Y$ 及同步 CSP、扩展束事件结构、进程代数共同表示的 $Z$。[加强常数](recovery/sharpen.md) · [Lean](recovery/Recovery.lean) · [验证记录](recovery/results.txt)。

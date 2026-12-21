@@ -1,0 +1,7 @@
+RUP checker controls: 1 accepted, 7 rejected
+XX 2 roots 8544 variables 1032756 clauses sha256 d198cc03810eb751574a9533273a63c6808f6e817307feec3bd9af2af24a1b10
+VERIFIED initial=1032756 added=105541 hints=286938 empty=1
+XZ 2 roots 8608 variables 1034492 clauses sha256 5273786e163e7651f071119de121570474f292f47402bfc6212e54481517a0f2
+VERIFIED initial=1034492 added=49437 hints=106390 empty=1
+ZZ 2 roots 8992 variables 1036184 clauses sha256 181514879fc5c8362f3b5f8773fca5f5a064f8d6be5a2974d21a39ce25da3cfb
+VERIFIED initial=1036184 added=23951 hints=51877 empty=1
