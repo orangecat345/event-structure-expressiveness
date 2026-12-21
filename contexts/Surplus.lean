@@ -5,16 +5,15 @@ variable {Q : Type}
 
 def skip (i j : Nat) := if j < i then j else j+1
 
-theorem retained_bound (m d k e : Nat) (pos : 0 < m)
+theorem row_bound (m : Nat)
     (codes blocked S : List Q) (tag : Q → Nat) (f : Nat → Q → Q)
-    (total : codes.length = m*k+e)
-    (bd : blocked.length = d*k) (nd : blocked.Nodup) (sub : blocked ⊆ codes)
-    (survive : k ≤ S.length + e) (sd : S.Nodup)
+    (nd : blocked.Nodup) (sub : blocked ⊆ codes)
+    (sd : S.Nodup)
     (reach : ∀ x ∈ S, ∀ i < m, f i x ∈ codes)
     (avoid : ∀ x ∈ S, ∀ i < m, i ≠ tag x → f i x ∉ blocked)
     (inj : ∀ x ∈ S, ∀ y ∈ S, ∀ i < m, ∀ j < m,
       f i x = f j y → i=j ∧ x=y) :
-    (d-1)*k ≤ m*e := by
+    blocked.length + (m-1)*S.length ≤ codes.length := by
   let row (x : Q) := (List.range (m-1)).map (fun j => f (skip (tag x) j) x)
   have mem (x a : Q) (ha : a ∈ row x) :
       ∃ j < m-1, f (skip (tag x) j) x = a := by
@@ -59,12 +58,47 @@ theorem retained_bound (m d k e : Nat) (pos : 0 < m)
     | cons x l ih =>
       rw [List.flatMap_cons,List.length_append,ih,List.length_cons,Nat.mul_add]
       simp [row,Nat.add_comm]
-  rw [List.length_append,count,bd,total] at cap
+  simpa [count] using cap
+
+theorem retained_bound (m d k e : Nat) (pos : 0 < m)
+    (codes blocked S : List Q) (tag : Q → Nat) (f : Nat → Q → Q)
+    (total : codes.length = m*k+e)
+    (bd : blocked.length = d*k) (nd : blocked.Nodup) (sub : blocked ⊆ codes)
+    (survive : k ≤ S.length + e) (sd : S.Nodup)
+    (reach : ∀ x ∈ S, ∀ i < m, f i x ∈ codes)
+    (avoid : ∀ x ∈ S, ∀ i < m, i ≠ tag x → f i x ∉ blocked)
+    (inj : ∀ x ∈ S, ∀ y ∈ S, ∀ i < m, ∀ j < m,
+      f i x = f j y → i=j ∧ x=y) :
+    (d-1)*k ≤ m*e := by
+  have cap := row_bound m codes blocked S tag f nd sub sd reach avoid inj
+  rw [bd,total] at cap
   have h := Nat.mul_le_mul_left (m-1) survive
   rw [Nat.mul_add,Nat.sub_mul m 1 k,Nat.sub_mul m 1 e, Nat.one_mul, Nat.one_mul] at h
   have h₁ : k ≤ m*k := by simpa using Nat.mul_le_mul_right k pos
   have h₂ : e ≤ m*e := by simpa using Nat.mul_le_mul_right e pos
   rw [Nat.sub_mul,Nat.one_mul]
+  omega
+
+theorem prime_bound (m l k e x : Nat) (large : 2 ≤ m) (spare : x ≤ e)
+    (codes blocked S : List Q) (tag : Q → Nat) (f : Nat → Q → Q)
+    (total : codes.length = (m+l)*k+e)
+    (bd : blocked.length = m*k+x) (nd : blocked.Nodup) (sub : blocked ⊆ codes)
+    (survive : k ≤ S.length + x) (sd : S.Nodup)
+    (reach : ∀ x ∈ S, ∀ i < m, f i x ∈ codes)
+    (avoid : ∀ x ∈ S, ∀ i < m, i ≠ tag x → f i x ∉ blocked)
+    (inj : ∀ x ∈ S, ∀ y ∈ S, ∀ i < m, ∀ j < m,
+      f i x = f j y → i=j ∧ x=y) :
+    (m-1-l)*k ≤ (m-1)*e := by
+  have cap := row_bound m codes blocked S tag f nd sub sd reach avoid inj
+  rw [bd,total] at cap
+  have h := Nat.mul_le_mul_left (m-1) survive
+  have ex := Nat.mul_le_mul_left (m-2) spare
+  have sx : m-1 = (m-2)+1 := by omega
+  rw [Nat.mul_add] at h
+  have hx : (m-1)*x = (m-2)*x + x := by rw [sx,Nat.add_mul,Nat.one_mul]
+  have he : (m-1)*e = (m-2)*e + e := by rw [sx,Nat.add_mul,Nat.one_mul]
+  rw [Nat.add_mul] at cap
+  rw [Nat.sub_mul (m-1) l k]
   omega
 
 theorem odd_four (k u a b c d : Nat) (odd : k = 2*u+1)
@@ -73,5 +107,6 @@ theorem odd_four (k u a b c d : Nat) (odd : k = 2*u+1)
     2*k < a+b+c+d := by omega
 
 #print axioms retained_bound
+#print axioms prime_bound
 #print axioms odd_four
 end Surplus

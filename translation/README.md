@@ -1,5 +1,7 @@
 # 事件结构和进程项之间的表示定理
 
+**[三步素事件结构与起点合并](../contexts/prime_surplus.md)。** 20 个可见事件、20 个独立方形的例子有 $b=6<\iota=19/3<M=7$。发生位投影、启用关系和独立性在静态同步表示中保持。
+
 [四事件反例与谱分离](separation.md) · [双向算法](translate.py) · [逆向重建](inverse.py) · [Lean](Translation.lean) · [复核记录](results.txt) · [MITNC-1.0](../LICENSE)
 
 **单起点谱的可表示测试。** [层图构造](../contexts/static.md)用最长五步的素事件结构，或最长六步且只读原始标志的稳定束事件结构，得到静态 CSP 和带通信封装的进程代数背景。[七事件顺序树](../contexts/minimum.md)给出没有本地方形也会出现严格谱分离的例子。

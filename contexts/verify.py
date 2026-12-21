@@ -12,6 +12,7 @@ import graphs
 import compact
 import raw_compact
 import surplus
+import prime_surplus
 import grouped
 import grouped_finite
 
@@ -31,6 +32,7 @@ def check():
     compact.check()
     raw_compact.check()
     surplus.check()
+    prime_surplus.check()
     grouped.check()
     grouped_finite.check()
     tree.check()

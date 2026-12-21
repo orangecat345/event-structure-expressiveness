@@ -25,6 +25,7 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Compact.compatible_joint' depends on axioms: [Quot.sound]
 'Compact.split_joint' does not depend on any axioms
 'Surplus.retained_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Surplus.prime_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Surplus.odd_four' depends on axioms: [propext, Quot.sound]
 'Grouped.all_slots' depends on axioms: [propext]
 'Grouped.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -82,6 +83,10 @@ raw Z columns 62 pairs 1891 costs (8, 226, 17) combined 251 separate 252
 Surplus D(4,2): 15 events, 53 words, k=2 keep=False starts=4 codes=8 guard/update keys=1118/80
 Surplus D(4,2): 15 events, 53 words, k=4 keep=True starts=4 codes=17 guard/update keys=2200/145
 Surplus tables: 320 replays m=4..10, d=2..floor(m/2), k=1..10, both models
+Prime D(4,2): events=20 words=78 classes=41 swaps=20 processes=166 offers=332
+Prime D(4,2): k=3 keep=True 3 starts 19 codes guard/update=1329/165
+Prime D(4,2): k=2 keep=False 4 starts 12 codes guard/update=1046/134
+Prime D: 144 tables with all fresh keys and all marked swaps
 Grouped ordinary test g/r/k=1/4/2 layers=3 markers=0+1 events=15 sum of local word counts=202 M=3
 Grouped ordinary test g/r/k=2/3/2 layers=12 markers=594+132 events=1525 sum of local word counts=23628 M=5
 Grouped ordinary test g/r/k=1/4/3 layers=8 markers=0+196 events=425 sum of local word counts=8624 M=4
