@@ -1,0 +1,274 @@
+{
+  "rows": {
+    "PES_live": {
+      "languages": 41,
+      "local": 0,
+      "canonical": 0,
+      "cost_triples": {
+        "1,1,1": 1,
+        "2,2,2": 16,
+        "3,3,3": 24
+      }
+    },
+    "BES": {
+      "languages": 60,
+      "local": 0,
+      "canonical": 0,
+      "cost_triples": {
+        "1,1,1": 8,
+        "2,2,2": 28,
+        "3,3,3": 24
+      }
+    },
+    "DES": {
+      "languages": 63,
+      "local": 0,
+      "canonical": 0,
+      "cost_triples": {
+        "1,1,1": 8,
+        "2,2,2": 31,
+        "3,3,3": 24
+      }
+    },
+    "EBES": {
+      "languages": 182,
+      "local": 0,
+      "canonical": 0,
+      "cost_triples": {
+        "1,1,1": 8,
+        "2,2,2": 70,
+        "3,3,3": 102,
+        "4,4,4": 2
+      }
+    },
+    "SES": {
+      "languages": 63,
+      "local": 0,
+      "canonical": 0,
+      "cost_triples": {
+        "1,1,1": 8,
+        "2,2,2": 31,
+        "3,3,3": 24
+      }
+    },
+    "grow": {
+      "languages": 355,
+      "local": 0,
+      "canonical": 0,
+      "cost_triples": {
+        "1,1,1": 8,
+        "2,2,2": 85,
+        "3,3,3": 222,
+        "4,4,4": 40
+      }
+    },
+    "dynamic": {
+      "languages": 502,
+      "local": 18,
+      "canonical": 18,
+      "cost_triples": {
+        "1,1,1": 8,
+        "2,2,2": 109,
+        "2,3,3": 18,
+        "3,3,3": 321,
+        "4,4,4": 46
+      }
+    },
+    "CDES": {
+      "languages": 560,
+      "local": 6,
+      "canonical": 6,
+      "cost_triples": {
+        "1,1,1": 8,
+        "2,2,2": 115,
+        "2,3,3": 6,
+        "3,3,3": 361,
+        "4,4,4": 70
+      }
+    },
+    "Guarded": {
+      "languages": 1000,
+      "local": 60,
+      "canonical": 104,
+      "cost_triples": {
+        "1,1,1": 8,
+        "2,2,2": 124,
+        "2,2,3": 6,
+        "2,3,3": 18,
+        "3,3,3": 586,
+        "3,3,4": 36,
+        "3,4,4": 42,
+        "4,4,4": 178,
+        "4,4,5": 2
+      }
+    },
+    "CSP_ext": {
+      "languages": 1000,
+      "local": 60,
+      "canonical": 104,
+      "cost_triples": {
+        "1,1,1": 8,
+        "2,2,2": 124,
+        "2,2,3": 6,
+        "2,3,3": 18,
+        "3,3,3": 586,
+        "3,3,4": 36,
+        "3,4,4": 42,
+        "4,4,4": 178,
+        "4,4,5": 2
+      }
+    },
+    "PA_delta": {
+      "languages": 1000,
+      "local": 60,
+      "canonical": 104,
+      "cost_triples": {
+        "1,1,1": 8,
+        "2,2,2": 124,
+        "2,2,3": 6,
+        "2,3,3": 18,
+        "3,3,3": 586,
+        "3,3,4": 36,
+        "3,4,4": 42,
+        "4,4,4": 178,
+        "4,4,5": 2
+      }
+    }
+  },
+  "witnesses": [
+    {
+      "cost": [
+        2,
+        2,
+        3
+      ],
+      "words": [
+        "",
+        "a",
+        "ab",
+        "abc",
+        "ac",
+        "acb",
+        "b",
+        "ba",
+        "bc",
+        "bca"
+      ],
+      "models": [
+        "Guarded",
+        "CSP_ext",
+        "PA_delta"
+      ],
+      "CSP": "(a -> (b -> (c -> STOP) [] c -> (b -> STOP)) [] b -> (a -> STOP [] c -> (a -> STOP)))",
+      "PA": "(a . (b . (c . delta) + c . (b . delta)) + b . (a . delta + c . (a . delta)))"
+    },
+    {
+      "cost": [
+        2,
+        3,
+        3
+      ],
+      "words": [
+        "",
+        "a",
+        "ab",
+        "abc",
+        "ac",
+        "acb",
+        "b",
+        "bc",
+        "bca"
+      ],
+      "models": [
+        "dynamic",
+        "CDES",
+        "Guarded",
+        "CSP_ext",
+        "PA_delta"
+      ],
+      "CSP": "(a -> (b -> (c -> STOP) [] c -> (b -> STOP)) [] b -> (c -> (a -> STOP)))",
+      "PA": "(a . (b . (c . delta) + c . (b . delta)) + b . (c . (a . delta)))"
+    },
+    {
+      "cost": [
+        3,
+        3,
+        4
+      ],
+      "words": [
+        "",
+        "a",
+        "ab",
+        "abc",
+        "b",
+        "ba",
+        "bc",
+        "c",
+        "ca",
+        "cab"
+      ],
+      "models": [
+        "Guarded",
+        "CSP_ext",
+        "PA_delta"
+      ],
+      "CSP": "(a -> (b -> (c -> STOP)) [] b -> (a -> STOP [] c -> STOP) [] c -> (a -> (b -> STOP)))",
+      "PA": "(a . (b . (c . delta)) + b . (a . delta + c . delta) + c . (a . (b . delta)))"
+    },
+    {
+      "cost": [
+        3,
+        4,
+        4
+      ],
+      "words": [
+        "",
+        "a",
+        "ab",
+        "abc",
+        "ac",
+        "b",
+        "ba",
+        "bc",
+        "c",
+        "ca"
+      ],
+      "models": [
+        "Guarded",
+        "CSP_ext",
+        "PA_delta"
+      ],
+      "CSP": "(a -> (b -> (c -> STOP) [] c -> STOP) [] b -> (a -> STOP [] c -> STOP) [] c -> (a -> STOP))",
+      "PA": "(a . (b . (c . delta) + c . delta) + b . (a . delta + c . delta) + c . (a . delta))"
+    },
+    {
+      "cost": [
+        4,
+        4,
+        5
+      ],
+      "words": [
+        "",
+        "a",
+        "ab",
+        "abc",
+        "ac",
+        "b",
+        "ba",
+        "bc",
+        "bca",
+        "c",
+        "ca",
+        "cab",
+        "cb"
+      ],
+      "models": [
+        "Guarded",
+        "CSP_ext",
+        "PA_delta"
+      ],
+      "CSP": "(a -> (b -> (c -> STOP) [] c -> STOP) [] b -> (a -> STOP [] c -> (a -> STOP)) [] c -> (a -> (b -> STOP) [] b -> STOP))",
+      "PA": "(a . (b . (c . delta) + c . delta) + b . (a . delta + c . (a . delta)) + c . (a . (b . delta) + b . delta))"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Construction.support' depends on axioms: [propext]
+'Construction.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Construction.block' depends on axioms: [propext, Quot.sound]
+'Construction.address' depends on axioms: [propext, Quot.sound]
+'Construction.selectLeft' depends on axioms: [propext, Quot.sound]
+'Construction.selectRight' depends on axioms: [propext, Quot.sound]
+'Construction.suffix' depends on axioms: [propext, Quot.sound]
+'Construction.triple' does not depend on any axioms
+'Construction.forced' depends on axioms: [propext]
+'Construction.attainable' does not depend on any axioms
+WaitMerge/NatSplit 1..10
+fifo 2 2 (5, 3, 1, 32)
+fifo 4 2 (7, 3, 1, 112)
+fifo 4 4 (9, 3, 1, 384)
+fifo 2 8 (11, 3, 1, 1664)
+fifo 8 8 (17, 3, 1, 81920)
+route 2 2 (5, 3, 1, 32)
+route 4 2 (7, 3, 1, 112)
+route 4 4 (9, 3, 1, 384)
+route 2 8 (11, 3, 1, 1664)
+route 8 8 (17, 3, 1, 81920)
+fifo1-fixed [(2, 4, 2)]
+fifo1-multi [(2, 4, 2), (3, 3, 1)]
+fifo2-fixed [(2, 4, 2)]
+fifo2-multi [(2, 4, 2), (3, 3, 1)]
+fifo3-fixed [(3, 4, 2)]
+fifo3-multi [(3, 4, 2), (4, 3, 1)]
+fifo4-fixed [(3, 4, 2)]
+fifo4-multi [(3, 4, 2), (5, 3, 1)]
+fifo5-fixed [(3, 6, 3), (4, 4, 2)]
+fifo5-multi [(3, 6, 3), (4, 4, 2), (6, 3, 1)]
+fifo6-fixed [(3, 6, 3), (4, 4, 2)]
+fifo6-multi [(3, 6, 3), (4, 4, 2), (7, 3, 1)]
+route1-fixed [(2, 4, 2)]
+route1-multi [(2, 4, 2), (3, 3, 1)]
+route2-fixed [(3, 4, 2)]
+route2-multi [(3, 4, 2), (4, 3, 1)]
+route3-fixed [(3, 4, 2)]
+route3-multi [(3, 4, 2), (5, 3, 1)]
+route4-fixed [(4, 4, 2)]
+route4-multi [(4, 4, 2), (5, 3, 1)]
+route5-fixed [(4, 6, 2), (5, 4, 2)]
+route5-multi [(4, 4, 2), (7, 3, 1)]
+route6-fixed [(4, 6, 3), (5, 6, 2), (6, 4, 2)]
+route6-multi [(4, 4, 2), (7, 3, 1)]
+Checked 43 controllers on 24 fronts
+PES_live 41 0 0
+BES 60 0 0
+DES 63 0 0
+EBES 182 0 0
+SES 63 0 0
+grow 355 0 0
+dynamic 502 18 18
+CDES 560 6 6
+Guarded 1000 60 104
+CSP_ext 1000 60 104
+PA_delta 1000 60 104
+P,Q bisimulation pairs 8 prefixes 9 free/diamond 2 3
+Chain pairs and masks 225
+Optimal K by budget (4,3) [12, 6, 4, 2, 2, 1]
+Repeated (4,3), two flags per copy on average, checked 1..20
+Lengths 4,3 masks (0, 0) K 12
+Lengths 4,3 masks (2, 2) K 4
+Lengths 4,3 masks (7, 3) K 1
+K <= 1 256 ['Gab,Gac,Gca,Gcb']
+K <= 2 4032 ['Gac', 'Gca', 'Gcb', 'Uba', 'Ubc', 'Uca']

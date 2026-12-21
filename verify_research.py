@@ -42,3 +42,4 @@ if __name__=='__main__':
     compare(d,output,True)
     compare('concurrency',run('concurrency',*py,'verify.py'),True)
     compare('spectrum',run('spectrum',*py,'verify.py'),True)
+    compare('construction',run('construction',*py,'verify.py'),True)

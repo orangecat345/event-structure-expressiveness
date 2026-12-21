@@ -20,6 +20,10 @@
 
 ## 研究续稿
 
+**[五类控制结构的最优构造](construction/README.md)** 包含两类收集协议的通式、三步协议的 24 组完整前沿及[43 张可执行表](construction/fronts.json)。五路选择与合并每步只翻一位时，最小位宽恰为 7。
+
+**[事件结构、CSP 与进程代数](construction/models.md)** 给出独立链的精确存储与观察定理、共享预算下的 $\sqrt{12}$ 渐近例子和三事件强制记录证明，比较 1,000 个语言的汇合代价。[Lean 引理](construction/Construction.lean) · [复跑记录](construction/results.txt)。
+
 **[真实单起点的渐近成本](spectrum/slice-loss.md)** 递归切片中若到达汇合终点时不合并背景码，可证明增长因子至少为 $2.548$。两张反例表说明正确性本身不保证这一条件。
 
 **[多起点费用与最小谱点](spectrum/multi.md)** 同一张五码表可以从两个起点分别汇合。[有理数证书](spectrum/transport.json)证明归一化下界恰为 $5/2$。单起点的渐近成本仍待确定。
