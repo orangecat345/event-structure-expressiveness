@@ -1,0 +1,22 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Translation.canonical' does not depend on any axioms
+'Translation.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Translation.separation' does not depend on any axioms
+'Translation.transfer' does not depend on any axioms
+'Translation.forced' depends on axioms: [propext, Quot.sound]
+'Translation.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Translation.outside' does not depend on any axioms
+'Translation.amplification' depends on axioms: [propext, Quot.sound]
+Marked contracts {'both': 1049, 'flat': 63, 'neither': 863, 'pure': 394}
+Prime [{'posets': 1, 'prime': 1}, {'posets': 3, 'prime': 4}, {'posets': 19, 'prime': 41}, {'posets': 219, 'prime': 916}]
+PES_live 41 {'both': 32, 'flat': 9} {}
+BES 60 {'both': 51, 'flat': 9} {}
+DES 63 {'both': 51, 'flat': 9, 'neither': 3} {}
+EBES 182 {'both': 146, 'flat': 36} {}
+SES 63 {'both': 51, 'flat': 9, 'neither': 3} {}
+grow 355 {'both': 220, 'flat': 36, 'neither': 60, 'pure': 39} {}
+dynamic 502 {'both': 319, 'flat': 36, 'neither': 90, 'pure': 57} {'neither': 6, 'pure': 12}
+CDES 560 {'both': 292, 'flat': 36, 'neither': 172, 'pure': 60} {'pure': 6}
+Guarded 1000 {'both': 477, 'flat': 36, 'neither': 322, 'pure': 165} {'neither': 36, 'pure': 24}
+Z: exact incidence 6, blind codes 3 -> 4
+Z: checked shared tables k=1..64, M_k=ceil(7k/2)

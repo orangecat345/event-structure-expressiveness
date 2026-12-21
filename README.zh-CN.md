@@ -20,6 +20,8 @@
 
 ## 研究续稿
 
+**[事件结构与 CSP、进程代数的双向表示](translation/README.md)** 对静态同步和无通信嵌套项给出精确判据，证明在相同观察接口下保留并发方形与资源谱。[四事件 EBES](translation/separation.md) 展示普通强互模拟下的严格汇合成本分离，多起点成本恰为 $\lceil7k/2\rceil$。[双向工具](translation/roundtrip.py) · [Lean 引理](translation/Translation.lean) · [复跑记录](translation/results.txt)。
+
 **[五类控制结构的最优构造](construction/README.md)** 包含两类收集协议的通式、三步协议的 24 组完整前沿及[43 张可执行表](construction/fronts.json)。五路选择与合并每步只翻一位时，最小位宽恰为 7。
 
 **[事件结构、CSP 与进程代数](construction/models.md)** 给出独立链的精确存储与观察定理、共享预算下的 $\sqrt{12}$ 渐近例子和三事件强制记录证明，比较 1,000 个语言的汇合代价。[Lean 引理](construction/Construction.lean) · [复跑记录](construction/results.txt)。

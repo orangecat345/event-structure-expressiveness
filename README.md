@@ -22,6 +22,8 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 ## Follow-up studies
 
+**[Representation across event structures, CSP and process algebra](translation/README.md)**. Exact tests for static synchronisation and nested interleaving preserve marked diamonds and the resource spectrum under matching observations. A [four-event extended bundle structure](translation/separation.md) separates ordinary strong bisimulation from strict convergence costs. Its multi-start cost is $\lceil 7k/2\rceil$. [Round trips](translation/roundtrip.py) · [Lean lemmas](translation/Translation.lean) · [Checks](translation/results.txt).
+
 **[Optimal controllers](construction/README.md) and [event structures, CSP and process algebra](construction/models.md)**. The notes in Chinese give 24 exact Pareto frontiers, including a seven-bit optimum for unit transitions on the five-way routing protocol. A chain product theorem gives an exact asymptotic cost of $\sqrt{12}$ for a shared observation budget. The model comparison covers 1,000 three-event languages and distinguishes trace preservation from mandatory internal convergence. [Witness tables](construction/fronts.json) · [Lean lemmas](construction/Construction.lean) · [Checks](construction/results.txt).
 
 **[A conditional bound for single-start systems](spectrum/slice-loss.md)** Injective endpoint maps on a recursive chain of slices imply a growth factor of at least $2.548$. Two verified examples show why injectivity needs proof.

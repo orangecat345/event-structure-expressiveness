@@ -1,0 +1,316 @@
+{
+  "examples": {
+    "X": {
+      "CSP_leaves": {
+        "acd": "(c -> a -> STOP [] d -> a -> c -> STOP)",
+        "bcd": "((b -> STOP [] c -> b -> STOP) [] d -> c -> STOP)"
+      },
+      "PA_leaves_before_offer_renaming": {
+        "acd": "(c . a . delta + d . a . c . delta)",
+        "bcd": "((b . delta + c . b . delta) + d . c . delta)"
+      },
+      "incidence": 6,
+      "marks": [
+        [
+          "c",
+          "a",
+          "b"
+        ]
+      ],
+      "maximal": [
+        "b",
+        "dac",
+        "cab",
+        "cba"
+      ],
+      "pure_CSP": "(b -> STOP [] (c -> (a -> STOP ||| b -> STOP) [] d -> a -> c -> STOP))",
+      "pure_PA": "(b . delta + (c . (a . delta || b . delta) + d . a . c . delta))",
+      "reverse": {
+        "BES": false,
+        "CDES": true,
+        "DES": false,
+        "EBES": false,
+        "PES": false
+      },
+      "uncovered": []
+    },
+    "Y": {
+      "marks": [
+        [
+          "a",
+          "b",
+          "c"
+        ]
+      ],
+      "maximal": [
+        "abc",
+        "acb",
+        "bca"
+      ],
+      "pure_CSP": "(a -> (b -> STOP ||| c -> STOP) [] b -> c -> a -> STOP)",
+      "pure_PA": "(a . (b . delta || c . delta) + b . c . a . delta)",
+      "reverse": {
+        "BES": false,
+        "CDES": true,
+        "DES": false,
+        "EBES": false,
+        "PES": false
+      },
+      "uncovered": [
+        [
+          "forbid",
+          "ba"
+        ],
+        [
+          "forbid",
+          "c"
+        ]
+      ]
+    },
+    "Z": {
+      "CSP_leaves": {
+        "acd": "d -> (a -> STOP [] c -> STOP)",
+        "bcd": "(b -> STOP [] d -> (b -> c -> STOP [] c -> STOP))"
+      },
+      "PA_leaves_before_offer_renaming": {
+        "acd": "d . (a . delta + c . delta)",
+        "bcd": "(b . delta + d . (b . c . delta + c . delta))"
+      },
+      "free": {
+        "": 0,
+        "b": 1,
+        "d": 2,
+        "da": 0,
+        "dab": 1,
+        "db": 2,
+        "dba": 0,
+        "dbc": 1,
+        "dc": 1
+      },
+      "incidence": 6,
+      "marks": [
+        [
+          "d",
+          "a",
+          "b"
+        ]
+      ],
+      "maximal": [
+        "b",
+        "dab",
+        "dba",
+        "dbc",
+        "dc"
+      ],
+      "pure_CSP": null,
+      "pure_PA": null,
+      "reverse": {
+        "BES": false,
+        "CDES": true,
+        "DES": false,
+        "EBES": true,
+        "PES": false
+      },
+      "strict": {
+        "": 0,
+        "b": 1,
+        "d": 2,
+        "da": 0,
+        "dab": 1,
+        "db": 3,
+        "dba": 1,
+        "dbc": 0,
+        "dc": 1
+      },
+      "uncovered": []
+    },
+    "either": {
+      "marks": [
+        [
+          "",
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "b",
+          "c"
+        ],
+        [
+          "b",
+          "a",
+          "c"
+        ]
+      ],
+      "maximal": [
+        "abc",
+        "acb",
+        "bac",
+        "bca"
+      ],
+      "pure_CSP": null,
+      "pure_PA": null,
+      "reverse": {
+        "BES": false,
+        "CDES": true,
+        "DES": true,
+        "EBES": false,
+        "PES": false
+      },
+      "uncovered": [
+        [
+          "forbid",
+          "c"
+        ]
+      ]
+    },
+    "join": {
+      "CSP_leaves": {
+        "ac": "a -> c -> STOP",
+        "bc": "b -> c -> STOP"
+      },
+      "PA_leaves_before_offer_renaming": {
+        "ac": "a . c . delta",
+        "bc": "b . c . delta"
+      },
+      "incidence": 4,
+      "marks": [
+        [
+          "",
+          "a",
+          "b"
+        ]
+      ],
+      "maximal": [
+        "abc",
+        "bac"
+      ],
+      "pure_CSP": null,
+      "pure_PA": null,
+      "reverse": {
+        "BES": true,
+        "CDES": true,
+        "DES": true,
+        "EBES": true,
+        "PES": true
+      },
+      "uncovered": []
+    }
+  },
+  "marked": {
+    "both": 1049,
+    "flat": 63,
+    "neither": 863,
+    "pure": 394
+  },
+  "prime": [
+    {
+      "posets": 1,
+      "prime": 1
+    },
+    {
+      "posets": 3,
+      "prime": 4
+    },
+    {
+      "posets": 19,
+      "prime": 41
+    },
+    {
+      "posets": 219,
+      "prime": 916
+    }
+  ],
+  "three": {
+    "BES": {
+      "count": 60,
+      "storage_gap": {},
+      "targets": {
+        "both": 51,
+        "flat": 9
+      }
+    },
+    "CDES": {
+      "count": 560,
+      "storage_gap": {
+        "pure": 6
+      },
+      "targets": {
+        "both": 292,
+        "flat": 36,
+        "neither": 172,
+        "pure": 60
+      }
+    },
+    "DES": {
+      "count": 63,
+      "storage_gap": {},
+      "targets": {
+        "both": 51,
+        "flat": 9,
+        "neither": 3
+      }
+    },
+    "EBES": {
+      "count": 182,
+      "storage_gap": {},
+      "targets": {
+        "both": 146,
+        "flat": 36
+      }
+    },
+    "Guarded": {
+      "count": 1000,
+      "storage_gap": {
+        "neither": 36,
+        "pure": 24
+      },
+      "targets": {
+        "both": 477,
+        "flat": 36,
+        "neither": 322,
+        "pure": 165
+      }
+    },
+    "PES_live": {
+      "count": 41,
+      "storage_gap": {},
+      "targets": {
+        "both": 32,
+        "flat": 9
+      }
+    },
+    "SES": {
+      "count": 63,
+      "storage_gap": {},
+      "targets": {
+        "both": 51,
+        "flat": 9,
+        "neither": 3
+      }
+    },
+    "dynamic": {
+      "count": 502,
+      "storage_gap": {
+        "neither": 6,
+        "pure": 12
+      },
+      "targets": {
+        "both": 319,
+        "flat": 36,
+        "neither": 90,
+        "pure": 57
+      }
+    },
+    "grow": {
+      "count": 355,
+      "storage_gap": {},
+      "targets": {
+        "both": 220,
+        "flat": 36,
+        "neither": 60,
+        "pure": 39
+      }
+    }
+  }
+}
