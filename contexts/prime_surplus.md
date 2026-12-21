@@ -1,5 +1,7 @@
 # 素事件结构也会严格受益于额外起点
 
+[素结构分组背景](prime_grouped.md)测得下文的 $b$，[五步背景](projection.md)测得 $\iota$。两族测试都能保持原始读位和独立标记。
+
 [顺序版本](surplus.md) · [静态翻译](../translation/README.md) · [实例与重放](prime_surplus.py) · [Lean](Surplus.lean)
 
 令 $m\ge4$ 且 $\lceil m/2\rceil\le l\le m-2$。存在最长执行三步的有限素事件结构 $D^{\rm p}_{m,l}$，采用全部结构交换，只读原始发生位，有相同可见身份、并发标记和接口的静态 CSP 与带封装的进程代数表示。写 $c=m+l$。对每个 $k\ge1$ 有

@@ -23,6 +23,8 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 ## Follow-up studies
 
+**[The least ordinary spectral point on prime event structures](contexts/prime_grouped.md)** One sequence of prime tests with raw occurrence flags measures $b(A)$ on every prime system, including its static CSP and process-algebra presentations. [A 20-event example of depth three](contexts/prime_surplus.md) has $6=b<\iota=19/3<M=7$. [Product audit](contexts/prime_joint.py) · [Lean](contexts/PrimeGrouped.lean).
+
 **[One family measuring the minimum](contexts/grouped.md)** For every tagged object $A$ the same ordinary contexts satisfy $M(AC_s)/(s^2+1)\to b(A)$. Hence $b$ is the least ordinary spectral point on the tagged library with these tests. [A sequential 15-event system](contexts/surplus.md) has $b=4<\iota=17/4$, with exact costs for every retained size. [Finite audit](contexts/grouped_finite.py) · [Lean](contexts/Grouped.lean).
 
 **[Finite savings and growing backgrounds](contexts/compact.md)** A 16-column prime test gives 50 codes for $X$ or $Y$ instead of the separate product of 51. For $Z$ the 20-column test uses 83 versus 84. Raw-flag tests also attain the normalized minimum for mixed powers up to a ratio tending to one. [Table audit](contexts/compact.py) · [Lean](contexts/Compact.lean).

@@ -31,6 +31,12 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Grouped.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Grouped.small_block' depends on axioms: [propext, Quot.sound]
 'Grouped.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGrouped.detour' does not depend on any axioms
+'PrimeGrouped.advance' depends on axioms: [propext, Quot.sound]
+'PrimeGrouped.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGrouped.clear' depends on axioms: [propext, Quot.sound]
+'PrimeGrouped.detect' depends on axioms: [propext]
+'PrimeGrouped.first' depends on axioms: [propext, Classical.choice, Quot.sound]
 B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
 B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
 B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
@@ -93,6 +99,11 @@ Grouped ordinary test g/r/k=1/4/3 layers=8 markers=0+196 events=425 sum of local
 Grouped D(4,2): 240 cross cases, 87 contacts, 18 triples, 15 within cases, 132990 word/cell pairs
 Grouped D(4,2): G=1260 T=12693241 cross=1022353961217460502400 within=429473893709622621459600 events=860992495341744137858641
 Grouped D(4,2): 10080 single + 585 root/triples + 44 seen, M(DC)/M(C) <= 10709/2521 < 17/4
+Prime grouped single label complete: 22 events, processes/classes/words/squares/depth=(84, 281, 72966, 920, 9), M=3
+Prime grouped mixed restrictions: 48 patterns with a shared gate, all raw keys
+Joint prime test side 0 guard/update keys=9022/844
+Joint prime test side 1 guard/update keys=1670250/25938
+Prime surplus x mixed restriction: contact=4, net=(533, 603, 146012, 1852, 9), configurations=41*603=24723
 graph selectors 1 vertices 1 oriented graphs, 3 tree prefixes, 3 original prefixes, 0 compact prefixes
 graph selectors 2 vertices 3 oriented graphs, 14 tree prefixes, 21 original prefixes, 11 compact prefixes
 graph selectors 3 vertices 27 oriented graphs, 189 tree prefixes, 423 original prefixes, 153 compact prefixes

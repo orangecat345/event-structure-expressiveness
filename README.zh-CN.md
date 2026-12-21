@@ -21,6 +21,8 @@
 
 ## 研究续稿
 
+**[素事件结构的共同最小谱点](contexts/prime_grouped.md)** 同一列原始标志素结构测试能测出每个有限素事件结构的 $b$，也适用于保留并发与接口的静态 CSP 和进程代数表示。[三步、20 事件的例子](contexts/prime_surplus.md)满足 $6=b<\iota=19/3<M=7$。[联合复核](contexts/prime_joint.py) · [Lean](contexts/PrimeGrouped.lean)。
+
 **[分组表示定理](contexts/grouped.md)** 同一列单起点背景满足 $M(AC_s)/(s^2+1)\to b(A)$。在满足标签条件且包含这些背景的库中，$b$ 是普通严格谱的共同最小点。[15 事件顺序系统](contexts/surplus.md)满足 $b=4<\iota=17/4$，每个保留量的两种最优值都已求出。[有限分离核验](contexts/grouped_finite.py) · [Lean](contexts/Grouped.lean)。
 
 **[有限节省与普通背景增长率](contexts/compact.md)** 素事件结构测试在 16 列使 $X,Y$ 的联合上界为 50 码，分开相乘为 51。$Z$ 在 20 列为 83 对 84。多份混合系统用单指数规模、只读原始标志的测试可逼近最低边际成本，整体比值趋于 1。[核查](contexts/compact.py) · [Lean](contexts/Compact.lean)。

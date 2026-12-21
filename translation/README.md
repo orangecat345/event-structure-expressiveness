@@ -1,5 +1,7 @@
 # 事件结构和进程项之间的表示定理
 
+**[素结构库中的统一最小谱点](../contexts/prime_grouped.md)。** 只用单起点、原始发生位和全部结构交换，测出每个素事件结构的 $b$。相同的实验与极限可在保留参与者独立性、原事件及两种读接口的 CSP 和带封装的进程代数中实现。
+
 **[三步素事件结构与起点合并](../contexts/prime_surplus.md)。** 20 个可见事件、20 个独立方形的例子有 $b=6<\iota=19/3<M=7$。发生位投影、启用关系和独立性在静态同步表示中保持。
 
 [四事件反例与谱分离](separation.md) · [双向算法](translate.py) · [逆向重建](inverse.py) · [Lean](Translation.lean) · [复核记录](results.txt) · [MITNC-1.0](../LICENSE)
