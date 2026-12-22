@@ -24,6 +24,8 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 ## Follow-up studies
 
+[Strict multiplicativity through five copies](contexts/cube.md). Every strict controller for a mixture of the two exposure families has an orientation on which all designated signals and markers can be recovered. The dimension bound uses 13 independently checked RUP refutations.
+
 **[An exact representation by missing read links](contexts/wires.md)** For a fixed prime event structure, varying a single family of update views realizes minimax bipartite vertex covers. All retained costs are exact. [Every strict spectral point recovers the one-copy bit budget](contexts/wire_prices.md) by rounding its logarithm up. [Estimator](contexts/wires.py) · [Lean lower bound](contexts/Wires.lean).
 
 [The price of a read bit](contexts/exposure.md). Two finite prime families have strict cost $2^{1+d}$ and width-two cost 2 when the smaller hidden side has $d$ bits. [Parallel copies and spectra](contexts/exposure_order.md) give an exact minimum-budget order record, an entropy bound, and an ordering reversed by every strict spectral point over any prescribed bounded price interval.
