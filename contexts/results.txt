@@ -87,6 +87,15 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Pool.append' does not depend on any axioms
 'Pool.explicit' depends on axioms: [Classical.choice]
 'Pool.all_triggers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exposure.restore' does not depend on any axioms
+'Exposure.hidden' depends on axioms: [propext]
+'Exposure.recover' does not depend on any axioms
+'Exposure.separated' does not depend on any axioms
+'Exposure.clash' does not depend on any axioms
+'Exposure.owner' depends on axioms: [propext]
+'Exposure.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exposure.total' depends on axioms: [propext]
+'Exposure.record' depends on axioms: [Quot.sound]
 B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
 B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
 B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
@@ -193,6 +202,37 @@ Parity contact restriction: events/components/classes/words/squares/depth 104 (6
 Parity joint side 0 restricted guards/all update keys 20884 3616
 Parity joint side 1 restricted guards/all update keys 40580 122790
 Parity joint configurations 157235
+Exposure 0 1 1 events/network/widths/strict/contacts 10 (15, 49, 1156, 98, 7) [(1, 45), (2, 4)] [(2, 3), (4, 1)] 16
+Exposure 0 1 2 events/network/widths/strict/contacts 13 (22, 131, 13441, 466, 8) [(1, 115), (2, 16)] [(2, 5), (4, 3)] 160
+Exposure 0 2 1 events/network/widths/strict/contacts 12 (19, 155, 45833, 720, 9) [(1, 139), (2, 16)] [(2, 5), (4, 3)] 160
+Exposure 0 2 2 events/network/widths/strict/contacts 15 (27, 441, 710237, 3071, 10) [(1, 377), (2, 64)] [(2, 7), (4, 8), (8, 1)] 1600
+Exposure 0 2 3 events/network/widths/strict/contacts 18 (36, 1157, 9830539, 10818, 11) [(1, 965), (2, 192)] [(2, 11), (4, 17), (8, 4)] 12000
+Exposure 0 3 2 events/network/widths/strict/contacts 17 (33, 1237, 12144103, 12222, 11) [(1, 1045), (2, 192)] [(2, 11), (4, 17), (8, 4)] 12000
+Exposure 0 1 4 events/network/widths/strict/contacts 19 (39, 823, 1692763, 6015, 10) [(1, 695), (2, 128)] [(2, 17), (4, 15)] 8000
+Exposure 0 4 1 events/network/widths/strict/contacts 16 (30, 1095, 9651585, 10507, 11) [(1, 967), (2, 128)] [(2, 17), (4, 15)] 8000
+Exposure 0 3 3 events/network/widths/strict/contacts 20 (43, 3265, 184847057, 41389, 12) [(1, 2689), (2, 576)] [(2, 15), (4, 33), (8, 15), (16, 1)] 90000
+Exposure 1 1 1 events/network/widths/strict/contacts 10 (14, 53, 1270, 111, 7) [(1, 49), (2, 4)] [(2, 3), (4, 1)] 16
+Exposure 1 2 1 events/network/widths/strict/contacts 12 (17, 179, 53821, 862, 9) [(1, 163), (2, 16)] [(2, 5), (4, 3)] 160
+Exposure 1 1 2 events/network/widths/strict/contacts 13 (20, 147, 14961, 542, 8) [(1, 131), (2, 16)] [(2, 5), (4, 3)] 160
+Exposure 1 2 2 events/network/widths/strict/contacts 15 (23, 537, 844925, 3823, 10) [(1, 473), (2, 64)] [(2, 7), (4, 8), (8, 1)] 1600
+Exposure 1 2 3 events/network/widths/strict/contacts 18 (30, 1445, 11743111, 13698, 11) [(1, 1253), (2, 192)] [(2, 11), (4, 17), (8, 4)] 12000
+Exposure 1 3 2 events/network/widths/strict/contacts 17 (27, 1573, 15053847, 15650, 11) [(1, 1381), (2, 192)] [(2, 11), (4, 17), (8, 4)] 12000
+Order suffixes 1 same configurations 2 checks by choice [(0, 4), (1, 4)]
+Order suffixes 2 same configurations 32 checks by choice [(0, 128), (1, 128)]
+Order suffixes 3 same configurations 288 checks by choice [(0, 2304), (1, 2304)]
+Common postimage experiment 0 interchanges 1152
+Common postimage experiment 1 interchanges 1152
+Order bound d 1 width bits at extras 0.01/0.1/1 [0.601509, 0.03263, 0.0]
+Order bound d 4 width bits at extras 0.01/0.1/1 [0.779017, 0.422502, 0.0]
+Order bound d 16 width bits at extras 0.01/0.1/1 [0.880167, 0.672664, 0.181491]
+Order bound d 64 width bits at extras 0.01/0.1/1 [0.935951, 0.820059, 0.521483]
+Order bound d 256 width bits at extras 0.01/0.1/1 [0.966105, 0.902968, 0.732039]
+Order bound d 1024 width bits at extras 0.01/0.1/1 [0.982178, 0.948336, 0.853798]
+Exposure lower ratio 2 4 2/3
+Exposure lower ratio 4 8 4/5
+Exposure lower ratio 16 24 16/17
+Exposure lower ratio 64 76 64/65
+Exposure lower ratio 256 272 256/257
 Surplus square: two relaxed 23-code matrices fail after 1 and 2 rounds
 Surplus square: direct 25-code table, 2809 pairs guard/update=5480/380
 Surplus square: 24 codes with width 3 ([(1, 1799), (2, 826), (3, 184)], 6877, 435)

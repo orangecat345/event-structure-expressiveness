@@ -22,6 +22,8 @@
 
 ## 研究续稿
 
+[读权限的逐位价格](contexts/exposure.md)。两族素结构较小侧隐藏 $d$ 位，严格费用为 $2^{1+d}$，允许宽度二只需两码。[多份先后记录](contexts/exposure_order.md)给出最低预算的精确宽度、增加存储时的熵界，以及任意有界价格区间上相对严格谱的一致反向排序。
+
 **[一个触发位检验一组信号](contexts/pool.md)** 测出共同最小谱值的素结构实验只需 $(\log N)^{2+o(1)}$ 个事件、$\Theta(\log N)$ 步。严格费用 $N$，宽度二起只用三码。[重放](contexts/pool.py) · [Lean](contexts/Pool.lean)。
 
 **[两端分别选位](contexts/opposite.md)** 在 $\Theta(\log N)$ 深度下，事件数降到 $(\log N)^{3+o(1)}$。保持两端列名一致，允许位号不同。严格费用、宽度二的三码价格和共同谱下端均保留。[复核](contexts/opposite.py) · [Lean](contexts/Opposite.lean)。

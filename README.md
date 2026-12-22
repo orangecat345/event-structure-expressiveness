@@ -24,6 +24,8 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 ## Follow-up studies
 
+[The price of a read bit](contexts/exposure.md). Two finite prime families have strict cost $2^{1+d}$ and width-two cost 2 when the smaller hidden side has $d$ bits. [Parallel copies and spectra](contexts/exposure_order.md) give an exact minimum-budget order record, an entropy bound, and an ordering reversed by every strict spectral point over any prescribed bounded price interval.
+
 **[One trigger tests a set of signals](contexts/pool.md)** At strict price $N$ the test needs $(\log N)^{2+o(1)}$ events and depth $\Theta(\log N)$. With width two only the parity of the selected set is needed at an active edge. The total cost then drops to three. [Replay](contexts/pool.py) · [Lean](contexts/Pool.lean).
 
 **[Distinct bit positions at the two endpoints](contexts/opposite.md)** The prime tests now need only $(\log N)^{3+o(1)}$ events at depth $\Theta(\log N)$. The two ends share column names and may compare different signal positions. [Replay](contexts/opposite.py) · [Lean](contexts/Opposite.lean).
