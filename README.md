@@ -44,7 +44,7 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 **[Every blind three-event system](contexts/blind.md)** Across 2,369 marked contracts, $M_k=I_k=\lceil kb\rceil$ for every $k$. Eleven values occur, with reduced denominators up to five. [Residual languages and the two limits](contexts/residual.md) · [Exact rational certificates](contexts/blind.json) · [Verifier](contexts/blind.py).
 
-**[A strict saving from recording order](contexts/square.md)** For two copies of a sequential system, strict convergence costs exactly 25 codes. Allowing a record costs exactly 24 codes, attainable at width three. Two independent RUP replays establish the lower bounds. [Controller](contexts/loose24_3s.json) · [Replay](contexts/square_loose.py).
+**[The exact cost of recording order](contexts/square.md)** For two copies of a sequential system, widths one and two both cost 25 codes. All widths from three onward cost 24. The only swaps are between copies. [Controller](contexts/loose24_3s.json) · [Replay](contexts/square_loose.py) · [Last four refutations](contexts/square_split.py).
 
 **[The least ordinary spectral point on prime event structures](contexts/prime_grouped.md)** One sequence of prime tests with raw occurrence flags measures $b(A)$ on every prime system, including its static CSP and process-algebra presentations. [A 20-event example of depth three](contexts/prime_surplus.md) has $6=b<\iota=19/3<M=7$. [Product audit](contexts/prime_joint.py) · [Lean](contexts/PrimeGrouped.lean).
 

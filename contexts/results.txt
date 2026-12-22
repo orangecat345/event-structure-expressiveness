@@ -236,6 +236,9 @@ Exposure lower ratio 256 272 256/257
 Surplus square: two relaxed 23-code matrices fail after 1 and 2 rounds
 Surplus square: direct 25-code table, 2809 pairs guard/update=5480/380
 Surplus square: 24 codes with width 3 ([(1, 1799), (2, 826), (3, 184)], 6877, 435)
+Square root label patterns [('blocked', 4), ('previous', 20), ('unused', 1)] three slack colours [(0, 48), (1, 288)]
+Square root-22 permutation groups [8, 16, 2, 4]
+Square lex 4-bit pairs accepted 136
 Three-letter W: retained starts 1..5, costs 4,7,10,13,16. Without the initial bc mark, cost 3.
 Tag tests PES_live [41, 41] of 41
 Tag tests BES [60, 60] of 60

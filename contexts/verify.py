@@ -27,6 +27,7 @@ import exposure
 import exposure_order
 import square_check
 import square_loose
+import square_orbits
 
 
 def check():
@@ -61,6 +62,7 @@ def check():
     exposure_order.check()
     square_check.check()
     square_loose.check()
+    square_orbits.check()
     for script in ['residual.py','blind.py','two.py','flip.py','empty.py','corners.py']:
         print(subprocess.check_output([sys.executable,'-B',script],
                                       cwd=Path(__file__).resolve().parent,encoding='utf8'),end='')

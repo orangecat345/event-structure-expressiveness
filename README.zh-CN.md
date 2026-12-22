@@ -42,7 +42,7 @@
 
 **[三个事件以内全盲读写的完整分类](contexts/blind.md)** 2369 个带标记契约均满足 $M_k=I_k=\lceil kb\rceil$。十一种谱下端，分母最大为五。[余语言推广](contexts/residual.md) · [有理数证书](contexts/blind.json) · [核验器](contexts/blind.py)。
 
-**[记录并发先后恰好省一码](contexts/square.md)** 两份顺序系统独立并行，严格汇合恰用 25 码，允许记录先后恰用 24 码，宽度三已能达到。两个下界均有独立 RUP 重放。[控制表](contexts/loose24_3s.json) · [全部前缀核验](contexts/square_loose.py)。
+**[省下一码恰需三种记录](contexts/square.md)** 两份顺序系统独立并行，宽度一和二都要 25 码，从宽度三起恰需 24 码。全部交换都来自并行组合。[控制表](contexts/loose24_3s.json) · [全部前缀核验](contexts/square_loose.py) · [最后四份反证](contexts/square_split.py)。
 
 **[素事件结构的共同最小谱点](contexts/prime_grouped.md)** 同一列原始标志素结构测试能测出每个有限素事件结构的 $b$，也适用于保留并发与接口的静态 CSP 和进程代数表示。[三步、20 事件的例子](contexts/prime_surplus.md)满足 $6=b<\iota=19/3<M=7$。[联合复核](contexts/prime_joint.py) · [Lean](contexts/PrimeGrouped.lean)。
 
