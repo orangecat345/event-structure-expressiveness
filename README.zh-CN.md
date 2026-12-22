@@ -21,7 +21,7 @@
 
 ## 研究续稿
 
-**[多项式规模的最低谱值测试](contexts/layered.md)** 同一族原始位素事件结构测得 $b(A)$。严格码数恰为 $N=G_s s+1$，允许两个类内码时只需三码，事件数上界 $N^{16+o(1)}$。[两层门核验](contexts/layered.py) · [Lean 引理](contexts/Layered.lean)。
+**[近线性规模的最低谱值测试](contexts/bits.md)** 在历史恢复条件下，同一族原始位素事件结构测得 $b(A)$。严格码数为 $N$ 时，事件数为 $N(\log N)^{3+o(1)}$，宽度 $w\ge 2$ 时恒为三码。对数指数 3 的最小性限于这种二进制构造。[图论界](contexts/adapted.md) · [核验](contexts/bits.py) · [Lean](contexts/Bits.lean) · [前一版两层门](contexts/layered.md)。
 
 **[十列素结构与最小性](contexts/corners.md)** 原始位素结构可将背景指数降到 $\log_2 10$。对三事件 $H$，恰好达到单选体积下界，三角测试最少 8 列，四角测试最少 10 列。允许逐层改变编码。[验证程序](contexts/corners.py) · [Lean 引理](contexts/Corners.lean)。
 

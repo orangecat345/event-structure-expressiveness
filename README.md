@@ -23,7 +23,7 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 ## Follow-up studies
 
-**[Polynomial-size tests of the least point](contexts/layered.md)** One family of raw-flag prime event structures measures $b(A)$. Its strict cost is exactly $N=G_s s+1$, its width-two cost is three, and it uses at most $N^{16+o(1)}$ events. [Two-level checks](contexts/layered.py) · [Lean lemmas](contexts/Layered.lean).
+**[Near-linear tests of the least point](contexts/bits.md)** Independent raw-flag prime tests measure $b(A)$ under a history recovery condition. With strict cost $N$, they use $N(\log N)^{3+o(1)}$ events and exactly three codes at every width $w\ge 2$. The logarithmic exponent is optimal within this binary construction. [Graph bounds](contexts/adapted.md) · [Replay](contexts/bits.py) · [Lean](contexts/Bits.lean) · [Earlier two-level design](contexts/layered.md).
 
 **[Ten columns in a prime event structure](contexts/corners.md)** Orienting each pair separately lowers the raw-flag prime background exponent bound to $\log_2 10$. For one copy of $H$, the smallest numbers of columns saturating the single-choice volume are eight and ten in the three- and four-corner families, even with layer-dependent encodings. [Verifier](contexts/corners.py) · [Lean lemmas](contexts/Corners.lean).
 

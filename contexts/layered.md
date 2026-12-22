@@ -1,5 +1,7 @@
 # 严格费用可精确定价、宽度二只需三码的多项式规模素结构测试
 
+后续[二进制分块](bits.md)把事件数进一步降到 $N(\log N)^{3+o(1)}$，保留这里的严格与宽度二定价。
+
 [原素结构分组测试](prime_grouped.md) · [三角形自由层图](graphs.md) · [历史恢复条件](residual.md) · [实现](layered.py) · [Lean](Layered.lean)
 
 ## 1. 结论

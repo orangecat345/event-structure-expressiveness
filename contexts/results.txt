@@ -66,6 +66,11 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Layered.palette' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Layered.carry' does not depend on any axioms
 'Layered.last' depends on axioms: [propext]
+'Bits.find_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bits.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bits.forbidden' does not depend on any axioms
+'Bits.recover' does not depend on any axioms
+'Bits.priority' depends on axioms: [propext]
 B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
 B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
 B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
@@ -138,6 +143,12 @@ Joint prime test side 0 guard/update keys=9022/844
 Joint prime test side 1 guard/update keys=3625078/48928
 Layered joint configurations 47437
 Layered overlapping restrictions 8 inner bound bits/arity/depth [(36, 4, 10), (269, 8, 18), (1101, 14, 30), (3238, 22, 46), (29845, 58, 118)]
+Adapted colouring estimates: 1..10000 labels, sample bounds [(1073741824, 140462610448384), (8589934592, 4499201580859392), (4398046511104, 147555938191166930944)]
+Blocks: two bits, four outer vertices, events/early probes, components/classes/words/squares/depth 218 5 (956, 1648, 35394, 2709, 9) witnesses 48 widths [(1, 1505), (2, 143)]
+Blocks mixed restriction: events/components/classes/words/squares/depth 192 (1368, 1313, 292939, 3794, 10) contacts 4 widths [(1, 1159), (2, 154)]
+Blocks joint side 0 restricted guards/all update keys 9322 1628
+Blocks joint side 1 restricted guards/all update keys 15573 55686
+Blocks joint configurations 53833
 Surplus square: two relaxed 23-code matrices fail after 1 and 2 rounds
 Surplus square: direct 25-code table, 2809 pairs guard/update=5480/380
 Surplus square: 24 codes with width 3 ([(1, 1799), (2, 826), (3, 184)], 6877, 435)
