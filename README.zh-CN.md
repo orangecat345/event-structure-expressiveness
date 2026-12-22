@@ -21,6 +21,8 @@
 
 ## 研究续稿
 
+**[三事件的一比特阈值](contexts/flip.md)** $b(H)=\iota(H)=2$，$M(H)=3$，$\rho(H)>2.2518$。$M_k(H^n)=2^nk$ 当且仅当 $2^n\mid k$。归一化指数达到 1 也恰需每份保留一比特的起点信息。[Lean 引理](contexts/Flip.lean) · [两份系统的独立反证](contexts/flip.py)。
+
 **[三事件任意原始读线](contexts/two.md)** 9,703,424 个带标记与读线的组合都满足 $M_2=I_2$。额外起点要严格降低两个保留像的费用至少需要四个事件。[核验器](contexts/two.py) · [压缩证书](contexts/two.json.xz)。
 
 **[三个事件以内全盲读写的完整分类](contexts/blind.md)** 2369 个带标记契约均满足 $M_k=I_k=\lceil kb\rceil$。十一种谱下端，分母最大为五。[余语言推广](contexts/residual.md) · [有理数证书](contexts/blind.json) · [核验器](contexts/blind.py)。

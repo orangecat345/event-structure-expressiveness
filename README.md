@@ -23,6 +23,8 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 ## Follow-up studies
 
+**[An exact one-bit threshold on three events](contexts/flip.md)** $b(H)=\iota(H)=2$, $M(H)=3$ and $\rho(H)>2.2518$. The optimal volume $2^nk$ is attainable exactly when $2^n\mid k$. Even asymptotic equality in the exponent requires one bit of retained start information per copy, which suffices. [Lean lemmas](contexts/Flip.lean) · [Two-copy refutation](contexts/flip.py).
+
 **[All raw flag masks on three identities](contexts/two.md)** Extra starts cannot improve the cost of retaining two images in any of 9,703,424 marked contracts with these views. The small subproblems have rational dual certificates or independently checked RUP proofs. [Verifier](contexts/two.py) · [Compressed certificates](contexts/two.json.xz).
 
 **[Every blind three-event system](contexts/blind.md)** Across 2,369 marked contracts, $M_k=I_k=\lceil kb\rceil$ for every $k$. Eleven values occur, with reduced denominators up to five. [Residual languages and the two limits](contexts/residual.md) · [Exact rational certificates](contexts/blind.json) · [Verifier](contexts/blind.py).

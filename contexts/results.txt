@@ -45,6 +45,12 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Residual.key' does not depend on any axioms
 'Residual.five' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Residual.split_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip.lift' does not depend on any axioms
+'Flip.equal_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flip.flat' depends on axioms: [propext, Quot.sound]
+'Flip.multiple' depends on axioms: [propext]
+'Flip.missing' depends on axioms: [propext]
+'Flip.different' depends on axioms: [Quot.sound]
 B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
 B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
 B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
@@ -139,6 +145,10 @@ Guarded maximum marks 1=8 2=130 7/3=6 12/5=6 5/2=24 3=604 16/5=12 13/4=6 10/3=18
 Projection census: 454 orbits, 308712 constraint lists, 9558166 contracts attained by the clique bound
 Projection proof: 5901 exclusions via 807 dual bounds, 125 finite cases, 175 proofs, 67994 RUP steps
 Pair (M, M2=I2): [((1, 2), 1046912), ((2, 4), 6650666), ((3, 4), 48024), ((3, 5), 81050), ((3, 6), 1862660), ((4, 6), 192), ((4, 7), 9992), ((4, 8), 3928)]
+Flip: one/two starts 3/4, square strict 9, 8-code refutation variables/clauses/RUP 448 3944 8284
+Flip: product of 1 start rows, codes/inputs/outputs [(3, 4, 4), (9, 16, 16), (27, 64, 64), (81, 256, 256)]
+Flip: product of 2 start rows, codes/inputs/outputs [(4, 8, 10), (16, 64, 100), (64, 512, 1000), (256, 4096, 10000)]
+Flip: certified power lower constant > 22518/10000
 graph selectors 1 vertices 1 oriented graphs, 3 tree prefixes, 3 original prefixes, 0 compact prefixes
 graph selectors 2 vertices 3 oriented graphs, 14 tree prefixes, 21 original prefixes, 11 compact prefixes
 graph selectors 3 vertices 27 oriented graphs, 189 tree prefixes, 423 original prefixes, 153 compact prefixes
