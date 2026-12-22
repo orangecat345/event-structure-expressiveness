@@ -40,6 +40,11 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Grid.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Grid.square' depends on axioms: [propext, Quot.sound]
 'Grid.integer_total' depends on axioms: [propext, Quot.sound]
+'Residual.future' depends on axioms: [Quot.sound]
+'Residual.recover' depends on axioms: [Quot.sound]
+'Residual.key' does not depend on any axioms
+'Residual.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual.split_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
 B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
 B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
 B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
@@ -110,6 +115,27 @@ Prime surplus x mixed restriction: contact=4, net=(533, 603, 146012, 1852, 9), c
 Surplus square: two relaxed 23-code matrices fail after 1 and 2 rounds
 Surplus square: direct 25-code table, 2809 pairs guard/update=5480/380
 Surplus square: 24 codes with width 3 ([(1, 1799), (2, 826), (3, 184)], 6877, 435)
+Three-letter W: retained starts 1..5, costs 4,7,10,13,16. Without the initial bc mark, cost 3.
+Tag tests PES_live [41, 41] of 41
+Tag tests BES [60, 60] of 60
+Tag tests EBES [182, 182] of 182
+Tag tests DES [63, 63] of 63
+Tag tests grow [355, 355] of 355
+Tag tests dynamic [490, 502] of 502
+Tag tests CDES [560, 560] of 560
+Tag tests Guarded [949, 1000] of 1000
+All 2369 marked languages: 1980 plain, 108 residual, blind remainder [(1, 53), (2, 36), (3, 180)] and W 12
+Blind: 1953 clique witnesses, 416 additional systems in 70 orbits, 166 upper tables and 6642 positive dual entries
+All marked rates 1=74 2=283 7/3=12 12/5=6 5/2=30 3=1508 16/5=30 13/4=6 10/3=36 7/2=284 4=100
+Minimum attaining k 1=1965 2=314 3=48 4=6 5=36
+PES_live maximum marks 1=1 2=16 3=24
+BES maximum marks 1=8 2=28 3=24
+EBES maximum marks 1=8 2=70 3=102 4=2
+DES maximum marks 1=8 2=31 3=24
+grow maximum marks 1=8 2=85 5/2=6 3=216 7/2=6 4=34
+dynamic maximum marks 1=8 2=109 7/3=6 12/5=6 5/2=24 3=303 7/2=6 4=40
+CDES maximum marks 1=8 2=115 5/2=18 3=349 7/2=36 4=34
+Guarded maximum marks 1=8 2=130 7/3=6 12/5=6 5/2=24 3=604 16/5=12 13/4=6 10/3=18 7/2=128 4=58
 graph selectors 1 vertices 1 oriented graphs, 3 tree prefixes, 3 original prefixes, 0 compact prefixes
 graph selectors 2 vertices 3 oriented graphs, 14 tree prefixes, 21 original prefixes, 11 compact prefixes
 graph selectors 3 vertices 27 oriented graphs, 189 tree prefixes, 423 original prefixes, 153 compact prefixes

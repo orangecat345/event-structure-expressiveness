@@ -1,6 +1,6 @@
 """Rebuild the context experiments with no external Python package."""
 from pathlib import Path
-import subprocess
+import subprocess,sys
 
 import binary
 import lift
@@ -24,7 +24,7 @@ import square_loose
 def check():
     if not __debug__:raise RuntimeError('Enable assertions')
     for arg in ['--version','Context.lean','Static.lean','Projection.lean','Compact.lean',
-                'Surplus.lean','Grouped.lean','PrimeGrouped.lean','Grid.lean']:
+                'Surplus.lean','Grouped.lean','PrimeGrouped.lean','Grid.lean','Residual.lean']:
         log=subprocess.check_output(['lean',arg],cwd=Path(__file__).resolve().parent,encoding='utf8')
         if 'sorryAx' in log or 'warning:' in log:raise RuntimeError(log)
         print(log,end='')
@@ -43,6 +43,9 @@ def check():
     prime_joint.check()
     square_check.check()
     square_loose.check()
+    for script in ['residual.py','blind.py']:
+        print(subprocess.check_output([sys.executable,'-B',script],
+                                      cwd=Path(__file__).resolve().parent,encoding='utf8'),end='')
     tree.check()
     small_tree.check()
 
