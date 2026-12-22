@@ -21,6 +21,8 @@
 
 ## 研究续稿
 
+**[三事件任意原始读线](contexts/two.md)** 9,703,424 个带标记与读线的组合都满足 $M_2=I_2$。额外起点要严格降低两个保留像的费用至少需要四个事件。[核验器](contexts/two.py) · [压缩证书](contexts/two.json.xz)。
+
 **[三个事件以内全盲读写的完整分类](contexts/blind.md)** 2369 个带标记契约均满足 $M_k=I_k=\lceil kb\rceil$。十一种谱下端，分母最大为五。[余语言推广](contexts/residual.md) · [有理数证书](contexts/blind.json) · [核验器](contexts/blind.py)。
 
 **[记录并发先后恰好省一码](contexts/square.md)** 两份顺序系统独立并行，严格汇合恰用 25 码，允许记录先后恰用 24 码，宽度三已能达到。两个下界均有独立 RUP 重放。[控制表](contexts/loose24_3s.json) · [全部前缀核验](contexts/square_loose.py)。

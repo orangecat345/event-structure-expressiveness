@@ -23,6 +23,8 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 ## Follow-up studies
 
+**[All raw flag masks on three identities](contexts/two.md)** Extra starts cannot improve the cost of retaining two images in any of 9,703,424 marked contracts with these views. The small subproblems have rational dual certificates or independently checked RUP proofs. [Verifier](contexts/two.py) · [Compressed certificates](contexts/two.json.xz).
+
 **[Every blind three-event system](contexts/blind.md)** Across 2,369 marked contracts, $M_k=I_k=\lceil kb\rceil$ for every $k$. Eleven values occur, with reduced denominators up to five. [Residual languages and the two limits](contexts/residual.md) · [Exact rational certificates](contexts/blind.json) · [Verifier](contexts/blind.py).
 
 **[A strict saving from recording order](contexts/square.md)** For two copies of a sequential system, strict convergence costs exactly 25 codes. Allowing a record costs exactly 24 codes, attainable at width three. Two independent RUP replays establish the lower bounds. [Controller](contexts/loose24_3s.json) · [Replay](contexts/square_loose.py).

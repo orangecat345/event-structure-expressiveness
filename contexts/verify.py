@@ -43,7 +43,7 @@ def check():
     prime_joint.check()
     square_check.check()
     square_loose.check()
-    for script in ['residual.py','blind.py']:
+    for script in ['residual.py','blind.py','two.py']:
         print(subprocess.check_output([sys.executable,'-B',script],
                                       cwd=Path(__file__).resolve().parent,encoding='utf8'),end='')
     tree.check()

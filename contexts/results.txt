@@ -136,6 +136,9 @@ grow maximum marks 1=8 2=85 5/2=6 3=216 7/2=6 4=34
 dynamic maximum marks 1=8 2=109 7/3=6 12/5=6 5/2=24 3=303 7/2=6 4=40
 CDES maximum marks 1=8 2=115 5/2=18 3=349 7/2=36 4=34
 Guarded maximum marks 1=8 2=130 7/3=6 12/5=6 5/2=24 3=604 16/5=12 13/4=6 10/3=18 7/2=128 4=58
+Projection census: 454 orbits, 308712 constraint lists, 9558166 contracts attained by the clique bound
+Projection proof: 5901 exclusions via 807 dual bounds, 125 finite cases, 175 proofs, 67994 RUP steps
+Pair (M, M2=I2): [((1, 2), 1046912), ((2, 4), 6650666), ((3, 4), 48024), ((3, 5), 81050), ((3, 6), 1862660), ((4, 6), 192), ((4, 7), 9992), ((4, 8), 3928)]
 graph selectors 1 vertices 1 oriented graphs, 3 tree prefixes, 3 original prefixes, 0 compact prefixes
 graph selectors 2 vertices 3 oriented graphs, 14 tree prefixes, 21 original prefixes, 11 compact prefixes
 graph selectors 3 vertices 27 oriented graphs, 189 tree prefixes, 423 original prefixes, 153 compact prefixes
