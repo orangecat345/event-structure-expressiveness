@@ -12,7 +12,7 @@
 | V | 起点保留与两类独立测试的极限 | 10 | [PDF](surplus.pdf) | [TeX](surplus.tex) |
 | VI | 读权限的代价、覆盖与并发控制器 | 10 | [PDF](wires.pdf) | [TeX](wires.tex) |
 
-每篇另附一页 [MITNC-1.0 许可全文](../../LICENSE)。本系列使用 `IEEEtran` 的 `conference,letterpaper` 选项，保留研究稿正文、证明与文献，在双栏宽度下重排公式、表格和图示。每篇单独编号，文内节号用罗马数字。作者栏为占位名，许可与仓库链接可以识别项目。未指定会议或页限，尚未经过特定会议的投稿合规检查。
+每篇另附一页 [MITNC-1.0 许可全文](../../LICENSE)。本系列使用 `IEEEtran` 的 `conference,letterpaper` 选项，保留研究稿正文、证明与文献，在双栏宽度下重排公式、表格和图示。每篇单独编号，文内节号用罗马数字。作者为 **Y.jinyu**，单位为 **LZU Async lab**。未指定会议或页限，尚未经过特定会议的投稿合规检查。
 
 ## 单独编译
 
@@ -37,4 +37,4 @@ python -B build.py
 
 ## English
 
-[Download all manuscripts and self-contained sources](event-structures-ieee.zip). Each paper is a research draft using the IEEEtran conference class on US Letter. The page counts above exclude the final license page. The byline is a placeholder. The license and links identify the project. Run pdfLaTeX twice on any included TeX file with the supplied license alongside it. No IEEE acceptance, endorsement, venue-specific page limit or double-blind compliance is claimed.
+[Download all manuscripts and self-contained sources](event-structures-ieee.zip). Each paper is a research draft using the IEEEtran conference class on US Letter. The page counts above exclude the final license page. The byline is **Y.jinyu** of **LZU Async lab**. Run pdfLaTeX twice on any included TeX file with the supplied license alongside it. No IEEE acceptance, endorsement, venue-specific page limit or double-blind compliance is claimed.

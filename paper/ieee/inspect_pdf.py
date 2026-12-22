@@ -10,6 +10,10 @@ LICENSE=''.join((ROOT/'LICENSE').read_text(encoding='utf8').split())
 def check(name):
     with fitz.open(HERE/(name+'.pdf')) as doc:
         assert doc.metadata['title'].strip()==TITLES[name]
+        assert doc.metadata['author']=='Y.jinyu'
+        assert doc.metadata['subject']=='LZU Async lab'
+        first=doc[0].get_text()
+        assert 'Y.jinyu\nLZU Async lab' in first and 'Anonymous Author' not in first
         assert len(doc)==PAGES[name]+1
         assert ''.join(doc[-1].get_text().split())==LICENSE
         fonts={a[0] for p in doc for a in p.get_fonts()}
