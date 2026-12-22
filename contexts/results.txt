@@ -62,6 +62,10 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Corner.other' does not depend on any axioms
 'Corner.same' does not depend on any axioms
 'Corner.chosen' does not depend on any axioms
+'Layered.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layered.palette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layered.carry' does not depend on any axioms
+'Layered.last' depends on axioms: [propext]
 B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
 B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
 B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
@@ -129,6 +133,11 @@ Prime grouped mixed restrictions: 48 patterns with a shared gate, all raw keys
 Joint prime test side 0 guard/update keys=9022/844
 Joint prime test side 1 guard/update keys=1670250/25938
 Prime surplus x mixed restriction: contact=4, net=(533, 603, 146012, 1852, 9), configurations=41*603=24723
+Layered sample: 88 events, components/classes/words/squares/depth (410, 1157, 292528, 3734, 10) width frequencies [(1, 1008), (2, 149)] contacts 4
+Joint prime test side 0 guard/update keys=9022/844
+Joint prime test side 1 guard/update keys=3625078/48928
+Layered joint configurations 47437
+Layered overlapping restrictions 8 inner bound bits/arity/depth [(36, 4, 10), (269, 8, 18), (1101, 14, 30), (3238, 22, 46), (29845, 58, 118)]
 Surplus square: two relaxed 23-code matrices fail after 1 and 2 rounds
 Surplus square: direct 25-code table, 2809 pairs guard/update=5480/380
 Surplus square: 24 codes with width 3 ([(1, 1799), (2, 826), (3, 184)], 6877, 435)

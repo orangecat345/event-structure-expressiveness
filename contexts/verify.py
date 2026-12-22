@@ -17,6 +17,7 @@ import grouped
 import grouped_finite
 import prime_grouped
 import prime_joint
+import layered
 import square_check
 import square_loose
 
@@ -25,7 +26,7 @@ def check():
     if not __debug__:raise RuntimeError('Enable assertions')
     for arg in ['--version','Context.lean','Static.lean','Projection.lean','Compact.lean',
                 'Surplus.lean','Grouped.lean','PrimeGrouped.lean','Grid.lean','Residual.lean','Flip.lean',
-                'Empty.lean','Corners.lean']:
+                'Empty.lean','Corners.lean','Layered.lean']:
         log=subprocess.check_output(['lean',arg],cwd=Path(__file__).resolve().parent,encoding='utf8')
         if 'sorryAx' in log or 'warning:' in log:raise RuntimeError(log)
         print(log,end='')
@@ -42,6 +43,7 @@ def check():
     grouped_finite.check()
     prime_grouped.check()
     prime_joint.check()
+    layered.check()
     square_check.check()
     square_loose.check()
     for script in ['residual.py','blind.py','two.py','flip.py','empty.py','corners.py']:

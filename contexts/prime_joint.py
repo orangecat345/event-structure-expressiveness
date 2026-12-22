@@ -48,6 +48,12 @@ def check():
     edges={(0,1,2,3):('W',0,((1,0),(2,0),(3,0))),
            (1,4):lab,(4,5,6,7):('W',1,((1,0),(2,0),(3,0)))}
     C,LC,stats=pg.local(2,4,2,8,edges)
+    verify(A,LA,C,LC,q,z,cross)
+    print(f'Prime surplus x mixed restriction: contact={count}, net={stats}, '
+          f'configurations={len(LA)}*{len(LC)}={len(LA)*len(LC)}')
+
+
+def verify(A,LA,C,LC,q,z,cross):
     def code(X,role):
         if role[0]=='O':return 'O',X
         if role[0]=='first':return z[role[1]][X]
@@ -62,10 +68,11 @@ def check():
     for Y in LC:
         role=C.role(Y)
         seen[Y]={X:code(X,role) for X in LA}
-    guard,update={},{}
     for net,L,side in ((A,LA,0),(C,LC,1)):
-        for F,out in L.items():
-            for e in net.events:
+        ng=nu=0
+        for e in net.events:
+            guard,update={},{}
+            for F,out in L.items():
                 if e in F:continue
                 gv,uv=net.views(e,F)
                 for B in (LC if side==0 else LA):
@@ -75,11 +82,9 @@ def check():
                     if e in out:
                         target=seen[Y][X|{e}] if side==0 else seen[Y|{e}][X]
                         insert(update,(val,e,uv),target)
-        print(f'Joint prime test side {side} guard/update keys={len(guard)}/{len(update)}')
-        guard.clear()
-        update.clear()
-    print(f'Prime surplus x mixed restriction: contact={count}, net={stats}, '
-          f'configurations={len(LA)}*{len(LC)}={len(LA)*len(LC)}')
+            ng+=len(guard)
+            nu+=len(update)
+        print(f'Joint prime test side {side} guard/update keys={ng}/{nu}')
 
 
 if __name__=='__main__':check()

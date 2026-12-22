@@ -21,6 +21,8 @@
 
 ## 研究续稿
 
+**[多项式规模的最低谱值测试](contexts/layered.md)** 同一族原始位素事件结构测得 $b(A)$。严格码数恰为 $N=G_s s+1$，允许两个类内码时只需三码，事件数上界 $N^{16+o(1)}$。[两层门核验](contexts/layered.py) · [Lean 引理](contexts/Layered.lean)。
+
 **[十列素结构与最小性](contexts/corners.md)** 原始位素结构可将背景指数降到 $\log_2 10$。对三事件 $H$，恰好达到单选体积下界，三角测试最少 8 列，四角测试最少 10 列。允许逐层改变编码。[验证程序](contexts/corners.py) · [Lean 引理](contexts/Corners.lean)。
 
 **[生成起点的代价](contexts/empty.md)** $H$ 的自由起点只需每份保留一比特，普通独立背景的代价指数却满足 $\log_2 3\le\tau(H)\le3$。即使背景尚未动作，近乎最优的实现也必须区分约 $6^n$ 种联合码。[Lean 引理](contexts/Empty.lean) · [两种有限构造](contexts/empty.py)。

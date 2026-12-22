@@ -23,6 +23,8 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 ## Follow-up studies
 
+**[Polynomial-size tests of the least point](contexts/layered.md)** One family of raw-flag prime event structures measures $b(A)$. Its strict cost is exactly $N=G_s s+1$, its width-two cost is three, and it uses at most $N^{16+o(1)}$ events. [Two-level checks](contexts/layered.py) · [Lean lemmas](contexts/Layered.lean).
+
 **[Ten columns in a prime event structure](contexts/corners.md)** Orienting each pair separately lowers the raw-flag prime background exponent bound to $\log_2 10$. For one copy of $H$, the smallest numbers of columns saturating the single-choice volume are eight and ten in the three- and four-corner families, even with layer-dependent encodings. [Verifier](contexts/corners.py) · [Lean lemmas](contexts/Corners.lean).
 
 **[Generating starts costs more than retaining them](contexts/empty.md)** On $H$, freely supplied starts need one bit per copy. Ordinary independent backgrounds require $\log_2 3\le\tau(H)\le3$. Even before the background acts, a near-optimal joint table must distinguish at least $6^{n-o(n)}$ codes. [Lean lemmas](contexts/Empty.lean) · [Two finite constructions](contexts/empty.py).

@@ -1,5 +1,7 @@
 # 只用素事件结构与原始标志测量 $b$
 
+[两层门版本](layered.md)同时给出相对严格费用的多项式事件数界与精确的宽度二价格。
+
 [原分组测试](grouped.md) · [四角测试](projection.md) · [静态表示](static.md) · [构造](prime_grouped.py) · [联合重放](prime_joint.py) · [Lean](PrimeGrouped.lean)
 
 **定理。** 有一列有限素事件结构 $F_s$，$s\ge2$，使用所有结构交换、只读原始发生位的固定子集，有保持可见身份、行为、交换与读接口的静态 CSP 和进程代数表示。对每个满足[标签条件](README.md)的有限对象 $A$，
