@@ -21,6 +21,8 @@
 
 ## 研究续稿
 
+**[生成起点的代价](contexts/empty.md)** $H$ 的自由起点只需每份保留一比特，普通独立背景的代价指数却满足 $\log_2 3\le\tau(H)\le3$。即使背景尚未动作，近乎最优的实现也必须区分约 $6^n$ 种联合码。[Lean 引理](contexts/Empty.lean) · [两种有限构造](contexts/empty.py)。
+
 **[三事件的一比特阈值](contexts/flip.md)** $b(H)=\iota(H)=2$，$M(H)=3$，$\rho(H)>2.2518$。$M_k(H^n)=2^nk$ 当且仅当 $2^n\mid k$。归一化指数达到 1 也恰需每份保留一比特的起点信息。[Lean 引理](contexts/Flip.lean) · [两份系统的独立反证](contexts/flip.py)。
 
 **[三事件任意原始读线](contexts/two.md)** 9,703,424 个带标记与读线的组合都满足 $M_2=I_2$。额外起点要严格降低两个保留像的费用至少需要四个事件。[核验器](contexts/two.py) · [压缩证书](contexts/two.json.xz)。

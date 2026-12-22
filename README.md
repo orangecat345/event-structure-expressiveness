@@ -23,6 +23,8 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 ## Follow-up studies
 
+**[Generating starts costs more than retaining them](contexts/empty.md)** On $H$, freely supplied starts need one bit per copy. Ordinary independent backgrounds require $\log_2 3\le\tau(H)\le3$. Even before the background acts, a near-optimal joint table must distinguish at least $6^{n-o(n)}$ codes. [Lean lemmas](contexts/Empty.lean) · [Two finite constructions](contexts/empty.py).
+
 **[An exact one-bit threshold on three events](contexts/flip.md)** $b(H)=\iota(H)=2$, $M(H)=3$ and $\rho(H)>2.2518$. The optimal volume $2^nk$ is attainable exactly when $2^n\mid k$. Even asymptotic equality in the exponent requires one bit of retained start information per copy, which suffices. [Lean lemmas](contexts/Flip.lean) · [Two-copy refutation](contexts/flip.py).
 
 **[All raw flag masks on three identities](contexts/two.md)** Extra starts cannot improve the cost of retaining two images in any of 9,703,424 marked contracts with these views. The small subproblems have rational dual certificates or independently checked RUP proofs. [Verifier](contexts/two.py) · [Compressed certificates](contexts/two.json.xz).

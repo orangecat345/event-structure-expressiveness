@@ -51,6 +51,11 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Flip.multiple' depends on axioms: [propext]
 'Flip.missing' depends on axioms: [propext]
 'Flip.different' depends on axioms: [Quot.sound]
+'Deferred.common' does not depend on any axioms
+'Deferred.test' does not depend on any axioms
+'Deferred.recover' depends on axioms: [propext, Quot.sound]
+'Deferred.asymmetric' does not depend on any axioms
+'Deferred.count' depends on axioms: [propext, Classical.choice, Quot.sound]
 B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
 B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
 B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
@@ -149,6 +154,11 @@ Flip: one/two starts 3/4, square strict 9, 8-code refutation variables/clauses/R
 Flip: product of 1 start rows, codes/inputs/outputs [(3, 4, 4), (9, 16, 16), (27, 64, 64), (81, 256, 256)]
 Flip: product of 2 start rows, codes/inputs/outputs [(4, 8, 10), (16, 64, 100), (64, 512, 1000), (256, 4096, 10000)]
 Flip: certified power lower constant > 22518/10000
+H ordinary: phases/columns/cost/contacts/usable/active/passive 4 8 16 11 11 171 12
+H ordinary: ordered pairs of distinct local row vectors 4032
+H ordinary: phases/columns/cost/contacts/usable/active/passive 6 12 24 15 10 221 11
+H ordinary: ordered pairs of distinct local row vectors 20592
+H ordinary: exact six-role separation at equality, n=1..4 [6, 36, 216, 1296]
 graph selectors 1 vertices 1 oriented graphs, 3 tree prefixes, 3 original prefixes, 0 compact prefixes
 graph selectors 2 vertices 3 oriented graphs, 14 tree prefixes, 21 original prefixes, 11 compact prefixes
 graph selectors 3 vertices 27 oriented graphs, 189 tree prefixes, 423 original prefixes, 153 compact prefixes
