@@ -35,6 +35,7 @@ import address
 import fixed_weight
 import deferred
 import probe_search
+import deferred_channel
 import cube_check
 import square_check
 import square_loose
@@ -83,6 +84,7 @@ def check():
     fixed_weight.check()
     deferred.check()
     probe_search.hashes()
+    deferred_channel.check()
     cube_check.check()
     square_check.check()
     square_loose.check()

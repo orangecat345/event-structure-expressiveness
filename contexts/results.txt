@@ -342,6 +342,17 @@ Deferred schedule n,functions,histories 3 4096 32768
 Local-edge width DIMACS 1 82 156 58aafb7e4ed706a25e23a129609936da450816676ee816539c0749fae9deaada
 Local-edge width DIMACS 2 1400 13796 39191b2e9e33747d01f74e0915e33a3ad58c7770afacb8fe460287fcd6c099aa
 Local-edge width DIMACS 3 34952 1239336 b33c3f58523144be4ce31125884377306a4836b519c1b71ead49fdf70764ed29
+Deferred channel prefix maps and replies 1024
+Deferred price 0.01 delta,theta,bound 0.041 0.399039 0.00304315
+Deferred price 0.1 delta,theta,bound 0.187 0.391093 0.02312004
+Deferred price 0.5 delta,theta,bound 0.368 0.365957 0.0643602
+Deferred price 1 delta,theta,bound 0.442 0.348036 0.08638987
+Deferred price 2 delta,theta,bound 0.505 0.329098 0.10649041
+Deferred price 8 delta,theta,bound 0.585 0.298602 0.13302027
+Deferred price 32 delta,theta,bound 0.618 0.284323 0.14336723
+Deferred moments 1 width at extras .0001/.001/.01/.03 [0.293435, 0.247658, 0.141159, 0.068855]
+Deferred moments 0.5 width at extras .0001/.001/.01/.03 [0.142423, 0.111712, 0.04811, 0.013325]
+Deferred strict excess per active fraction 0.14747379
 Cube direct search 1 surviving prefixes [1, 1, 0]
 Cube direct search 2 surviving prefixes [1, 3, 8, 4, 0]
 Cube direct search 3 surviving prefixes [1, 7, 48, 284, 1664, 1710, 1396, 463, 0]

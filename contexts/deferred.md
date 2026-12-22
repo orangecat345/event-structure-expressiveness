@@ -1,5 +1,7 @@
 # 暂缓选择的调度定理。最低存储下每一份都留下独立的先后位
 
+**[额外存储下的稳定性](deferred_channel.md)** 使用随机目标的错配概率，推出每份额外存储趋于零时的正记录率。
+
 [两码素测试](local_probes.md) · [地址测试](address.md) · [等待与提前探测](exposure.md) · [Lean 4](Deferred.lean) · [接口重放](deferred.py) · [独立的反证检查](probe_search.py)
 
 ## 1. 结论
