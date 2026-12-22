@@ -1,5 +1,7 @@
 # 原始盲写接口的首次最优保留量恰为两倍信号空间的平方
 
+[一位信号的例外](one_signal.md) 给出两个不同的首达值和显式控制表。
+
 [单份接口](exposure.md) · [归属下界](anchors.md) · [饱和表的结构](reuse.md) · [显式表](plain.py) · [Lean 核对](Plain.lean)
 
 ## 1. 结论

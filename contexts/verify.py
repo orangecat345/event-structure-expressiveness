@@ -29,6 +29,7 @@ import wires
 import anchors
 import reuse
 import plain
+import one_signal
 import cube_check
 import square_check
 import square_loose
@@ -70,6 +71,7 @@ def check():
     anchors.check()
     reuse.check()
     plain.check()
+    one_signal.check()
     cube_check.check()
     square_check.check()
     square_loose.check()
