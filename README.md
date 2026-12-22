@@ -24,6 +24,8 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 ## Follow-up studies
 
+**[Distinct bit positions at the two endpoints](contexts/opposite.md)** The prime tests now need only $(\log N)^{3+o(1)}$ events at depth $\Theta(\log N)$. The two ends share column names and may compare different signal positions. [Replay](contexts/opposite.py) · [Lean](contexts/Opposite.lean).
+
 **[Polylogarithmic event count](contexts/parity.md)** At depth $O(\log N)$ an independent prime test of strict cost $N=2^p(s^2+1)$ measures the same $b(A)$ with $(\log N)^{4+o(1)}$ events. A two-code allowance per class reduces the total cost to three. [Replay](contexts/parity.py) · [Lean counting proof](contexts/Parity.lean).
 
 **[Near-linear tests of the least point](contexts/bits.md)** Independent raw-flag prime tests measure $b(A)$ under a history recovery condition. With strict cost $N$, they use $N(\log N)^{3+o(1)}$ events and exactly three codes at every width $w\ge 2$. The logarithmic exponent is optimal within this binary construction. [Graph bounds](contexts/adapted.md) · [Replay](contexts/bits.py) · [Lean](contexts/Bits.lean) · [Earlier two-level design](contexts/layered.md).

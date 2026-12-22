@@ -18,6 +18,13 @@ def ask(t,j):return ('P',t,j)
 def start(t):return ('h',t)
 
 
+def decode(label):
+    if len(label)==3:
+        j,a,b=label
+        return j,j,a,b
+    return label
+
+
 def compatible(a,b):
     return a is None or b is None or a[0]!=b[0] or a[1]==b[1]
 
@@ -77,8 +84,9 @@ class Parity(System):
                     if e in base.read:self.read[a]={new(f) for f in base.read[e]}
                 for z in range(y):
                     for v,w in product(V,repeat=2):self.forbid(new(v),event(t,z,w))
-        for (t,s),(j,a,b) in edges.items():
-            assert 0<=j<p and compatible(a,b)
+        for (t,s),label in edges.items():
+            j,k,a,b=decode(label)
+            assert 0<=j<p and 0<=k<p and compatible(a,b)
             allowed={c for c in (a,b) if c is not None}
             sites={(y,v) for y,v,i in allowed}
             assert all(0<=y<copies and pg.x(v,i) in X for y,v,i in allowed)
@@ -89,13 +97,14 @@ class Parity(System):
                     for x in X:
                         if (y,x[1]) in sites and (y,*x[1:]) not in allowed:
                             self.forbid(gate(v),event(u,y,x))
-            self.extra[signal(t,j)].add(signal(s,j))
-            self.cross[t,j].add(signal(s,j))
+            self.extra[signal(t,j)].add(signal(s,k))
+            self.cross[t,j].add(signal(s,k))
         for (t,j),targets in sorted(self.cross.items()):
             z=ask(t,j)
             self.events.append(z)
             self.before[z]={signal(t,j)}
-            self.read[z]=self.gates|{signal(t,j)}
+            ks={j}|{e[2] for e in targets}
+            self.read[z]=self.gates|{signal(t,i) for i in ks}
             for c in targets:self.forbid(z,c)
         E=set(self.events)
         assert len(E)==len(self.events)
@@ -124,9 +133,9 @@ class Parity(System):
         ts=sorted(h[1] for h in F if h[0]=='G')
         if e[0]=='d' and len(ts)==2:
             t,s=ts
-            j=self.edges[t,s][0]
-            if e==signal(s,j):return 1
-            if e==signal(t,j):return int(signal(s,j) in F)
+            j,k,_,_=decode(self.edges[t,s])
+            if e==signal(s,k):return 1
+            if e==signal(t,j):return int(signal(s,k) in F)
         if e[0]!='x':return q
         if len(ts)==2:return 0 if q==2 else q
         if q==2:return 0
@@ -157,10 +166,10 @@ def carry(net,L):
             assert e in L[x]&L[y] and net.views(e,x)[1]==net.views(e,y)[1]
             x,y=x|{e},y|{e}
         return x,y
-    for (t,s),(j,c0,c1) in net.edges.items():
-        left=[z for z in range(1<<net.p) if not bit(z,j)]
-        right=[z for z in range(1<<net.p) if bit(z,j)]
-        for aa,bb,cc,dd in product(left,right,right,left):
+    for (t,s),label in net.edges.items():
+        j,k,c0,c1=decode(label)
+        def side(i,b):return [z for z in range(1<<net.p) if bit(z,i)==b]
+        for aa,bb,cc,dd in product(side(j,0),side(j,1),side(k,1),side(k,0)):
             a,b=seq(t,aa,c0),seq(t,bb,c1)
             c,d=seq(s,cc,c1),seq(s,dd,c0)
             U,V=pair(a,b,d)
@@ -201,10 +210,14 @@ def ordinary(net,L):
                 if e in out:insert(U,(q,key),net.step(F,q,e))
     return Counter(map(len,images.values()))
 
-def small():
+def small(mixed=False):
     base=pg.Hyper(1,3,2,3,{(0,1,2):('W',0,((1,0),(2,0)))})
     a,b,c=(0,0,(0,0)),(1,2,(0,2)),(0,0,(0,2))
-    net=Parity(base,2,2,4,{(0,1):(0,a,b),(0,2):(0,a,c),(1,3):(1,None,b),(2,3):(1,None,None)})
+    edges={(0,1):(0,a,b),(0,2):(0,a,c),(1,3):(1,None,b),(2,3):(1,None,None)}
+    if mixed:
+        edges[0,2]=(0,1,a,c)
+        edges[1,3]=(1,0,None,b)
+    net=Parity(base,2,2,4,edges)
     L,stats=pg.dag(net)
     assert any(len(targets)>1 for targets in net.cross.values())
     assert all(e in set().union(*L.values()) for e in net.events)
@@ -214,7 +227,7 @@ def small():
           len(net.events),len(net.cross),stats,'witnesses',witnesses,'widths',sorted(widths.items()),flush=True)
 
 
-def joint():
+def joint(mixed=False):
     A=ps.PrimeSurplus(4,2)
     L,_=pg.dag(A)
     q,z,cross,lab,count=pj.inputs(A,L)
@@ -222,9 +235,9 @@ def joint():
     base=pg.Hyper(2,4,2,5,{(0,1,2,3):('W',0,pat),(1,4):lab})
     one=(0,1,lab[1])
     two=(0,1,lab[2])
-    B=Parity(base,1,1,2,{(0,1):(0,one,two)})
+    B=Parity(base,2 if mixed else 1,1,2,{(0,1):(0,int(mixed),one,two)})
     LB,stats=pg.dag(B)
-    assert carry(B,LB)==1
+    assert carry(B,LB)==(16 if mixed else 1)
     widths=ordinary(B,LB)
     pairs=match(z[lab[1]],z[lab[2]])
     joined={x:frozenset((x,)) for x in L}

@@ -1,5 +1,7 @@
 # 用可选事件表示块号，测试只需多对数个事件
 
+后续[异位匹配](opposite.md)将事件数上界进一步降为 $(\log N)^{3+o(1)}$，保留这里的定价和副本计数。
+
 [分组表示定理](prime_grouped.md) · [低深度分块](bits.md) · [无三角形图](adapted.md) · [实现](parity.py) · [Lean](Parity.lean)
 
 ## 1. 结论

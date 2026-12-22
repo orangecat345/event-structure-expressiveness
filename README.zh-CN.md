@@ -22,6 +22,8 @@
 
 ## 研究续稿
 
+**[两端分别选位](contexts/opposite.md)** 在 $\Theta(\log N)$ 深度下，事件数降到 $(\log N)^{3+o(1)}$。保持两端列名一致，允许位号不同。严格费用、宽度二的三码价格和共同谱下端均保留。[复核](contexts/opposite.py) · [Lean](contexts/Opposite.lean)。
+
 **[可选信号的多对数规模测试](contexts/parity.md)** 在 $O(\log N)$ 深度下，严格费用为 $N=2^p(s^2+1)$ 的素事件结构只需 $(\log N)^{4+o(1)}$ 个事件就能测出相同的 $b(A)$。允许每个交换类出现两个码时总费用降至三。[逐键核验](contexts/parity.py) · [Lean 计数](contexts/Parity.lean)。
 
 **[近线性规模的最低谱值测试](contexts/bits.md)** 在历史恢复条件下，同一族原始位素事件结构测得 $b(A)$。严格码数为 $N$ 时，事件数为 $N(\log N)^{3+o(1)}$，宽度 $w\ge 2$ 时恒为三码。对数指数 3 的最小性限于这种二进制构造。[图论界](contexts/adapted.md) · [核验](contexts/bits.py) · [Lean](contexts/Bits.lean) · [前一版两层门](contexts/layered.md)。
