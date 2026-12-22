@@ -1,5 +1,7 @@
 # 只用一个不同位的近线性规模测试
 
+后续[信号异或构造](parity.md)在 $O(\log N)$ 深度下只用 $(\log N)^{4+o(1)}$ 个事件。这里保留增速更低的执行深度。
+
 [强制图的量级](adapted.md) · [组内控制与跨组四角](prime_grouped.md) · [前一版两层构造](layered.md) · [代码](bits.py) · [Lean](Bits.lean)
 
 ## 1. 主定理

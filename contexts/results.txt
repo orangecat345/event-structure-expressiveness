@@ -71,6 +71,11 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Bits.forbidden' does not depend on any axioms
 'Bits.recover' does not depend on any axioms
 'Bits.priority' depends on axioms: [propext]
+'Parity.index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Parity.probe' does not depend on any axioms
+'Parity.terminal' does not depend on any axioms
 B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
 B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
 B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
@@ -149,6 +154,14 @@ Blocks mixed restriction: events/components/classes/words/squares/depth 192 (136
 Blocks joint side 0 restricted guards/all update keys 9322 1628
 Blocks joint side 1 restricted guards/all update keys 15573 55686
 Blocks joint configurations 53833
+Parity accounting: valid uses of one code 37 of 729 [((0, False), 1), ((1, False), 12), ((2, False), 12), ((2, True), 12)]
+forcing graph 2 labels 12 vertices 14 edges 4096 assignments
+Parity signals only, complete two-label graph, events/component data/witnesses/widths 58 (244, 561, 15541, 1080, 8) 224 [(1, 309), (2, 252)]
+Parity mixed optional signals: events/early probes, components/classes/words/squares/depth 123 3 (435, 4731, 7486130, 23098, 11) witnesses 64 widths [(1, 3941), (2, 790)]
+Parity contact restriction: events/components/classes/words/squares/depth 101 (664, 1671, 4318560, 7496, 12) collapsed pairs 4 widths [(1, 1457), (2, 214)]
+Parity joint side 0 restricted guards/all update keys 10442 1808
+Parity joint side 1 restricted guards/all update keys 16467 58371
+Parity joint configurations 68511
 Surplus square: two relaxed 23-code matrices fail after 1 and 2 rounds
 Surplus square: direct 25-code table, 2809 pairs guard/update=5480/380
 Surplus square: 24 codes with width 3 ([(1, 1799), (2, 826), (3, 184)], 6877, 435)
