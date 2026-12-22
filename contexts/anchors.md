@@ -1,5 +1,7 @@
 # 只追踪已发生的信号，得到整位精确的严格谱下界
 
+**[下界何时达到](reuse.md)** 给出两起点最优的必要读线，以及不改变最优倍率却延迟首次达标的接线。
+
 [原始的两种系统](exposure.md) · [多份与记录](exposure_order.md) · [编译与重放](anchors.py) · [Lean 4](Anchors.lean) · [保留起点定义](../spectrum/multi.md)
 
 ## 1. 同一份并发行为的两个版本

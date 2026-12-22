@@ -107,6 +107,15 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'PositiveRows.positive' depends on axioms: [propext, choice, Quot.sound]
 'PositiveRows.retained' depends on axioms: [propext, choice, Quot.sound]
 'PositiveRows.balanced' depends on axioms: [propext, Quot.sound]
+'FirstAttainment.sameLeft' does not depend on any axioms
+'FirstAttainment.sameRight' depends on axioms: [propext]
+'FirstAttainment.different' does not depend on any axioms
+'FirstAttainment.stays' does not depend on any axioms
+'FirstAttainment.hitEdge' depends on axioms: [propext, choice, Quot.sound]
+'FirstAttainment.blind' depends on axioms: [propext, choice, Quot.sound]
+'FirstAttainment.small' depends on axioms: [propext, Quot.sound]
+'FirstAttainment.overhead' does not depend on any axioms
+'FirstAttainment.recover' does not depend on any axioms
 B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
 B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
 B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
@@ -268,6 +277,12 @@ Phased 1 2 1 configs/menus/tables/keys/substitutions 179 8 37 84496 160
 Phased 1 2 2 configs/menus/tables/keys/substitutions 537 16 69 565420 1600
 Phased 1 2 3 configs/menus/tables/keys/substitutions 1445 32 133 3556504 12000
 Phased 1 3 2 configs/menus/tables/keys/substitutions 1573 32 133 3800898 12000
+Gate-only 0 1 configs/table/starts/codes/keys 49 6 8 24 1756
+Gate-only 0 2 configs/table/starts/codes/keys 441 10 16 80 38880
+Gate-only 0 3 configs/table/starts/codes/keys 3265 18 32 288 821024
+Gate-only 1 1 configs/table/starts/codes/keys 53 6 8 24 1854
+Gate-only 1 2 configs/table/starts/codes/keys 537 10 16 80 46884
+Gate-only 1 3 configs/table/starts/codes/keys 4273 18 32 288 1077692
 Cube direct search 1 surviving prefixes [1, 1, 0]
 Cube direct search 2 surviving prefixes [1, 3, 8, 4, 0]
 Cube direct search 3 surviving prefixes [1, 7, 48, 284, 1664, 1710, 1396, 463, 0]
