@@ -1,5 +1,7 @@
 # 固定重量取样。记录下界与有限价格的指数估计
 
+**[暂缓选择的调度证明](deferred.md)** 将最低预算结论推广至等待型和仅用原始位的两码四角测试。
+
 [对数规模素测试](address.md) · [提前探测的信号系统](exposure_order.md) · [价格定义](../spectrum/README.md) · [检查](fixed_weight.py)
 
 ## 1. 结论

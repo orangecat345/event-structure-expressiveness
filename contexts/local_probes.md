@@ -2,6 +2,8 @@
 
 [对数规模的放大定理](address.md)在允许本地布尔谓词时，保留本页的两个测试极限和两码要求。
 
+**[任意份数调度定理](deferred.md)** 进一步证明，存在跨组四角边时，$r$ 份恰用 $2^r$ 码必保留全部 $r$ 个先后位。
+
 [五步原始位测试](projection.md) · [分组素结构测试](prime_grouped.md) · [余语言条件](residual.md) · [检查](local_probes.py) · [Lean 引理](LocalProbes.lean)
 
 ## 1. 同一最低宽松价格，两种极限
