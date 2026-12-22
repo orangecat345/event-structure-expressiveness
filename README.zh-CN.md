@@ -18,6 +18,7 @@
 | IV　素事件结构怎样测出存储谱？ | 用普通单起点背景测出一类系统的共同谱下端，给出五步静态网络和七边选择树的最小分离例。 | [PDF](paper/contexts.pdf) · [TeX](paper/contexts.tex) |
 | V　有多少起点必须保留下来？ | 两种独立测试在三步素结构上分别测得 $6$ 和 $19/3$。近线性规模的分组实验测出普通谱的共同最小值。 | [PDF](paper/surplus.pdf) · [TeX](paper/surplus.tex) |
 | VI　并发控制器的一条读线值多少？ | 缺失读线图决定一族素结构的所有保留费用，每个严格谱点都能读出整位预算。两类逐位接口在五份以内严格相乘。 | [PDF](paper/wires.pdf) · [TeX](paper/wires.tex) |
+| VII　最低存储倍率首次能在多大规模实现？ | 两类素结构的最优倍率都是整数 $m+1$。只改变写入能读哪些门，首次精确达到该倍率所需的保留数可从 $2m^2$ 降为 2。20 个事件的例子中为 128 和 2。 | [PDF](paper/attainment.pdf) · [TeX](paper/attainment.tex) |
 
 [中文分离证明与有理数估计器](spectrum/selector.md) · [Lean 离散引理](spectrum/Selector.lean) · [复核记录](spectrum/results.txt)
 

@@ -23,8 +23,10 @@ TITLES={
     'contexts':'Testing Memory Spectra with Prime Event Structures',
     'surplus':'How Many Starts Must Survive? Two Limits of Independent Memory Tests',
     'wires':'The Price of a Read Link in a Concurrent Controller',
+    'attainment':'When Is a Minimum Memory Rate First Attained?',
 }
 KEYWORDS={
+    'attainment':'Event structures, controller memory, concurrency, state complexity, asymptotic spectra',
     'main':'Event structures, expressiveness, timed behaviour, probability, local observations',
     'memory':'Event structures, finite memory, fractional colouring, parallel composition',
     'records':'Concurrency, event order, finite memory, entropy, controller synthesis',
@@ -34,6 +36,18 @@ KEYWORDS={
     'wires':'Event structures, concurrent controllers, vertex covers, read permissions, memory spectra',
 }
 CAPTIONS={
+    'attainment':['First attainment for two write interfaces on the same twenty events.',
+       'Probe rules and observations','Inputs to the writes before optional gate reads',
+       'Three joint histories sharing a code. The chosen bits are missing in the two outer histories.',
+       'Single-gate states with additional reads',
+       'Disjoint code sets at $d=2$. Each label includes all marker pairs.',
+       'Assignment for gate writes with an opposite gate input',
+       'Distribution of labels in opposite active and passive states',
+       'Slots for $m=8$. The shaded pairs in teal form the passive sets.',
+       'Start assignments before the right selection',
+       'Payloads after the right selection',
+       'Three test responses at the early probe',
+       'Four starts for the early probe before selection'],
     'main':['Representable families in the finite census','Selected Lean declarations by proof obligation'],
     'memory':['Two histories with equal occurred sets and different future tests.'],
     'records':['Codes at the ten local histories','Partitional constraints and clique bounds',

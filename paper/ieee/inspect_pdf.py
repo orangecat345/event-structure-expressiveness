@@ -2,7 +2,7 @@
 import fitz
 from build import HERE, ROOT, TITLES
 
-PAGES={'main':5,'memory':2,'records':6,'spectrum':7,'contexts':7,'surplus':10,'wires':10}
+PAGES={'main':5,'memory':2,'records':6,'spectrum':7,'contexts':7,'surplus':10,'wires':10,'attainment':9}
 WIDE={('wires',10)}
 LICENSE=''.join((ROOT/'LICENSE').read_text(encoding='utf8').split())
 

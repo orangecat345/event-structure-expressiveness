@@ -1,0 +1,737 @@
+% Generated from the reading edition by build.py. Standalone IEEEtran source.
+\documentclass[conference,letterpaper]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,balance}
+\usepackage{tikz,xcolor,adjustbox,fancyvrb,upquote}
+\usepackage{microtype}
+\usepackage[hidelinks,pdfauthor={Y.jinyu},pdfsubject={LZU Async lab},pdftitle={When Is a Minimum Memory Rate First Attained?}]{hyperref}
+\DeclareUnicodeCharacter{2014}{\textrm{\textemdash}}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\definecolor{ink}{RGB}{19,54,82}
+\definecolor{teal}{RGB}{0,104,101}
+\newtheorem{thm}{Theorem}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{claim}[thm]{Proposition}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\src}[2]{\href{https://github.com/orangecat345/event-structure-expressiveness/blob/main/#1}{#2}}
+\newcommand{\lead}[1]{\par\noindent\textit{#1}\enspace}
+\setlength{\emergencystretch}{1.7em}
+\newcommand{\distributionpage}{%
+\clearpage\onecolumn\thispagestyle{empty}
+\begingroup\setlength{\parindent}{0pt}
+\IfFileExists{LICENSE}{\def\licpath{LICENSE}}{\def\licpath{../../LICENSE}}
+\VerbatimInput[fontsize=\fontsize{7.8}{7.15}\selectfont,xleftmargin=85pt]{\licpath}
+\endgroup}
+\newcommand{\by}{\mathcal B}
+\newcommand{\ax}{\mathcal A}
+\newcommand{\bits}{\{0,1\}}
+\newcommand{\rate}{\rho_{\square}}
+\newcommand{\ep}{E^*}
+\newcommand{\gates}{\mathcal D}
+\newcommand{\Image}{\operatorname{im}}
+\begin{document}
+\title{When Is a Minimum Memory Rate First Attained?}
+\author{\IEEEauthorblockN{Y.jinyu}\IEEEauthorblockA{\textit{LZU Async lab}}}
+\maketitle
+
+\begin{abstract}
+Consider a finite concurrent controller with one shared update table. Every execution must leave at least $h$ distinct images of its possible initial states. We ask for the first $h$ attaining the minimum cost per surviving image. On two families of prime event structures with $5d+5$ events, $d\ge2$, the minimum is the integer $2^d+1$, yet its first attainment requires exactly $2^{2d+1}$ images. Routing two gate bits to selected updates reduces the threshold to two while preserving the event structure, every guard, the one-start optimum and both limiting rates. The lower bound counts which positive signal bits a code certifies, then exploits the reuse of codes by blind updates. The matching table has no private initial-state register. With only one signal on each side, changing the time at which a probe is available separates thresholds two and four.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Event structures, controller memory, concurrency, state complexity, asymptotic spectra
+\end{IEEEkeywords}
+
+\section{The same minimum at different scales}
+
+Twenty events, sixteen codes for a single start, and a minimum of nine codes per surviving image. These numbers describe both controllers in the figure. In one, two starts already suffice for the ratio nine. In the other the first such implementation has 128 starts and 1,152 codes. Both controllers must merge all independent orderings of each configuration.
+
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tikzpicture}[x=.94cm,y=.68cm,font=\footnotesize]
+\draw[ink,->] (0,0)--(7.65,0);
+\foreach \x/\v in {0/1,1/2,2/4,3/8,4/16,5/32,6/64,7/128}{
+ \draw[ink] (\x,.1)--(\x,-.1) node[below] {$\v$};}
+\draw[teal,line width=2.2pt] (0,1.12)--(1,1.12);
+\draw[ink,line width=2.2pt] (0,2.55)--(7,2.55);
+\fill[teal] (1,1.12) circle (2.7pt);
+\fill[ink] (7,2.55) circle (2.7pt);
+\node[anchor=west,teal] at (1.15,1.12) {Gate bits at signals and markers};
+\node[anchor=west,ink] at (0,3.04) {Original write inputs};
+\node[anchor=east,ink] at (7.4,-1.04) {Required surviving images $h$};
+\end{tikzpicture}
+\end{adjustbox}
+\caption{First attainment for two write interfaces on the same twenty events.}\label{figure:attainment0}
+\end{figure}
+
+The scale in this example depends on the inputs of the update functions. Both gate bits already occur in the system. We change where they may be read. The lower bound permits extra starts and mergers along the way. The upper bound uses exactly as many starts as must survive.
+
+\section{What is counted}
+
+We use a finite prime event structure with individual event identities, partial-order causality and symmetric hereditary conflict \cite{models}. A configuration is a conflict-free down-set. The environment supplies a fresh identity. The controller must decide whether it can be added. The guard sees the identity, current code and a specified view of the configuration. On success a deterministic write sees the identity, old code and its own specified view. No separate storage persists.
+
+A table may have a nonempty set $S$ of initial codes. For each $s\in S$, all legal orders of each configuration $F$ must give the same code $z_s(F)$. This is strict convergence. With all structural exchanges marked, it is equivalent to requiring equality across each adjacent exchange and its continuations. Any two linear extensions of $F$ are connected by such swaps. Define
+\[
+ K=\left|\bigcup_F Z(F)\right|,\qquad
+ Z(F)=\{z_s(F):s\in S\}.
+\]
+We minimize $K$ subject to $|Z(F)|\ge h$ for every $F$, including the empty one. Call the minimum $M_h$. Requiring $|S|=h$ as well gives $I_h$. Both specialize at one to the single-start optimum $M$. A table can be restricted to one start for this last claim.
+
+\lead{Limits and first attainment.}
+Disjoint union of code sets makes both sequences subadditive. At each code the table can tell which summand to run. Hence
+\[
+ b=\inf_h M_h/h=\lim_h M_h/h,\qquad
+ \iota=\inf_h I_h/h=\lim_h I_h/h.
+\]
+Write $h_0$ for the least $h$ with $M_h=hb$ and $h_0^I$ for its counterpart using $I_h$ and $\iota$. Use infinity for a missing minimum. When the rates coincide, $h_0\le h_0^I$.
+
+\lead{Comparison with multicolouring.}
+In $h$-fold colouring adjacent vertices receive disjoint sets of $h$ colours \cite{colour}. Here observation tests also require disjoint sets, but a repeated write key must propagate an equality of colours to another configuration. The main example has an integral rate, so clearing the denominator of the rate alone would predict no delay at all.
+
+\section{A pair of signal banks}
+
+Let $p,l\ge1$. All indices start at zero. Two independent gates $G_X,G_Y$ are initially available. The left gate enables $p$ independent signals $X_i$, a marker $C_X$ and an observation $H_X$. The observation conflicts with $C_X$ and the opposite gate. The right has $l$ independent signals $Y_i$, $C_Y$ and $H_Y$, with the same rule. Each $H$ guard reads the two gates. It can read the marker from the code whenever only its own gate is present and the observation is fresh.
+
+Both gates enable a mutually exclusive choice of $S_i$, $1\le i<p$, and independently a mutually exclusive choice of $R_i$, $0\le i<l$. Neither choice is compulsory. In particular an $S$ may follow an $R$. The selected left index is $j=0$ by default, replaced by $i$ after $S_i$. Write $k=\bot$ before the right choice. For occurrence bits $x_i,y_i$ put $y_\bot=0$.
+
+\begin{table}[!htbp]
+\centering
+\caption{Probe rules and observations}\label{table:attainment1}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{@{}lll@{}}\toprule
+System & Causes of $P_i$ & Guard view of $P_i$ \\\midrule
+$E$ & $R_i$ and all $X$ & $R_i$ and all $X$ \\
+$\ep$ & $R_i$ & $R_i$ and $y_i\land\neg x_j$\\\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+Each probe $P_i$ conflicts with $Y_i$. Take transitive causality and hereditary conflict, with no further generators. All remaining guards see the local configuration. In $\ep$, the probe can occur before all left signals and preclude its target. Its extra view will let it distinguish two ways to start the experiment even at the smallest size.
+
+\lead{Interfaces.}
+The original write views are in the next section. In addition, any subset of the left signals may be exposed to right signal writes. A right signal $y_i$ can be exposed to its own $R_i$. These options are useful for the general lower bound. All signal options are closed in the first-attainment theorem. Throughout, a Boolean expression in a view supplies its output alone.
+
+There are $2p+3l+5$ events. The event identities, configurations and exchanges of either structure are fixed when changing any of the read permissions.
+
+\section{The possible read connections}
+
+Let $T$ and $U$ be the exposed left and right positions. The current $S,R$ choices include the no-choice cases. The two optional signal inputs in the table are present only at their specified writes. Brackets denote indicators. Write juxtaposition for Boolean conjunction.
+
+\begin{table}[!htbp]
+\centering
+\caption{Inputs to the writes before optional gate reads}\label{table:attainment2}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{@{}lll@{}}\toprule
+Write & Original inputs & Signal options \\\midrule
+$G,H,P$ & none & none\\
+$C$ & $R$ & none\\
+$X_i$ & $S,R,[i=j]y_k$ & none\\
+$Y_i$ & $S,R$ & $(x_t)_{t\in T}$\\
+$S_i$ & $R,x_i y_k$ & none\\
+$R_i$ & $x_j y_i$ & $y_i$ if $i\in U$\\\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+Each write also sees its identity and the old code. A gate, marker or signal write may additionally see the opposite gate bit. Let $\gates$ consist of the latter connections to markers and signals, excluding those to the two gates. The original table has none of these gate inputs. Thus an original gate write is a function of the code alone.
+
+\begin{thm}[First attainment]\label{mainrate}
+Take either system with $p=l=d\ge2$, all signals hidden, and put $m=2^d$. For every menu of the gate bits,
+\[
+ M=2m,\qquad b=\iota=m+1.
+\]
+With no gate inputs,
+\[
+ \boxed{h_0=h_0^I=2m^2.}
+\]
+Every exact attainment of either rate then has $2m\mid h$. With all of $\gates$, both thresholds equal two. For $d\ge3$ every connection in $\gates$ is necessary to reach either rate at two, even when the gate writes have the extra read. With gate inputs only at the two gates,
+\[
+ 2m-4\le h_0\le h_0^I\le4m .
+\]
+\end{thm}
+
+The proof starts with a bound for all menus. It then classifies any table meeting that bound. This classification gives the obstruction. Two explicit assignments supply the large and intermediate upper bounds.
+
+\section{A charge for positive signals}
+
+Take $a=p-|T|$ and $b'=l-|U|$ hidden positions, $m=2^a$, $n=2^{b'}$. Define
+\[
+ D_h=2h+2\min_{\substack{0\le r\le h\\r\in\mathbb Z}}
+        \max\{(m-1)(h-r),(n-1)r\}.
+\]
+\begin{thm}[Retained cost]
+For either probe rule and any menu, $D_h\le M_h\le I_h$. With all of $\gates$, both costs equal $D_h$ for every positive $h$.
+\end{thm}
+
+\lead{Rows.}
+For a lower bound, use only hidden signals, keep all exposed ones absent, and omit observations. A left row $u=(x,c)$ opens only $G_X$, writes a subset $x$ of hidden signals and chooses a marker bit $c$. Analogously $v=(y,e)$ at $G_Y$. Let their codes at start $s$ be $L_s(u)$ and $R_s(v)$. Here $R_s(v)$ denotes a code, distinct from an event $R_i$. At both gates, with no selections, strict convergence gives
+\[
+ z_s(u,v)=f_v(L_s(u))=g_u(R_s(v)).
+\]
+Indeed one can append the opposite gate and its row in a fixed order. All the keys in the suffix are independent of the first mask and marker. This remains true with all the optional gate reads.
+
+\lead{Ownership.}
+A code belongs to a row if it occurs there and every occurrence of it on this side, across all starts and rows, contains every positive signal of the row. For example a left code belongs to $(x,c)$ when it occurs there and all its left occurrences contain $x$. Its occurrences have the same marker by the fresh $H_X$ test. Thus distinct rows on one side have disjoint sets of owned codes. A code may have no owner. All codes at an empty mask are owned.
+
+\begin{lem}[Positive bits]\label{positive}
+At each triple $s,u,v$, the left code belongs to $u$ or the right code belongs to $v$.
+\end{lem}
+
+\section{Selecting a pair after a collision}
+
+\begin{proof}[Proof of Lemma~\ref{positive}]
+If both alternatives fail, take two further occurrences at starts $t,w$ with
+\[
+ L_t(u')=L_s(u),\qquad R_w(v')=R_s(v).
+\]
+Choose $j\in x\setminus x'$ and $k\in y\setminus y'$. The three joint codes in the figure coincide. Indeed the first equality uses the same suffix $f_v$ and the second uses $g_u$.
+
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tikzpicture}[x=.9cm,y=.96cm,font=\footnotesize,>=stealth]
+\node[draw=ink,rounded corners] (a) at (0,1) {$t,u',v$};
+\node[draw=ink,rounded corners] (b) at (3.45,1) {$s,u,v$};
+\node[draw=ink,rounded corners] (d) at (6.9,1) {$w,u,v'$};
+\draw[teal,thick] (a)--node[above]{$f_v$}(b)--node[above]{$g_u$}(d);
+\node[teal] (r) at (0,-.25) {$x'_j=0$};
+\node[teal] (l) at (6.9,-.25) {$y'_k=0$};
+\draw[ink,->] (a)--(r);
+\draw[ink,->] (d)--(l);
+\draw[teal,thick] (r)--node[above]{same code}(l);
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Three joint histories sharing a code. The chosen bits are missing in the two outer histories.}\label{figure:attainment3}
+\end{figure}
+
+Append $S_j$ (omit it if $j=0$) and $R_k$ to the outer two histories. At $R_k$ both see zero, one because $X_j$ is absent, the other because $Y_k$ is absent. Its right bit is hidden. The results must agree.
+
+In the leftmost history move both selections to just after the right gate and before its signals. This preserves the code by strict convergence. At this point the selections see zero regardless of the hidden left mask. The subsequent right writes also cannot read these bits. Replace the starting occurrence $t,u'$ by $s,u$. This leaves the final code unchanged.
+
+The two histories now share the entire left row $u$. In $E$ complete the missing $X$ events in the same order. None is $X_j$, so their keys agree. In $\ep$ no completion is needed. The fresh $P_k$ has the same guard view in both histories because $x_j=1$. It must reject one and accept the other, a contradiction.
+\end{proof}
+
+\section{An integer split for all histories}
+
+Let $a_u$ and $b_v$ count the codes owned by the two rows. Any joint output belongs to the image of the left owned set under $f_v$ or to the corresponding right image under $g_u$. Thus $a_u+b_v\ge h$ for every pair. Put $r=\min(h,\min_v b_v)$. Every left count is at least $h-r$ and every right count at least $r$.
+
+The two rows with an empty mask on each side each have at least $h$ codes. The disjointness on each side gives
+\[
+ \begin{aligned}
+ K&\ge 2h+2(m-1)(h-r),\\
+ K&\ge 2h+2(n-1)r.
+ \end{aligned}
+\]
+This proves $K\ge D_h$. The argument permits different representatives of the surviving images at different configurations.
+
+\lead{The continuous relaxation.}
+With $m+n>2$, the two affine functions cross at
+\[
+ r_*=\frac{h(m-1)}{m+n-2}.
+\]
+It suffices to try its floor and ceiling. In particular
+\[
+ B(m,n)=2+\frac{2(m-1)(n-1)}{m+n-2}
+ \ \le\ b .
+\]
+Take $B(1,1)=2$. In the balanced case $D_h=2h+2(m-1)\lceil h/2\rceil$, so odd $h$ cannot meet $B(m,m)=m+1$ if $m>1$.
+
+\lead{A single start.}
+With one start, store the smaller hidden vector and one bit. Before the right selection the bit says whether any marker has occurred. With a left vector it becomes the conjunction $x_j y_k$ at $R_k$. With a right vector it becomes $[k\in U]y_k$. The current left trigger can be recovered from the stored vector or a tap at a right signal write. The right storage implementation reads a hidden right bit from its vector. The specified views therefore suffice to maintain the selected value. This yields $M=2\min(m,n)$ by the lower bound.
+
+\section{An optimal table with gate bits at the writes}
+
+Fix $r$ achieving $D_h$. Use $h-r$ left starts and $r$ right starts. Let $x,y$ here denote only the hidden masks. A subscript $j$ or $k$ on a bit always denotes its physical value, whether exposed or stored.
+
+\begin{table}[!htbp]
+\centering
+\caption{Single-gate states with additional reads}\label{table:attainment4}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{@{}lll@{}}\toprule
+Phase & Left start & Right start\\\midrule
+Initial & empty & empty\\
+Left alone & $(x,c)$ & $c$\\
+Right alone & $e$ & $(y,e)$\\
+Both before $R$ & $x$ & $y$\\
+After $R_k$ & $(x,x_jy_k)$ & $y_k$\\\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+For each phase, assign disjoint ranges to different starts. Reuse the same code set across phases. At each start give the all-zero payload the same number in every phase. With the left gate alone the demand is $2[m(h-r)+r]$. At the right gate alone it is $2[h-r+nr]$. Before $R$ with both gates it is at most their mean. The final phase costs the left demand.
+
+\lead{Blind gates.}
+A gate can be written at the root or just after the other side's activity. These input code sets overlap only at the all-zero payload of the same start. Both require the corresponding zero output. Otherwise the gate retains the appropriate mask and forgets the marker.
+
+\lead{Other keys.}
+A legal signal or marker write knows its own gate is present, sees the opposite gate and knows the $R$ phase. At $R_k$ the left start uses the conjunction, the right one uses the vector or tap. Later $S_i$ writes the new conjunction in left mode. The selected $X_j$ sees $y_k$, and the target $Y_k$ sees enough to recover $x_j$. Right mode merely sets the bit at the target. Observations and probes leave the code unchanged. Guards decode the marker or requested bit in the relevant phase.
+
+This assignment depends only on start and configuration and separates all starts there. It proves the upper bound of Theorem~2. The normalization first equals $B(m,n)$ when $r_*$ is integral, with threshold one if $m=n=1$.
+
+\section{The shape of a table at equality}
+
+Return to $p=l=d$, no signal options, and $m=2^d$. Suppose $K=(m+1)h$. Necessarily $h=2q$ for some $q\ge1$. Section VII forces both minimum counts to be $q$. Every nonempty row owns exactly $q$ codes and each empty row owns $2q$. These counts use the full space on each side.
+
+At any two nonempty rows the images of their owned sets have size $q$ apiece and are disjoint. Otherwise fewer than $2q$ codes survive. By Lemma~\ref{positive}, at each start all the nonempty left rows are owned or all the nonempty right rows are owned. A start cannot have both kinds. Call the classes $L,R$ according to the owned side.
+
+\lead{Active and passive.}
+Each class gives at least $q$ codes in any nonempty row, since a further opposite nonempty row requires $q$ images from this class. The same holds in an empty row by appending one signal. In an empty row the two classes are disjoint, since an identical code after a common signal cannot be both owned and unowned in its new row. Each class therefore gives exactly $q$ codes in each empty row. On the left call the $L$ codes active, the $R$ codes passive, and reverse the roles on the right.
+
+\begin{lem}[Passive set]\label{stay}
+For $d\ge2$, the set of passive codes with a given marker is independent of the signal subset.
+\end{lem}
+\begin{proof}
+On the left, a passive code after the first signal $i$ must belong to the empty row. If it entered the active part of that row, writing $j\ne i$ next would lead to the active row $\{j\}$. In the opposite order the first step gives an empty-row code and the second can lead only to the empty row or to $\{i\}$. This contradicts strict convergence. Thus each signal maps passive empty-row codes back into that set. The keys on this side are independent of previously used signals. Iterate and use the lower bound $q$ on the passive count. The right side follows by the same argument.
+\end{proof}
+
+\section{What can be inferred from a joint code?}
+
+From now on take $d\ge2$. At both gates with no selections, the image of $L$ at fixed markers $c,e$ depends only on the left mask $x$. Indeed append the left row to the set of passive right codes and use Lemma~\ref{stay}. Write this image as $A_{ce}(x)$ and the right analogue as $B_{ce}(y)$. Each has at most $q$ codes and survival forces both to have exactly $q$. These statements include empty masks.
+
+Let $\ax(x)$ and $\by(y)$ be the respective unions over both markers.
+\begin{lem}[Joint labels]\label{distinct}
+All $2m$ sets $\ax(x),\by(y)$ are pairwise disjoint.
+\end{lem}
+
+\lead{A test on a code.}
+For indices $j,k$ let the late operation apply $S_j$ if needed and then the zero conjunction key of $R_k$. Let the final test for $j\in x$ complete missing left signals in $E$ and query $P_k$. In $\ep$ it queries immediately. The probe view is fixed since $x_j=1$. All the comparisons below use matching final masks $x$ in this test. Unused table entries can be filled arbitrarily.
+
+\begin{proof}[Proof of Lemma~\ref{distinct}, left labels]
+Suppose a code is in $\ax(x)$ and $\ax(x')$ with $j\in x\setminus x'$. Start both occurrences with the right mask empty. Append $Y_k$ on both. The resulting code still belongs to $\ax(x)$ and can thus also be realized with left mask $x$ and the right mask empty. Its late operation followed by the test must accept.
+
+On the occurrence with $x'$ the late operation is genuine. Move the selections before $Y_k$, then substitute the original occurrence with $x$. The early selections and right write have identical keys. The final code is unchanged, now with $Y_k$ present and with $x$ as the left mask. The test must reject.
+\end{proof}
+
+A permissible replacement may use another start. We transport only the equality of the code, never an assumption that a given start at one configuration still names the same code elsewhere.
+
+\section{Right labels and opposite labels}
+
+\begin{proof}[Proof of Lemma~\ref{distinct}, remaining cases]
+Take $p\in B_{ce}(y)$ and $k\in y$. We claim that its late operation can be realized with the right signal present and any prescribed left mask $x$. Realize $p$ first with no left signals. Its late operation is genuine. Move the selections to before all right signals. The code before these early selections belongs to $B_{ce}(\varnothing)$, so the same code is available with the prescribed left mask. All early selection and right write keys agree. With $j\in x$ this forces rejection.
+
+If also $p\in\by(y')$ with $k\notin y'$, use the prescribed $x$ directly at this occurrence. The late operation is genuine and forces acceptance. This proves disjointness on the right.
+
+For a common code of $\ax(x)$ and $\by(y)$, first make both masks nonempty. If $x$ is empty, append the same left signal to both occurrences, choosing the empty left mask on the right label. The image remains in $\by(y)$ and now has a nonempty left label. The right signal can be added in the same way if needed. With $j\in x$ and $k\in y$, use the left label with an empty right mask to force acceptance. The right label forces rejection as above.
+\end{proof}
+
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tikzpicture}[x=.93cm,y=.75cm,font=\footnotesize]
+\foreach \i/\a in {0/00,1/01,2/10,3/11}{
+\draw[ink,fill=ink!4] (2*\i,1.4) rectangle +(1.66,.92);
+\node[ink] at (2*\i+.83,1.86) {$\ax(\a)$};
+\draw[teal,fill=teal!4] (2*\i,0) rectangle +(1.66,.92);
+\node[teal] at (2*\i+.83,.46) {$\by(\a)$};}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Disjoint code sets at $d=2$. Each label includes all marker pairs.}\label{figure:attainment5}
+\end{figure}
+
+For $d=2$ the eight sets in Fig.~\ref{figure:attainment5} use the two-bit signal masks. Each set is a union over marker values. The lower bound so far applies with or without each extra gate input. The next step uses a coincidence of keys between different phases. It is exactly here that a read of the opposite gate can matter.
+
+\section{Locating a necessary connection}
+
+Set $q=1$. Each $A_{00}(x)$ and $B_{00}(y)$ is a singleton. Suppose the left marker update cannot see the opposite gate. In the left-only interpretation, $m+1$ codes have marker zero. The write sends all of them outside this set. Each joint label has a marker-zero witness and a marker-one successor still in that same label. Since the write key is shared, at least one endpoint of each such edge must be outside the set. This would require $2m$ distinct places among $m+1$. The other marker has the same obstruction.
+
+Suppose $X_i$ cannot see the opposite gate. The $m$ active left-only codes missing $i$, including both marker values, are all sent outside their own set. The $m$ singletons $B_{00}(y)$ are fixed by this operation, so must lie outside that set. Also for $i\notin x$, the edge from $A_{00}(x)$ to $A_{00}(x\cup\{i\})$ has at least one endpoint outside. This gives
+\[
+ m+m/2\le K-m=m+2.
+\]
+Thus $m\le4$. For $d\ge3$ every connection in $\gates$ is necessary, by symmetry. Section VIII shows sufficiency.
+
+\lead{A larger requirement when all signal and marker reads are absent.}
+Take any $q$ and let $\gates$ be closed. For each $y$ such that $B_{00}(y)$ contains an active left-only code, select one such code. In its single-gate interpretation complete all left signals and set its marker if needed. This suffix is possible also in the joint interpretation with the left mask empty. The keys agree. The result stays in $\by(y)$ and has a full left-only mask and marker one. There are only $q$ such codes. Every remaining $B_{00}(y)$ occupies $q$ places among the $2q$ passive left-only codes. This proves
+\[
+ m\le q+2,\qquad h\ge2m-4.
+\]
+This argument still allows both gate writes to see the other gate. The next section shows how to exploit those two reads.
+
+\section{Gate writes which see the opposite gate}
+
+Put $V=\bits^d$ and use $4m$ starts $(a,w,z)$ with $a=L,R$, $w\in\bits$ and $z\in V$. The codes have two formats $J(w,u,v,t)$ and $U(w,z,t)$ with $u,v\in V$, $t\in\bits$. There are $4m^2+4m$ codes. The first gate can recognize the initial phase and may decode arbitrary distinct initial codes. In the table addition means exclusive or, and $r=c+e+w$.
+
+\begin{table}[!htbp]
+\centering
+\caption{Assignment for gate writes with an opposite gate input}\label{table:attainment6}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{@{}lll@{}}\toprule
+Phase & $L,w,z$ & $R,w,z$\\\midrule
+Left & $J(w,x,z,c)$ & $U(w,z+x,c)$\\
+Right & $U(w,z+y,e)$ & $J(w,z,y,e)$\\
+Both & $J(0,x,z+y,r)$ & $J(1,z+x,y,r)$\\
+After $R_k$ & $J(r,x,z+y,x_jy_k)$ & $U(r,z+x,y_k)$\\\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+The second gate can implement its row by decoding $J,U$ in the opposite single-gate phase. Before selection $X_i$ flips the indicated bit of the first vector of $J$ or the vector of $U$. The right signal flips the second vector of $J$ or the vector of $U$. Both markers toggle the last bit. These writes need no gate information.
+
+At $R_k$ the leading bit of $J$ gives the mode, the left uses the conjunction and the right reads its stored vector. After selection, signals still flip their respective vectors in $J$. Only a left signal flips the vector of $U$. Maintain the last bit of $J$ by the conjunction rule and that of $U$ by the right target. Markers now flip the first bit. A left selection changes only the conjunction when already in the final phase. The marker guards decode the last bit in the single-gate phases. The probes decode the target as before. All their writes are identities.
+
+At any fixed configuration both classes are separated and the offsets $w,z$ are recoverable. This gives $I_{4m}\le4m(m+1)$. In particular the lower and upper thresholds with gate inputs only at the gates are within a constant factor for $d\ge2$.
+
+\section{Blind gates force a second partition}
+
+Now remove the reads at the gates as well. We show that an exact table meeting $K=(m+1)h$ must have $h\ge2m^2$. The argument uses the empty history in an essential way.
+
+\begin{lem}[Exhaustion]\label{exhaust}
+Every code carries exactly one joint label $\ax(x)$ or $\by(y)$. On the left it can belong to $\ax(x)$ only if it is active with mask $x$. The symmetric assertion holds on the right.
+\end{lem}
+\begin{proof}
+Take any code in the left-only representation. It is reached by starting at some code and executing the left gate, mask $x$ and marker $c$. That starting code itself occurs after a right-only row, since the right-only rows use the full space. From this occurrence execute the same left actions. All keys agree, including the gate write. Hence we have a witness for the code with both gates, the same left mask and marker. Its label is $\ax(x)$ or some $\by(y)$. Every code occurs in the left-only representation. Uniqueness follows from Lemma~\ref{distinct}.
+
+A passive left-only code occurs at every $x$ for its marker. It cannot have a left joint label, since this would force the same label at all $x$. Interchange the two directions for the other statement.
+\end{proof}
+
+\lead{Bijections.}
+On the active left-only codes, adding an absent signal $i$ maps the $q$ codes for $x,c$ onto the $q$ codes for $x\cup\{i\},c$. Every target can put that signal last by strict convergence, so the map is bijective. Likewise writing the marker maps its zero slice bijectively onto its one slice. The corresponding statements hold on the right.
+
+Use the joint witness from the proof with matching left mask and marker. On this witness the write has the very same key. It sends a left label to the corresponding left label and preserves each right label. Since those targets are disjoint, the bijection restricts to a bijection on each part. The marker also acts bijectively on the two passive slices, by the same last-step argument on the empty mask. It preserves the joint label there.
+
+\section{Divisibility and the cross counts}
+
+By the bijections, $|\ax(x)|=2\alpha$ independent of $x$, and $|\by(y)|=2\beta$ independent of $y$. The factor two counts the two active marker slices. For a fixed $\ax(x)$ let $w_x$ be its number of active right-only codes in any one right mask and marker slice. We have just proved independence of that mask and marker. Let $f_x$ count its passive right-only codes per marker. Use $z_y,g_y$ for the symmetric counts.
+
+\begin{table}[!htbp]
+\centering
+\caption{Distribution of labels in opposite active and passive states}\label{table:attainment7}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{@{}lll@{}}\toprule
+Joint label & Opposite active & Opposite passive\\\midrule
+$\ax(x)$ & $2m w_x$ & $2 f_x$\\
+$\by(y)$ & $2m z_y$ & $2 g_y$\\\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+All right-only passive codes belong to left labels, and conversely for left-only passive codes. This gives
+\[
+ \begin{aligned}
+ \alpha&=m w_x+f_x,&\quad \sum_x f_x&=q,\\
+ \beta&=m z_y+g_y,&\quad \sum_y g_y&=q .
+ \end{aligned}
+\]
+Exhausting the code set now gives the first arithmetic constraint,
+\[
+ m(\alpha+\beta)=q(m+1).
+\]
+Thus $m\mid q$. Write $q=mj$. The requirement $2m\mid h$ follows, but the desired first attainment is still a factor $m$ larger than this divisibility bound.
+
+\lead{What information is missing?}
+The two decompositions of a single-gate code say nothing yet about which subset of an entire joint label a given pair of markers can reach. We need an additional partition inside each $A_{ce}(x)$ and $B_{ce}(y)$. This is possible because the active and passive slices have the same cardinality $q$, and the joint image must retain it.
+
+\section{Blocks preserved by the opposite signals}
+
+Fix $x,c,e$. Start with a passive right-only code at marker $e$, then append the left gate and the left row. The map from the $q$ passive codes to $A_{ce}(x)$ is onto and hence bijective. The source set and the map are independent of $y$. Partition the source by its joint labels $\ax(v)$ and transport this partition. We obtain blocks of sizes $f_v$ in $A_{ce}(x)$.
+
+\begin{lem}[Block preservation]\label{block}
+Each resulting block is available at every right signal mask. Adding an absent right signal keeps a code in the same block.
+\end{lem}
+\begin{proof}
+For any $y$ every passive input code is realized by some $L$ start at that mask. Its label is fixed by the code. Before appending the left row, an additional right signal preserves this label. Indeed realize the passive code at the specified $y$, use the blind-gate witness of Lemma~\ref{exhaust} with this right mask, and write the signal on both occurrences. The keys agree and the left joint label stays fixed. Now commute the additional signal past the left row. This puts the new joint code in the image of the same block of passive codes.
+\end{proof}
+
+\lead{A large block is unavoidable.}
+All left labels together contain at least $mq$ codes. Only $2q$ are right-only passive. As $m>2$, some left label contains an active right-only code. The cross counts show it contains one with the empty right mask. Choose a pair of markers realizing that code in the left label, and take its block.
+
+Starting from this code in the right-only experiment, fill any subset of right signals. The $m$ outcomes are distinct by the active row counts. In the joint experiment the block is available at the empty right mask, the keys agree and all those outcomes stay inside that block. Hence some $f_v\ge m$. By exchanging sides, some $g_u\ge m$.
+
+Notice that the marker pair used to find this large size need not be the one used in the next count. The list of block sizes is the same in every left slice.
+
+\section{The quadratic obstruction}
+
+Suppose $j<m$. Put $r=\min_x f_x$ and $s=\min_y g_y$. Their means are both $j$. The large blocks in section XVI imply $r,s<j$. Write $\alpha=mw+r$ and $\beta=mz+s$. Then
+\[
+ m(w+z)+r+s=mj+j.
+\]
+Since $0\le r+s<2j<j+m$, this forces $w+z=j$ and $r+s=j$. Both $r$ and $s$ are positive.
+
+\lead{Counting endpoints inside a slice.}
+Pick $x$ with $f_x=r$ and partition $A_{00}(x)$ as in section XVI. There are $m$ nonempty blocks, each of size at least $r$. In the whole $\ax(x)$ only $2r$ codes are right-only passive. At most two blocks can therefore consist entirely of passive codes.
+
+Every other block contains an active right-only code. Complete the right signals in its right-only interpretation. By Lemma~\ref{block} the same completion is possible inside the block with identical keys. This gives one full-mask active code per such block. The entire label contains just $2w$ full-mask active codes over both markers.
+
+If there are fewer than two wholly passive blocks, then $2w\ge m-1$. If there are exactly two, they each have size $r$ and use up all the passive codes. A block of size at least $m$ exists. The sizes are all congruent to $r>0$ modulo $m$, so this block actually has at least $m+r$ active codes. It requires at least two full-mask codes. Otherwise at each original mask there could be at most one code, since the completion is injective on active codes at a fixed mask and preserves their marker distinction. There would be at most $m$ codes in this block. Hence again $2w\ge m-1$.
+
+As $m$ is even, $2w\ge m$. The right labels give $2z\ge m$, contradicting $w+z=j<m$. We have proved $q\ge m^2$ without requiring the same list of surviving starts at different configurations. The rest of the proof supplies an implementation at equality.
+
+\section{Asymmetric slots for a symmetric task}
+
+Number the physical sides $a=0,1$. The signal vectors form $V=\bits^d$. Reserve the symbols $0$ for the zero vector and $1$ for a fixed nonzero vector. Use zero-based index sets $[u]$. Define
+\[
+ u_a=m/2+a,\qquad v_a=m/2-a.
+\]
+A code before selection has format
+\[
+ J(a,x,z,i,t),\qquad x,z\in V,\quad i\in[u_a],\quad t\in\bits.
+\]
+The total is $2m^2(m+1)$ because the two slot counts sum to $m+1$. Declare the following pairs passive for this format,
+\[
+ P_a=\{(1,i):i<u_a\}\cup\{(0,i):i<v_a\}.
+\]
+Each list has length $m$. Use any fixed bijection
+\[
+ T_a:V\times[v_a]\longrightarrow
+        (V\times[u_{1-a}])\setminus P_{1-a}.
+\]
+It exists since $u_{1-a}-1=v_a$.
+
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tikzpicture}[x=.48cm,y=.5cm,font=\footnotesize]
+\foreach \origin/\a/\n/\b in {0/0/4/4,9/1/5/3}{
+\begin{scope}[shift={(\origin,0)}]
+\foreach \x in {0,...,7}{
+\foreach \i in {0,...,4}{
+\ifnum\i<\n
+\pgfmathtruncatemacro{\hit}{(\x==1)||(\x==0&&\i<\b)}
+\ifnum\hit=1
+\fill[teal] (\x,\i) rectangle +(.91,.91);
+\else
+\fill[ink!12] (\x,\i) rectangle +(.91,.91);
+\fi\fi}
+\node[ink] at (\x+.45,-.5){$\x$};}
+\node[ink] at (4,5.5) {Side $\a$};
+\end{scope}}
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Slots for $m=8$. The shaded pairs in teal form the passive sets.}\label{figure:attainment8}
+\end{figure}
+
+A start is $(a,z,i,w)$. For $w=0$ use $i<u_a$, and for $w=1$ use $i<v_a$. For each $a$ there are $m^2$ starts. This single extra slot on side one lets a code serve both as an initial state and as the result of previous events. The construction needs no indication that a gate write is the first event.
+
+\section{One gate function for all phases}
+
+In the next table, take $a$ from the start and set $a'=1-a$. Relative to this choice let $x,c$ be the own signal mask and marker and $y,e$ the opposite ones. If $w=1$ set $(b,j)=T_a(z,i)$. All additions of bits or vectors are exclusive or.
+
+\begin{table}[!htbp]
+\centering
+\caption{Start assignments before the right selection}\label{table:attainment9}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{@{}lll@{}}\toprule
+Phase & $w=0$ & $w=1$\\\midrule
+Initial & $J(a,1,z,i,0)$ & $J(a',b,0,j,0)$\\
+Own only & $J(a,x,z,i,c)$ & $J(a',b,x,j,c)$\\
+Other only & $J(a,1,z,i,e)$ & $J(a,0,z,i,1+e)$\\
+Both & $J(a,x,z+y,i,c+e)$ & $J(a,x,z+y,i,1+c+e)$\\\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+\lead{Gate update.}
+For the input code $J(a,x,z,i,t)$ the letter $a$ now refers to its actual first field. If the physical gate is on side $1-a$, do nothing. For the gate on side $a$, use
+\[
+ \begin{cases}
+ J(a,0,z,i,t),&(x,i)\in P_a,\\
+ J(1-a,z,p,r,1+t),&\text{otherwise},
+ \end{cases}
+\]
+where $(p,r)=T_{1-a}^{-1}(x,i)$ in the second case. In the initial row the direct format has $(1,i)\in P_a$, while the crossed format has a pair outside the corresponding passive set. This gives both single-gate rows. From either single-gate row the other gate gives the last row. There is no hidden test on which gates are present.
+
+\lead{Signals and markers.}
+Before $R$, each marker toggles the last bit. A signal on the side in the first field of the code flips its position in the first vector. The opposite signal flips it in the second vector. A left selection has no effect.
+
+\lead{Single-gate decoding.}
+With only gate $s$, codes headed by $s$ are own direct codes. Among codes headed by $a\ne s$ the pair outside $P_a$ identifies an own crossed start. In both cases the marker is the last bit. The remaining codes have $(x,i)\in P_a$, so $x=1-w$ determines $w$ and the last bit gives the marker after undoing $w$.
+
+\section{After the right selection}
+
+For the last phase let $X,Y$ denote the two physical masks. Put $t=w+c+e$ and compress the slot by
+\[
+ \sigma_a(i,t)=
+ \begin{cases}2i+t,&i<v_a,\\v_a+i,&i\ge v_a.\end{cases}
+\]
+This takes just $m$ values. The second branch has $w=0$. Thus at each fixed pair of markers the compressed value distinguishes all possible $(i,w)$. A marker write toggles the low bit only on the first range.
+
+\begin{table}[!htbp]
+\centering
+\caption{Payloads after the right selection}\label{table:attainment10}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{@{}lll@{}}\toprule
+Side & Data & Range length\\\midrule
+$0$ & $(X,z+Y,\sigma_0(i,t),X_jY_k)$ & $2m^3$\\
+$1$ & $(z+X,\sigma_1(i,t),Y_k)$ & $2m^2$\\\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+Give the rows disjoint intervals totalling $2m^2(m+1)$. At $R_k$, the preceding code gives the two vectors relative to its side, the slot and the flag. The write sees the conjunction, so it can produce the indicated data. Future signal updates flip the corresponding stored positions and maintain the final bit exactly as in section VIII. A later $S$ changes only the conjunction. The single-gate observations and probes leave the code unchanged.
+
+\begin{proof}[Completion of Theorem~\ref{mainrate}]
+At any fixed configuration we can invert the assigned code to recover the start. The initial formats are separated by passive membership. The one-gate cases use section XIX and the inverse slot bijection. After both gates the fixed masks undo the vector addition and the marker values undo the bit addition, including the compressed case. These inversions verify separation. The controller itself only uses the stated inputs.
+
+The construction is a function of start and configuration and therefore respects every exchange. It attains $I_{2m^2}=2m^2(m+1)$. This and the general lower bound force both limits, even after enabling any of the extra reads. Section XVII gives minimality for blind gates. Sections VIII, XII and XIII establish the other thresholds.
+\end{proof}
+
+\section{Why a single signal differs}
+
+Take $p=l=1$, no extra reads and hidden signals. Write $x,y,c,e$ for the two signal and marker bits. There is no left selection other than the default. The lower bound is
+\[
+ M_h\ge 3h+(h\bmod 2).
+\]
+\begin{thm}[One signal on each side]\label{onepair}
+The waiting system $E$ attains this bound for every $h$ with $I_h=M_h$. The early probe $\ep$ also has $b=\iota=3$ but $h_0=h_0^I=4$.
+\end{thm}
+
+\lead{The waiting controller.}
+Use two starts $s=0,1$. With $g$ the occurrence bit of the right gate, use the following six codes before $R$,
+\[
+ (c\oplus e\oplus(1-g),v),\quad
+ v=s-x+y-(1-g)\pmod3.
+\]
+The left gate does nothing. The right toggles the first bit and adds one modulo three to the second field. The markers toggle the first bit. Signals adjust the second field. Before selection the single-gate marker is recoverable.
+
+After $R$, use $v$ except that $x=y=1,s=0$ uses code 3. The write knows the conjunction and $v$. The four codes reuse old numbers. A later $Y$ sends $0,1,2$ to $1,2,3$ respectively. A later $X$ sees $y$ and so recovers $s$ from $v$. Markers after selection have no effect. When $x=1$ the probe accepts codes $0,2$ and rejects $1,3$. All observations and probes write the identity. Disjoint union with the optimal single start handles odd $h$.
+
+\lead{What fails in the proof for large $d$?}
+The proof of Lemma~\ref{stay} requires a second, distinct signal to interchange with the first one. In the six-code table an unowned singleton can move to the other type of empty-row code. The early probe exposes this possibility by allowing a test even at $x=0$. The next section makes the obstruction explicit.
+
+\section{Three readouts rule out six codes}
+
+Suppose $\ep$ can attain $M_2=6$. The argument before Lemma~\ref{stay} applies with $q=1$. For each marker there are three single-gate codes. There is an active empty code, an active singleton code and a passive empty code. The passive singleton must use one of the two empty codes. At each fixed configuration after both gates each start class has just one image, since its first gate already collapsed that class to a single code. Call these images before selection $A_{xy},B_{xy}$ for the two classes, suppressing the fixed markers.
+
+Use three readouts on a code. Each queries the probe with additional predicate zero and uses the zero conjunction key at $R$. Write 1 for acceptance.
+\begin{itemize}
+\item $Z$ writes $R$ and queries.
+\item $U$ writes $Y$, then applies $Z$.
+\item $V$ writes $R$, then $Y$ with the selected view, then queries.
+\end{itemize}
+
+$Z$ accepts every code with $y=0$. It also accepts $A_{x1}$, since the passive right singleton comes from one of the empty-row codes, so $A_{x1}$ equals $A_{x0}$ or $B_{x0}$. Now $V(B_{10})=0$ by a genuine test, whereas $V(A_{00})=Z(A_{01})=1$ by the exchange. Thus $B_{10}$ cannot equal $A_{00}$ and must equal $B_{00}$. This gives $Z(B_{01})=V(B_{00})=0$.
+
+\begin{table}[!htbp]
+\centering
+\caption{Three test responses at the early probe}\label{table:attainment11}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{@{}lccc@{}}\toprule
+Code & $Z$ & $U$ & $V$\\\midrule
+$A_{00}$ & 1 & 1 & 1\\
+$A_{10}$ & 1 & 1 & 0\\
+$B_{00}$ & 1 & 0 & 0\\
+$B_{01}$ & 0 & $*$ & $*$\\\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+These four signatures stay disjoint across marker values. Each label has a left marker edge whose endpoints stay in that label. The three left-only codes with marker zero are sent outside their set. Thus the edges need four distinct places among the three outside, a contradiction even with extra starts.
+
+\section{Four starts for the early probe}
+
+Use the twelve codes $A(u,t), B(v,z,t)$ with bit arguments. In this section the letters are names of code formats. Use starts $L_0,L_1$ and $R_s$ with $s=0,1$. The table gives the preselection assignments. All additions are modulo two.
+
+\begin{table}[!htbp]
+\centering
+\caption{Four starts for the early probe before selection}\label{table:attainment12}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{@{}lccc@{}}\toprule
+Phase & $L_0$ & $L_1$ & $R_s$\\\midrule
+Initial & $A(1,0)$ & $B(1,0,0)$ & $B(0,s,0)$\\
+Left & $A(x,c)$ & $B(1,x,c)$ & $B(0,s+x,c)$\\
+Right & $A(1,e)$ & $A(0,1+e)$ & $B(y,s,e)$\\
+Both & $A(x,c+e)$ & $A(x,1+c+e)$ & $B(y,s+x,c+e)$\\\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+The left gate does nothing. The right gate replaces $B(1,z,t)$ by $A(z,1+t)$ and fixes the other codes. The left signal toggles the first field of $A$ or the second of $B$. The right signal toggles only the first field of $B$. Markers toggle the last bit.
+
+After $R$, retain $(x,s+c+e,xy)$ for $L_s$ and $(s+x,y)$ for $R_s$. These fit into disjoint ranges of eight and four codes. Update the first range using the conjunction rule, increment the offset bit on a marker, and use the visible cofactor for the probe. In the second range toggle the first bit on $X$ and set the second on $Y$. The probe uses the second bit. Observations and probes write the identity. This verifies the asserted cost and finishes Theorem~\ref{onepair}.
+
+\lead{Two effects of the observation contract.}
+Here the probe's causes and visible input both change. This example compares the two specified interfaces. Theorems 1 and 2 give a different experiment in which all probe rules stay fixed and only update inputs vary. They therefore separate the write interface from the timing of an available test.
+
+\section{Recovering a bit budget}
+
+Take a library closed under independent products with unit the empty system. Each step sees only its local inputs and the shared code. Extend the product over formal sums and add costs on sums. Compare two objects by their strict one-start costs in every common independent background. A normalized spectral point $\phi$ is a monotone, nonnegative, unital semiring homomorphism into the reals \cite{spectrum,series}.
+
+\begin{prop}
+For either system $A$ in Theorem~2, set $w=\min(m,n)$. For every such point,
+\[
+ w+1\le B(m,n)\le b(A)\le\phi(A)
+ \le\rate(A)\le M(A)=2w ,
+\]
+where $\rate(A)=\inf_t M(A^t)^{1/t}$ over positive integers. Hence $\lceil\log_2\phi(A)\rceil$ is exactly the one-start bit budget.
+\end{prop}
+\begin{proof}
+Assume $m\le n$. Then $2(n-1)\ge m+n-2$. Use Section VII for the bound on $b$ and the value of $M$. For any background $D$, restrict an optimal product table at a fixed $A$ configuration. The codes reached as $D$ varies must implement $D$ from a single start, requiring at least $M(D)$ codes. Running $D$ first gives a set of starts for $A$. By strict convergence their images at each configuration include those same codes. Hence
+\[
+ M(AD)\ge M_{M(D)}(A)\ge b(A)M(D).
+\]
+For every positive rational $u/v\le b(A)$, this compares $u$ units to $v$ summands $A$ in all backgrounds. Thus $\phi(A)\ge b(A)$. Direct product bounds compare $A^t$ to $M(A^t)$ units. Take roots and use that $w$ is a power of two.
+\end{proof}
+
+\lead{Allowing two codes per configuration.}
+With one start, allow two codes on different orders of each configuration. One bit suffices. Start at zero and set the bit on a marker before $R$. At $R$ and later left selections write $x_jy_k$. After $R$, a current $X_j$ writes $y_k$ and $Y_k$ writes one. Leave the bit unchanged otherwise. It must be zero for $y_k=0$ and one for $x_j=y_k=1$. In the remaining case $E$ cannot probe yet and $\ep$ sees the missing term. A fresh $H$ guard requires two codes, proving optimality.
+
+\section{Process representations and evidence}
+
+For each generating causal pair $a<b$ take a sequential participant offering the prefixes of $ab$. For a generating conflict offer the two one-letter alternatives. Give an isolated event its own participant. Every event identity synchronizes all participants containing it.
+
+\balance
+The projections of any legal history are accepted. Conversely each new step passes all immediate cause and conflict checks. Inherited exclusions follow by checking the ancestors. Two coenabled events share a participant exactly when they conflict. A causal participant cannot offer both at once, and conflict inherited through a proper ancestor would already disable a step. This identifies the independent exchanges as well as the histories.
+
+In finite CSP use prefix, external choice and deadlock, synchronizing parallel subtrees on the intersection of their alphabets \cite{FDR}. In a finite ACP-style fragment \cite{Fokkink}, label each offer by its event and singleton participant set. Communicate equal events on disjoint sets by union. Encapsulate all incomplete offers at the outside. Induction on the expression tree gives exactly the required steps. Keep participant sets on completed actions.
+
+Carry each guard and write view unchanged. For every initial code, copy the code assignment along the history correspondence. Fresh decisions and enabled writes have exactly the same keys, so this works in both directions. The argument also applies in every common independent background. It preserves widths, both retained sequences and the induced resource comparisons. Equality of visible traces alone would omit the read restrictions responsible for Theorem~1. Process derivatives supply no additional memory in this comparison.
+
+\lead{Reproduction.}
+The \src{contexts/README.md}{experiments} include \src{contexts/anchors.py}{\texttt{anchors.py}} with 1,382 tables and 57,185,297 distinct keys summed over tables in full mode. The \src{contexts/reuse.py}{gate-only} and \src{contexts/plain.py}{original} constructions are checked through $d=3$. At that size the latter checks 3,286,912 keys on 3,265 configurations and 4,312,384 on 4,273. Use \texttt{--full} for the anchor and original runs. The \src{contexts/one_signal.py}{one-signal check} covers both probe rules. These checks use configurations, fresh guard keys and enabled update keys.
+
+\section{What the threshold decides}
+
+The same integral rate, one-start storage and relaxed storage are compatible with very different finite tables. The first exact attainment answers a further question. How many initial images must an implementation keep distinct before the limiting cost can be achieved without any rounding loss? The answer depends on which updates can distinguish a single open gate from a joint phase. This is a constraint on the information available to the implementation. No conversion of a read permission into a number of transistors or a propagation delay is assumed.
+
+The Lean 4.34.1 files
+\src{contexts/Anchors.lean}{\texttt{Anchors.lean}},
+\src{contexts/Reuse.lean}{\texttt{Reuse.lean}} and
+\src{contexts/Plain.lean}{\texttt{Plain.lean}}
+verify abstract steps of the lower bounds and selected identities of the constructions. The proofs connecting their hypotheses to event structures, and the process translations, are mathematical arguments in this paper.
+
+The exact first attainment with gate inputs only at the gates remains open in general. So do the costs away from the known attainment scales for the original equal-length controller, and the effect of unequal bank sizes on its first exact attainment. The spectral interval in Section XXIV leaves room for different rates before rounding. In particular it does not prove that ordinary one-start costs multiply in arbitrarily high powers.
+
+\begin{thebibliography}{9}
+\small
+\bibitem{models}
+G. Winskel and M. Nielsen.
+\href{https://www.cl.cam.ac.uk/~gw104/winskel-nielsen-models-for-concurrency.pdf}{Models for concurrency}.
+See the chapter on event structures.
+\bibitem{colour}
+D. Malak.
+\href{https://arxiv.org/pdf/2204.11927}{Fractional graph coloring for functional compression with side information}.
+Definition 2.
+\bibitem{spectrum}
+J. Zuiddam.
+\href{https://arxiv.org/pdf/1807.00169}{The asymptotic spectrum of graphs and the Shannon capacity}.
+Section 2.
+\bibitem{series}
+Companion discussion drafts.
+\src{paper/spectrum.pdf}{III. Single-start and multi-start memory rates}.
+\src{paper/wires.pdf}{VI. The price of a read link in a concurrent controller}.
+\bibitem{FDR}
+\href{https://cocotec.io/fdr/manual/cspm/processes.html}{FDR manual, CSPM processes}.
+Generalized and alphabetized parallel.
+\bibitem{Fokkink}
+W. Fokkink.
+\href{https://www.cs.vu.nl/~wanf/pubs/cai09-tutorial.pdf}{Process algebra, an algebraic theory of concurrency}.
+Section 4 on communication and encapsulation.
+\end{thebibliography}
+
+\distributionpage
+\end{document}

@@ -4,6 +4,7 @@ import re
 
 # Require every selected display to occur once. Most just need a comma break.
 SPLIT={
+    'attainment':[],
     'main':[],
     'wires':[r'b=\lim_h M_h/h',r't(G)=\min_{\cov}',r'b(F)=q\left(1+',
              r'M(A)=2^{1+d}'],
@@ -95,6 +96,7 @@ def custom(name,body):
 
 def references(name,body):
     changes={
+        'attainment':{'the eight sets above':r'the eight sets in Fig.~\ref{figure:attainment5}'},
         'main':{'on the previous page':'in Section IX',
                 'The declarations below':r'The declarations in Table~\ref{table:main1}'},
         'records':{'the table on the next page':'the implementation in Section IV',
@@ -167,6 +169,7 @@ def artwork(name,i,data,caption):
 
 def final_columns(name,body):
     begin={
+        'attainment':'The projections of any legal history are accepted.',
         'main':'The context theorem formalizes',
         'surplus':'The twenty-event example uses',
         'wires':r'\section{What remains open}',

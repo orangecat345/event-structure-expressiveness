@@ -20,6 +20,7 @@ A research draft with reproducible proofs and finite experiments. No arXiv submi
 | IV. Testing memory spectra with prime event structures | A family of independent single-start tests recovers a common lower endpoint. A seven-edge choice tree witnesses a gap. | [PDF](paper/contexts.pdf) · [Source](paper/contexts.tex) |
 | V. How many starts must survive? | Two independent tests give different limits even on a depth-three prime structure. A grouped test measures the least ordinary price with a near-linear number of events. | [PDF](paper/surplus.pdf) · [Source](paper/surplus.tex) |
 | VI. The price of a read link in a concurrent controller | All retained prices of a prime family follow from minimax covers. Every strict spectral point gives the exact bit budget. Two raw-flag menus have strict multiplicativity through five factors. | [PDF](paper/wires.pdf) · [Source](paper/wires.tex) |
+| VII. When is a minimum memory rate first attained? | The same integer optimum $m+1$ is first achieved at $2m^2$ or at two surviving starts, depending on the write inputs. A twenty-event example separates 128 from two. | [PDF](paper/attainment.pdf) · [Source](paper/attainment.tex) |
 
 The pentagon and the four-event system both exhibit a gap. For the four-event system the one-start rate now exceeds **2.5627** and is at most 3. The entropy proofs are on paper. [Pentagon](spectrum/selector.md) · [Four-event proof](recovery/README.md) · [Rational certificate](recovery/certificate.py).
 
