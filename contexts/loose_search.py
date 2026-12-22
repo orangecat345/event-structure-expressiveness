@@ -6,7 +6,7 @@ from itertools import product
 import json,subprocess,sys
 
 
-def make(K,width=0,seed=None):
+def make(K,width=0,seed=None,root=None):
     f=Formula()
     cols=range(K)
     states=H if width else range(10)
@@ -63,6 +63,15 @@ def make(K,width=0,seed=None):
                 if i in T:f.add(-v,M[side,c,'t',i-5])
                 if i>=9:
                     for j in range(2):f.add(-v,-M[side,c,'a',j])
+    if root is not None:
+        if K!=24 or width!=2 or root not in (16,18,20,22):
+            raise ValueError('Only the four width-two subproblems at K=24 are supported')
+        special=[(0,0)]+[(i,0) for i in A]+[(0,i) for i in A]
+        for c in cols:
+            f.amo([z[s][c] for s in special])
+            for i,j in product(A,repeat=2):
+                f.add(-z[0,0][c],-z[i,j][c])
+        f.add(*(z[0,0][c] for c in (16,18,20,22)))
     D={}
     for side,e,c in product(range(2),range(8),cols):
         F=D[side,e,c]=[f.var() for d in cols]
@@ -74,7 +83,35 @@ def make(K,width=0,seed=None):
                 s=(i,t) if side==0 else (t,i)
                 u=(j,t) if side==0 else (t,j)
                 for v,w in zip(F,z[u]):f.add(-z[s][c],-v,w)
+    f.labels=M
+    if root is not None:
+        strengthen(f,z,D,root)
     return f,z,D
+
+
+def strengthen(f,z,D,root):
+    """Redundant update implications and one of the four root choices."""
+    M=f.labels
+    R={(p,c):f.var() for p,c in product(range(2),range(24))}
+    unblocked={}
+    for p,c in product(range(2),range(24)):
+        ok=unblocked[p,c]=f.var()
+        for i in range(2):f.add(-ok,-M[p,c,'a',i])
+        f.add(ok,M[p,c,'a',0],M[p,c,'a',1])
+        for x in H:
+            k=(0,x) if p==0 else (x,0)
+            f.add(-z[k][c],R[p,c])
+    for p,c in product(range(2),range(24)):
+        for j in range(4):
+            v=f.var()
+            for i in range(4):
+                if i!=j:f.add(-M[p,c,'a',i],v)
+            for e in (j,j+4):
+                f.amo(D[p,e,c])
+                for d,w in enumerate(D[p,e,c]):
+                    f.add(-w,-R[p,c],M[p,d,'t' if e>=4 else 'a',j])
+                    if e>=4:f.add(-w,-v,unblocked[p,d])
+    f.add(z[0,0][root])
 
 
 def solve(K,width,timeout,seed=None):
