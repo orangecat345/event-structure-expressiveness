@@ -1,5 +1,7 @@
 # 只用素事件结构与原始标志测量 $b$
 
+**[单门观察](local_probes.md)** 保留严格价格和测量极限，将允许记录时的最低费用从三码降为两码。
+
 [两层门版本](layered.md)同时给出相对严格费用的多项式事件数界与精确的宽度二价格。
 
 [原分组测试](grouped.md) · [四角测试](projection.md) · [静态表示](static.md) · [构造](prime_grouped.py) · [联合重放](prime_joint.py) · [Lean](PrimeGrouped.lean)

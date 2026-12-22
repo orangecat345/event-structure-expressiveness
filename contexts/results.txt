@@ -124,6 +124,10 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Plain.cross' depends on axioms: [propext]
 'Plain.paired' depends on axioms: [propext]
 'Plain.unsquash' depends on axioms: [propext, Quot.sound]
+'LocalProbes.queried' does not depend on any axioms
+'LocalProbes.control_present' depends on axioms: [propext]
+'LocalProbes.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalProbes.independent' depends on axioms: [Quot.sound]
 B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
 B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
 B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
@@ -298,6 +302,13 @@ No extra reads 1 1 configs/starts/codes/keys 53 8 24 1852
 No extra reads 1 2 configs/starts/codes/keys 537 32 160 93916
 One signal 0 configs/starts/codes/keys 49 2 6 442
 One signal 1 configs/starts/codes/keys 53 4 12 926
+Local two-column test: events,net,codes,widths,keys 9 (16, 19, 53, 9, 5) 3 [(1, 18), (2, 1)] [121, 111]
+Local one-group test: events,net,codes,widths,keys 25 (100, 269, 72709, 864, 9) 3 [(1, 232), (2, 37)] [4477, 4881]
+Local mixed restriction: events,net,codes,widths,keys 83 (597, 579, 145493, 1737, 9) 5 [(1, 504), (2, 75)] [40360, 44813]
+Joint prime test side 0 guard/update keys=9022/844
+Joint prime test side 1 guard/update keys=1658474/26225
+Local probes with prime surplus: contacts,configuration pairs 4 23739
+Local mixed patterns 48
 Cube direct search 1 surviving prefixes [1, 1, 0]
 Cube direct search 2 surviving prefixes [1, 3, 8, 4, 0]
 Cube direct search 3 surviving prefixes [1, 7, 48, 284, 1664, 1710, 1396, 463, 0]
