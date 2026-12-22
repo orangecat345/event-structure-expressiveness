@@ -46,7 +46,8 @@ def four(v,w,i,j):return x(v,i),x(v,j),x(w,i),x(w,j)
 
 class System:
     def __init__(self,n,size,edges,bundle):
-        assert all(v<w and i<j<n for (v,w),(i,j) in edges.items())
+        assert all(0<=v<w<size and 0<=i<n and 0<=j<n and i!=j
+                   for (v,w),(i,j) in edges.items())
         assert all(not all(e in edges for e in combinations(z,2))
                    for z in combinations(range(size),3))
         self.n,self.size,self.edges,self.bundle=n,size,edges,bundle

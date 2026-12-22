@@ -56,6 +56,12 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Deferred.recover' depends on axioms: [propext, Quot.sound]
 'Deferred.asymmetric' does not depend on any axioms
 'Deferred.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.three' does not depend on any axioms
+'Corner.four' does not depend on any axioms
+'Corner.separate' does not depend on any axioms
+'Corner.other' does not depend on any axioms
+'Corner.same' does not depend on any axioms
+'Corner.chosen' does not depend on any axioms
 B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
 B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
 B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
@@ -159,6 +165,14 @@ H ordinary: ordered pairs of distinct local row vectors 4032
 H ordinary: phases/columns/cost/contacts/usable/active/passive 6 12 24 15 10 221 11
 H ordinary: ordered pairs of distinct local row vectors 20592
 H ordinary: exact six-role separation at equality, n=1..4 [6, 36, 216, 1296]
+Corner lower: 1 (4,) three candidates by orientation [0, 1] survive 0
+Corner lower: 1 (6,) three candidates by orientation [16, 20] survive 0
+Corner lower: 1 (8,) four candidates by orientation [1120, 1265] survive 0
+Corner lower: 2 (4, 4) four candidates by orientation [1216, 1248, 1248, 1313] survive 0
+Corner upper: ten rows, 20 codes, oriented pairs, cycles, relations, active, passive 45 36 10 221 11
+Corner upper: first differing coordinate on unordered pairs at n=2 4950
+Corner cycle: (0, 2, 1) words/components/incidences/marks/classes 176 51 102 52 55
+Corner ten rows: all 45 edge restrictions, joint history pairs 35100
 graph selectors 1 vertices 1 oriented graphs, 3 tree prefixes, 3 original prefixes, 0 compact prefixes
 graph selectors 2 vertices 3 oriented graphs, 14 tree prefixes, 21 original prefixes, 11 compact prefixes
 graph selectors 3 vertices 27 oriented graphs, 189 tree prefixes, 423 original prefixes, 153 compact prefixes

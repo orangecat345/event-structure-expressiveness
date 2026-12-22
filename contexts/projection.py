@@ -51,12 +51,12 @@ def wire(net,L):
         assert net.views(p(v,w),frozenset(V))[0]==net.views(p(v,w),frozenset(T))[0]
 
 
-def binary_tables(n):
+def binary_tables(n,ordered=None):
     k=1<<(n-1)
     cols=cube(n)
     data={('root',):list(range(2*k,3*k))}
     for i in range(n):data['start',i]=cols[i]
-    for i,j in combinations(range(n),2):
+    for i,j in (combinations(range(n),2) if ordered is None else ordered):
         T=cols[j]
         V=[z^(1<<j) for z in T]
         U,W=[None]*k,[None]*k
@@ -77,7 +77,7 @@ def binary_tables(n):
 def verify_codes(net,L,mode):
     starts=1
     if mode=='many':
-        data=binary_tables(net.n)
+        data=binary_tables(net.n,set(net.edges.values()))
         starts=1<<(net.n-1)
     def q(h,r):
         role=net.role(h)

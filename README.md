@@ -23,6 +23,8 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 ## Follow-up studies
 
+**[Ten columns in a prime event structure](contexts/corners.md)** Orienting each pair separately lowers the raw-flag prime background exponent bound to $\log_2 10$. For one copy of $H$, the smallest numbers of columns saturating the single-choice volume are eight and ten in the three- and four-corner families, even with layer-dependent encodings. [Verifier](contexts/corners.py) · [Lean lemmas](contexts/Corners.lean).
+
 **[Generating starts costs more than retaining them](contexts/empty.md)** On $H$, freely supplied starts need one bit per copy. Ordinary independent backgrounds require $\log_2 3\le\tau(H)\le3$. Even before the background acts, a near-optimal joint table must distinguish at least $6^{n-o(n)}$ codes. [Lean lemmas](contexts/Empty.lean) · [Two finite constructions](contexts/empty.py).
 
 **[An exact one-bit threshold on three events](contexts/flip.md)** $b(H)=\iota(H)=2$, $M(H)=3$ and $\rho(H)>2.2518$. The optimal volume $2^nk$ is attainable exactly when $2^n\mid k$. Even asymptotic equality in the exponent requires one bit of retained start information per copy, which suffices. [Lean lemmas](contexts/Flip.lean) · [Two-copy refutation](contexts/flip.py).

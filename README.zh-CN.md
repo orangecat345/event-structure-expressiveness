@@ -21,6 +21,8 @@
 
 ## 研究续稿
 
+**[十列素结构与最小性](contexts/corners.md)** 原始位素结构可将背景指数降到 $\log_2 10$。对三事件 $H$，恰好达到单选体积下界，三角测试最少 8 列，四角测试最少 10 列。允许逐层改变编码。[验证程序](contexts/corners.py) · [Lean 引理](contexts/Corners.lean)。
+
 **[生成起点的代价](contexts/empty.md)** $H$ 的自由起点只需每份保留一比特，普通独立背景的代价指数却满足 $\log_2 3\le\tau(H)\le3$。即使背景尚未动作，近乎最优的实现也必须区分约 $6^n$ 种联合码。[Lean 引理](contexts/Empty.lean) · [两种有限构造](contexts/empty.py)。
 
 **[三事件的一比特阈值](contexts/flip.md)** $b(H)=\iota(H)=2$，$M(H)=3$，$\rho(H)>2.2518$。$M_k(H^n)=2^nk$ 当且仅当 $2^n\mid k$。归一化指数达到 1 也恰需每份保留一比特的起点信息。[Lean 引理](contexts/Flip.lean) · [两份系统的独立反证](contexts/flip.py)。
