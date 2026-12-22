@@ -1,0 +1,630 @@
+\def\partid{V}
+\def\shorttitle{Two limits of independent tests}
+\def\papertitle{How many starts must survive? Two limits of independent memory tests}
+\input{series}
+\newcommand{\cl}{\mathcal Q}
+\newcommand{\co}{\mathcal K}
+\newcommand{\dom}{\operatorname{dom}}
+\newcommand{\ran}{\operatorname{ran}}
+\newcommand{\up}{\operatorname{Up}}
+\newcommand{\ind}[1]{\mathbf{1}\{#1\}}
+\newcommand{\ord}{\Delta_M}
+\newcommand{\prm}{D^{\mathrm p}}
+\linespread{1.14}
+\begin{document}
+\opening{An implementation may keep many different images of its starting state without preserving the same starts throughout. We show that the distinction changes the limiting cost, even on prime event structures of depth three. Independent single-start tests can measure either limit. We construct a universal sequence measuring the smaller one, identify the least point of the ordinary spectrum on a library of prime structures, and transfer the result to static process networks with the same independence and read interfaces. For strict cost $N$ the tests can use $N(\log N)^{3+o(1)}$ event identities. With two codes allowed per concurrency class they cost exactly three.}
+
+\head{1. Two experiments on twenty events}
+Imagine a controller that can keep at least two different codes alive after every history. On the example below, four possible starts and twelve codes suffice. Starting with just two possibilities and keeping both alive costs thirteen. Even a large number of parallel starts leaves a gap in the cost per surviving image.
+
+\begin{center}
+\begin{tikzpicture}[x=9.2cm,y=.79cm,font=\small]
+\draw[ink,thick] (-.08,0)--(1.08,0);
+\foreach \x/\lab/\name in {0/{6}/{grouped test},.333333/{19/3}/{column test},1/{7}/{one start}}{
+\fill[teal] (\x,0) circle (2.7pt);
+\node[above=3pt] at (\x,0) {$\lab$};
+\node[below=4pt] at (\x,0) {\name};}
+\end{tikzpicture}
+\end{center}
+
+The two left-hand numbers are limits of ratios $M(AC)/M(C)$. Both $A$ and its independent background $C$ start once. Neither can read a flag of the other. They can use an arbitrary joint code. A test that reserves every column separately measures $19/3$. A test that reserves only a number of images in each group measures $6$. This second number bounds the price of \emph{every} such experiment from below.
+
+The proof will need three ingredients. The first is a separation using blind writes. The second is a way to enforce a lower bound on the number of images using only causal order and hereditary conflict. The third is a construction keeping the number of event identities close to the strict price.
+
+\newpage
+\head{2. The memory problem}
+A contract has a finite prefix-closed language of words without repeated event identities, containing the empty word $\eps$. The environment screens repeated requests. At a history $x$, the guard of a fresh identity $e$ must decide whether $xe$ is legal. Its inputs are $e$, the current code and a fixed view of the occurred set $S(x)$. If legal, the atomic update takes $e$, the old code and its own fixed view of $S(x)$. There is no private state. A blind update can still read $e$ and the code.
+
+Mark legal adjacent interchanges with equal continuation languages and extend them by common suffixes. Write $\cl_A$ for the equivalence classes they generate. Every class has a well-defined occurred set, residual language and labelled successors. A strict controller converges on each class from each fixed start. Write $K_w(A)$ for the least number of reachable codes from one start if a class may use at most $w$ different codes. Put $M=K_1$. The root and terminal codes count.
+
+In $AC$ the alphabets are disjoint, every interleaving is legal if its projections are legal, and all cross interchanges are marked. Classes are pairs. The local views are unchanged. In particular the table does not receive the other history as a parameter.
+
+\lead{Starts.}
+Use one strict table from a nonempty set $R$ of starting codes. Each start must implement the whole contract. At $x$ let $V_x$ be its set of images. The price is $|\bigcup_x V_x|$. For $k\ge1$ set
+\[
+\begin{aligned}
+ M_k(A)&=\min\{\text{price}\mid |V_x|\ge k\text{ for all }x\},\\
+ I_k(A)&=\min\{\text{price}\mid |R|=|V_x|=k\text{ for all }x\}.
+\end{aligned}
+\]
+A disjoint sum gives subadditivity in $k$ for each price, so
+\[
+ b(A)=\lim_k M_k(A)/k=\inf_k M_k(A)/k,\qquad
+ \iota(A)=\lim_k I_k(A)/k=\inf_k I_k(A)/k .
+\]
+Clearly $b\le\iota\le M$. Different starts do not count towards the width of a concurrency class. We distinguish $M_2$, a retention requirement at width one, from $K_2$, a relaxation of convergence from one start.
+
+\lead{Prime structures.}
+A finite partial order gives causal requirements. Symmetric irreflexive conflict is inherited by causal successors. Words linearize conflict-free down-sets. In this article all structural interchanges of such a structure are marked. Linearizations of a fixed configuration are connected by adjacent incomparable swaps, as one sees by moving the first desired minimal event to the front and iterating. Thus the classes are exactly the configurations.
+
+\newpage
+\head{3. Statements and a general lower bound}
+Call $A$ recoverable here if its classes are determined by the occurred set, the orders of some pairs never interchanged by a mark, and the residual language $L_x=\{u:xu\text{ legal}\}$. This condition includes all the prime structures above. Products preserve it by restricting residuals to local words.
+
+\begin{thm}[Two independent measurements]\label{th:measure}
+There are universal sequences of finite prime event structures $J_n,F_s,B_s$, with guards and updates using fixed projections of raw occurrence flags, such that for every recoverable contract $A$
+\[
+ \lim_n\frac{M(AJ_n)}{M(J_n)}=\iota(A),\qquad
+ \lim_s\frac{M(AF_s)}{M(F_s)}
+ =\lim_s\frac{M(AB_s)}{M(B_s)}=b(A).
+\]
+Here $M(J_n)=n+1$, $M(F_s)=s^2+1$ and $N=M(B_s)\to\infty$. Each costs exactly three at every width $w\ge2$. Along the last sequence the number of events and maximum execution length satisfy
+\[
+ |\mathrm{Events}(B_s)|\le N(\log N)^{3+o(1)},\qquad
+ \mathrm{depth}(B_s)=
+ O\left(\left(\frac{\log\log N}{\log\log\log N}\right)^{2/5}\right).
+\]
+The same tests have static CSP and encapsulated process algebra realizations preserving their marked behaviour and views.
+\end{thm}
+
+\begin{lem}[Two slices]\label{lem:slices}
+For all contracts in the model, $M(AC)\ge b(A)M(C)$ and $b(AC)=b(A)b(C)$.
+\end{lem}
+\begin{proof}
+Write $z_r(x,y)$ for the joint code at classes $(x,y)$ from start $r$ in a table retaining $k$ images. For fixed $x$ the starts $z_r(x,\eps)$ implement $C$ and retain $k$ images everywhere. Hence the union over $r,y$ at this $x$ has at least $M_k(C)$ codes. Starting $A$ at the codes $z_r(\eps,y)$ now gives those unions at every $x$. Both restrictions work because joint codes converge and neither side reads foreign flags. Thus $M_k(AC)\ge M_{M_k(C)}(A)\ge b(A)M_k(C)$. Take $k=1$ or divide by $k$ and pass to the limit. Cartesian product tables give $M_{ij}(AC)\le M_i(A)M_j(C)$, proving the other direction.
+\end{proof}
+The first measurement is the test of \src{paper/contexts.pdf}{Article IV}, with the residual language extension proved below. The other two remove any need to assume $b=\iota$ in the least-point conclusion.
+
+\newpage
+\head{4. A sequential separation}
+For integers $m\ge4$, $2\le d\le\lfloor m/2\rfloor$, let $D_{m,d}$ contain the following words and their prefixes. Indices $i,j$ range from zero to $m-1$, and $h$ indexes the $\lceil\log_2 m\rceil$ binary digits.
+\begin{center}
+\begin{tabular}{@{}ll@{}}\toprule
+Words & Condition\\\midrule
+$v_i z,\ a_i z$ & all $i$\\
+$v_i z p_h,\ a_i z q_h$ & digit $h$ of $i$ equals one\\
+$v_i w r$ & $i<d$\\
+$v_i a_j w$ & $i\ne j$\\\bottomrule
+\end{tabular}
+\end{center}
+There are no marks, and the occurred set determines the word. All updates are blind. Guards see the full occurred set except at probes $p_h,q_h,r$. Each probe sees the flags of the other probes. In addition, $p_h$ sees $z$ and all $a$ flags, $q_h$ sees $z$ and all $v$ flags, and $r$ sees $w$. We keep an identity when it occurs on different branches of the prefix tree.
+
+\begin{thm}\label{th:seq}
+Put $\eta_m(k)=m\lceil k/2\rceil-1$. On $D_{m,d}$,
+\[
+ \begin{aligned}
+ I_k&=mk+\lceil(d-1)k/m\rceil,\\
+ M_k&=mk+\ind{k\text{ odd and }(m-d)k<\eta_m(k)}.
+ \end{aligned}
+\]
+In particular the fifteen-event system $D_{4,2}$ has $b=4$, $\iota=17/4$ and $M=5$.
+\end{thm}
+
+\lead{Constraints.}
+Let $R$ be the starts and write $A_i,T_j,U_{ij}$ for the code sets after $v_i,a_j,v_i a_j$ respectively. A common $z$ followed by a fresh $p_h$ separates $A_i$ from every other $A$ set. Similarly $q_h$ separates the $T$ sets. Put $C=\co\setminus\bigcup_{h<d} A_h$, with $\co$ the entire code set. A common $w$ followed by $r$ forces $U_{ij}\subseteq C$. For the one blind update $f_j$ of identity $a_j$,
+\[
+ T_j=f_j(R),\qquad U_{ij}=f_j(A_i)\quad(i\ne j).
+\]
+These conditions suffice when each required image has size at least $k$ and $R$ maps onto each $A_i$. Keep the code on $z,w$ and probes. The visible flags exclude other branches and all cases with a different earlier probe, leaving just the distinctions above.
+
+\newpage
+\head{5. Counting the roots that can merge}
+\begin{proof}[Proof of Theorem \ref{th:seq}]
+Write $|\co|=mk+e$. With exactly $k$ starts all image sets have size $k$. At least $k-e$ starts lie in the $A_i$. For each one in $A_i$ all $m-1$ updates with $j\ne i$ have output in $C$. They are distinct across starts and indices by injectivity on $R$ and disjointness of the $T_j$. Hence
+\[
+ (m-1)(k-e)\le (m-d)k+e.
+\]
+Take the least integer $e$ satisfying this inequality. Use disjoint $A_i$ of size $k$ and $e$ further codes. Let $R$ use all further codes and $k-e$ codes of $A_0$. For each $j\ne0$ reserve $k-e$ codes of $C$ for $T_j$, disjoint across indices. Complete the $T_j$ to disjoint $k$-sets with any unused codes. Map $R$ bijectively to $T_j$, sending the shared part to the reservation when $j\ne0$. For each $i\ne j$ complete the partial map on $A_i$ to an injection into $C$, possible since $|C|\ge k$. Choose arbitrary bijections from $R$ onto $A_i$.
+
+For arbitrary starts, suppose $e=0$. The $A_i$ partition the codes into $k$-sets. Each $f_j$ is injective on $A_i$ for $i\ne j$. Put $r_i=|R\cap A_i|$, $t_j=|T_j\cap C|$. Then
+\[
+ t_j\ge k-r_j,\qquad t_j\ge r_i\quad(i\ne j).
+\]
+In particular $t_i+t_j\ge k$. For $k=2u+1$, if the smallest $t_i$ is $h\le u$, the total is at least $h+(m-1)(2u+1-h)\ge m(u+1)-1$. Otherwise it is even larger. Disjointness of the $T_j$ gives the stated obstruction.
+
+For even $k$, or odd $k$ meeting the threshold, take $r_0=\lceil k/2\rceil$ and all other $r_i=\lfloor k/2\rfloor$. Choose that many starts in each $A_i$. Reserve disjoint sets of size $k-r_j$ in $C$ and complete them to disjoint $k$-sets $T_j$. Send each $R\cap A_i$ for $i\ne j$ injectively into the reservation for $j$. One such part fills it since $\max_{i\ne j}r_i=k-r_j$. Map $R\cap A_j$ bijectively onto the rest of $T_j$. Complete injections on the other $A_i$ as above and choose surjections from $R$ onto each $A_i$. In the remaining odd cases combine the even table for $k-1$ with a one-start table, using just the latter when $k=1$.
+\end{proof}
+
+\newpage
+\head{6. The separation survives all structural swaps}
+Let $m\ge4$, $\lceil m/2\rceil\le l\le m-2$, $c=m+l$. In $\prm_{m,l}$ two gates $g,o$ conflict. There are two families of $m$ events, $v_i$ and $a_i$. Members of the same family conflict. Each $v_i$ requires $g$ and conflicts with $a_i$. There are no other generating relations among these core events. In particular $a_j$ can precede either gate. Its update is blind. Updates of the gates and of $v_i$ see all $a$ flags. Core guards see the full configuration.
+
+Each probe below requires its stated configuration and conflicts with every core event outside it and every other probe. Include the transitive causal and hereditary conflict closures. These are consistent pasts. Probe updates are blind.
+\begin{center}
+\begin{tabular}{@{}llll@{}}\toprule
+Probe & Index range & Required configuration & Guard flags\\\midrule
+$p_i$ & $0\le i<m$ & $g,v_i$ & $g$\\
+$t_j$ & $0\le j<m$ & $o,a_j$ & $o$\\
+$b_j$ & $0\le j<l-1$ & $g,a_j$ & $g$ and all $v$\\
+$r$ & single & $o$ & all $v$\\\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{thm}\label{th:prime}
+On the depth-three prime structure $\prm_{m,l}$,
+\[
+ \begin{aligned}
+ M_k&=ck+\ind{k\text{ odd and }lk<\eta_m(k)},\\
+ I_k&=ck+\left\lceil\frac{(m-l-1)k}{m-1}\right\rceil .
+ \end{aligned}
+\]
+Consequently $b=c<\iota=c+(m-l-1)/(m-1)<M=c+1$.
+\end{thm}
+The smallest instance in this family has twenty events and 41 configurations. Its 78 legal words include twenty enabled independent pairs counted at prefixes. The numbers are
+\begin{center}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+Retained images $k$&1&2&3&4&5&6&7\\\midrule
+$M_k$&7&12&19&24&31&36&43\\
+$I_k$&7&13&19&26&32&38&45\\\bottomrule
+\end{tabular}
+\end{center}
+At $k=3$ the prices coincide. Their relative difference persists along arbitrarily large values of $k$. The proof must account for all ways of ordering a gate and an independent choice, including a choice made before the controller knows which gate will occur.
+
+\newpage
+\head{7. The forced sets and the tight count}
+Write $[x]$ for the image set at a configuration $x$. Put
+\[
+\begin{aligned}
+ E&=[\eps],& R&=[o],& G&=[g],& A_i&=[g v_i],\\
+ B_0&=G,& B_{j+1}&=[g a_j]\ (j<l-1),&
+ T_j&=[o a_j],& U_{ij}&=[g v_i a_j]\ (i\ne j).
+\end{aligned}
+\]
+Then $T_j=f_j(R)$ and $U_{ij}=f_j(A_i)$ with the same update $f_j$ of $a_j$. The $p_i$ separate each $A_i$ from the other $A$ sets, all $B$ sets and all $U$ sets. The $b_j$ separate the $B$ sets pairwise. Hence
+\[
+ |\co|=ck+e,\qquad e\ge0,\qquad
+ C=\co\setminus\bigcup_i A_i\ \supseteq\ \bigcup_{i\ne j}U_{ij}.
+\]
+The probe $r$ separates $R$ from all $B$ sets, $E$ and $[a_j]$. The $t_j$ separate all $T_j$ pairwise and from $R$.
+
+\lead{Exactly $k$ starts.}
+All fixed images have size $k$. Since the $B$ sets occupy $lk$ codes in $C$ outside $R$, $x=|R\cap C|\le e$. Each member of $R\cap A_i$ gives $m-1$ outputs in $C\setminus R$. As in the sequential example all these outputs are different. Thus
+\[
+ (m-1)(k-x)\le lk+e-x,\qquad (m-l-1)k\le(m-1)e.
+\]
+
+\lead{Additional starts.}
+If $e=0$ then $A_i,B_h$ partition all codes into $k$-sets and $R\subseteq\bigcup_i A_i$. The restriction of $f_j$ to $A_i$ for $i\ne j$ must be injective. Put $r_i=|R\cap A_i|$, $t_j'=|T_j\cap C|$. We have $t'_j\ge r_i$ for $i\ne j$ and $t'_j\ge k-r_j$, since inputs in $R$ outside $A_j$ map into $C$. The odd count of section 5 gives $lk\ge\eta_m(k)$ for odd $k$. Here $|T_j|$ was only required to be at least $k$.
+
+\lead{What remains.}
+The lower bounds use only some of the guard constraints. In particular $r$ also excludes codes of $R$ at any $T_j$. To prove sharpness we construct complete tables and give a rule for every execution order.
+
+\newpage
+\head{8. Reversing the execution order}
+Use disjoint $k$-sets $A_i,B_h$ and $e$ extra codes. Write $B=\bigcup_h B_h$. The tables below take $E,R$ of the same size at least $k$, disjoint from one another, with $R\cap B=\varnothing$. Number the entries in each list starting at zero. For start number $u$ choose entry $u$ in $E$ and $R$, and entry $u\bmod k$ in $G$ and each $A_i$. This prices every core configuration without an $a$. To insert $a_j$ anywhere, apply $f_j$ to that configuration's code. Keep the code on probes.
+
+We arrange that $f_j$ is separately injective on $E$ and on $G$, with
+\[
+ f_j(E)\subseteq B,\qquad
+ f_j(G)=\begin{cases}B_{j+1}&j<l-1,\\ G&j\ge l-1.\end{cases}
+\]
+Then a gate following $a_j$ can recover $u$ from the code and its $a$ flags. A $v_i$ following both $g$ and $a_j$ can recover $u\bmod k$. Without $a_j$ the corresponding list already gives the index. All orders therefore implement the prescribed configuration code.
+
+The probes read only their stated flags. With $g$ present, $p_i$ separates $A_i$ from the other $A$ sets and $B$, which contains all $U_{ij}$ in the construction. With $g$ present and all $v$ absent, $b_j$ detects exactly $B_{j+1}$. With $o$ present, $t_j$ detects $T_j$. With all $v$ absent, $r$ detects $R$. At most one probe can be enabled, and taking it removes that query from the fresh ones while leaving the other answers false.
+
+\lead{The injection price.}
+Take $e=\lceil (m-l-1)k/(m-1)\rceil$. Let $E=A_1$ and let $R$ consist of $k-e$ codes in $A_0$ and the $e$ extra codes. For $j\ne0$ reserve $k-e$ codes in $B$ for $T_j$, all disjoint. This uses $(m-1)(k-e)\le lk$ codes. Outside $R$ complete all $T_j$ to disjoint $k$-sets. This is possible since $|\co\setminus R|\ge mk$.
+
+Map $R$ bijectively to $T_j$, sending its intersection with $A_0$ to the reservation when $j\ne0$. For $i\ne j$ complete injections $A_i\to B$ separately. In the remaining case $j=1$ map $E=A_1$ bijectively to $G$. Finally map $G$ bijectively to the required gate image. All overlaps of input sets were respected.
+
+\newpage
+\head{9. The retention price}
+\lead{Even $k$.}
+First take $k=2$ and $e=0$. Write $A_i=\{x_i,w_i\}$ and choose distinct $c_i$ in $B$, possible because $2l\ge m$. Put $E=(w_i)_i$, $R=(x_i)_i$, and set
+\[
+ f_j(w_i)=c_i,\qquad
+ f_j(x_i)=\begin{cases}c_j&i\ne j,\\w_j&i=j.\end{cases}
+\]
+Then $T_j=\{c_j,w_j\}$ and $U_{ij}=\{c_i,c_j\}$ for $i\ne j$. Complete $f_j$ on $G$ by the required bijection. The table uses exactly $2c$ codes. Disjoint copies handle every even $k$.
+
+\begin{center}
+\begin{tikzpicture}[x=1.2cm,y=.56cm,font=\small]
+\foreach \i in {0,...,3}{
+\node[draw=ink,rounded corners] (x\i) at (0,-\i*1.5) {$x_{\i}$};
+\node[draw=ink,rounded corners] (w\i) at (4.5,-\i*1.5) {$w_{\i}$};
+\node[draw=teal,rounded corners] (c\i) at (6.6,-\i*1.5) {$c_{\i}$};
+\draw[->,teal,thick] (w\i)--(c\i);}
+\node[draw=teal,rounded corners] (y) at (2.1,-1.5) {$c_2$};
+\node[draw=teal,rounded corners] (z) at (2.1,-3.4) {$w_2$};
+\foreach \i in {0,1,3}{\draw[->,teal,thick] (x\i)--(y);}
+\draw[->,teal,thick] (x2)--(z);
+\node[above] at (1.05,.6) {$f_2$ on $R$};
+\node[above] at (5.55,.6) {$f_2$ on $E$};
+\end{tikzpicture}
+
+{\small For $m=4$ the same update merges three inputs of $R$ and keeps $E$ injective.}
+\end{center}
+
+\lead{Odd $k=2u+1$.}
+Suppose $lk\ge m(u+1)-1$. Then $u\ge1$ and $2l\ge m+1$. Take $r_0=u+1$ starts in $A_0$ for $R$, and $r_i=u$ in each other $A_i$. Choose $mu+1$ entries for $E$ in the remaining $A$ sets. For each $j$ reserve $k-r_j$ disjoint positions in $B$. As in section 5 inject each $R\cap A_i$ for $i\ne j$ into the reservation for $j$, filling it in their union. Send $R\cap A_j$ to $r_j$ positions in $E$ dedicated to $j$. This gives disjoint $T_j$ outside $R$.
+
+Map $E$ injectively into $B$ outside the reservation for $j$. There are at least $lk-(u+1)\ge mu+1$ available codes, using the threshold and $2l\ge m+1$. For $i\ne j$ the two assigned parts of $A_i$ have disjoint images, so complete an injection into $B$. Complete $G$ as before. Below threshold combine the even table with one single-start table. This proves Theorem \ref{th:prime}.
+
+\newpage
+\head{10. A way to test many possible collisions}
+We now build the grouped test. A controller might choose a different identifying collision at every location. We need one experiment on several locations that applies to the witnesses actually chosen there.
+
+\begin{lem}[Labelled incidence system]\label{lem:hyp}
+Let there be $q\ge1$ labels, each prescribing an edge size between 2 and $H$. A finite hypergraph with edges of the prescribed sizes admits all three properties below.
+\begin{enumerate}
+\item Two distinct edges meet in at most one vertex.
+\item No three distinct vertices have their three pairs in three distinct edges.
+\item Every assignment of labels to the vertices gives an edge whose vertices all carry its own label.
+\end{enumerate}
+One may take $n=4(a^2+a^3+qH)$ vertices, $a=8q(2q)^H H^2$.
+\end{lem}
+\begin{proof}
+For each label sample $8(2q)^H n$ edges independently and uniformly at its size, retaining repetitions for now. A specified set of at least $n/q$ vertices contains a given draw with probability at least $(2q)^{-H}$, by sampling the vertices without replacement and using $n\ge2qH$. For its number $Y$ of hits at this label,
+\[
+ \Pr(Y\le n)\le 2^n\mathbb E(2^{-Y})\le 2^n e^{-4n}.
+\]
+Summing over at most $q2^n$ choices gives failure probability below $1/4$.
+
+For a prescribed pair of distinct vertices the probability of inclusion in a draw is at most $(H/n)^2$. Count ordered pairs of distinct draws with a shared vertex pair and ordered triples of distinct draws witnessing the second violation. Summing over the two or three vertices, respectively, bounds the expected total by $a^2+a^3$. The probability of more than $n$ bad witnesses is at most $1/4$. Choose a sample avoiding both failures and delete a draw from every bad witness. Every large set still contains an edge of each label. A largest colour class proves the last property.
+\end{proof}
+
+Two adjacent vertices determine their unique common edge. Every clique of at least two vertices in the adjacency graph lies in one such edge. Indeed a third vertex outside the edge would give the forbidden triple. This is why gates using only binary conflicts can select an experiment of higher arity.
+
+\newpage
+\head{11. The grouped prime test}
+Use $G\ge2$ groups with $r>k\ge2$ named columns each. Put $L=r-k+1$. A column $\alpha=(u,i)$ consists of a group and a local index $0\le i<r$. In Lemma \ref{lem:hyp} use two kinds of labels.
+
+\lead{Between groups.}
+Specify two columns $\alpha,\beta$ in increasing order of group, on an edge of size two. At its ordered vertices $t,t'$ allow these same two columns. Write $a,b$ for the choices at $t$ and $c,e$ for the choices at $t'$, in column order. Allow all four combinations. A probe requires $b,e$ and reads only the flags of $b$ and the second gate. The update of $b$ additionally sees $c$.
+
+\lead{Inside a group.}
+Choose a group and a partition of its indices into $k-1$ nonempty parts. Take the smallest member of each part as representative. Pair all $L$ nonrepresentatives $i_h$ with their representatives $j_h$. Use an edge of size $L+1$. At its control vertex allow $d_+,d_-$, the choices of $j_1,i_1$ respectively. At ordinary vertex $h$ allow $a_h,b_h$, the choices of $i_h,j_h$ respectively. A probe requires $d_+$ and every $a_h$ but sees only the $a_h$ flags. The update of $a_h$ additionally sees $d_+$. No other extra flags are needed on this edge.
+
+\lead{Gates and read sets.}
+Each vertex $t$ has a gate $g_t$ and one event $x_{t,\alpha}$ for each column. Choices at $t$ require $g_t$ and are mutually exclusive. Nonadjacent gates conflict. On each edge, any choice outside its allowed pair at one vertex conflicts with each other gate on that edge. Add an initially enabled event $h_0$ conflicting with all choices. Its guard reads no flags. Each probe has just the stated causes and their pasts. Close causality and conflict in the prime sense. All prescribed pasts are consistent.
+
+Choice updates see all gates and the union of the extra flags prescribed for that choice. Other updates are blind. Except for probes and $h_0$, guards can see the full local configuration. Additional flags due to other edges vanish when an edge has been identified, since distinct edges meet in at most one vertex. A probe with its read flags present identifies its edge. In the first case $b$ implies the first gate, and in the second case $L\ge2$.
+
+Write $F(G,r,k)$ for this test. Its depth is at most $2(L+1)+1$. At most one edge can have an enabled probe, and an occurrence of $h_0$ excludes all choices.
+
+\newpage
+\head{12. The exact price before adding a system}
+\begin{prop}\label{prop:price}
+For $F(G,r,k)$ the single-choice codes alone use at least $Gk$ codes in any strict implementation. We have $M=Gk+1$ and $K_w=3$ for $w\ge2$.
+\end{prop}
+\begin{proof}[Proof of the strict price]
+Record the code after one gate and one choice at that vertex. If every vertex fails to have pairwise disjoint group palettes of size at least $k$ each, label it by a failure. Take two coincident columns in different groups, or refine the equality partition of a deficient group into exactly $k-1$ parts. Lemma \ref{lem:hyp} gives an edge matching all its failures.
+
+For two groups write $W=ac,U=ae,T=bc,V=be$, suppressing the gates. A collision at the first vertex implies $U=V$ and $W=T$ as codes by appending the second gate and then $e$ or $c$. A collision at the second implies $W=U$ by appending the first gate and $a$. Strict convergence identifies the orders within a corner. But $V$ and $T$ have opposite probe answers with identical read flags.
+
+Inside a group compare $d_+,a_1,\ldots,a_L$ with $d_-,a_1,\ldots,a_L$. Keeping the control choice fixed, change each $a_h$ into $b_h$ one at a time. Execute the changed position first including its gate. Its two codes coincide and no subsequent write reads this difference. Convergence permits this reordering at each step. With all $b_h$ in place one can similarly change the control choice. Undo the ordinary changes. The original two codes must agree although the fresh probe distinguishes them. This excludes all failures on the edge. Thus some vertex supplies $Gk$ different codes. The root permits $h_0$ and needs one more.
+
+For the upper bound use one positive code before any choice. At a first choice use $(u,i\bmod k)$. Nonchoices preserve the code. Between groups use the second column's code for $U,T$ and the first for $V,W$. At $b$ with the second gate present only $V$ gives the first code. Inside a group fix a colour $z$ missed by every representative. From the second choice encode the bit
+\[
+ [d_+\text{ absent and some selected column has colour }z]
+\]
+by $z$ for true and any fixed other colour of that group for false. On the first choice the test for $z$ already has this meaning. The control $d_+$ clears the bit, $b_h$ preserves it, $a_h$ clears it if it sees $d_+$ and otherwise adds its own hit by disjunction. The control $d_-$ adds its hit. With all $a_h$ present some hit is certain, so the bit answers the probe.
+\end{proof}
+
+\newpage
+\head{13. Two codes per class and the joint problem}
+\lead{Completion of Proposition \ref{prop:price}.}
+For the width statement use a positive code before the first choice and two negative codes $0,1$. The first choice writes zero. On a between-group edge a second choice writes one exactly for $e$, or for $b$ when $c$ is absent. Thus $V$ always ends in one, $T$ always in zero, and a single $b$ gives zero. Inside a group a later choice writes one exactly for $d_+$ or an $a_h$ seeing $d_+$. When all $a_h$ are present the last choice is $d_+$ or one of the $a_h$ if the control is positive. With negative or absent control the result is zero. Each probe accepts just when its visible flags are present and the code is one. Nonchoices preserve the code. Each configuration uses at most two codes. The root, $V$ and $T$ need three different codes even without a width limit.\hfill$\square$
+
+\lead{An invariant already paid for.}
+Fix a table of $A$ with $r_0$ starts retaining $k_0$ images at each class, using $K$ codes. Write $q_i(x)$ for the code at class $x$ from start $i$. For all starts, even different ones,
+\[
+ S(x)=S(y),\quad q_i(x)=q_j(y)\quad\Longrightarrow\quad L_x=L_y .
+\]
+Indeed any fresh request sees the same code and flags. On acceptance the new codes and sets still agree. Induction on a common continuation proves the claim. Thus distinct residuals at the same occurred set need no additional storage in a table carrying the old code.
+
+\lead{Counters with arbitrary initial values.}
+Give every event $a$ a mod-three counter $s_a$ incremented at $a$. For each never-interchanged ordered pair $(a,b)$ used in recovery, add a mod-three counter $v_{ab}$ to which the current $s_b$ is added at $a$. Neither rule needs additional flags. Marked interchanges preserve the result. With $\delta_a(x)=[a\in S(x)]$,
+\[
+ v_{ab}(x)=v_{ab}^0+\delta_a(x)s_b^0+
+ [b\text{ before }a\text{ in }x,\ a,b\in S(x)]\pmod3.
+\]
+For a known initial vector the counters recover all occurred bits and the relevant orders. With the old code they determine $x$ even when the start index is unknown. For fixed $x$ the action on initial vectors is a bijection, being a composition of translations and shears. Write $D$ for the number of initial vectors. We use all $D$ of them.
+
+\newpage
+\head{14. Why order the groups?}
+Set $F_s=F(s,s^2,s)$ for $s\ge2$. Also attach a length counter with initial value $0,\ldots,J-1$, incremented on every event of $A$ without wrapping around. Form blocks of $JD$ groups. Within a block each pair of initial counter vector and initial length is assigned to one group. Order the groups by decreasing initial length, breaking ties arbitrarily.
+
+Use $a=\lceil s/k_0\rceil$ numbered copies of the given table per block. In every group list all $ar_0$ starts across the copies as columns, repeating arbitrarily to fill $s^2$ positions. This is possible for all sufficiently large $s$. A first choice writes
+\[
+ (\text{block},\ \text{copy},\ q_i(x),\ \text{counters at }x,\ \text{length at }x).
+\]
+Before any choice store $x$ in a separate table. Fewer than $JD$ leftover groups each have $s$ private copies of the class table, indexed by column modulo $s$. All nonchoices of the test keep the code. At one choice the group and code determine $x$. For fixed $x$ each group supplies at least $s$ distinct codes.
+
+\begin{lem}[Directed contacts]\label{lem:dir}
+For columns in different groups in increasing group order let $xRy$ mean that their single-choice codes at $x,y$ coincide. This is a partial matching. With $\up(S)$ the closure of $S$ under legal extensions including the empty one,
+\[
+ \dom R\ \cap\ \up(\ran R)=\varnothing .
+\]
+\end{lem}
+\begin{proof}
+Recovery gives injectivity within a column. A contact requires the same block and copy, and is impossible for leftover groups. Initial lengths force $|x|\le |y|$. If some occurrence counters have different initial values then the sets differ at every contact. At one such contact choose an identity absent on the left and present on the right, possible by the length order. This same direction holds at every contact, since a nonzero difference between two bits is oriented uniquely modulo three. Its presence persists in every extension on the right.
+
+Otherwise the sets agree. If some order counter has different initial values, the two terms $\delta_a s_b^0$ agree and cancel. The corresponding order bits differ in the same direction at all contacts, and both events have occurred on both sides. Their orders persist. If all counters have the same initial values the sets agree, so the lengths agree, forcing the same initial length and hence the same group, a contradiction.
+\end{proof}
+
+\newpage
+\head{15. What can be written at four corners?}
+For each possible contact relation take four private copies $U,V,W,T$ of the class table of $A$, named after the four corners of section 12. On $U,V,W$ make only the identifications
+\[
+ U(x)=V(y),\qquad W(x)=U(y)\qquad(xRy).
+\]
+Each class table remains injective. The contact is a partial matching with disjoint sides, so no $U$ code participates on both sides. For $z\in\up(\ran R)$ set $T(z)=U(z)$. Use fresh distinct codes for the remaining $T$ entries. In particular
+\[
+ W(x)=T(y)\quad(xRy),\qquad \ran V\cap\ran T=\varnothing.
+\]
+The second assertion uses the full extension condition of Lemma \ref{lem:dir}. Disjointness of the two sides alone would leave open that a future $T$ code enters $V$.
+
+\lead{Checking the table of $A$.}
+A contact arises from coinciding codes of one correct table. Every common fresh guard key has compatible answers. Whenever an $A$ step is legal on both sides and has the same update key, the two successors still form a contact. Therefore the two original identifications respect guards and updates. The extra $T$ entries that copy $U$ carry the very same class and continue to copy $U$ after all steps. This also covers the three-way identifications with $W$. No guard or update of $A$ has to look up an edge of the test.
+
+\lead{Checking the test.}
+For a second choice on an identified between-group edge there are three possible equal-input constraints. From a contact of the first vertex's two columns, appending $e$ requires $U(x)=V(y)$ and appending $c$ requires $W(x)=T(y)$. From a contact of the other vertex's columns, appending $a$ requires $W(x)=U(y)$. Appending $b$ distinguishes $c$ by its extra read. These are precisely the equalities above. When $b$ and the second gate are both present, the probe must distinguish $V$ from $T$ and from a single $b$. It can do so since single-choice codes are kept separate from terminal codes.
+
+Only finitely many relations on $\cl_A$ are possible, independent of $s$ and $J$. Give each its own terminal codes. This bound may be large, but it will be divided by $s^2+1$. The same construction will serve the column experiment with no groups.
+
+\newpage
+\head{16. A statistic that survives the merging of starts}
+At an inside-group edge, $s-1$ representatives occupy $a$ copies. Some copy has fewer than $k_0$ representatives since $ak_0\ge s$. Fix one such copy for the edge. At class $x$, let $R_x$ be the set of original table codes of its representatives, and $S_x$ the set of original table codes in this copy among the choices already made. Starting with the second choice store
+\[
+ (x,R_x,D_x),\qquad D_x=
+ \begin{cases}
+ \varnothing&d_+\text{ present},\\
+ S_x\setminus R_x&d_+\text{ absent}.
+ \end{cases}
+\]
+This costs at most $|\cl_A|4^K$ codes, irrespective of the number of groups, copies and edges.
+
+\lead{From one choice to two.}
+The active gates identify the edge, hence the group and the initial counters. Section 13 recovers $x$ even if the identity of the first column is unknown. The copy and original code give the contribution of that choice. A first $d_+$ is a representative, so it already contributes the empty difference. For a later $a_h$ the $d_+$ flag is available. A $d_-$ cannot follow $d_+$.
+
+\lead{Further choices.}
+The positive control clears $D_x$ and a $b_h$ leaves it unchanged. An $a_h$ seeing positive control clears it. Otherwise $a_h$ or $d_-$ adds its code if in the chosen copy and outside $R_x$. An event of $A$ with original update $f$ at $x$ changes the statistic by
+\[
+ x\mapsto x',\qquad R_x\mapsto f[R_x],\qquad
+ D_x\mapsto f[D_x]\setminus f[R_x].
+\]
+The last subtraction is required even if a code was outside $R_x$ before the update. The identity
+\[
+ f[S\setminus R]\setminus f[R]=f[S]\setminus f[R]
+\]
+holds for every function. No injectivity of the original table is used.
+
+\lead{Reading the probe.}
+With every $a_h$ present, all nonrepresentatives have been selected. At least $k_0$ images occur among all starts of our copy, fewer than $k_0$ among representatives. Thus $D_x$ is empty exactly in the positive control case. For leftover groups choose a copy with no representative and use the same rule with a single possible hit. The statistic is a function of the two classes, so every required interchange converges.
+
+\newpage
+\head{17. Two limits with different quantifiers}
+Write $m$ for the longest history of $A$ and $Q=|\cl_A|$. Sections 14--16 give a joint table of price $P_s$ satisfying
+\[
+ P_s\le
+ \left\lfloor\frac{s}{JD}\right\rfloor
+ (J+m)D\left\lceil\frac{s}{k_0}\right\rceil K
+ +JDsQ+O_{A,\mathrm{table}}(1).
+\]
+Take $J=\lfloor\sqrt s\rfloor$. Then $\limsup_s P_s/(s^2+1)\le K/k_0$. Take the infimum over fixed tables and use Lemma \ref{lem:slices}. This proves the $F_s$ limit.
+
+\lead{The column experiment.}
+For completeness use $n$ columns in the two-vertex part of section 11 alone. Label each edge by a column pair $i<j$ and one of $n$ experiment numbers. A triangle-free labelled graph as in Lemma \ref{lem:hyp} suffices. This is $J_n$ from Article IV, with $M=n+1$ and $K_w=3$ by the same between-group proofs treating each column as a group.
+
+For $n\ge Q$ give a distinct experiment number to each class of $A$. In a proposed joint implementation examine each vertex at every such class. If each vertex has a collision at some class, assign the offending pair and experiment number to that vertex. A matching edge gives two collisions at the same class and the four-corner contradiction. Thus at one vertex every class sees $n$ distinct column codes. At the empty class these codes form $n$ starts for a table of $A$. Every fixed class preserves all $n$ by cross convergence. This proves $M(AJ_n)\ge I_n(A)$.
+
+Conversely choose a fixed $k_0$-start table attaining $I_{k_0}$. In each block use one column per start per counter vector and initial length. This gives $JDk_0$ columns at cost at most $(J+m)D I_{k_0}$. Order them by decreasing initial length. The proof of Lemma \ref{lem:dir} still applies. In the last case of that proof identical initials and a common code recover the same class, and distinct starts at this class cannot meet. Section 15 applies unchanged. Give leftover columns private class tables. Holding $J,k_0$ fixed first yields
+\[
+ \limsup_n M(AJ_n)/(n+1)\le (1+m/J)I_{k_0}/k_0 .
+\]
+Let $J$ increase and take the infimum in $k_0$. This proves the $J_n$ limit, including the residual language extension. In particular the two experiments on $\prm_{4,2}$ measure the two prices in section 1.
+
+\newpage
+\head{18. The least point of the ordinary spectrum}
+Form a product-closed library containing the unit and $F_s$ for unbounded $s$. Take finite formal sums with additive prices and distributive products. The ordinary preorder compares two sums by the prices of their products with every independent single-start background in the library,
+\[
+ X\preceq Y\quad\Longleftrightarrow\quad
+ M(XC)\le M(YC)\ \text{for all }C .
+\]
+Its spectrum $\ord$ consists of the normalized monotone semiring homomorphisms into the nonnegative reals. Extend $b$ additively to sums.
+
+\begin{thm}[Least ordinary price]\label{th:least}
+If every member is recoverable, $b$ is the least element of $\ord$, and
+\[
+ b(X)=\inf_C\frac{M(XC)}{M(C)}
+     =\min_{\phi\in\ord}\phi(X).
+\]
+In a larger library one point attains these minima simultaneously on all recoverable members. The same conclusions hold with the $B_s$ tests below in place of $F_s$.
+\end{thm}
+\begin{proof}
+The ratio formula follows by Lemma \ref{lem:slices} and the same sequence of tests for all summands. In a recoverable library this gives monotonicity directly. Additivity, multiplicativity and normalization make $b$ a point. Every rational $p/q\le b(X)$ gives $p\preceq qX$ by the lower bound, so every point is at least $b(X)$.
+
+For a larger library, constants compare as ordinary integers, each nonzero sum dominates one, and $X\preceq M(X)$ by independent tables. The order is compatible with both operations. These are the Strassen preorder hypotheses in \cite[Section 2]{zuiddam}. For any sum $X$ of recoverable members every fixed power is still of that form. If $p\lesssim qX$ in the asymptotic preorder, test each power and take the ratio infimum. With integer $a_n$ of subexponential growth witnessing the comparison we get
+\[
+ p^n\le a_n q^n b(X)^n .
+\]
+Thus $p/q\le b(X)$. Duality and rational approximation give $\min_\phi\phi(X)=b(X)$. A minimizer on a sum minimizes each summand since all have the individual lower bound. Compactness gives a simultaneous minimizer by the finite intersection property.
+\end{proof}
+This proves a statement about ordinary comparisons even when the column test has a different limit. The argument does not require $\iota$ to be a spectral point.
+
+\newpage
+\head{19. The graph used to reduce the number of events}
+For $q$ labels call a simple triangle-free graph with labelled edges forcing if every vertex labelling has an edge matching both endpoints. This is the obstruction to an adapted colouring with one common palette, in the terminology compared in \cite{adapted}. We derive the bounds needed here. We make no priority claim for these graph estimates.
+
+\begin{lem}\label{lem:graph}
+Any forcing graph has $\Omega(q^3)$ vertices and $\Omega(q^5)$ edges. One graph can have both
+\[
+ O\big(q^3\log^{3/2}(2q)\big)\ \text{vertices},\qquad
+ O\big(q^5\log^{5/2}(2q)\big)\ \text{edges}.
+\]
+\end{lem}
+\begin{proof}[Lower bounds]
+Assume $q\ge8$. If the maximum degree is less than $q^2/64$, use any $\lceil q/2\rceil$ colours and choose one independently and uniformly at each vertex. The bad event at an edge has probability at most $4/q^2$. It meets fewer than $q^2/32$ other edges. With that dependency bound $D$ and $x=8/q^2$ we have
+\[
+ x(1-x)^D\ge x(1-Dx)\ge 6/q^2 .
+\]
+For clarity, conditional on avoiding any collection of other bad events the risk is at most $x$. Induct on the collection size. Avoiding only non-neighbours leaves the risk unchanged. Given this avoidance, the probability of also avoiding the neighbours in the collection is at least $(1-x)^D$ by the chain rule and induction. The conditional risk is therefore at most $(4/q^2)/(1-x)^D\le x$. This proves positive probability of simultaneous avoidance.
+
+For fewer than $q^3/512$ vertices, repeatedly remove the open neighbourhood of a vertex of current degree at least $q^2/64$. Each removed set is independent and there are fewer than $q/8$ of them. Give each its own colour. Use a disjoint half-palette on the remaining graph by the previous paragraph. Every cross edge has differently coloured ends. This contradicts forcing. The weak lower bound on order holds for $q<8$ by nonemptiness.
+
+Let $H$ be the vertices of original degree at least $q^2/64$. If $|H|<\lfloor q/2\rfloor^3/512$, the order bound gives avoidance on $H$ using a half-palette. Edge labels outside that palette may first be replaced by arbitrary available labels. Use the other colours on the remaining low-degree vertices. This contradicts forcing. Hence the edge count is at least $|H|q^2/128\ge q^5/(512\cdot128\cdot27)$.
+\end{proof}
+
+\newpage
+\head{20. Labelling a triangle-free graph}
+\begin{proof}[Upper bounds in Lemma \ref{lem:graph}]
+For $t=2^j$, $3\nmid j$, use the triangle-free regular graph of Alon \cite[Theorem 2.1]{alon}. Its order is $n=t^3$, its degree is $d=(t/2)(t/2-1)$ and we can use the lower bound $-13t$ for eigenvalues on the complement of the constants.
+
+Put $L=\lceil\log_2(2q)\rceil$ and choose the smallest allowed $t\ge256q\sqrt L$. Thus $t<1024q\sqrt L$. For a set $S$ of size $r=\lceil n/q\rceil$ write its indicator as $(r/n)\mathbf 1+v$ where $v$ has zero sum and $\|v\|^2\le r$. The adjacency quadratic form gives
+\[
+ \frac{2|E(S)|}{r}\ge\frac{dr}{n}-13t
+ \ge\frac{t^2}{8q}-13t\ge 8qL .
+\]
+Now give each edge an independent uniform label. A fixed $S$ has no internal edge of a specified label with probability at most $\exp(-4Lr)$. The probability of any such failure is at most
+\[
+ q\binom nr\exp(-4Lr)
+ \le q\exp\big((1+\ln q-4L)r\big)<1 .
+\]
+Choose a labelling avoiding all failures. Every vertex assignment uses some label at least $r$ times. Those vertices contain an edge with that label. The graph is forcing and the bounds follow from $n=t^3$ and $nd/2$.
+\end{proof}
+
+\lead{Which cost matters?}
+An edge per experiment would be expensive if every edge required its own probe event. In the next construction a single probe can serve all experiments in which a fixed choice occupies one specified position. Only the number of vertices then enters the leading estimate for the number of events. The edge count still matters for representing the conflict relation and the read sets.
+
+\lead{Existence and generation.}
+For a fixed parameter one may choose the first successful labelling in a fixed enumeration. The argument does not give an efficient deterministic labelling algorithm. A fully elementary alternative using the random graph argument of \src{paper/contexts.pdf}{Article IV} uses $O(q^6\log^3(2q))$ vertices. Even this alternative suffices for a near-linear bound with a larger logarithmic exponent.
+
+\newpage
+\head{21. A single differing bit}
+Regard $F_s$ as an inner test. A local name now specifies both its vertex and a choice at that vertex. Let $C$ be the number of these names. Make $2^p$ copies indexed by blocks $z\in\{0,1\}^p$ at \emph{each} vertex of an ordered outer forcing graph. Its $q=pC^2$ edge labels are
+\[
+ (j,\alpha_0,\alpha_1),\quad 1\le j\le p,\quad
+ \alpha_0,\alpha_1\text{ local names, possibly equal}.
+\]
+Each outer vertex $t$ has a gate $g_t$ required by every inner gate there. Nonadjacent outer gates conflict. At one outer vertex inner gates of different blocks conflict. Share one global $h_0$ conflicting with every choice. Retain the inner probes.
+
+For an edge $t<u$ the opposite outer gate permits, in each block $z$, just the inner gate of $\alpha_{z_j}$ and that choice. Impose this by conflicts with every other inner gate and choice on that side. When both outer gates are active there can be at most one choice on either side. At $t$ call the possible choices in bit-zero and bit-one blocks $a,b$. At $u$ call them $c,e$ respectively.
+
+\begin{center}
+\begin{tikzpicture}[x=1.03cm,y=.84cm,font=\small]
+\foreach \x/\s/\v in {0/t/{a,b},6/u/{c,e}}{
+ \node[draw=ink,rounded corners] at (\x+1,2.15) {outer gate $g_{\s}$};
+ \foreach \b/\lab [count=\i from 0] in {0/0,1/1}{
+ \draw[ink] (\x+1,1.83)--(\x+2*\i,1.23);
+ \node[draw=teal,rounded corners] at (\x+2*\i,1) {$\alpha_{\b}$};
+ \node at (\x+2*\i,.4) {bit $\lab$};}}
+\node at (0,-.18) {$a$};\node at (2,-.18) {$b$};
+\node at (6,-.18) {$c$};\node at (8,-.18) {$e$};
+\draw[teal,->,thick] (5.75,-.18)--node[above] {extra flag} (2.25,-.18);
+\end{tikzpicture}
+\end{center}
+
+Every choice sees all outer gates and retains its inner update flags within its block. Every actual $b$ also sees all corresponding $c$ flags across its outgoing edges. Nonchoices are blind. Extra flags from other edges are zero when this edge is active.
+
+For each actual choice ever playing $b$ add just one probe $p_b$. Its only direct cause is $b$. It conflicts with every corresponding $c$ across those edges. It reads $b$ and the outer gates. Ordinary guards see the full local configuration, so an early $p_b$ can exclude a later $c$. Each $p_b$ has a consistent past and can occur even before an opposite gate. This is essential for sharing a probe without alternative causes.
+
+\newpage
+\head{22. Separating blocks and recovering a column}
+\begin{prop}\label{prop:amplify}
+For the amplified test $B$ of section 21 and the specific joint table of price $P_s$ in section 17,
+\[
+ M(B)=2^p s^2+1,\qquad K_w(B)=3\ (w\ge2),\qquad
+ M(AB)\le 2^p P_s.
+\]
+\end{prop}
+\begin{proof}[Lower bound and strict tables]
+Suppose each outer vertex contains equal single-choice codes from two different blocks. Take one differing bit $j$ and label the vertex by $j$ and the two local names in bit order. A matching edge $t<u$ has collisions $a=b$ and $c=e$ in code, though the block numbers witnessing them may differ across the edge. Append the other gate, the relevant inner gate and the choice $e$ or $c$ to the first collision. This gives $ae=be$ and $ac=bc$. Appending the first side's gates and $a$ to the second collision gives $ac=ae$. These appends do not read the other inner gate or the changed choice. Convergence gives $be=bc$, contradicting $p_b$.
+
+At some vertex all block palettes are therefore disjoint. Fix its outer gate first and restrict to a block. All single-choice comparisons of Proposition \ref{prop:price} remain legal and extra opposite flags are absent. Each block uses at least $s^2$ single-choice codes. The root needs one more by $h_0$.
+
+For the upper bound use one positive code, then the inner negative codes tagged by block, reusing palettes at different outer vertices. With choices on both sides retain the single-choice code of the larger vertex $u$. If $u$ chooses first, the second choice keeps the old code. If $t$ chooses first, the second choice writes its own column. The sign tells whether any choice has occurred. Adding an opposite gate is possible after at most one choice, which must be a permitted column. With $b$ present on an active relevant edge, the retained block bit is one precisely when $p_b$ is enabled, including after $b$ alone. Without such an edge the flag of $b$ suffices. Inner probes lack required flags with two outer gates.
+
+For the joint table use one copy of the unselected class table and at most $2^p$ copies of the remaining codes. When $u$ chooses second the previous block $z$ is in the code and the gates identify the edge. The first column was necessarily $\alpha_{z_j}$. Knowing it, recover $x$ and write the required column of $u$. In the reverse direction keep the old code. Steps of $A$ use the retained inner table and preserve the block. The rule depends only on configurations and $x$, so all swaps converge.
+\end{proof}
+
+\newpage
+\head{23. Event count, depth and relaxed width}
+\lead{Width in Proposition \ref{prop:amplify}.}
+With one active outer gate use the inner width-two table. At two active gates any single choice writes zero, as before. A second choice at $u$ writes one for $c$ and zero for $e$. A second choice at $t$ writes one only for $b$ seeing the corresponding $c$. Thus $bc$ always has one and $be$ always has zero. The lone $b$ also has zero. For an active relevant edge the fresh probe at $b$ accepts just at zero, subject to its visible flags. Before an opposite gate it needs only $b$. This verifies the early probe as well. Nonchoices preserve the code. Every configuration uses at most two codes, and the root, $bc$ and $be$ need three different codes.\hfill$\square$
+
+\lead{Parameters.}
+Take the exact vertex count in Lemma \ref{lem:hyp} for the inner graph. The number of partitions of $s^2$ columns into $s-1$ parts lies between $(s-1)^{s^2-s+1}$ and $(s-1)^{s^2}$. For the lower bound keep the first $s-1$ elements separate. All other elements can be assigned independently. Including the polynomially many cross labels and using $H=s^2-s+2$ gives
+\[
+ \log C=\Theta(s^4\log s).
+\]
+Here $C$ is the inner vertex count times $s^3$. There are at most quadratically many inner edges in the inner vertex count, so one inner copy has $O(C^2)$ events.
+
+Take $p=C^s$, $q=pC^2$, $N=2^p s^2+1$. Lemma \ref{lem:graph} gives $O(q^3\log^{3/2}(2q))$ outer vertices. New probes number at most one per actual choice. Since $C=p^{1/s}$ and $p=\Theta(\log N)$, the event count is
+\[
+ O(2^p C^2q^3\log^{3/2}(2q))\le N(\log N)^{3+o(1)} .
+\]
+With one outer gate there are at most $H$ inner gates, $H$ choices, $H$ new probes and one inner probe. Two outer gates allow at most eight events. Hence depth is $O(s^2)$, giving the stated bound since $\log p=\Theta(s^5\log s)$. Finally
+\[
+ b(A)\le M(AB_s)/N\le 2^p P_s/N .
+\]
+The limit follows from section 17. This proves the quantitative part of Theorem \ref{th:measure}.
+
+\newpage
+\head{24. From prime structures to processes}
+\begin{prop}[Interface preservation]\label{prop:process}
+Every finite prime structure above admits a static alphabetised parallel network and an encapsulated communicating process expression with the same legal histories, marked interchanges and guard and update read sets. They have identical achievable storage and width pairs in every common independent background.
+\end{prop}
+\begin{proof}
+Place a sequential two-event component for each immediate causal requirement, offering the cause and then its successor. Place a binary external choice for each conflicting pair. Both stop after their required actions. Give otherwise uncovered events their own one-action components. Each visible identity requires participation by every component whose alphabet contains it. This can be implemented by alphabetised parallel composition in CSP \cite{csp}.
+
+Induction on a legal history shows that an unused event is offered globally exactly when its causes have occurred and no conflicting event has occurred. A repeated event is blocked. Two jointly enabled events share a component precisely when in conflict, since a causally ordered pair cannot be jointly enabled. Thus disjoint participation gives exactly the structural interchanges.
+
+In a communicating algebra of the ACP form \cite{acp}, use local offers $(e,\{i\})$ for participant $i$. Two offers communicate only for the same event and disjoint participant sets, with result their union. This partial operation is symmetric and associative. Name the full set by the visible identity and encapsulate all incomplete actions at the outer boundary. Induction on the parallel composition tree gives a complete action exactly when all required local offers are available, with the same derivatives. Keep the participation sets for testing independence.
+
+Attach the original reads to both representations. At any two histories assigned the same code, fresh queries with the same guard view must agree and legal writes with the same update view must lead to the same code. Conversely these two requirements suffice to fill the tables, by induction on histories. They are unchanged by either construction, also after independent composition. The classes counting width are unchanged. The same argument works with a common table and several starts.
+\end{proof}
+
+This completes Theorem \ref{th:measure}. A common costed menu of views transfers entry by entry, so every resource preorder defined from those prices agrees on the two representations against common backgrounds. This conclusion uses participant information. The interleaving trace set alone omits it. Local program counters are not free storage in the reimplementation problem.
+
+\newpage
+\head{25. Scope and independent checks}
+\lead{Where the exponent comes from.}
+In section 21 the block tests are binary questions separating $2^p$ blocks. At least $p$ questions are needed or two blocks have the same answers. The forcing alphabet includes one label per question, so Lemma \ref{lem:graph} requires $\Omega(p^3)$ outer vertices. Each has at least $2^p s^2$ choice events. This proves the logarithmic exponent three within this architecture and parameter regime. There is no lower bound of that form here for unrestricted prime structures. The event count excludes wiring, the conflict table and implementation area. The outer graph construction uses very large constants.
+
+\lead{Finite checks.}
+The \src{contexts/verify.py}{verification driver} replays guards, enabled writes and convergence from the specified initial codes. Its \src{contexts/results.txt}{record} separates complete small examples from restrictions testing the local assembly of larger families.
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}\toprule
+Construction & Independently countable data\\\midrule
+\src{contexts/surplus.py}{Sequential separation} & 320 tables, $4\le m\le10$, $1\le k\le10$\\
+\src{contexts/prime_surplus.py}{Prime separation} & 144 tables, $4\le m\le8$, $1\le k\le8$\\
+\src{contexts/prime_grouped.py}{One inside-group label} & 22 events, 281 configurations, 920 squares\\
+\src{contexts/prime_joint.py}{Mixed edge restriction with $\prm_{4,2}$} & $41\cdot603=24\,723$ configuration pairs\\
+\src{contexts/bits.py}{Four outer vertices and four blocks} & 218 events, 1,648 configurations, 48 witnesses\\
+\src{contexts/bits.py}{Joint block restriction with $\prm_{4,2}$} & 53,833 configuration pairs\\\bottomrule
+\end{tabular}
+\end{center}
+The twenty-event example uses 166 binary components in the checked network. The replay compares their offers and independence with the configurations. The block restrictions allow probes before an opposite choice. Their outer graphs are small samples and do not establish universal forcing. The general existence argument is probabilistic.
+
+\lead{Formal and mathematical parts.}
+Lean checks the counting inequalities in \src{contexts/Surplus.lean}{Surplus}, the control detour and set difference in \src{contexts/PrimeGrouped.lean}{PrimeGrouped}, the contact rules in \src{contexts/Projection.lean}{Projection}, and the collision and recovery steps in \src{contexts/Bits.lean}{Bits}. The probabilistic graph estimates, the complete assembly of tables, the process semantics and the limiting theorems are mathematical proofs in this draft. A clean replay does not amount to a formal proof of the entire article.
+
+\newpage
+\head{26. What the two measurements distinguish}
+An ordinary test can force a collection of different codes at every local history. Its choice of which codes to compare determines the price it sees. The column test ties each obligation to the same index through all histories. The grouped test instead uses partitions of the possible starts. A violation then produces a concrete family of equalities between single-choice codes, which a control experiment can propagate to incompatible probe answers.
+
+This also explains why the sufficient recovery hypothesis appears. Once a first choice has been made, the table may have lost the identity of its start. To change the selected column or to form the set difference, it needs enough information about the tested history. A residual language can supply part of that information at no extra price. A general replacement when equal residuals conceal different marked histories is left open.
+
+Two independent questions remain. One concerns the smallest or shallowest prime structure realizing a given marginal price. The other concerns the growth of the background cost when the tested object is itself a growing power. The limits in this article first fix the tested object. Their estimates depend on the number of classes and the chosen table. No uniform convergence in that growing object follows.
+
+\begin{thebibliography}{9}\small
+\bibitem{zuiddam} J. Zuiddam. \href{https://arxiv.org/pdf/1807.00169}{The asymptotic spectrum of graphs and the Shannon capacity}. arXiv:1807.00169, Section 2.
+\bibitem{adapted} Z. Dvo\v r\'ak, L. Esperet, R. J. Kang and K. Ozeki. \href{https://arxiv.org/pdf/1803.10962}{Single-conflict colouring}. arXiv:1803.10962.
+\bibitem{alon} N. Alon. \href{https://web.math.princeton.edu/~nalon/PDFS/r3k1.pdf}{Explicit Ramsey graphs and orthonormal labelings}. Electronic Journal of Combinatorics 1, 1994, Theorem 2.1.
+\bibitem{csp} FDR manual. \href{https://cocotec.io/fdr/manual/cspm/processes.html}{Defining processes}, alphabetised parallel composition.
+\bibitem{acp} W. Fokkink. \href{https://www.cs.vu.nl/~wanf/pubs/cai09-tutorial.pdf}{Process algebra, an algebraic theory of concurrency}. Tutorial on ACP.
+\end{thebibliography}
+\linespread{1}\selectfont
+\rights
+\end{document}
