@@ -25,6 +25,7 @@ import opposite
 import pool
 import exposure
 import exposure_order
+import wires
 import square_check
 import square_loose
 import square_orbits
@@ -35,7 +36,7 @@ def check():
     for arg in ['--version','Context.lean','Static.lean','Projection.lean','Compact.lean',
                 'Surplus.lean','Grouped.lean','PrimeGrouped.lean','Grid.lean','Residual.lean','Flip.lean',
                 'Empty.lean','Corners.lean','Layered.lean','Bits.lean','Parity.lean',
-                'Opposite.lean','Pool.lean','Exposure.lean']:
+                'Opposite.lean','Pool.lean','Exposure.lean','Wires.lean']:
         log=subprocess.check_output(['lean',arg],cwd=Path(__file__).resolve().parent,encoding='utf8')
         if 'sorryAx' in log or 'warning:' in log:raise RuntimeError(log)
         print(log,end='')
@@ -60,6 +61,7 @@ def check():
     pool.check()
     exposure.check()
     exposure_order.check()
+    wires.check()
     square_check.check()
     square_loose.check()
     square_orbits.check()

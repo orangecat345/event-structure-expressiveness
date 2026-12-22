@@ -22,6 +22,8 @@
 
 ## 研究续稿
 
+**[从缺失读线图计算存储](contexts/wires.md)**。固定一个素事件结构，只改变一族更新器的读权限，就能实现二部图两侧负荷的极小极大覆盖。每个保留数都有精确公式，[任一严格谱点都能读出单次最优位数](contexts/wire_prices.md)。[估计器](contexts/wires.py) · [Lean 下界](contexts/Wires.lean)。
+
 [读权限的逐位价格](contexts/exposure.md)。两族素结构较小侧隐藏 $d$ 位，严格费用为 $2^{1+d}$，允许宽度二只需两码。[多份先后记录](contexts/exposure_order.md)给出最低预算的精确宽度、增加存储时的熵界，以及任意有界价格区间上相对严格谱的一致反向排序。
 
 **[一个触发位检验一组信号](contexts/pool.md)** 测出共同最小谱值的素结构实验只需 $(\log N)^{2+o(1)}$ 个事件、$\Theta(\log N)$ 步。严格费用 $N$，宽度二起只用三码。[重放](contexts/pool.py) · [Lean](contexts/Pool.lean)。
