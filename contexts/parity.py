@@ -97,6 +97,14 @@ class Parity(System):
                     for x in X:
                         if (y,x[1]) in sites and (y,*x[1:]) not in allowed:
                             self.forbid(gate(v),event(u,y,x))
+        self.attach()
+        E=set(self.events)
+        assert len(E)==len(self.events)
+        for e in E:assert self.before[e]|self.excl[e]|self.extra[e]|self.read.get(e,set())<=E
+
+    def attach(self):
+        for (t,s),label in self.edges.items():
+            j,k,_,_=decode(label)
             self.extra[signal(t,j)].add(signal(s,k))
             self.cross[t,j].add(signal(s,k))
         for (t,j),targets in sorted(self.cross.items()):
@@ -106,9 +114,6 @@ class Parity(System):
             ks={j}|{e[2] for e in targets}
             self.read[z]=self.gates|{signal(t,i) for i in ks}
             for c in targets:self.forbid(z,c)
-        E=set(self.events)
-        assert len(E)==len(self.events)
-        for e in E:assert self.before[e]|self.excl[e]|self.extra[e]|self.read.get(e,set())<=E
 
     def views(self,e,F):
         return (F&self.read[e] if e in self.read else F,F&self.extra[e])
@@ -239,6 +244,11 @@ def joint(mixed=False):
     LB,stats=pg.dag(B)
     assert carry(B,LB)==(16 if mixed else 1)
     widths=ordinary(B,LB)
+    verify_joint(A,L,q,z,cross,lab,count,B,LB,stats,widths)
+
+
+def verify_joint(A,L,q,z,cross,lab,count,B,LB,stats,widths):
+    base=B.base
     pairs=match(z[lab[1]],z[lab[2]])
     joined={x:frozenset((x,)) for x in L}
     for x,y in pairs:

@@ -22,6 +22,8 @@
 
 ## 研究续稿
 
+**[一个触发位检验一组信号](contexts/pool.md)** 测出共同最小谱值的素结构实验只需 $(\log N)^{2+o(1)}$ 个事件、$\Theta(\log N)$ 步。严格费用 $N$，宽度二起只用三码。[重放](contexts/pool.py) · [Lean](contexts/Pool.lean)。
+
 **[两端分别选位](contexts/opposite.md)** 在 $\Theta(\log N)$ 深度下，事件数降到 $(\log N)^{3+o(1)}$。保持两端列名一致，允许位号不同。严格费用、宽度二的三码价格和共同谱下端均保留。[复核](contexts/opposite.py) · [Lean](contexts/Opposite.lean)。
 
 **[可选信号的多对数规模测试](contexts/parity.md)** 在 $O(\log N)$ 深度下，严格费用为 $N=2^p(s^2+1)$ 的素事件结构只需 $(\log N)^{4+o(1)}$ 个事件就能测出相同的 $b(A)$。允许每个交换类出现两个码时总费用降至三。[逐键核验](contexts/parity.py) · [Lean 计数](contexts/Parity.lean)。

@@ -80,6 +80,13 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'Opposite.rows' does not depend on any axioms
 'Opposite.recover' does not depend on any axioms
 'Opposite.read' does not depend on any axioms
+'Pool.completion' does not depend on any axioms
+'Pool.hidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pool.isolate' does not depend on any axioms
+'Pool.maintain' does not depend on any axioms
+'Pool.append' does not depend on any axioms
+'Pool.explicit' depends on axioms: [Classical.choice]
+'Pool.all_triggers' depends on axioms: [propext, Classical.choice, Quot.sound]
 B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
 B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
 B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
@@ -175,6 +182,17 @@ Parity contact restriction: events/components/classes/words/squares/depth 103 (6
 Parity joint side 0 restricted guards/all update keys 20884 3616
 Parity joint side 1 restricted guards/all update keys 34059 120918
 Parity joint configurations 143541
+Pool: dyadic isolation d=1..256, blow-up parameters p=1..4096
+Pool: full bit test 2 differences/checked local assignments 729 27
+Pool: events/probes/network/witnesses/extra appends/widths 27 3 (73, 213, 2439, 343, 6) 128 64 [(1, 129), (2, 84)]
+Pool: full bit test 3 differences/checked local assignments 22539340290692258087863249 2401
+Pool: events/probes/network/witnesses/extra appends/widths 155 5 (1494, 6412, 728269, 23669, 8) 19008 14256 [(1, 3415), (2, 2997)]
+Pool: events/probes/network/witnesses/extra appends/widths 125 5 (444, 4903, 14847251, 22763, 12) 208 104 [(1, 4178), (2, 725)]
+Pool: events/probes/network/witnesses/extra appends/widths 104 2 (670, 3835, 177245813, 23368, 14) 64 32 [(1, 3325), (2, 510)]
+Parity contact restriction: events/components/classes/words/squares/depth 104 (670, 3835, 177245813, 23368, 14) collapsed pairs 4 widths [(1, 3325), (2, 510)]
+Parity joint side 0 restricted guards/all update keys 20884 3616
+Parity joint side 1 restricted guards/all update keys 40580 122790
+Parity joint configurations 157235
 Surplus square: two relaxed 23-code matrices fail after 1 and 2 rounds
 Surplus square: direct 25-code table, 2809 pairs guard/update=5480/380
 Surplus square: 24 codes with width 3 ([(1, 1799), (2, 826), (3, 184)], 6877, 435)

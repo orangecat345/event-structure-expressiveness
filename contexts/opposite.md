@@ -1,5 +1,7 @@
 # 两个端点分别选位，三次对数规模的素结构实验
 
+后续[一个触发位检验一组信号](pool.md)把事件数降到 $(\log N)^{2+o(1)}$。
+
 [可选信号与计数证明](parity.md) · [同标图](adapted.md) · [实现](opposite.py) · [Lean](Opposite.lean)
 
 ## 1. 结论
