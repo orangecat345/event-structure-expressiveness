@@ -116,6 +116,14 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'FirstAttainment.small' depends on axioms: [propext, Quot.sound]
 'FirstAttainment.overhead' does not depend on any axioms
 'FirstAttainment.recover' does not depend on any axioms
+'Plain.divisor' depends on axioms: [propext]
+'Plain.blocks' depends on axioms: [propext, Quot.sound]
+'Plain.threshold' depends on axioms: [propext, Quot.sound]
+'Plain.lower' depends on axioms: [propext, Quot.sound]
+'Plain.direct' depends on axioms: [propext]
+'Plain.cross' depends on axioms: [propext]
+'Plain.paired' depends on axioms: [propext]
+'Plain.unsquash' depends on axioms: [propext, Quot.sound]
 B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
 B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
 B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
@@ -283,6 +291,11 @@ Gate-only 0 3 configs/table/starts/codes/keys 3265 18 32 288 821024
 Gate-only 1 1 configs/table/starts/codes/keys 53 6 8 24 1854
 Gate-only 1 2 configs/table/starts/codes/keys 537 10 16 80 46884
 Gate-only 1 3 configs/table/starts/codes/keys 4273 18 32 288 1077692
+Unobserved gates, slot inversion and root compatibility for d=1..8
+No extra reads 0 1 configs/starts/codes/keys 49 8 24 1756
+No extra reads 0 2 configs/starts/codes/keys 441 32 160 77984
+No extra reads 1 1 configs/starts/codes/keys 53 8 24 1852
+No extra reads 1 2 configs/starts/codes/keys 537 32 160 93916
 Cube direct search 1 surviving prefixes [1, 1, 0]
 Cube direct search 2 surviving prefixes [1, 3, 8, 4, 0]
 Cube direct search 3 surviving prefixes [1, 7, 48, 284, 1664, 1710, 1396, 463, 0]
