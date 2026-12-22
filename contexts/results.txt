@@ -321,6 +321,16 @@ Address 4 (2, 2, 2) events,net,M,widths,keys,substitutions 15 (15, 13824, 450716
 Address with local probes (upper table only) 18 net,codes,widths,keys,substitutions (27, 5040, 3849675216, 61448, 13) 12 [(1, 4128), (2, 912)] [1012, 295] 900
 Address with local probes (upper table only) 31 net,codes,widths,keys,substitutions (110, 12792, 91270175071, 177174, 14) 12 [(1, 9792), (2, 3000)] [19329, 8729] 1734
 Address with exact price 12 23 net,codes,widths,keys,substitutions (32, 44800, 116690558386004, 847168, 18) 12 [(1, 37184), (2, 7616)] [1321, 355] 9900
+Fixed weight intersections, exact fractions 19552
+Fixed weight d 2 configurations/substitutions per interface (8, 32)
+Fixed weight d 3 configurations/substitutions per interface (90, 540)
+Fixed weight d 4 configurations/substitutions per interface (608, 6016)
+Fixed weight d,a 2 1 record bits for 0.01/0.1/1 extra bits [0.919207, 0.531004, 0.0] gap at price 1 0.584963
+Fixed weight d,a 4 2 record bits for 0.01/0.1/1 extra bits [0.954585, 0.713603, 0.0] gap at price 1 0.321928
+Fixed weight d,a 8 3 record bits for 0.01/0.1/1 extra bits [0.976041, 0.839031, 0.212413] gap at price 1 0.0741415
+Fixed weight d,a 16 6 record bits for 0.01/0.1/1 extra bits [0.986842, 0.907636, 0.477047] gap at price 1 0.00400644
+Fixed weight d,a 64 24 record bits for 0.01/0.1/1 extra bits [0.996121, 0.971001, 0.808396] gap at price 1 8.62829e-11
+Fixed weight d,a 256 94 record bits for 0.01/0.1/1 extra bits [0.998883, 0.991278, 0.937267] gap at price 1 1.81399e-41
 Cube direct search 1 surviving prefixes [1, 1, 0]
 Cube direct search 2 surviving prefixes [1, 3, 8, 4, 0]
 Cube direct search 3 surviving prefixes [1, 7, 48, 284, 1664, 1710, 1396, 463, 0]

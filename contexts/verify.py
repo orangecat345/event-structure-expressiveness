@@ -32,6 +32,7 @@ import plain
 import one_signal
 import local_probes
 import address
+import fixed_weight
 import cube_check
 import square_check
 import square_loose
@@ -76,6 +77,7 @@ def check():
     one_signal.check()
     local_probes.check()
     address.check()
+    fixed_weight.check()
     cube_check.check()
     square_check.check()
     square_loose.check()
