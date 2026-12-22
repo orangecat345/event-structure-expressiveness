@@ -1,5 +1,7 @@
 # 每门独立观察。两码足以测出两个不同的严格极限
 
+[对数规模的放大定理](address.md)在允许本地布尔谓词时，保留本页的两个测试极限和两码要求。
+
 [五步原始位测试](projection.md) · [分组素结构测试](prime_grouped.md) · [余语言条件](residual.md) · [检查](local_probes.py) · [Lean 引理](LocalProbes.lean)
 
 ## 1. 同一最低宽松价格，两种极限

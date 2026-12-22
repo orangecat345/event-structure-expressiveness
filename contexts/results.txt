@@ -128,6 +128,10 @@ Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c
 'LocalProbes.control_present' depends on axioms: [propext]
 'LocalProbes.count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LocalProbes.independent' depends on axioms: [Quot.sound]
+'Address.obstruction' does not depend on any axioms
+'Address.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Address.amplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Address.recover' depends on axioms: [propext]
 B 2 1 prefixes 30 events 7 swaps with suffixes 12 strict 3 width two 3
 B 3 1 prefixes 446 events 32 swaps with suffixes 216 strict 4 width two 3
 B 4 1 prefixes 3054 events 156 swaps with suffixes 1512 strict 5 width two 3
@@ -309,6 +313,14 @@ Joint prime test side 0 guard/update keys=9022/844
 Joint prime test side 1 guard/update keys=1658474/26225
 Local probes with prime surplus: contacts,configuration pairs 4 23739
 Local mixed patterns 48
+Address 2 (2,) events,net,M,widths,keys,substitutions 6 (6, 48, 1011, 136, 6) 2 [(1, 40), (2, 8)] [79, 42] 6
+Address 2 (3,) events,net,M,widths,keys,substitutions 8 (8, 128, 19354, 560, 8) 3 [(1, 108), (2, 20)] [113, 65] 18
+Address 3 (3, 3) events,net,M,widths,keys,substitutions 14 (14, 4096, 6814516821, 55552, 14) 8 [(1, 3456), (2, 640)] [342, 122] 1008
+Address 3 (2, 3) events,net,M,widths,keys,substitutions 13 (13, 3072, 1448643714, 40448, 13) 6 [(1, 2580), (2, 492)] [322, 113] 420
+Address 4 (2, 2, 2) events,net,M,widths,keys,substitutions 15 (15, 13824, 450716795785, 267264, 15) 8 [(1, 11520), (2, 2304)] [638, 128] 3360
+Address with local probes (upper table only) 18 net,codes,widths,keys,substitutions (27, 5040, 3849675216, 61448, 13) 12 [(1, 4128), (2, 912)] [1012, 295] 900
+Address with local probes (upper table only) 31 net,codes,widths,keys,substitutions (110, 12792, 91270175071, 177174, 14) 12 [(1, 9792), (2, 3000)] [19329, 8729] 1734
+Address with exact price 12 23 net,codes,widths,keys,substitutions (32, 44800, 116690558386004, 847168, 18) 12 [(1, 37184), (2, 7616)] [1321, 355] 9900
 Cube direct search 1 surviving prefixes [1, 1, 0]
 Cube direct search 2 surviving prefixes [1, 3, 8, 4, 0]
 Cube direct search 3 surviving prefixes [1, 7, 48, 284, 1664, 1710, 1396, 463, 0]
