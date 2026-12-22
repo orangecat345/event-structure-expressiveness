@@ -1,0 +1,778 @@
+\def\partid{VI}
+\def\shorttitle{The price of a read link}
+\def\papertitle{The price of a read link in a concurrent controller}
+\input{series}
+\newcommand{\ind}[1]{\mathbf{1}\{#1\}}
+\newcommand{\cov}{\mathcal C}
+\newcommand{\pts}{\mathcal P}
+\newcommand{\bits}{\{0,1\}}
+\newcommand{\strict}{\rho_{\square}}
+\newcommand{\ep}{E^*}
+\newcommand{\supp}{\operatorname{supp}}
+\linespread{1.13}
+\begin{document}
+\opening{Fix the events, their causes, their conflicts, every guard view and every concurrency square. How much can changing a single family of write inputs cost? We realize any bipartite graph of missing conditional reads on a finite prime event structure. A minimax vertex cover gives the exact storage in bits. For any required number of surviving initial states, the exact cost is an integer sum of cover loads. Its limit is a two-dimensional convex program. Every normalized strict spectral point determines the exact one-copy bit count. A second construction prices raw flags one at a time, forces recovery of event order at minimum storage and has strict multiplicativity through five independent copies.}
+
+\head{1. Six potential connections}
+Consider two left signals and three right positions. A bit can be routed from the left to a selected write on the right. A link is shared by the two values of a right position. The black bars show the number of codes needed with strict convergence. The number below a drawing counts installed links.
+
+\begin{center}
+\begin{tikzpicture}[x=.98cm,y=.66cm,font=\small]
+\foreach \origin/\count/\codes in {0/0/16,5/2/8,10/6/4}{
+\begin{scope}[xshift=\origin cm]
+\foreach \i in {0,1}\foreach \j in {0,1,2}{
+\pgfmathtruncatemacro{\hit}{(\count==6)||(\count==2&&\i==0&&\j<2)}
+\ifnum\hit=1
+\draw[very thick,teal] (0,1.5-\i)--(2.2,2-\j);
+\else
+\draw[gray!60,dashed] (0,1.5-\i)--(2.2,2-\j);
+\fi}
+\foreach \i in {0,1}\fill[ink] (0,1.5-\i) circle (2.8pt);
+\foreach \i in {0,1,2}\fill[ink] (2.2,2-\i) circle (2.8pt);
+\node[ink] at (1.1,-.65) {\count\ links};
+\draw[ink,line width=4pt] ({1.1-\codes/12},-1.25)--({1.1+\codes/12},-1.25);
+\node[ink] at (1.1,-1.94) {\textbf{\codes} codes};
+\end{scope}}
+\end{tikzpicture}
+\end{center}
+
+Opening two links in a single row suffices to halve the cost. A third link need not help at all. Conversely, allowing two different codes for the same configuration reduces the price to four with \emph{no} links. We give the finite controller, a matching converse and an estimator which chooses the links. Which physical wires and gates implement a Boolean read is a separate question.
+
+\newpage
+\head{2. Which memory counts?}
+
+A finite prime event structure consists here of named one-shot events, a causal partial order and symmetric irreflexive conflict inherited by successors. A configuration is a conflict-free down-set. An enabled event can be added while preserving these requirements. A history is a linear extension of a configuration. We mark all swaps of adjacent independent events. Histories of a fixed configuration form one swap class. To see this, move the first event of a desired order left across incomparable predecessors and repeat on the remainder.
+
+An external interface screens repeated identities. For every fresh event a guard decides exactly whether it is enabled. Its arguments are the event, the current code and a specified function of the configuration. On success a deterministic update sees the event, the old code and its own specified function of the pre-event configuration. The read functions can differ. Their inputs are private unless separately exposed. The code includes all other persistent control state.
+
+Let $K$ count all reachable codes, including the initial and terminal ones. Let $W$ be the maximum number of different codes reached on one configuration from one fixed start. Denote by $K_w$ the least $K$ at $W\le w$, and put
+\[
+  M=K_1,\qquad \mu_\lambda=\min K W^\lambda
+  \quad (\lambda\ge0).
+\]
+Strict convergence means $W=1$. Every logarithm without a base is binary.
+
+\lead{Retention.}
+A single strict table may admit a nonempty set of starts. For each history $u$ take the image of the set of starts after $u$. Define $M_h$ by requiring every such image to have at least $h$ elements. In $I_h$ there must be exactly $h$ starts and all survive at every history. The union of reachable codes over all starts is charged once. By disjoint union and subadditivity,
+\[
+ b=\lim_h M_h/h=\inf_h M_h/h,\qquad
+ \iota=\lim_h I_h/h=\inf_h I_h/h,\qquad b\le\iota\le M.
+\]
+Ordinary controllers always have one start. Distinguishing two different starts does not count as recording order.
+
+\lead{Products.}
+Independent components admit every interleaving and mark all cross-component swaps. Each read is local. We allow arbitrary joint encoding. The product upper bound uses pairs of codes. In particular $\strict(A)=\lim_n M(A^n)^{1/n}$ exists by submultiplicativity.
+
+\newpage
+\head{3. A graph read off the interface}
+
+Write $[p]=\{0,\ldots,p-1\}$. A graph $G\subseteq[p]\times[l]$ lists the missing links. Here $p,l\ge1$. For a vertex cover $(A,B)$ every $(j,k)\in G$ has $j\in A$ or $k\in B$. Put
+\[
+ t(G)=\min_{\cov}\max\{|A|,|B|\},\qquad
+ \pts=\{(2^{|A|},2^{|B|}):(A,B)\in\cov\},
+\]
+where $\cov$ is the set of covers. Keep only coordinatewise minimal points to obtain $\pts_0$. These pairs price the two possible initial gates separately. We can reuse the more expensive gate's code space at the other gate.
+
+\begin{thm}[Representation by missing links]\label{th:main}
+For $s\ge\min(p,l)$, $q=2^s$, there is a prime system $F_s(G)$ with $1+2p+6l+4s$ events. Its only dependence on $G$ is one Boolean value at each right signal update. For each $h\ge1$,
+\[
+ \boxed{\displaystyle
+ M_h=I_h=q\min_{(a_i,b_i)\in\pts_0,\ i\in[h]}
+                  \max\left\{\sum_i a_i,\sum_i b_i\right\}.}
+\]
+Repetition is allowed. In particular
+\[
+ M=q\,2^{t(G)},\quad K_w=q\ (w\ge2),\quad
+ \mu_\lambda=q\,2^{\min(t(G),\lambda)} .
+\]
+The same conclusions hold with fewer markers under the capacity condition in Section 9.
+\end{thm}
+
+A controller with a surplus of starts might try to charge different starts at different histories. To rule this out we will find two cheap local histories \emph{separately}. Only after combining them will we ask that $h$ start images survive. Each surviving image then pays for a genuine cover.
+
+\begin{thm}[Rounding]\label{th:round}
+Put $\beta=\min_{(a,b)\in\mathrm{conv}(\pts_0)}\max(a,b)$. For any normalized ordinary strict spectral point $\phi$ in an independent product library containing $F=F_s(G)$,
+\[
+ \frac{M(F)+q}{2}\le b(F)=\iota(F)=q\beta
+     \le\phi(F)\le\strict(F)\le M(F).
+\]
+Every value between $b(F)$ and $M(F)$ has ceiling logarithm $s+t(G)$.
+\end{thm}
+
+\newpage
+\head{4. The prime structure}
+
+Two gates $G_X,G_Y$ are initially independent. Each gate $G_a$ enables $s$ independent markers $C_{a,i}$ and $s$ tests $H_{a,i}$. A test conflicts with its marker and with the opposite gate. Its guard reads just the two gate bits. Immediately after one gate, with any subset of its markers present and no tests taken, the fresh tests recover the entire marker string. There are $q=2^s$ possibilities.
+
+\begin{center}
+\begin{tikzpicture}[x=1.14cm,y=1.04cm,>=stealth,font=\small,
+e/.style={draw=ink!80,rounded corners=2pt,inner sep=4pt,text=ink,fill=white},
+c/.style={draw=teal,dashed,thick}]
+\node[e](g) at (2,3){$G_X$};
+\node[e](h) at (8,3){$G_Y$};
+\node[e](x) at (.55,1.9){$X_i$};
+\node[e](m) at (2.1,1.9){$C_{X,r}$};
+\node[e](s) at (4.1,1.9){$S_j$};
+\node[e](r) at (5.95,1.9){$R_{k,t}$};
+\node[e](d) at (8,1.9){$C_{Y,r}$};
+\node[e](y) at (9.6,1.9){$Y_{k,t}$};
+\node[e](p) at (5.95,.7){$P_{k,t}$};
+\node[e](v) at (9.6,.7){$Y_{k,1-t}$};
+\foreach \a/\b in {g/x,g/m,g/s,g/r,h/s,h/r,h/d,h/y,r/p}
+ \draw[->,ink!85] (\a)--(\b);
+\draw[->,ink!85] (h.east) to[out=0,in=0,looseness=1.5] (v.east);
+\draw[c] (y)--node[right]{$\#$}(v);
+\draw[c] (p)--node[below]{$\#$}(y);
+\end{tikzpicture}
+
+{\small A few identities. Arrows generate causality. Dashed lines give conflict.}
+\end{center}
+
+After $G_X$, the $p$ signals $X_i$ are independent. After $G_Y$ there are $l$ pairs of alternatives $Y_{k,0},Y_{k,1}$. Signals in one pair conflict. Different pairs are independent. Both alternatives may still be absent. Let $x_i,y_{k,t}$ denote occurrence bits and $e_k=y_{k,0}\lor y_{k,1}$.
+
+Both gates are required for either of two selections. Within a selection group all alternatives conflict. The two groups are independent.
+\begin{itemize}
+\item $S_j$, $1\le j<p$, sets the current left index to $j$. Its default is zero.
+\item $R_{k,t}$ selects a right position and one of its two values. Write $(k,t)=\bot$ before this selection, with $y_\bot=0$.
+\end{itemize}
+The selections may occur in either order and may interleave with signals. Probe $P_{k,t}$ has sole cause $R_{k,t}$ and conflicts with $Y_{k,t}$. It may run before either alternative, thereby excluding the target. Close under transitive causality and hereditary conflict. Each specified past is consistent.
+
+\newpage
+\head{5. A one-bit change to the write interface}
+
+At $P_{k,t}$ the guard sees the occurrence bit of $R_{k,t}$ and the bit $y_{k,t}\land\neg x_j$ for the \emph{current} left selection $j$. At $H$ it sees just the gates. All other guards see the full local configuration. Each write sees the two gate bits and whether any $R$ has occurred. The table lists the remaining write inputs. Products of bits stand for conjunction.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.28}
+\begin{tabular}{lll}
+\toprule
+Event&Selections seen&Additional Boolean values\\
+\midrule
+$G,C,H,P$&none&none\\
+$X_i$&both&$\ind{i=j}y_{k,t}$\\
+$Y_{i,u}$&both&$\ind{(i,u)=(k,t)}\ind{(j,i)\notin G} x_j$\\
+$S_i$&right&$x_i y_{k,t}$\\
+$R_{i,u}$&none&$x_j y_{i,u}$ and $e_i$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+In the last row the second input distinguishes an unresolved pair from a resolved pair. It does not distinguish the two values of the signal. In the right-signal row the only possible read of an $X$ bit is gated by the selected target. Installing a link $(j,i)$ deletes that edge of $G$. It serves both values $u$. Boolean functions are part of the specified interface. A program that separately exposes each argument changes the optimization problem.
+
+\lead{Two kinds of histories.}
+On the left take $u=(x,c)$, with just the left gate, a binary string of signals and a subset of markers. On the right take $v=(y,d)$ with just the right gate, a choice of exactly one alternative per position and arbitrary markers. The symbol $y_k$ in this history denotes the \emph{selected alternative} at $k$, so $y_{k,y_k}=1$. Neither history runs a test. Use fixed orders.
+
+For a start $r$, write $L_r(u)$ and $R_r(v)$ for the two resulting codes. Append the other local history, without a selection. No right write can see a left bit, and no left write can see a right bit. Strict convergence thus gives
+\[
+ z_r(u,v)=f_v(L_r(u))=g_u(R_r(v)).
+\]
+The functions $f_v,g_u$ depend only on the appended local history. They are the same at every start.
+
+\newpage
+\head{6. What an individual code determines}
+
+Let $D_X(a)$ be the set of positions at which all left histories with code $a$ agree, comparing across every admissible start. Define $D_Y(b)$ in the same way. Marker tests make the entire local marker string constant at any given local code.
+
+\begin{lem}[A cover at every corner]\label{lem:corner}
+For every $r,u,v$, the pair $D_X(L_r(u)),D_Y(R_r(v))$ covers $G$.
+\end{lem}
+
+\begin{proof}
+Take a missing link $(j,k)$. Suppose the left code $a=L_r(u)$ is ambiguous at $j$. There are two occurrences of $a$, with $x_j=0$ and with $x_j=1$. Their starts and their other left bits may differ. Set $t=y_k$ in $v$, so the target is present.
+
+Evaluate a fixed sequence of table entries at $z_r(u,v)$. Write $S_j$ if $j\ne0$, with no right selection. Write $R_{k,t}$ with conjunction zero and pair present. Query $P_{k,t}$ with its cause present and its additional predicate zero. Complete any unused table entries arbitrarily.
+
+First use the left occurrence with $x_j=0$ and append $v$. The code is $f_v(a)$ and the two write inputs are genuine. Move the selections to just after the second gate and before the right signals. Strict interchanges preserve the result. With this early selection, both inputs at $R$ are zero. The only right write which might need the left bit lacks its link. So the whole early suffix works identically from the occurrence of $a$ with $x_j=1$. On that execution the final probe really sees predicate zero and must refuse.
+
+If the right code $b=R_r(v)$ were ambiguous at $k$, use an occurrence with right value different from $t$. Append $u$ to obtain $g_u(b)$, the very same starting code for the table experiment. Now the target is absent but its pair is present. Both late write inputs and the final probe view are genuine. The probe must accept, a contradiction.
+\end{proof}
+
+The two alternatives make this a statement about \emph{every} occurrence, even a right history whose selected value is zero. The proof uses only equality of specified inputs and the exchange of independent events. It never assumes that two equal codes have the same past.
+
+\newpage
+\head{7. Two cheap slices}
+
+Let a strict table use $K$ codes. For a left history $u$, let $V_u$ be the set of distinct images of all starts. Give each such code $a$ weight $2^{|D_X(a)|}$. Since $a$ fixes the marker and these data bits, it occurs in at most $2^{p-|D_X(a)|}$ different left histories. Hence
+\[
+ \sum_u\sum_{a\in V_u}2^{|D_X(a)|}\le 2^p K .
+\]
+There are $q2^p$ histories. Pick one with total weight at most $K/q$. Independently choose a right history with the analogous bound.
+
+\begin{center}
+\begin{tikzpicture}[x=1.15cm,y=.86cm,>=stealth,font=\small]
+\node[ink] at (0,3.15){left slice};
+\node[ink] at (4,3.15){joint images};
+\node[ink] at (8,3.15){right slice};
+\foreach \i/\a/\b in {0/1/4,1/2/2,2/4/1}{
+\draw[teal,fill=teal!6] (-.5,\i-.3) rectangle (.5,\i+.3);
+\draw[teal,fill=teal!6] (7.5,\i-.3) rectangle (8.5,\i+.3);
+\node at (0,\i) {$\a$};
+\node at (8,\i) {$\b$};
+\fill[ink] (4,\i) circle (2.5pt);
+\draw[->,ink] (.58,\i)--(3.87,\i);
+\draw[->,ink] (7.42,\i)--(4.13,\i);}
+\node at (2.3,2.5){$f_v$};
+\node at (5.7,2.5){$g_u$};
+\node[ink] at (0,-.92){sum $7$};
+\node[ink] at (8,-.92){sum $7$};
+\node at (4,-.92){three distinct images};
+\end{tikzpicture}
+
+{\small An illustrative choice of three representatives and their two loads.}
+\end{center}
+
+Only now apply the hypothesis on surviving images. At the combined history choose one start for each of $h$ distinct joint codes. The selected left codes must be distinct since $f_v$ is a function. The same holds on the right by $g_u$. Applying Lemma~\ref{lem:corner} to each selected start gives $h$ covers. Their left and right loads are each at most $K/q$. Replacing dominated pairs by smaller ones preserves the inequalities.
+
+This proves the lower bound for $M_h$ in Theorem~\ref{th:main}. There is no assumption that one can fix the same $h$ representatives before looking at the two histories. Such an assumption can change the price for other prime structures, as shown in \src{paper/surplus.pdf}{Article V}.
+
+\newpage
+\head{8. Compiling the covers}
+
+Take $h$ covers $(A_i,B_i)$ with loads $a_i=2^{|A_i|}$ and $b_i=2^{|B_i|}$. At each phase concatenate intervals for the different starts. Reuse the same code numbers in different phases. Let $y^1$ denote the vector of occurrence bits of $Y_{k,1}$, with zero for an unresolved position.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.28}
+\begin{tabular}{lll}
+\toprule
+Phase&Payload within interval $i$&Length\\
+\midrule
+No gate&empty&$1$\\
+Left gate only&markers and $x|_{A_i}$&$qa_i$\\
+Right gate only&markers and $y^1|_{B_i}$&$qb_i$\\
+Both gates, no $R$&$x|_{A_i}$ and $y^1|_{B_i}$&$a_i b_i$\\
+After $R_{k,t}$&$x|_{A_i}$ and one bit $v$&$2a_i$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+All writes know the phase. The tests $H$ need an interval only when a single gate is present. Each probe needs one only in the last phase, after its own cause. This makes the reuse legitimate.
+
+Single-gate writes track the specified bits. Tests preserve the code. The second gate discards both marker strings because the opposite gates block all tests. Keep the old signal projection and initialize the other one to zeros. Before $R$, a left selection changes no data. Signal writes set the appropriate stored bits.
+
+After $R_{k,t}$ maintain
+\[
+ v=\begin{cases}
+ y_{k,t}& k\in B_i,\\
+ x_j y_{k,t}& k\notin B_i.
+ \end{cases}
+\]
+At the selection use the pair-presence input and $y^1_k$ in the first case, or the given conjunction in the second. For a stored right position, only the target signal arriving can change $v$, setting it to one.
+
+For an unstored position, $S$ writes the new conjunction and a current $X_j$ writes the target bit. When the target arrives, read $x_j$ from the left projection if available. Otherwise the cover guarantees the conditional link. Always maintain the left projection. The probe can now recover the target by taking $v\lor(y_{k,t}\land\neg x_j)$. All payloads are functions of the configuration and start, and the disjoint intervals preserve every start.
+
+\newpage
+\head{9. How much space do the intervals need?}
+
+Write $D=\max(\sum_i a_i,\sum_i b_i)$. Every phase except the fourth costs at most $qD$ since $q\ge2$. In the fourth, if $p\le l$ and $q\ge2^p$, then $\sum_i a_i b_i\le q\sum_i b_i$. The argument for a shorter right side is symmetric. This completes the bound for $I_h$ and hence the first equality in Theorem~\ref{th:main}.
+
+\lead{Fewer markers.}
+The whole construction works as soon as $q\ge2$ and
+\[
+ q\ \ge\ \max_\pi
+ \frac{\sum_{a,b}\pi_{a,b}ab}
+      {\max\{\sum_{a,b}\pi_{a,b}a,\sum_{a,b}\pi_{a,b}b\}},
+ \qquad \pi\text{ a probability vector on }\pts_0 .
+\]
+On either side of equality of the two loads this is a ratio of linear functions with positive denominator. On any segment its value lies between its endpoint values. Cutting the simplex by the equality plane gives only vertices of the simplex or intersections with its edges. Thus testing single points and balanced two-point mixtures suffices. The condition is sufficient for these tables. A different implementation may have different space requirements.
+
+\lead{Two records.}
+Use $q$ codes to track just the markers at one gate. Reset at the second gate. Before $R$ keep zero. At $R$ write the observed conjunction. Afterwards obey three rules.
+\begin{enumerate}
+\item A left selection writes its new conjunction.
+\item A current left signal writes the selected target bit.
+\item The selected target signal always writes one.
+\end{enumerate}
+All other operations preserve the last bit. Absence of the target forces zero, and joint presence of the trigger and target forces one. These properties follow at the selection and are preserved by each rule. The probe combines this bit with its additional predicate. Each configuration has width at most two. This table uses no conditional link.
+
+The $q$ single-gate marker strings still require distinct codes. This proves the width and price assertions in Theorem~\ref{th:main} by separating width one from widths at least two.
+
+\newpage
+\head{10. From integer sums to a convex program}
+
+The quantity $\beta$ in Theorem~\ref{th:round} has the dual expression
+\[
+ \beta=\max_{0\le\theta\le1}
+       \min_{(a,b)\in\pts_0}\{\theta a+(1-\theta)b\}.
+\]
+Every such weighted load gives a lower bound. At the first contact of a growing square $[0,r]^2$ with the convex hull, take a separating normal with nonnegative coordinates and normalize its sum to one. This gives equality. Equivalently one can use the normal to a supporting edge on the lower boundary, or a supporting normal at a vertex.
+
+An average of $h$ cover loads belongs to the hull. An optimum is a vertex or a point on one segment with rational coefficients. Clearing denominators and using Theorem~\ref{th:main} proves $b=\iota=q\beta$.
+
+\begin{center}
+\begin{tikzpicture}[x=.97cm,y=.53cm,>=stealth,font=\small]
+\fill[teal!6] (0,0) rectangle (3.1,3.1);
+\draw[->,ink] (0,0)--(5.4,0) node[right] {$a$};
+\draw[->,ink] (0,0)--(0,8.9) node[above] {$b$};
+\draw[gray!65,dashed] (0,0)--(5.1,5.1);
+\draw[teal,thick] (1,8)--(4,1);
+\draw[teal,dashed] (0,3.1)--(3.1,3.1)--(3.1,0);
+\fill[ink] (1,8) circle (2.4pt) node[right=3pt] {$(1,8)$};
+\fill[ink] (4,1) circle (2.4pt) node[right=3pt] {$(4,1)$};
+\fill[teal] (3.1,3.1) circle (2.8pt) node[right=3pt] {$(31/10,31/10)$};
+\node[align=left,text width=5.9cm,anchor=west] at (6.3,5.1)
+ {For the six missing links of Section 1, a single start pays $4q$. Seven left-storing and three right-storing starts pay $31q$ in total. The supporting weight on the left is $7/10$.};
+\end{tikzpicture}
+\end{center}
+
+\lead{The first exact denominator.}
+If no original point is optimal, take endpoints $(a,b),(u,v)$ with $a<b$ and $u>v$. The first point has weight $(u-v)/(b-a+u-v)$. A line of negative slope cannot contain three distinct pairs of powers of two. Indeed, for increasing horizontal exponents $i_1<i_2<i_3$ and decreasing vertical exponents $j_1>j_2>j_3$, the powers of two in the two reduced slopes have exponents $j_2-i_1$ and $j_3-i_2$. These differ. Thus the two loads on the supporting line are unique. The exact equality $M_h=h b(F)$ holds precisely at multiples of the reduced denominator. If a vertex is optimal, every $h$ works.
+
+\newpage
+\head{11. Exponentially many starts can be necessary}
+
+Suppose all links are missing. Put $m=2^p$ and $n=2^l$. The only undominated loads are $(m,1)$ and $(1,n)$. Both have product strictly less than their sum, so Section 9 allows $s=1$ even for very large sides. For any $q=2^s\ge2$,
+\[
+ M_h=I_h=q\left[h+\min_{0\le r\le h,\ r\in\mathbb Z}
+                     \max\{(m-1)r,(n-1)(h-r)\}\right].
+\]
+The continuous optimum and the first exact retention are
+\[
+ b(F)=q\left(1+\frac{(m-1)(n-1)}{m+n-2}\right),\qquad
+ h_0=\frac{m+n-2}{\gcd(m-1,n-1)} .
+\]
+For equal sides the lower bound $(M+q)/2$ is exact. For $p=d,l=d+1$ the two integers $2^d-1$ and $2^{d+1}-1$ are coprime, as twice the first differs from the second by one.
+
+\begin{prop}
+There are prime systems with $8d+11$ events, a fixed one-bit marker per side and first exact retention $3\cdot2^d-2$. Thus no polynomial in the event count suffices as a universal cutoff for enumerating retentions up to the first exact optimum.
+\end{prop}
+
+At $d=3$ one start costs 16 codes. With 15 left-storing and seven right-storing starts the two loads coincide at 127. Both single-gate phases therefore cost 254 codes. This is the first exact ratio $127/11$ per surviving image.
+
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$d$&Events&$M$&First $h$&$M_h$ at this $h$\\
+\midrule
+1&19&4&4&14\\
+2&27&8&10&62\\
+3&35&16&22&254\\
+4&43&32&46&1022\\
+5&51&64&94&4094\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The underlying order and conflict are small even when the exact denominator is large. Determining the convex point directly avoids an exponentially long search in this example.
+
+\newpage
+\head{12. Why one spectral value is enough}
+
+Take a product-closed library with the empty system as unit. Use finite formal sums of its members and the distributive extension of the product. For sums, add the individual strict costs. Write $U\preceq V$ when $M(UC)\le M(VC)$ in every independent background $C$ in the library. A normalized spectral point preserves addition, multiplication and the unit, takes nonnegative real values and is monotone for this preorder. These are the ordinary strict prices of \src{paper/spectrum.pdf}{Article III}.
+
+\lead{Two slices.}
+Freeze a history of $A$ in a joint strict implementation of $AC$ by executing this history first. Running all histories of $C$ then uses at least $M(C)$ codes. By cross swaps the same codes occur if $C$ runs first. Starting $A$ from all reachable $C$-only codes therefore gives an admissible $M_{M(C)}(A)$ table. This proves
+\[
+ M(AC)\ge M_{M(C)}(A)\ge b(A) M(C).
+\]
+Comparing integer multiples of $A$ and of the unit yields $\phi(A)\ge b(A)$ by rational approximation. Direct products give $A^n\preceq M(A^n)\cdot1$, so $\phi(A)^n\le M(A^n)$ and $\phi(A)\le\strict(A)$.
+
+\lead{One interval.}
+Each load $(a,b)$ has $a+b\ge2^{t(G)}+1$. Average and bound the larger coordinate by at least half the sum. With Section 10 this proves
+\[
+ \frac{M+q}{2}\le q\beta=b(F)\le\phi(F)\le\strict(F)\le M.
+\]
+The first endpoint is strictly above $M/2$. Since $M=2^{s+t(G)}$, all ceiling logarithms are equal. This proves Theorem~\ref{th:round}.
+
+The rounding statement makes no assumption that all intervening real prices coincide. It applies even in libraries without specially designed tests. In a library of fully marked prime structures containing the grouped tests of \src{paper/surplus.pdf}{Article V}, the same $b$ is simultaneously attained as a least point. That extra assertion requires the specified backgrounds.
+
+\newpage
+\head{13. Opening the least expensive links}
+
+Assign each missing link a nonnegative cost $w_{jk}$. Keep the uniform marker capacity $s\ge\min(p,l)$ so all resulting menus use the same structure. Given a target of at most $q2^t$ strict codes, put
+\[
+ D_t=\min_{\substack{|U|=p-t\\ |V|=l-t}}
+          \sum_{(j,k)\in G\cap(U\times V)} w_{jk},
+ \qquad 0\le t\le\min(p,l).
+\]
+\begin{prop}
+The quantity $D_t$ is exactly the minimum link cost to meet the target. At read price $\nu\ge0$, charging $2^{\nu L}$ for total cost $L$, the single-run optimum satisfies
+\[
+ \mu_{\square,\nu}=q\,2^{\min_t(t+\nu D_t)},\qquad
+ \mu_{\lambda,\nu}=\min\{\mu_{\square,\nu},q\,2^\lambda\}.
+\]
+\end{prop}
+
+\begin{proof}
+In a successful menu take a cover of the remaining graph with at most $t$ vertices on each side. Enlarge each part to exactly $t$ and take complements. Every original missing link in the resulting rectangle must have been opened. Conversely opening exactly that rectangle leaves the two complements as a cover. This proves the strict claim. At width at least two the universal table in Section 9 attains the marker bound with no links.
+\end{proof}
+
+For a fixed $U$ it suffices to sort the columns by their missing weight in $U$ and take the cheapest $l-t$. Thus the \src{contexts/wires.py}{estimator} enumerates sets on just the shorter side.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+Extra bits $t$&Codes&Links for the example&Log cost\\
+\midrule
+0&4&6&$2+6\nu$\\
+1&8&2&$3+2\nu$\\
+2&16&0&$4$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+With unit link weights in Section 1, open all links below price $1/4$, open two between $1/4$ and $1/2$, and open none above $1/2$. Adjacent strategies tie at each boundary.
+
+\newpage
+\head{14. The computation hidden in a fixed behaviour}
+
+Take $p=l=n$, $s=n$. The input lists the permission matrix and a binary threshold. Let $H$ be the graph of permitted links. A cover of $G$ with at most $t$ vertices on each side exists exactly when $H$ contains a complete bipartite graph with $n-t$ vertices on each side. Take complements of the two parts of a cover, shrinking them if needed, or take complements of a biclique.
+
+The balanced complete bipartite subgraph decision problem is NP-complete \cite{GJ,Peeters}. One may pad the smaller side by isolated vertices for a positive target. It follows that deciding $M\le q2^t$ in this family is NP-complete. The same binary decision is obtained from $b$, $\iota$, $\strict$ or any normalized strict spectral point, by Theorem~\ref{th:round}. Only the read matrix changes between instances of fixed size.
+
+For binary $h$, the test $M_h\le K$ also lies in NP. For each of at most $(p+1)(l+1)$ load pairs list one actual cover and its multiplicity. Check the total multiplicity and the two loads by integer arithmetic. Hardness follows by setting $h=1$. The test against a rational bound for $b$ has a certificate consisting of at most two covers and a rational weight of polynomial bit length.
+
+\lead{Constant-factor estimates in code count.}
+Replace every vertex by $u$ copies and every edge by the complete block. Any partially chosen block can be dropped from a cover because all its neighbours must have been chosen. Hence the new $t$ is exactly $u$ times the original $t$. Fix $c\ge1$ and choose a constant $u$ with $2^{u-1}>c^2$. In a yes instance every price in Theorem~\ref{th:round} from $b$ to $M$ is at most $q'2^{ut}$ with $q'=2^{un}$. In a no instance each exceeds $q'2^{u(t+1)-1}$. The two possible output intervals even for an estimate between $z/c$ and $cz$ are disjoint.
+
+These reductions use a succinct event and interface description. They do not give the same hardness for a multiplicative error in the \emph{bit count}, or for minimization with the full unfolded history graph as input.
+
+\newpage
+\head{15. A separate experiment with raw flags}
+
+Suppose a finite one-shot interface is enlarged by giving some guards or writes access to $r$ additional distinct occurrence bits in total. Storing those bits from zero and setting each at its event gives
+\[
+ K_w(\text{enlarged})\le K_w(\text{original})
+              \le 2^r K_w(\text{enlarged}).
+\]
+A fixed configuration determines the added vector, so its width does not increase. This argument works in every independent background and with either retention convention. A bit used by multiple readers is counted once here.
+
+We give two families attaining this bound in every position of a right menu. Start with the two gates of Section 4. Use a single marker $C_a$ and its test $H_a$ per side. Keep the left signals $X_i$ and selectors $S_j$. On the right replace the pairs by $l$ independent optional signals $Y_i$ with occurrence bits $y_i$, and let $R_k$ select one index. Write $y_\bot=0$. The only conflict of the probe $P_i$ with signals is with $Y_i$.
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Family&Causes of $P_i$&Guard inputs besides code\\
+\midrule
+$E_{p,l}$&$R_i$ and all $X$&the same raw flags\\
+$\ep_{p,l}$&$R_i$&$R_i$ flag and $y_i\land\neg x_j$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each family has $2p+3l+5$ events. Keep the test guards reading the two gates and give all other guards the full local configuration. The table below specifies \emph{all} write inputs besides identity and code. $T\subseteq[p]$ and $B\subseteq[l]$ are the opened positions. In particular there is no general gate input in this experiment.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{lll}
+\toprule
+Event&Fixed views&Optional raw flags\\
+\midrule
+$G,H,P$&none&none\\
+$C$&right selection&none\\
+$X_i$&both selections and $\ind{i=j}y_k$&none\\
+$Y_i$&both selections&$x_t$ for $t\in T$\\
+$S_i$&right selection and $x_i y_k$&none\\
+$R_i$&$x_j y_i$&$y_i$ if $i\in B$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\head{16. Strict tables for the two families}
+
+Put $a=p-|T|$, $b=l-|B|$ and $d=\min(a,b)$. A bare $b$ in this section is the number of hidden right positions. Write $b(A)$ for the retention limit.
+\begin{thm}\label{th:ex}
+For either version $A$,
+\[
+ M(A)=2^{1+d},\qquad K_w(A)=2\ (w\ge2),\qquad
+ \mu_\lambda(A)=2^{1+\min(d,\lambda)} .
+\]
+\end{thm}
+
+\lead{Left storage.}
+Keep all $a$ hidden left flags and one more bit $v$. Before a right selection this bit records whether either marker has occurred. Once $R_k$ occurs maintain $v=x_j y_k$. The right selection writes the conjunction and any subsequent left selection writes its new conjunction. A current $X_j$ sees $y_k$. A current $Y_k$ has access to $x_j$ in the code or via a tap. Maintain the stored left flags in all phases.
+
+The test guard needs the marker only at a single gate. A probe of $E$ needs the target only when all left signals have occurred, so it then reads $v=y_k$. A probe of $\ep$ combines $v$ with its extra predicate by disjunction.
+
+\lead{Right storage.}
+Keep the $b$ hidden right flags and the same marker bit before selection. After $R_k$ maintain $v=\ind{k\in B}y_k$. A selected exposed position supplies its value at selection, and a late target can set the bit when needed. A probe reads the hidden position from the code or uses $v$. Both strategies depend only on the configuration.
+
+\lead{Relaxed storage.}
+Use a single bit starting at zero. Before $R$, markers set it to one. At $R$ and any subsequent $S$ write the observed conjunction. A current left trigger writes $y_k$, and a late target writes one. The target absent forces zero, and trigger and target both present force one. As above both probe types are correct. A fresh marker test already requires two codes.
+
+For $p=l$ opening any $r$ of the right flags changes the strict upper bound from $2^{p+1}$ to $2^{p-r+1}$. Each flag goes to just one write. The converse on the next page shows that every such step is sharp.
+
+\newpage
+\head{17. The corner and a retention bound}
+
+Use only $d$ chosen hidden positions on each side at the corresponding single gate, with or without its marker. With fewer than $2^{1+d}$ codes, each side has a same-code pair of different strings. Their marker agrees by the test guard. Take differing positions $j,k$ on the two sides. Let $a,b$ be the two left histories with $x_j=0,1$, and $c,e$ the two right histories with $y_k=1,0$.
+
+\begin{center}
+\begin{tikzpicture}[x=3.1cm,y=1cm,>=stealth,font=\small]
+\node[ink] (a) at (0,2.1) {$a$};
+\node[ink] (b) at (0,1.15) {$b$};
+\node[ink] (c) at (2,2.1) {$c$};
+\node[ink] (e) at (2,1.15) {$e$};
+\node[draw=teal] (ac) at (.48,0) {$ac$};
+\node[draw=teal] (bc) at (1,0) {$bc$};
+\node[draw=teal] (be) at (1.52,0) {$be$};
+\foreach \l/\r in {a/ac,b/bc,c/bc,e/be}\draw[ink,->] (\l)--(\r);
+\draw[teal,line width=1pt] (ac)--(bc)--(be);
+\node[teal,anchor=east] at (-.1,1.62) {same code};
+\node[teal,anchor=west] at (2.1,1.62) {same code};
+\node[ink] at (1,-.69) {one common code before selection};
+\end{tikzpicture}
+\end{center}
+
+Append $c$ to the left pair and $b$ to the right pair, without selecting. This identifies the three displayed corners since the two orders at $bc$ agree. At $ac$ and $be$ write $S_j$ if needed, then $R_k$. Both see a zero conjunction. Move the selections on $ac$ just after the second gate. They precede all right signals there. Hence one can substitute $b$ for $a$ from the common left code. This identifies the selected $bc$ with $be$. For $E$ complete the missing $X$ signals. None is the trigger. For $\ep$ no completion is needed. The fresh probe sees the same inputs but needs opposite answers. This proves Theorem~\ref{th:ex}.
+
+\begin{prop}\label{prop:images}
+For every $h\ge1$ and either version,
+\[
+ M_h(A)\ge h\max\left\{2,\frac{2^{1+d}}{1+d\,2^{d-b}}\right\}.
+\]
+\end{prop}
+This estimate can retain almost the whole one-copy price in every independent background. If $d\ge1$ and $b\ge d+2\lceil\log d\rceil$, then $b(A)/M(A)\ge d/(d+1)$. With equal hidden sides, the lower bound on the bit count per retained image loses at most $\log(1+d)$ bits.
+
+\newpage
+\head{18. Charging codes through their images}
+
+\begin{proof}[Proof of Proposition~\ref{prop:images}]
+Take $d$ hidden left positions but \emph{all} $b$ hidden right ones. Put $m=2^d,n=2^b$. Let $V_{x,c}$ be the set of start images at the left gate, with signal subset $x$ and marker $c\in\bits$. The test separates different markers, giving $K\ge2h$. Appending the right gate and a signal subset $y$ in a fixed order gives a common map $f_y$. Every $|f_y(V_{x,c})|\ge h$.
+
+For $j\in x$ set
+\[
+ Z_{x,c,j}=V_{x,c}\cap\bigcup_{u:j\notin u} V_{u,c}.
+\]
+For fixed $x,c,j$ the $n$ images $f_y(Z_{x,c,j})$ are pairwise disjoint. Indeed, if $f_y(r)=f_{y'}(r')$ take a differing right bit $k$. Realize $r,r'$ by left histories missing the trigger $j$. At the equal outputs both late selections have identical inputs. Commute them to the early position, before any right signal. Now each early suffix can be run unchanged in its write inputs from the \emph{same left subset} $x$ realizing the corresponding code. The starts may differ. The trigger is present. Complete the other left positions in $E$ and leave $\ep$ unchanged. The two right answers differ at the same fresh probe view, a contradiction.
+
+Define a private part $D_{x,c}=V_{x,c}\setminus\bigcup_{j\in x} Z_{x,c,j}$. Every other occurrence of one of its codes among these left histories has the same marker and a signal set containing $x$. The private parts are therefore disjoint by mutual inclusion.
+
+The $K$ available codes now give
+\[
+ nh\le\sum_y |f_y(V_{x,c})|
+       \le n|D_{x,c}|+|x|K .
+\]
+The first term charges the private codes once per right subset. Each fixed trigger in the shared part contributes at most $K$ across all subsets by disjointness. Summing over $x,c$ gives $2mnh\le(n+dm)K$, as claimed.
+\end{proof}
+
+This proof does not require injectivity of any $f_y$. It remains valid with extra starts that disappear at different histories.
+
+\newpage
+\head{19. Multiplication through five factors}
+
+Take $A_1,\ldots,A_n$ independently from the two families of Section 15, with arbitrary sizes and menus. In factor $i$ choose $d_i$ hidden signals on each side, where $d_i$ is the smaller number available. An orientation $u\in\bits^n$ selects one gate per factor. Open just this gate and choose the marker and any subset of these signals. The following result concerns one actual start.
+
+\begin{thm}\label{th:cube}
+For $1\le n\le5$, every strict joint table admits an orientation at which all $2^{n+\sum_i d_i}$ inputs have distinct codes. Consequently
+\[
+ M(A_1\cdots A_n)=\prod_i M(A_i).
+\]
+\end{thm}
+
+Suppose no such orientation exists. At each $u$ choose two distinct inputs with the same code. All their marker bits agree by the test guards. Let the nonempty $S(u)$ be the set of factors where their signal subsets differ. Write $\Delta(u,v)=\{i:u_i\ne v_i\}$. A clash means
+\[
+ S(u)\cap S(v)\ne\varnothing,\qquad
+ S(u)\cup S(v)\subseteq\Delta(u,v).
+ \tag{1}
+\]
+We first show that the table rules prohibit every clash, in any dimension.
+
+Choose $i$ in the intersection and name the two orientations so factor $i$ is left in $u$ and right in $v$. At this factor the two pairs give local histories $a,b$ and $c,e$ as in Section 17. Call the two full histories containing $b$ and $c$ the references. We will align all other factors of those two histories. The other member of each pair receives its own reference's suffix.
+
+\begin{itemize}
+\item In a factor with the same orientation, neither pair differs internally by (1). Complete both references locally to the union of the marker and signal sets. This is why optional signals matter.
+\item In a factor with opposite orientations append the opposite reference's local history. No selection has occurred and all tapped left bits are absent. The write inputs coincide within each pair, even when the initial signal sets differ.
+\end{itemize}
+
+\newpage
+\head{20. The finite part of the proof}
+
+The two reference histories now agree outside $i$ as configurations. The other two histories need not agree there. Append $c$ in factor $i$ to the first pair and $b$ in that factor to the second pair. The two reference histories have arrived at the same configuration, hence the same code. We have obtained the common code at $ac,bc,be$ required in Section 17. The remaining comparison is local to $i$, so it yields the same contradiction.
+
+\lead{A dimension-only statement.}
+Let $C(n)$ assert that every assignment of nonempty sets $S(u)\subseteq[n]$ admits a clash. We use $C(1)$ directly. For $2\le n\le5$ we give independently replayable finite refutations of its negation. There is one variable $z_{u,i}$ per vertex and coordinate. In addition to requiring nonempty rows, put for each pair and each $i\in\Delta(u,v)$
+\[
+ \neg z_{u,i}\lor\neg z_{v,i}\lor
+       \bigvee_{j\notin\Delta(u,v)}(z_{u,j}\lor z_{v,j}) .
+\]
+These are exactly the no-clash conditions. At antipodes the sets are disjoint, hence their minimum size $r$ is at most $\lfloor n/2\rfloor$. Translate and permute the cube to give vertex zero the first $r$ directions and require every row to have size at least $r$.
+
+When $n=5,r=1$, look at each singleton and its neighbour along the marked direction. That neighbour has at least one other mark, or the edge would clash. Minimize this number $t$ of other marks among the singletons. Put the minimizing singleton at zero with direction zero. At its neighbour put the $t$ other marks in positions $1,\ldots,t$, and branch on whether direction zero is also marked. Require the minimum at every singleton. This covers eight cases plus $r=2$. All symmetries act on the auxiliary cube alone.
+
+The \src{contexts/cube_cases.json}{thirteen inputs} in dimensions two through five have verified RUP refutations. Section 26 describes the checks. This proves Theorem~\ref{th:cube} by the direct product upper bound.\hfill$\square$
+
+The bound through five factors does not establish asymptotic multiplicativity. A no-clash assignment in higher dimension, if found, would invalidate this sufficient criterion alone. It would still need an actual controller to refute the product identity.
+
+\newpage
+\head{21. Recovering the order of the gates}
+
+Take $n$ factors of the second version $\ep$ with possibly different flag menus. Call a factor active if both sides have a hidden position. Let $t$ be the number of active factors. Choose $d\ge1$ hidden positions on each side of each active factor. The positions need not agree across factors. We now drop strict convergence.
+
+\begin{thm}\label{th:order}
+The minimum code count is $2^n$. At this count the minimum width is exactly $2^t$. Every table at that count has a single final configuration from whose code one can recover which gate opened first in each active factor.
+
+More generally put $s=\log K-n$. If $t>0$, for every $0<\delta<1$,
+\[
+ s\ge0,\qquad
+ \boxed{\displaystyle
+ \log W\ge t\left(1-\delta-
+ h_*\left(\frac{s}{td\,\ell(\delta)}\right)\right).}
+\]
+Here $\ell(\delta)=-\log(1-\delta)$ and $h_*(u)=h_2(\min\{u,1/2\})$ for binary entropy $h_2$.
+\end{thm}
+
+\lead{First gates.}
+Independently for each factor choose a fair marker $C_i$. In every active factor independently choose a fair orientation $U_i$ with one meaning left first. Inactive factors open the left gate only. Open the first gate, writing its marker exactly for $C_i=1$. In active factors draw $d$ independent Bernoulli bits of parameter $\delta$ as $Z_i$, independently of all previous choices. If left first, set the designated left signals according to $Z_i$. If right first, set the designated right signals according to their complements. No other signal occurs. Fix the execution order throughout each stage.
+
+At the resulting code $Q$, knowledge of the first gates suffices to recover $C$ by the fresh tests. In particular $K\ge2^n$. Since the schedule given $U,C,Z$ is deterministic,
+\[
+ I(Z;Q\mid U,C)=H(Q\mid U,C)=H(Q\mid U)-n\le s.
+\]
+These random variables are a counting device. No probability assumptions on executions or randomness in a controller are required.
+
+\newpage
+\head{22. A decoder using a hypothetical view}
+
+In a nonempty fibre of $Z$ at fixed $U,C,Q$, suppose $r$ positions are always zero. That fibre has prior probability at most $(1-\delta)^r$. Averaging negative log probability gives $H(Q\mid U,C)$, hence
+\[
+ \mathbb E r\le s/\ell(\delta).
+\]
+
+In each active factor now sample independent uniform indices $j,k$ among the $d$ chosen positions on their respective sides. Open the remaining gate. Write $S_j$ unless it is the default, then $R_k$. Write the second marker exactly when $C_i=1$. Fill the second side as follows.
+\begin{itemize}
+\item Left first. On the right draw independent complements of Bernoulli bits of parameter $\delta$, except force $y_k=1$.
+\item Right first. On the left draw independent Bernoulli bits of parameter $\delta$, except force $x_j=0$.
+\end{itemize}
+
+Hold the orientations, marker choices, queried indices and second-side draws fixed. All continuation inputs are independent of $Z$. At selection one side is still empty. Right writes cannot read hidden left positions. Left writes in the second stage never include the queried trigger. Thus replacing $Z$ by any other member of its fibre preserves the final code $Q'$, even when many other coordinates change.
+
+\lead{Predicting one orientation.}
+At $Q'$ evaluate the guard of $P_k$ on the hypothetical view $(1,0)$, completing unused entries arbitrarily. Predict the negation of the answer. If the queried first-side bit of $Z_i$ was one, the left-first case has $(x_j,y_k)=(1,1)$ and the right-first case has $(0,0)$. The view is genuine in both cases. The exact probe answers are refusal and admission.
+
+Even if the queried bit was zero, the prediction is correct whenever one is possible in the same fibre. Change to such a member and use preservation of $Q'$. Only an always-zero position can cause error. The queried first-side position is uniform among $d$ positions independently of the fibre. Thus the error probabilities $e_i$ satisfy
+\[
+ \sum_i e_i\le s/(d\,\ell(\delta)).
+\]
+The predictor uses the final code and the probe identity. It is never given $U$.
+
+\newpage
+\head{23. How much does the configuration reveal?}
+
+Let $F$ contain only the final configuration, the queried indices and $C$. Each active factor has probability $1-\delta$ of finishing with the queried pair $(0,1)$. In this case either orientation is equally likely. All unqueried values have the same distribution for either order. Both markers were chosen identically. The other two possible outcomes reveal the orientation.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.24}
+\begin{tabular}{llll}
+\toprule
+Final pair&Probability&Order given the pair&Actual predicate\\
+\midrule
+$(0,1)$&$1-\delta$&fair&one\\
+$(1,1)$&$\delta/2$&left first&zero\\
+$(0,0)$&$\delta/2$&right first&zero\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+By independence $H(U\mid F)=t(1-\delta)$. A fixed configuration is a single swap class. Therefore $H(Q'\mid F)\le\log W$. Given $Q',F$ and the error indicators one recovers $U$. Entropy subadditivity and concavity yield
+\[
+ \begin{aligned}
+ t(1-\delta)&\le\log W+\sum_i h_2(e_i)\\
+ &\le\log W+t h_*\left(\frac{s}{td\,\ell(\delta)}\right).
+ \end{aligned}
+\]
+This proves the quantitative bound.
+
+\lead{A single configuration witnessing every order.}
+At $s=0$, for each fixed $U$ exactly one code serves each $C$, since the tests distinguish $2^n$ marker strings. Hence every $Z$ belongs to the same fibre for that $U,C$. Fix the final queried pairs to $(0,1)$ and all remaining final values identically in every orientation. Each orientation reaches this configuration. The comparison in Section 22 can be made at every queried position. It gives the entire $U$ without error. Thus $2^t$ codes occur in one class.
+
+The direct product uses the two-code relaxed table for active factors and the two-code strict table otherwise. This attains both minima and also covers $t=0$. This completes Theorem~\ref{th:order}.\hfill$\square$
+
+\newpage
+\head{24. Stability and a reversal of prices}
+
+When $s=o(td)$, first hold $\delta$ fixed and then let it decrease to zero. Theorem~\ref{th:order} gives $\log W\ge t-o(t)$. Even an unbounded extra bit allowance per factor can be small compared with its number of hidden signals.
+
+For a fixed active $\ep$ let $d$ be the smaller hidden size and $f_d(\lambda)=\lim_n n^{-1}\log\mu_\lambda((\ep)^n)$. The limit exists by the product bound. An optimal table has $s\le n\lambda$ by the two-code product. Thus
+\[
+ 1+\lambda\max\left\{0,1-\delta-
+        h_*\left(\frac{\lambda}{d\,\ell(\delta)}\right)\right\}
+ \le f_d(\lambda)\le 1+\min(d,\lambda).
+\]
+It follows that $f_d(0)=1$ and $f'_d(0+)=1$. As $d$ increases, $f_d$ tends uniformly to $1+\lambda$ on bounded price intervals. For positive $\lambda=o(d)$ the ratio $(f_d(\lambda)-1)/\lambda$ tends to one. The estimates apply to each choice of the other parameters.
+
+\lead{Comparing all spectral points at once.}
+Let $Z_m$ have $m-1$ mutually conflicting initial events, each with its own blind probe depending only on it. Initial guards see all flags. A table tracks the chosen branch, with zero for the root. In an independent background $C$, the root and the $m-1$ branches give disjoint slices by fresh probes even at different histories of $C$. Each slice implements $C$ with at most the joint width. With the product upper bound this proves
+\[
+ \mu_\lambda(Z_mC)=m\mu_\lambda(C),\qquad M(Z_mC)=mM(C).
+\]
+For any finite $\Lambda\ge0$ choose $2^{1+\Lambda}<m<2^{1+d}/(1+d)$. In either flag family take $d$ hidden positions on both sides. At every $0\le\lambda\le\Lambda$ its product upper bound is strictly below the first benchmark. Its strict lower bound from Proposition~\ref{prop:images} exceeds the second. Rational approximation as in Section 12 gives the corresponding strict inequalities for every normalized spectral point of the respective preorders. For instance $\Lambda=3,m=17,d=7$ works. The pair of systems may depend on the price interval.
+
+\newpage
+\head{25. Transfer to two process fragments}
+
+For each of our prime systems make the following finite sequential components. Take prefixes of the indicated local words. Every generating causal pair $a<b$ gets the word $ab$, every generating conflict $a\# b$ gets the alternatives $a,b$, and each event without a participant gets its singleton word. Require all components containing a visible identity to perform it together.
+
+A reachable configuration enables an event exactly when all its participants can perform it. Indeed the causal components check its immediate causes and the conflict components check its generating exclusions. An inherited exclusion is blocked either through a missing cause or by the presence of the conflicting ancestor. Conversely each component accepts the projection of any legal history. Coenabled events share a participant exactly when they cannot be performed together. A common causal participant cannot offer both at once. Two coenabled conflicting events must themselves be generators of conflict, since an earlier cause on one side would already block the other. Thus disjoint participation recovers the designated swaps.
+
+\lead{CSP.}
+Use prefix, external choice and deadlock for the local trees. Combine two subtrees by interface parallel on the intersection of their alphabets. Induction gives exactly the all-participant rule. Keep the participation sets as the concurrency annotations \cite{FDR}.
+
+\lead{Process algebra with communication.}
+In the ACP-style fragment \cite{Fokkink}, give participant $i$ a local offer $(e,\{i\})$. Only offers of the same event with disjoint participant sets communicate, by union of the sets. The partial operation is symmetric and associative. Encapsulate all incomplete offers at the outermost level and name complete sets by $e$. By induction on a merge tree a complete visible step consists precisely of the required participant steps in one derivation. No incomplete offer can run as a separate prefix. Keep the same participation annotations.
+
+\lead{What is preserved.}
+Carry both read views unchanged. A history colouring is implementable exactly when equal codes and equal fresh guard inputs give equal answers, and equal codes and equal enabled update inputs give equal successor codes. These requirements transfer in both directions, including after adjoining the same independent background. The marked classes agree, so all widths, storage counts and prices agree. This argument concerns synthesis from the enriched process specification. It grants no extra access to the process derivatives, and it charges no physical synchronization network.
+
+\newpage
+\head{26. Checks and scope of the evidence}
+
+The files below are relative to \src{contexts/README.md}{the experiments directory}. The default commands use the Python standard library and Lean 4.34.1. Rerunning long refutations additionally uses CaDiCaL 2.1.2 and a C++17 compiler.
+
+\begin{center}
+\small\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{p{.35\linewidth}p{.55\linewidth}}
+\toprule
+Entry&What is checked\\
+\midrule
+\src{contexts/wires.py}{\texttt{wires.py}}&Strict and relaxed codes, surviving images, fresh keys and participant squares. All $65\,536$ four-by-four graphs receive exact primal and dual computations.\\
+\src{contexts/Wires.lean}{\texttt{WireCost.retained}}&The cover and total-load lower bounds from an abstract grid, bit flips, tests and a retention hypothesis.\\
+\src{contexts/exposure.py}{\texttt{exposure.py}}&Both flag menus, code assignments, fresh keys, local comparisons and configuration squares.\\
+\src{contexts/exposure_order.py}{\texttt{exposure\_order.py}}&Early and late selections, matching final configurations and hypothetical probe comparisons at small sizes.\\
+\src{contexts/cube_check.py}{\texttt{cube\_check.py}}&Small exhaustive searches, all pair clauses, split coverage, input hashes and local alignment.\\
+\src{contexts/cube.py}{\texttt{cube.py -{}-proofs}}&Rebuild all thirteen formulas and check a fresh stream of RUP inferences for each.\\
+\src{contexts/Cube.lean}{\texttt{Cube.lean}} and \src{contexts/Exposure.lean}{\texttt{Exposure.lean}}&The abstract corner, orientation implication and finite counting lemmas.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For the two-by-two link experiment with $q=4$, the configuration graph has $8\,950$ nodes and $126\,390$ squares. It accounts for $1\,433\,836\,373$ legal prefixes without enumerating their interleavings. This graph is used to replay tables. The four-by-four census works on the combinatorial formula alone.
+
+The Lean results separate the abstract implications from the concrete semantic arguments. The constructions, probability bounds, convex analysis and general translation proofs are mathematical proofs in this article. The dimension-specific proof in Section 20 combines that reduction with checked finite refutations. A timeout supplies no inference.
+
+\newpage
+\head{27. What remains open}
+
+Three questions concern different operations. For the optional-flag experiment, do the strict prices still multiply for every number of independent components? For the graph experiment, when do the two extreme strict spectral values coincide before rounding? For either family, can one determine the entire rate curve for a fixed positive price of retaining order?
+
+The constructions separate these questions. Retaining many starts gives a convex combination of two-axis loads in the graph family. Ordinary parallel composition does not supply that list of starts for free. The single-run width optimum can also change at a different price from its limiting counterpart. Finally the two experiments use different right-signal structures. A proof relying on the union of two optional signal subsets must be checked again when two values are in conflict.
+
+\begin{thebibliography}{9}
+\small
+\bibitem{GJ}
+M. R. Garey and D. S. Johnson.
+\emph{Computers and Intractability}. Freeman, 1979.
+\href{https://perso.limos.fr/~palafour/PAPERS/PDF/Garey-Johnson79.pdf\#page=104}{Problem GT24, Balanced Complete Bipartite Subgraph}.
+
+\bibitem{Peeters}
+R. Peeters.
+\href{https://doi.org/10.1016/S0166-218X(03)00333-0}{The maximum edge biclique problem is NP-complete}.
+\emph{Discrete Applied Mathematics} 131 (2003), 651--654.
+The introduction distinguishes the balanced decision problem used here from the edge objective.
+
+\bibitem{FDR}
+\href{https://cocotec.io/fdr/manual/cspm/processes.html}{FDR manual, CSPM processes}.
+See generalized and alphabetized parallel.
+
+\bibitem{Fokkink}
+W. Fokkink.
+\href{https://www.cs.vu.nl/~wanf/pubs/cai09-tutorial.pdf}{Process algebra, an algebraic theory of concurrency}.
+Section 4 on communication and encapsulation.
+
+\bibitem{series}
+Companion discussion drafts.
+\src{paper/spectrum.pdf}{III. Single-start and multi-start memory rates}.
+\src{paper/surplus.pdf}{V. How many starts must survive?}
+See also the \src{translation/README.md}{process representation criteria}.
+\end{thebibliography}
+\linespread{1}\selectfont
+\rights
+\end{document}

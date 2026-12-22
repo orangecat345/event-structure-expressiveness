@@ -6,7 +6,7 @@ from subprocess import run, PIPE, STDOUT
 from tempfile import TemporaryDirectory
 
 HERE = Path(__file__).resolve().parent
-PAPERS = ("memory", "records", "spectrum", "contexts", "surplus")
+PAPERS = ("memory", "records", "spectrum", "contexts", "surplus", "wires")
 
 
 def check(directory, name, exact):
