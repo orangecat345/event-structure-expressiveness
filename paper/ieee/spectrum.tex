@@ -1,0 +1,513 @@
+% Generated from the reading edition by build.py. Standalone IEEEtran source.
+\documentclass[conference,letterpaper]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,balance}
+\usepackage{tikz,xcolor,adjustbox,fancyvrb,upquote}
+\usepackage{microtype}
+\usepackage[hidelinks,pdfauthor={},pdftitle={Single-Start and Multi-Start Memory Rates}]{hyperref}
+\DeclareUnicodeCharacter{2014}{\textrm{\textemdash}}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\definecolor{ink}{RGB}{19,54,82}
+\definecolor{teal}{RGB}{0,104,101}
+\newtheorem{thm}{Theorem}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{claim}[thm]{Proposition}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\src}[2]{\href{https://github.com/orangecat345/event-structure-expressiveness/blob/main/#1}{#2}}
+\newcommand{\lead}[1]{\par\noindent\textit{#1}\enspace}
+\setlength{\emergencystretch}{1.7em}
+\newcommand{\distributionpage}{%
+\clearpage\onecolumn\thispagestyle{empty}
+\begingroup\setlength{\parindent}{0pt}
+\IfFileExists{LICENSE}{\def\licpath{LICENSE}}{\def\licpath{../../LICENSE}}
+\VerbatimInput[fontsize=\fontsize{7.8}{7.15}\selectfont,xleftmargin=85pt]{\licpath}
+\endgroup}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\HH}{\mathrm H}
+\newcommand{\II}{\mathrm I}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\cl}{\mathcal C}
+\begin{document}
+\title{Single-Start and Multi-Start Memory Rates}
+\author{\IEEEauthorblockN{Anonymous Author}\IEEEauthorblockA{Research draft}}
+\maketitle
+
+\begin{abstract}
+Allowing several initial codes and requiring $k$ distinct images after each history yields a multiplicative lower bound for deterministic controllers with strict convergence. We identify it as the least point of a contextual spectrum. The single-start rate is strictly larger for graph selectors with nonintegral fractional chromatic number. A second separation follows from recovering endpoints in a random coordinate order. On a four-event system the least point is $5/2$, but the single-start rate exceeds $2.5627$ even with unrestricted joint encoding.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Asymptotic spectra, concurrency, finite memory, retention, entropy
+\end{IEEEkeywords}
+
+\section{One table, several possible starts}
+A system is a finite prefix-closed language of visible one-use events containing the empty word. The environment screens repeated events. On fresh queries, a guard must answer exactly. Every accepted event has a deterministic atomic update. The two operations see the code, the event identity and their respective prescribed views of the occurred set. There is no other internal memory. All reachable code values count, including those at the root and leaves.
+
+We specify swaps of adjacent events with equal legal futures, closing them under common suffixes and equivalence. Equivalent histories must reach the same code from each fixed start. Independent products $AB$ use disjoint alphabets, permit all shuffles and all cross swaps, and forbid reading the other factor's flags. The joint code can have any encoding. Assume each object has a finite convergent implementation. All logarithms below have base two.
+
+Let $M(A)$ denote the smallest code count from one start. Let $M_k(A)$ minimize the total number of reachable codes of a \emph{single} table with a nonempty set $R$ of possible initial codes. Every start must work on the whole language and
+\[
+ |\{z_r(h):r\in R\}|\ge k\qquad\text{for every history }h .
+\]
+A start is chosen only once. Its identity cannot subsequently be read outside the current code. The set $R$ may contain more than $k$ codes. The empty object $1$ costs $M_k(1)=k$, and restriction to one start shows $M_1=M$.
+
+Disjoint unions of tables give $M_{i+j}\le M_i+M_j$ and $k\le M_k\le kM$. Direct products give $M(AB)\le M(A)M(B)$. Thus subadditivity, applied also to log costs, gives the limits
+\[
+\begin{gathered}
+ b(A)=\inf_k M_k(A)/k=\lim_k M_k(A)/k,\\
+ \rho(A)=\lim_n M(A^n)^{1/n}.
+\end{gathered}
+\]
+
+\section{Two projections and the least point}
+\begin{thm}
+For all positive integers $i,j,k$,
+\[
+ M_k(AB)\ge M_{M_k(B)}(A),\qquad
+ M_{ij}(AB)\le M_i(A)M_j(B).
+\]
+Consequently $b(AB)=b(A)b(B)$ and $b(A)\le\rho(A)\le M(A)$.
+\end{thm}
+\begin{proof}
+Write $z_r(x,y)$ for the joint code, independent of the shuffle. Fix $x$ and let $B$ start from all $z_r(x,\eps)$. Its reachable set has size at least $M_k(B)$ since each $y$ retains at least $k$ codes. Now start $A$ from all $z_r(\eps,y)$ for all $r,y$. At every $x$ the image is precisely the previous reachable set, by cross convergence. Repeated starts can be identified since neither factor reads the other's flags. This proves the first bound. Cartesian products of tables and starts prove the second. Divide the lower bound $M_k(AB)\ge b(A)M_k(B)$ by $k$. For the upper bound divide the product inequality by $ij$ and take the two infima. Apply multiplicativity to powers for the rate bounds.
+\end{proof}
+
+Fix any set of objects closed under products and containing the unit. Identify permutations of factors and consistent renamings. Form the commutative semiring of finite formal lists, with addition by concatenation up to order and multiplication by distributivity. Price lists additively for every $M_k$ and for $b$. A list represents separately optimized experiments. Define
+\[
+\begin{gathered}
+ F\preceq_* G \quad\Longleftrightarrow\quad
+ M_k(FC)\le M_k(GC)\\
+ \text{for every object }C\text{ and every } k\ge1.
+\end{gathered}
+\]
+Let $\Delta_*$ consist of normalized monotone semiring homomorphisms into the nonnegative reals.
+
+\begin{thm}
+For every list $F$,
+\[
+ \min_{\phi\in\Delta_*}\phi(F)=b(F),\qquad
+ \max_{\phi\in\Delta_*}\phi(F)=\lim_n M(F^n)^{1/n}.
+\]
+One point $b$ attains every minimum simultaneously.
+\end{thm}
+\begin{proof}
+Addition preserves comparisons and multiplication absorbs another background. Constants compare in their usual order. Every nonzero list dominates $1$ by freezing. Also $M_k(FC)\le M(F)M_k(C)$, so $F\preceq_* M(F)$, giving the boundedness axiom of a Strassen preorder. The unit test at $k=1$ shows that the rank is exactly $M(F)$. The homomorphism $b$ is monotone by taking the unit background and passing to the normalized limit. For $p/q\le b(F)$ with $p,q$ nonnegative integers and $q>0$, Theorem 1 yields $p\preceq_* qF$. Evaluate at any point and use density to obtain minimality.
+
+\section{The upper endpoint and a selector}
+\lead{Completion of Theorem 2.}
+Use the semiring duality in \cite[Corollary 2.4 and Remark 2.7]{zuiddam}. The spectrum is compact, nonempty, and $D\lesssim E$ holds exactly when all spectral values of $D$ are bounded by those of $E$. Here $\lesssim$ permits integer multipliers of subexponential growth on $E^n$. For positive integers $p,q$ and a nonzero list $F$,
+\[
+ qF\lesssim p
+ \quad\Longleftrightarrow\quad
+ \lim_n M(F^n)^{1/n}\le p/q .
+\]
+One implication tests $k=1,C=1$. The reverse uses the rank bound on $F^n$ with multipliers $\max(1,\lceil(q/p)^nM(F^n)\rceil)$. Rational comparison gives the asserted maximum, including rate one. Zero is immediate.
+\end{proof}
+
+Testing only $k=1$ allows more comparisons. Its spectrum lies in $\Delta_*$ with the same upper endpoint. \src{paper/contexts.pdf}{Article IV} gives conditions for a common minimum on this smaller spectrum.
+
+\lead{A graph as an event system.}
+Let $G$ be a finite nonempty simple graph. In $T(G)$ one first selects a vertex by a distinct event. Selection guards see all local selection flags and permit no second choice. A code-only type probe becomes enabled after selection. Orient each edge arbitrarily and provide a probe enabled only at its tail. It reads every local selection flag except the two endpoint flags. Each probe may fire once. Enabled probes commute. All updates see only the old code and the labelled event, including its component index.
+
+\begin{prop}
+For $\tau=\chi_f(G)$ and the $k$-fold chromatic number $\chi_k(G)$,
+\[
+ M_k(T(G))=k+\chi_k(G),\qquad b(T(G))=1+\tau .
+\]
+\end{prop}
+\begin{proof}
+Use histories before any probe. The type probe separates all starts from all selected codes. Each vertex has at least $k$ codes and adjacent vertices have disjoint code sets by their edge probe. Conversely take $k$ separate root codes and biject them onto the $k$ colours of each vertex by the corresponding selection update. Probes preserve the code. The only ambiguous selected endpoints for an edge probe have different colours. Finally, dividing a multiple colouring by $k$ gives a fractional cover. Clearing denominators in a rational optimal independent-set cover and discarding surplus colours gives the converse infimum.
+\end{proof}
+
+With access to \emph{all} pre-event flags at updates, Article I instead gives a single-start rate $1+\tau$. Indeed, before probes the conflict graph is a root joined to $G$, and all later states inherit the selected vertex's colour sets. The next sections keep the blind updates.
+
+\section{Consistency across subsets of active components}
+\begin{thm}[Selector gap]
+If $\tau$ is nonintegral then $\rho(T(G))>1+\tau$. If some optimal fractional colouring dual has positive weight at every vertex, then
+\[
+ \rho(T(G))=1+\tau\quad\Longleftrightarrow\quad\chi(G)=\tau .
+\]
+\end{thm}
+\begin{proof}
+Fix a single-start table for $n$ copies. Look only at histories consisting of selections on a subset $S$ of coordinates. With all probes fresh, distinct subsets use disjoint code sets by type queries. The code $Z_S(v_S)$ depends only on the selected vertices, by cross convergence. The projection of any code class on any selected coordinate is an independent set by the edge queries.
+
+\emph{Completion constraint.} Fix values for all missing coordinates. Every member of the same partial class gives the same full code upon making these choices in a fixed order. Indeed each extra update sees just its old code and the same event. By convergence this is the full code regardless of selection order. Thus every coordinate projection of the partial class is contained in the corresponding projection of the resulting full class. Separate colourings of the subset levels would miss this constraint.
+
+Choose optimal nonnegative vertex weights $w$ of total mass $\tau$ with $w(J)\le1$ on independent sets. Restrict inputs to their positive support $D$. Draw independent $V_i$ of law $\pi=w/\tau$ on $D$. Independently include each coordinate in $S$ with probability $p=\tau/(1+\tau)$. The randomization only proves a worst-case lower bound. For fixed $S$ and $i\in S$ write
+\[
+ d_{i,S}=\II(V_i;Z_S)-\log\tau,\qquad
+ d_i=\mathbb E[d_{i,S}\mid i\in S].
+\]
+For an output whose $i$th projection is $J\subseteq D$, conditional relative entropy from $\pi$ is at least $-\log \pi(J)=\log\tau-\log w(J)$. This follows by normalizing $\pi$ on $J$ and using nonnegative relative entropy there. Averaging shows $d_{i,S}\ge0$. By type separation, independence of inputs and subadditivity of conditional entropy, the reachable code count satisfies
+\begin{align}
+ \log K&\ge \HH(S)+\mathbb E_S\HH(Z_S)\nonumber\\
+ &\ge n h_2(p)+\mathbb E_S\sum_{i\in S}\II(V_i;Z_S)
+ \nonumber\\
+ &= n\log(1+\tau)+p\sum_i d_i .\label{eq:mass}
+\end{align}
+Here $\HH(Z_S)$ is computed with the subset fixed and $h_2$ is binary entropy. It remains to bound each $d_i$ away from zero under the claimed conditions.
+
+\section{A quantitative entropy bound}
+For each coordinate $i$, extend the corresponding projection of each full code class deterministically to a maximal independent set $A_i$ in $G[D]$. This label is a function of all inputs and contains $V_i$. Let $m$ count maximal independent sets in that graph. Let $c$ be the minimum of $-\log w(J)$ over nonempty independent sets in $D$ with weight strictly below one, or 1 if none exist. Finiteness implies $c>0$. If a partial projection $J$ already has weight one, positivity on $D$ and the completion constraint force $A_i=J$. Therefore
+\[
+ \HH(A_i\mid Z_S)\le (\log m)d_{i,S}/c. \tag{2}
+\]
+Indeed the probability of a projection of weight less than one is at most $d_{i,S}/c$.
+
+Set $a=\HH(A_i\mid V_i)$. Revealing an independent random subset of the other inputs gives
+\[
+ \mathbb E[\HH(A_i\mid V_S)\mid i\in S]\ge (1-p)a. \tag{3}
+\]
+To see this, expand the information about $A_i$ in the revealed inputs conditional on $V_i$, in a fixed order. Each included term can only increase when all earlier inputs are also conditioned on. Independence leaves the first entropy of the new input unchanged and additional conditioning reduces its entropy given $A_i$. Every term is included with probability $p$. The full chain sums to $a$, proving (3).
+
+Let $H_\chi$ be minimum colouring entropy on $G[D]$ with input law $\pi$, as in \cite{cardinal}. The channel $V_i\mapsto A_i$ is a mixture of deterministic assignments to independent sets containing the input. Sample a label independently for each possible input to see this. Every resulting assignment is a proper colouring. Concavity gives $\HH(A_i)\ge H_\chi$. Also
+\[
+ \HH(A_i)\le\II(V_i;Z_S)+a+\HH(A_i\mid Z_S)-\HH(A_i\mid V_i,Z_S).
+\]
+This follows by enlarging $\II(V_i;A_i)$ to $\II(V_i;Z_S,A_i)$. Both conditional entropies on the right dominate $\HH(A_i\mid V_S)$. Equations (2) and (3) first give $(1-p)a\le d_i\log(m)/c$. Using this in the averaged inequality gives
+\[
+ \boxed{d_i\ge\frac{H_\chi-\log\tau}{1+\log(m)/(c(1-p))}.}
+\]
+Every colour has mass at most $1/\tau$. Hence $H_\chi\ge\log\tau$, with equality only if all positive classes have mass $1/\tau$. This requires integral $\tau$ and a colouring of the support with $\tau$ classes. If the support is full and $\chi(G)=\tau$, direct products attain equality. Otherwise the stated strict cases follow by (\ref{eq:mass}).
+\end{proof}
+
+\section{A numerical separation for the pentagon}
+\begin{thm}
+For every positive $n$,
+\[
+\begin{gathered}
+ M(T(C_5)^n)^{1/n}\ \ge\ (7/2)\,2^{5d_*/7}>3.554,\\
+ d_*=\frac{4\log(3/2)}{5(4+7\log 3)} .
+\end{gathered}
+\]
+Consequently $3.5=b(T(C_5))<3.554<\rho(T(C_5))\le4$.
+\end{thm}
+\begin{proof}
+The five independent pairs each of weight $1/2$, and the same weights on the five vertices, certify $\tau=5/2$. Use uniform inputs, $p=5/7$. Number vertices cyclically along the cycle of independent pairs. A maximal label $A_i$ is a pair. Each vertex has two potential partners. Choose a favourite partner at each vertex by conditional majority, breaking ties deterministically. Let $e$ be the probability that the full label uses the other partner. Binary entropy dominates twice the minority probability by concavity, so $a\ge2e$.
+
+A partial projection is either a singleton, paying one full bit of deficit, or a pair, determining $A_i$. At a singleton the vertex is known, so the conditional label entropy is at most one bit. Thus (3) gives $d_i\ge4e/7$.
+
+Now predict $V_i$ given the partial code. Predict a singleton with certainty. On a pair with exactly one endpoint favouring the other, assign that endpoint probability $3/4$ and its partner $1/4$. Otherwise use equal probabilities. Mutual favourites form a matching, so at most four vertices belong to such a pair. Charge those vertices a baseline loss of 1 and the others $\log(4/3)$. If the full partner is the favourite, the partial prediction has log loss at most this baseline. Otherwise it exceeds the baseline by at most $\log 3$. This remains true on singletons. Uniform inputs give mean baseline at most $1-\log(3/2)/5$. Conditional entropy is at most the expected log loss of this predictor, by nonnegative relative entropy. As $d_i=1-\mathbb E[\HH(V_i\mid Z_S)\mid i\in S]$, we obtain
+\[
+ d_i\ge\log(3/2)/5-e\log 3 .
+\]
+Together the two bounds imply $d_i\ge d_*$. The integer inequalities $3^{2915}>2^{4620}$ and $1777^{1400}<1750^{1400}2^{31}$ give $d_*>31/1000$ and $(7/2)2^{31/1400}>1777/500$. Equation (\ref{eq:mass}) proves the bound uniformly in $n$. A single three-colouring plus the root gives the upper bound.
+\end{proof}
+
+Thus two points in the same all-$k$ spectrum disagree on this one object. In particular the cost of losing flag access persists per copy even with an unrestricted joint code.
+
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\small}]
+\foreach \i in {0,...,4} {\node[draw=ink,circle,inner sep=1.6pt] (p\i) at (90-72*\i:0.98) {\i};}
+\draw[teal,thick,<->] (p0)--(p1);
+\draw[teal,thick,<->] (p2)--(p3);
+\draw[ink,dashed] (p1)--(p2) (p3)--(p4);
+\draw[ink,->] (p4)--(p0);
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Favourite partners on the pentagon and the unmatched preference. Edges here are independent pairs. Arrows mark favourite partners. Even with two mutual pairs, vertex 4 cannot have its preference reciprocated. On the pair $\{4,0\}$ the predictor assigns $3/4$ to vertex 4.}\label{figure:spectrum0}
+\end{figure}
+
+\section{Two starts on four events}
+\lead{The cost of retaining possible starts.}
+For the four-event system $X$ of Article II, the two-position recovery argument applies to a multi-start table by varying its start in place of the background. It gives $5k\le2M_k(X)$. To see sharpness, use starts 0 and 1 with the following outputs in order of old code $0,\ldots,4$.
+\begin{table}[!htbp]
+\centering
+\caption{A controller and its fresh guards}\label{table:spectrum1}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+
+\begin{tabular}{@{}lll@{}}\toprule
+Event&Update outputs&Condition on fresh queries\\\midrule
+$a$&$0,0,0,4,2$&$c$ or $d$ occurred\\
+$b$&$2,3,4,2,0$&$d$ absent\\
+$c$&$2,3,3,3,3$&code in $\{0,1,4\}$\\
+$d$&$2,3,3,3,3$&$a$ absent and code in $\{0,1\}$\\\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+Starting from the two roots, the ordered pairs of codes for
+$\eps,b,d,c,da,dac,ca,cb,cab,cba$ are respectively
+$01,23,23,23,04,23,04,42,20,20$. Every pair has distinct entries. Each start gives convergence. Disjoint copies and a three-code table for an odd remainder prove
+\[
+ M_k(X)=\lceil 5k/2\rceil,\qquad b(X)=5/2,\qquad
+ M_{2^n}(X^n)=5^n .
+\]
+The last equality follows from Theorem 1 and the product table. A bound valid under this relaxation cannot establish a larger normalized factor. We now exploit the fact that the background itself must run from one fixed initial code.
+
+\lead{A witness on the same background.}
+For clarity, $X$ has maximal words $b,dac,cab,cba$ with the last two required to converge. The guards on $a,b$ may read local flags. The guard on $c$ sees only the code, and $d$ also sees the local $a$ flag. Updates see no flags. All actions in different copies commute in the implementation.
+
+For each coordinate write $s(h,y)$ for the unique joint code at local history $h$ and background $y$. Let $E,D$ be the images of $\eps,d$ over all backgrounds. They are disjoint by the fresh $c$ query. Let $U$ be the complement of their union. Write $\alpha,\beta$ for the updates of $a,b$. On each background put
+\[
+ x=s(c,y),\quad z=\beta(x),\quad v=\alpha(x),\quad f=\alpha(z)=\beta(v).
+\]
+The fresh $d$ test excludes $x,z$ from $E$. The fresh $c$ test separates $\alpha(D)$ from $D\cup\beta(E)$. Define
+\[
+ P(u)=\alpha(u),\qquad Q(u)=
+ \begin{cases}\beta(\alpha(u))&\beta(u)\in D,\\ \beta(u)&\text{otherwise}.\end{cases}
+\]
+If $z\in U$, then $P(z)=f$. Otherwise $z\in D$, so $f\in\alpha(D)$ and $v\notin E$. If $v\in D$ then $x\in U$ and $Q(x)=f$. Otherwise $v\in U$ and $Q(v)=f$. In every case there is a local word $w\in\{cb,c,ca\}$ with $u=s(w,y)\in U$ and $f=s(cab,y)\in\{P(u),Q(u)\}$. The background $y$ has stayed fixed.
+
+\section{Recovering coordinates in random order}
+\begin{thm}
+For the four-event system $X$, put $t=9/16$. Every single-start implementation of $n$ copies with strict convergence uses at least $(2+t-2t^9)^n$ codes. In particular $\rho(X)>2.551>5/2=b(X)$.
+\end{thm}
+\begin{proof}
+Fix a table and integers $r+k=n$. Generate a random vector $L$ of local labels with $k$ special positions and $r$ ordinary ones, uniform among the $\binom nk 2^r$ possibilities. Each ordinary label is $\eps$ or $d$. We also generate actual histories and their code $Z$.
+
+For $k=0$ run the anchors. Otherwise choose a uniform first position $I$, label it special and freeze it at $cab$. Running this word first gives a single-start table for the remaining positions. Recursively generate labels, histories $y$ and a code $Z'$ there, with $k-1$ special positions. In the original table output the histories $(w,y)$ and code $Z$ for the witness of section VII. This produces the stated uniform law of $L$. We are selecting a history, with no requirement to undo any execution in hardware.
+
+At the current table define $V(Z)$ as the positions whose local tag at $Z$ is $U$. The first position lies in $V(Z)$. Every ordinary position has exactly its indicated anchor history and therefore its indicated tag. Hence
+\[
+ I\in V(Z)\subseteq\{i:L_i\text{ is special}\}.
+\]
+Some recursively selected positions may disappear from $V(Z)$. Write $u=\EE|V(Z)|$ and $B=r+\log_2\binom nk-\HH(Z)$. At $k=0$ we have $B=0$. For $k>0$, the two candidates give $\HH(Z'\mid I,Z)\le1$. Also $\HH(I\mid Z)\le\log_2 u$. Expanding $\HH(I,Z)$ both ways and subtracting from the label entropy gives
+\[
+ B\le\EE B_{\rm child}+1+\log_2(u/k). \tag{4}
+\]
+Given $Z$ one need only specify the hidden special positions to recover $L$. Predict each position outside $V(Z)$ to be special independently with probability $z\in(0,1)$. Its expected log loss gives
+\[
+ B\le\HH(L\mid Z)\le(k-u)\log_2(1/z)+r\log_2(1/(1-z)). \tag{5}
+\]
+Set $a=8/9$, $z=t^9$, $\alpha=\log_2(2a)$ and $\gamma=\log_2(1/(1-z))$. By induction $B\le k\alpha+r\gamma$. For $u\le ak$ use (4), and otherwise use (5) with $(1-a)\log_2(1/z)=\alpha$. The $K$ codes therefore satisfy $K\ge\binom nk[2(1-z)]^r t^k$. Sum over $k$ to obtain $(n+1)K\ge(2+t-2t^9)^n$. Apply this to $m$ independent copies of the table and take $m$th roots. The factor $(mn+1)^{1/m}$ tends to 1.
+\end{proof}
+
+\lead{A hidden position really can occur.}
+The \src{recovery/checks.md}{three-copy example} has the following two outputs. Both give the same code $q$, with visible set $\{1\}$. Even knowing $I=1$ leaves two possible child codes.
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tikzpicture}[x=.73cm,y=1cm,font=\footnotesize]
+  \node[ink] at (0,1.1) {Labels};
+  \node[ink] at (3.2,1.1) {Histories};
+  \node[ink] at (6.5,1.1) {Readout at $q$};
+  \node[ink] at (10.2,1.1) {Child histories};
+  \node (a) at (0,.55) {$(\star,\star,d)$};
+  \node (b) at (0,-.45) {$(\star,d,\star)$};
+  \node (c) at (3.2,.55) {$(cb,cb,d)$};
+  \node (d) at (3.2,-.45) {$(ca,d,cb)$};
+  \node[draw=teal,rounded corners,inner sep=3pt] (q) at (6.5,.05) {$(U,D,D)$};
+  \node (e) at (10.2,.55) {$(cab,cb,d)$};
+  \node (f) at (10.2,-.45) {$(cab,d,cb)$};
+  \foreach \s/\t in {a/c,b/d,c/q,d/q,q/e,q/f} \draw[->,teal,thick] (\s)--(\t);
+\end{tikzpicture}
+\end{adjustbox}
+\caption{A branch of the label recovery experiment.}\label{figure:spectrum2}
+\end{figure}
+
+\section{A recovery criterion for mixed systems}
+Suppose each coordinate $i$ has $m_i$ anchors with disjoint code sets. For each fixed background there must be a local word whose code lies outside these sets and determines the code of a specified target up to a list of $d$ candidates. The list depends only on the code, table and coordinate. Assume these properties in every frozen slice and independent power.
+
+\begin{prop}
+For $d\ge2$, $1/d<a<1$ and $z=(da)^{-1/(1-a)}$, every single-start implementation with strict convergence satisfies
+\[
+ K\ge\prod_i \big[m_i(1-z)+(da)^{-1}\big].
+\]
+For repeated copies with $m_i=m$ and least value $m+1/d$, the single-start rate is strictly larger.
+\end{prop}
+\begin{proof}
+At level $k$ draw a uniform label vector among the $N_k=\sum_{|S|=k}\prod_{i\notin S}m_i$ possibilities and choose the first index uniformly among its special positions. Conditional on $I=i$, the other labels are uniform at level $k-1$ on the remaining coordinates. Equivalently draw $I$ first, with this marginal, then recurse. In particular
+\[
+ \HH(I)+\EE\log_2 N_{k-1}^{(-I)}=\log_2 N_k+\log_2 k .
+\]
+With $B=\log_2 N_k-\HH(Z)$, (4) now reads $B\le\EE B_{\rm child}+\log_2(du/k)$, while (5) is unchanged. Use the same induction and sum over $k$. The product expansion and the power argument prove the first claim. As $a$ tends to 1 from below, $z=o(1-a)$ while $(da)^{-1}-1/d=(1-a)/(da)$.
+\end{proof}
+
+\lead{A synchronising example.}
+The \src{translation/separation.md}{common presentation} by an extended bundle event structure, CSP and process algebra has maximal words $b,dab,dba,dbc,dc$, with $dab,dba$ converging. All guards and updates are blind. Use $\eps,dc,d$ as anchors and $dab$ as target. Call the code sets at $\eps,dc,d,b,da,db$ respectively $E,C,D,B,A,T$.
+
+At $da,db$ let the two codes be $x,t$. The target code is $f=\beta(x)=\alpha(t)$. If $x\notin E$ use $x$ with $\beta$, and if $t\notin D$ use $t$ with $\alpha$. Both witnesses avoid the remaining anchors by fresh queries. Otherwise $f\in B\cap A$, disjoint from all anchors. Use $f$ itself. As $B$ and $T$ disagree on $c$, the identity and $\alpha$ share a single candidate column, using $\alpha$ on $T$. This yields $m=3,d=2$. The \src{translation/storage.py}{seven-code table} for two starts makes the least value $7/2$. Section X raises the one-start bound above $3.5573$.
+
+\section{Sharpening and reproducibility}
+Work in nats in this section. Keep $d=2$ and let $B$ be the deficit in the proof of section IX. For $r>0$ seek $B\le rP(k/r)$, with a continuous concave piecewise linear function $P$ starting at zero. On segment $j$ take slope $s_j=\ln(2a_j)$, where $1=a_1\ge a_2\ge\cdots\ge a_m>1/2$. Extend the last segment to infinity. For $j>1$ require throughout that segment
+\[
+ P(x)\ge(1-a_j)x\ln(1/z_j)+\ln(1/(1-z_j)). \tag{6}
+\]
+Induct on $k$. For $u\le a_j k$ the increment in (4) is at most $s_j$, and concavity gives $r[P(k/r)-P((k-1)/r)]\ge s_j$. Otherwise $j>1$ and (5) with (6) suffices. Let $\gamma$ be the intercept of the last segment. Its line bounds $P$ from above everywhere, so $B\le ks_m+r\gamma$. This also holds for $r=0$, since the label vector is then unique. As before,
+\[
+ K\ge\prod_i [m_i\exp(-\gamma)+1/(2a_m)].
+\]
+The \src{recovery/certificate.py}{rational certificate} uses 50 segments with $x_j=R(j/50)^2$ and $z_j=y/(1+y)$ for $y=(1-a_j)x_{j-1}$. It checks both ends of (6), the last slope and each final constant. Range reduction and the positive series for $\ln((1+v)/(1-v))$ with $0\le v\le1/3$ give rigorous log intervals.
+\begin{table}[!htbp]
+\centering
+\caption{Factors certified by the recovery estimates}\label{table:spectrum3}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+
+\begin{tabular}{@{}lrrr@{}}\toprule
+Certificate & $R$ & Factor for two anchors & Factor for three anchors\\\midrule
+A & $29/100$ & $>2.5627$ & $>3.5555$\\
+C & $19/100$ & & $>3.5573$\\\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+Only factors from the same row can be multiplied in this estimate. No part of the induction assumes that the map from background codes to target codes is injective.
+
+\lead{What was checked.}
+Run \texttt{python -B verify.py} in \texttt{spectrum/} and \texttt{recovery/} with Lean 4.34.1. Lean checks the \src{spectrum/Multi.lean}{five-code table}, \src{spectrum/Selector.lean}{selector lemmas}, \src{recovery/Recovery.lean}{same-background witnesses}, hidden-label decoding and selected arithmetic. The \src{recovery/experiment.py}{finite audit} includes examples with genuinely hidden positions. Semantic reductions, entropy arguments, limits and spectral duality are on paper. The exact single-start rates remain open.
+
+\section{How much initial information is necessary?}
+Let $l_n=\lceil 2^{tn}\rceil$ for $t\ge0$. Measure the guaranteed number of different images of the starts after each history by
+\[
+ g_A(t)=\lim_{n\to\infty}\frac1n\log_2\frac{M_{l_n}(A^n)}{l_n}.
+\]
+This limit exists since $l_{n+m}\le l_nl_m$ and the log of the numerator is subadditive. We have $g_A(0)=\log_2\rho(A)$. Extra starts above $l_n$ are allowed.
+
+\begin{thm}
+Suppose the recovery criterion of section IX applies with $m$ anchors and $d\ge2$ candidates to every joint table, including all starts in the background. If $b(A)=m+1/d$, then
+\[
+ g_A(t)>\log_2 b(A)\quad\text{whenever}\quad t<\frac{\log_2 d}{md+1}.
+\]
+\end{thm}
+\begin{proof}
+Fix $l$, $L=\log_2 l$ and repeat the experiment of section VIII. At the bottom choose the anchor vector uniformly, then sample uniformly from $l$ of its different images and take a representative start. On returning from a child, choose any parent start mapping to the chosen child start. Write $r=n-k$ and $B=r\log_2 m+\log_2\binom nk+L-\HH(Z)$. Then $B=0$ at $k=0$ and
+\[
+\begin{gathered}
+ B\le\EE B_{\rm child}+\log_2(du/k),\\
+ B\le L+(k-u)\log_2(1/z)+r\beta,\quad \beta=-\log_2(1-z).
+\end{gathered}
+\]
+Indeed the list decoding is unchanged, while the label bound now pays $L$. Put $D=\log_2 d$, $\alpha=\log_2(da)$ and $\gamma=(1-a)\log_2(1/z)$, with $1/d<a<1$, $0<z<1$ and $\gamma\le\alpha$. Let $\omega=(D-\alpha)/(D-\gamma)$. First $B\le kD$ by induction. A second induction gives $B\le k\alpha+\omega(L+r\beta)$. For $u\le ak$ use the first inequality. Otherwise average the second with $kD$ using weights $\omega,1-\omega$. Summing levels and tensoring the same table removes the polynomial factor as before. Hence
+\[
+ M_l(A^n)/l\ \ge\ l^{-\omega}\,[m(1-z)^\omega+1/(da)]^n .
+\]
+Take $l=l_n$, then $a=1-\delta,z=\delta$ with $\delta>0$ small. As $\delta\to0$ we have $\omega=\delta/(D\ln2)+o(\delta)$, so the resulting bound on $g_A(t)$ is
+\[
+ \log_2(m+1/d)+\frac{\delta}{\ln 2}\left(\frac1{md+1}-\frac tD\right)+o(\delta).
+\]
+A fixed small $\delta$ now suffices.
+\end{proof}
+
+Thus $X$ requires at least $1/5$ and the synchronising system of section IX at least $1/7$ bit per copy to reach the minimum. This also bounds independent backgrounds since $M(A^nC)\ge M_{M(C)}(A^n)$. Sufficiency at those thresholds is open.
+
+\section{Correlated starts and local updates}
+Suppose the joint code is a tuple up to bijection. Each local code follows its own table from its own start. Allow an arbitrary nonempty relation $R$ of start tuples. Let $H$ be $m$ disjoint anchors including $\eps$. Require every used local start to reach a code outside all local anchor images taken over all the used starts, as in sections VII and IX. Set $c=m+1$ and $\eta=\log_2((2m+1)/c)$. Denote the images of $R$ at $h$ by $V_h(R)$.
+\begin{thm}
+If every joint history retains at least $l$ images, the reachable tuple count satisfies
+\[
+ K\ge(c/m)^n\sum_{h\in H^n}|V_h(R)|^\eta\ \ge\ c^n l^\eta.
+\]
+Equality with the last expression forces a product of one- or two-element start sets and locally optimal tables.
+\end{thm}
+\begin{proof}
+First, if $0\le d_q\le L$ and $\sum_q d_q=N\ge L>0$, then
+\[
+ L^\eta/m+\sum_q d_q^\eta\ge (c/m)N^\eta .
+\]
+Scale to $L=1$ and move mass from smaller to larger entries until one reaches 1. Every nonzero move strictly decreases the sum by strict concavity. The first full entry pays $c/m$ with the subsidy. Further increments $0<u\le1$ at total $v\ge1$ satisfy $((v+u)^\eta-v^\eta)/u^\eta\le2^\eta-1=m/c$. Equality requires one or two full entries and no other positive entries.
+
+Induct from zero coordinates. For each first-coordinate output $q$, let $R(q)$ be the remaining tuples of starts compatible with reaching $q$. The slice consists exactly of the outputs on $R(q)$. Induction reduces the claim to
+\[
+ \sum_q |V_y(R(q))|^\eta \ge (c/m)\sum_{a\in H}|V_{(a,y)}(R)|^\eta
+\]
+at each remaining anchor tuple $y$. Group the starts by their remaining output at $y$ into $L$ groups. For each $a$ count the groups giving each first-coordinate output $q$ at $a$. These counts are at most $|V_y(R(q))|$ and sum to $|V_{(a,y)}(R)|\ge L$. The outside outputs meet all $L$ groups, contributing at least $L^\eta$. Divide this contribution among the disjoint anchors and apply the inequality above.
+
+For equality all anchor images have size $l$. Thus $|R|=l$. Take $y$ and $a$ empty. One or two first-coordinate starts must each occur with every remaining tuple. Repeat for every coordinate. The support is a product, all local images retain all their starts, and the costs multiply. The single-coordinate bound forces local optimality.
+\end{proof}
+
+\section{A curve and an exact two-copy formula}
+For $X$ and the synchronising system $Z$ of section IX, the one- and two-start costs are $c$ and $2m+1$. With the factorization of section XII the entire curve is therefore
+\[
+ g^{\rm loc}_A(t)=(1-\tau)\log_2 c+\tau\log_2(m+1/2),\qquad \tau=\min(t,1).
+\]
+For $t\le1$ use $\lceil nt\rceil$ two-start coordinates, the rest single-start. At $t\ge1$ put $\lceil l_n/2^n\rceil$ disjoint copies of the two-start table on the first coordinate and use two starts elsewhere. The lower bounds are section XII and multiplicativity of $b$.
+
+\lead{Two copies with unrestricted joint encoding.}
+Let $Y$ have maximal words $abc,acb,bca$, with the first two marked to converge. Its guards and updates see no flags. Map $X$ into $Y$ letterwise by $(a,b,c,d)\mapsto(c,b,a,b)$. Each $X$ history maps to a legal word, and the two converging words map to the designated pair. For fresh $c$ ask the $Y$ guard of $a$. For fresh $d$ require that $a$ has not occurred and ask the $Y$ guard of $c$ with its answer inverted. The $a,b$ guards of $X$ can read local flags. Updates follow the displayed map. This \src{width3/README.md}{simulation} preserves the lower bounds of $X$ for $Y$ in all independent products.
+
+\begin{thm}
+For $A,B\in\{X,Y\}$, $k=4j+r>0$, $0\le r<4$, we have
+\[
+ M_k(AB)=25j+(0,9,15,21)_r .
+\]
+These costs can always be attained with exactly $k$ starts.
+\end{thm}
+\lead{Construction.}
+The following two-start tables give the ordered pair of codes at each word. Read each last square in either order.
+\begin{table}[!htbp]
+\centering
+\caption{A table with two surviving starts}\label{table:spectrum4}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+
+\begin{tabular}{@{}lrrrrrrrrr@{}}\toprule
+$X$&$\eps$&$b$&$c$&$d$&$ca$&$cb$&$da$&$dac$&$cab$\\
+&01&23&23&23&04&43&04&23&24\\\midrule
+$Y$&$\eps$&$a$&$b$&$ab$&$ac$&$bc$&$abc$&$bca$&\\
+&01&23&23&24&41&41&43&03&\\\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+The \src{recovery/residues.py}{guard and update check} compares outputs at equal keys. Each start visits three codes with one shared. Thus a product of two tables costs 25. Removing a corner start saves $2\cdot2=4$ codes. One and two starts cost at most $3^2$ and $3\cdot5$. Combine disjoint blocks.
+
+\section{Lower bounds from saturated slices}
+It suffices to treat two copies $A,B$ of $X$. Write $s=\lceil k/2\rceil$, $f(l)=2l+\lceil l/2\rceil$, $h=f(k)$. Use $E_i,D_i,U_i$ from section VII globally over all roots and backgrounds. Denote their sizes by $e_i,d_i,u_i$. At any fixed $A$ word the $B$ slice has at least $k,k,s$ codes in $E_B,D_B,U_B$ respectively, by the two recovery columns. Interchange the axes freely. In particular $e_i\ge d_i\ge h$ and $2u_i\ge h$ by freezing at the local target.
+
+If $e_B=h$, appending any $B$ word gives a bijection of this minimum $A$ table onto the new slice. It preserves both anchor images and their complement. Starting $B$ on the $s$ outside codes therefore costs at least $f(s)$ within $U_A$. Thus $K\ge2h+f(s)$. If $e_B>h$, then $K\ge f(h)+1\ge2h+f(s)$ since $2h+f(s)-f(h)=2s-k$. This settles residues 0, 1 and 3.
+
+\lead{The remaining case.}
+Let $k=2s$, $s=2j+1$, $t=j+1$. Suppose $K\le25j+14=2h+f(s)$. Then $d_i=h$, $h\le e_i\le h+1$, and $e_i=h+1$ implies $u_i=f(s)$. Each $D_i$ meets either opposite anchor in exactly $k$ codes, all realized by the actual anchor pairs.
+
+Whenever a slice has only $s$ outside codes, the $2s$ recovery positions must all give distinct targets in that slice. This holds even if there are more than $k$ starts. Any other slice using one of those positions recovers a target in the first slice too. Exactly $s$ different $cb$ codes are outside, as the first column is used precisely there.
+
+\lead{Case 1.}
+Suppose $|E_B\cap U_A|=s$, exchanging axes if necessary. Split the roots by whether $A$ uses column $P$ or $Q$ with $B$ empty. The $D_A$ codes there stay in $D_A$ along every $B$ word since they have representatives at $d$. The $U_A$ codes stay in $U_A$ as well. Each is a $P$ witness at $cb$, excluding $E_A$, and a $Q$ witness with the following constraint from section VII. If $v\in D_A$, the witness is $x$ with $\alpha x=v$. Otherwise the witness is $v$ with $x\in D_A$. Indeed $x,v\in U_A$ would give $Q(x)=Q(v)$ with $\beta x\in D_A$, $\beta v\notin D_A$, contradicting saturation. These links to actual $d$ codes survive every $B$ word, excluding $D_A$ by $\alpha(D_A)\cap D_A=\varnothing$. Thus group membership is invariant.
+
+\section{Pairing and the last missing code}
+Choose $k$ roots separated at $(d,d)$. At $(\eps,d)$ they are all the starts of the minimum $A$ slice, so saturation divides them equally between the two groups. At $(d,\eps)$ they start the minimum $B$ slice, so they remain distinct at $(d,y)$ and hence at $(\eps,y)$ for every $y$.
+
+Run $B$ from each group with $A$ empty. Their reachable sets are disjoint, since appending $A$'s $cb$ distinguishes them. They cost at least $2f(s)=h+1$ together and occupy at least $2t=s+1$ codes of $U_B$. This forces $e_A=h+1$ and $|E_A\cap E_B|\le e_A-k-2t=k$. Thus there are exactly $k$ roots, $e_B=h$, and each group costs $f(s)$ with exactly $s,s,t$ codes of the three $B$ labels.
+
+Match the roots across groups by their shared $A$ witness. These $s$ witnesses start a $B$ table inside $U_A$. At each $B$ word they are distinct by the $P$ roots' $cb$ images, so the table fills all $u_A=f(s)$ codes. Each group maps onto this same table. Append $cb$ in group $P$. In group $Q$ append $c$ if $ca$ lands in $D_A$, otherwise $ca$. This choice is stable by section XIV. Both maps are well defined and bijective, carrying anchor images and their complements to the corresponding sets. Thus paired roots agree on the $B$ label of $cb$. Appending $A$'s $d$ to each group still retains $s$ images per word, so both maps remain bijective onto their respective images of size $f(s)$. In each group the counts $s,s,t$ force agreement of local and global labels. Paired roots still agree, but saturation at $A=d$ requires an odd number $s$ of outside $cb$ images, a contradiction.
+
+\lead{Case 2.}
+Both empty slices have $s+1$ outside codes. Then $e_i=h+1$, $u_i=f(s)$, there are exactly $k$ roots, and $|U_A\cap U_B|=f(s)-(s+1)-s=j$. At least $s$ roots have $cb$ in $U_A$ with $B$ empty, by appending $B$'s $d$. This lower bound holds at every $B$ word. If any such code loses its label, at most $s$ outside codes survive, since both anchors have actual representatives. Saturation restores the bound.
+
+At $B=cab$ choose $s$ such roots. Recover their $B$ targets with $A=cb$. No witness lies in $E_A$. If one lies in $D_A$, saturation at $A=d$ forces its target into $D_A$, a contradiction. The $s$ targets would therefore use only $2j=s-1$ positions in $U_A\cap U_B$. This proves the theorem. \hfill$\square$
+
+\section{What the bounds measure}
+For $X$, every independent background sequence with fewer than $2^{(1/5-\epsilon)n}$ codes for some fixed $\epsilon>0$ pays more than $5/2$ per added copy in the limit inferior. Indeed section XI applies with $l=M(C_n)$, before passing to the limit. The estimate does not impose a fixed gap for arbitrarily large backgrounds. \src{paper/contexts.pdf}{Article IV} constructs ordinary backgrounds that recover the minimum for each fixed power.
+
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tikzpicture}[x=6.1cm,y=9.4cm,font=\small]
+\draw[->,ink] (0,1.287)--(1.16,1.287) node[below] {$t$};
+\draw[->,ink] (0,1.287)--(0,1.65) node[above] {$g_X$};
+\fill[teal!10] (0,1.321928)--(0,1.584963)--(1,1.321928)--cycle;
+\draw[teal,very thick] (0,1.584963)--(1,1.321928)--(1.1,1.321928);
+\draw[ink,dashed] (0,1.321928)--(1,1.321928);
+\draw[ink,dotted] (.2,1.287)--(.2,1.54);
+\draw[ink,dotted] (1,1.287)--(1,1.321928);
+\foreach \x/\a in {0/0,.2/{1/5},1/1} \node[below] at (\x,1.287) {$\a$};
+\node[left] at (0,1.321928) {$\log_2(5/2)$};
+\node[left] at (0,1.584963) {$\log_2 3$};
+\node[teal,anchor=west] at (.4,1.54) {Local tables, exact};
+\draw[teal,->] (.44,1.524)--(.44,1.473);
+\node[ink] at (.31,1.375) {Joint tables};
+\draw[ink,very thick] (0,1.321928)--(.196,1.321928);
+\draw[ink,fill=white] (.2,1.321928) circle[radius=1.8pt];
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Exact local prices and the bounds for unrestricted shared tables.}\label{figure:spectrum5}
+\end{figure}
+{\small The shaded region contains the joint curve. Its thick lower edge is excluded for $t<1/5$. The upper boundary is attained by factorized updates, even with the freedom to correlate initial states.}
+
+\lead{Verification.}
+In \texttt{recovery/}, \texttt{python -B verify.py} checks the rational certificates, constructions, finite tests and Lean files. \src{recovery/Saturation.lean}{Saturation} formalizes the counting, closure, second-column alternatives and parity lemmas. The \src{recovery/saturation.md}{slice reduction} and the asymptotic analysis are mathematical arguments. An independent \src{recovery/pair.md}{two-start check} also gives $M_2(XZ)=20$ and $M_2(ZZ)=28$. Neither the unrestricted curve nor the precise single-start rate follows from the two-copy formula.
+
+\begin{thebibliography}{9}\small
+\bibitem{zuiddam} J. Zuiddam. \href{https://arxiv.org/pdf/1807.00169}{The asymptotic spectrum of graphs and the Shannon capacity}. arXiv:1807.00169, Section 2.
+\bibitem{cardinal} J. Cardinal, S. Fiorini and G. Joret. \href{https://gjoret.be/papers/entropy-coloring.pdf}{Minimum entropy coloring}. Journal of Combinatorial Optimization 16, 2008.
+\end{thebibliography}
+
+\distributionpage
+\end{document}

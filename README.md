@@ -8,6 +8,8 @@ This license covers the project's original papers, proofs, code, documentation a
 
 A research draft with reproducible proofs and finite experiments. No arXiv submission or peer review is claimed.
 
+**[IEEE conference layout](paper/ieee/README.md)** · [All two-column PDFs, TeX sources and license in a ZIP](paper/ieee/event-structures-ieee.zip). The table below links to the reading editions.
+
 ## Research articles
 
 | Question | Main result | Article |

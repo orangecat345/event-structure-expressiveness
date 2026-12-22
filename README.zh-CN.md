@@ -6,6 +6,8 @@
 
 [英文论文](expressiveness.pdf) · [模型对照表](SURVEY.md) · [Lean 4 证明](lean/) · [有限检查](checks/)
 
+**[IEEE 双栏稿目录](paper/ieee/README.md)** · [打包下载全部双栏 PDF、独立 TeX 源码和许可](paper/ieee/event-structures-ieee.zip)。下表保留原阅读版。
+
 ## 英文研究稿
 
 | 研究问题 | 主要结论 | 论文与源码 |

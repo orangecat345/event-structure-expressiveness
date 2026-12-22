@@ -1,0 +1,478 @@
+% Generated from the reading edition by build.py. Standalone IEEEtran source.
+\documentclass[conference,letterpaper]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,balance}
+\usepackage{tikz,xcolor,adjustbox,fancyvrb,upquote}
+\usepackage{microtype}
+\usepackage[hidelinks,pdfauthor={},pdftitle={When Must a Controller Remember Event Order?}]{hyperref}
+\DeclareUnicodeCharacter{2014}{\textrm{\textemdash}}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\definecolor{ink}{RGB}{19,54,82}
+\definecolor{teal}{RGB}{0,104,101}
+\newtheorem{thm}{Theorem}
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{claim}[thm]{Proposition}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\src}[2]{\href{https://github.com/orangecat345/event-structure-expressiveness/blob/main/#1}{#2}}
+\newcommand{\lead}[1]{\par\noindent\textit{#1}\enspace}
+\setlength{\emergencystretch}{1.7em}
+\newcommand{\distributionpage}{%
+\clearpage\onecolumn\thispagestyle{empty}
+\begingroup\setlength{\parindent}{0pt}
+\IfFileExists{LICENSE}{\def\licpath{LICENSE}}{\def\licpath{../../LICENSE}}
+\VerbatimInput[fontsize=\fontsize{7.8}{7.15}\selectfont,xleftmargin=85pt]{\licpath}
+\endgroup}
+
+\begin{document}
+\title{When Must a Controller Remember Event Order?}
+\author{\IEEEauthorblockN{Anonymous Author}\IEEEauthorblockA{Research draft}}
+\maketitle
+
+\begin{abstract}
+We measure the number of codes retained within a prescribed swap class. For a four-event system, any controller with blind updates and $n+o(n)$ bits on $n$ copies retains at least $2^{n-o(n)}$ codes in one class. Two batches of random probes prove this stability bound. We characterize the observations that remove the record at minimum memory and compute the three-copy curve. A separation test on two copies proves that full convergence on four copies costs exactly 81 codes, even with arbitrary joint encoding.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Concurrency, event order, finite memory, entropy, controller synthesis
+\end{IEEEkeywords}
+
+\setlength{\intextsep}{7pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\section{A cost inside a class of equivalent histories}
+Consider a finite prefix-closed language of visible occurrence identities, including the empty history. No identity repeats. For each event, a guard sees the current shared code and a prescribed view of the occurred set. An accepted update sees that code, the event and a possibly different view. The environment suppresses repeated events. All other queries must be answered exactly. The code starts at a fixed value and changes deterministically and atomically. Denote the code after $h$ by $z(h)$.
+
+Specify legal swaps $hab\sim hba$ with the same legal continuations. Close under common suffixes and equivalence. Components in an independent product have disjoint alphabets, all cross-component swaps, every legal shuffle and only local views. The shared code may use any joint encoding. Define
+\[
+\begin{gathered}
+ K=|\operatorname{im}z|,\\
+ W=\max_{T\in L/{\sim}}|\{z(h):h\in T\}|,\\
+ R(k)=\min_{K\le k}\log_2 W.
+\end{gathered}
+\]
+An infeasible budget has infinite cost. All prefixes count. Width one means exact internal convergence. This definition does not assume a distribution of schedules or an observer that can read the code.
+
+\lead{Finite realization test.}
+A colouring of histories is feasible precisely when equal colours give equal answers to every common fresh query with equal guard views, and equal successor colours on every common legal step with equal update views. Necessity follows from the two tables. For sufficiency fill their rows from these obligations and induct from the root. Width is then tested directly on the colouring. Equal colours at all generating squares suffice for width one, because a swap preserves the occurred set and common suffixes act deterministically.
+
+\lead{Related minimization problems.}
+Compatible covers in incompletely specified machines \cite{fsm} and graph colouring for coding with side information \cite{entropy} provide useful comparisons. Our width counts internal distinctions among prescribed equivalent histories. Combining the two views into a single input can change the optimum.
+
+\section{Amplification under a saturated budget}
+Call histories incompatible when a fresh query with equal guard views gives opposite answers. Propagate incompatibility backwards under common legal steps with equal update views. Different components cannot mask such a conflict. For a direct conflict this follows from local guards. For a propagated one, equality of joint codes would imply equality after the common step.
+
+Suppose $m$ pairwise incompatible histories, called anchors, match the least one-copy code count. Assume the empty history is an anchor. Let $\mathcal Z$ be all one-copy optimal history tables with codes named by their anchors. For a swap class $T$ let $d(z,T)$ count the codes used on it. Write
+\[
+ v=\max_{p}\min_{z\in\mathcal Z}\sum_T p_T d(z,T),\qquad
+ b_1=\min_{z\in\mathcal Z}\max_T d(z,T),
+\]
+where $p$ is a distribution on classes. These finite optimizations use only one-copy data.
+
+\begin{thm}[Amplification]
+The minimum code count for $n$ copies is $m^n$. At this budget the smallest width $B_n$ satisfies
+\[
+ s_n\le B_n\le b_1^n,\qquad
+ s_0=1,\quad s_{j+1}=\lceil v s_j\rceil.
+\]
+If every optimal one-copy table splits some class, the asymptotic number of recorded bits per copy is positive.
+\end{thm}
+\begin{proof}
+Every anchor tuple is reachable, and distinct tuples conflict. Products attain the bound. At equality each tuple names exactly one joint code, and a component sitting at an anchor forces that digit.
+
+Process components in blocks. Suppose $s$ distinct codes have been reached within one common class after processing the first $j$ components. All unused digits are the empty anchor. For each code replace the processed histories in a comparison run by the anchor tuple naming its digits. This preserves the code. While the next component runs, the others in the comparison run are frozen at anchors, so their digits cannot change. Locality and determinism give the same code sequence in the original run. Thus the next component follows some normalized one-copy table $z_i$ for each prefix code $i$. The $s$ output sets for a common choice of $T$ are disjoint in their old digits. Their total size has expectation at least $sv$ under an optimizing $p$. Some one choice attains the rounded lower bound, completing the induction. Products give the upper bound. If every table splits a class, a uniform distribution on the $q$ nonsingleton classes gives $v\ge1+1/q$. Submultiplicativity of $B_n$ gives existence of the root limit.
+\end{proof}
+
+\section{An exact observation criterion}
+Let $X$ have maximal words $b,dac,cab,cba$ and the swap $cab\sim cba$. Guards $a,b$ see all local flags, $c$ sees none and $d$ sees only the $a$ flag. Initially all updates are blind to flags. Write $A_h,B_h$ for the local views available to updates $a,b$ before they run at $h$. Different copies may have different views.
+
+\begin{thm}
+Two codes suffice to execute $X$. They also suffice for exact convergence if and only if
+\[
+ A_{cb}\ne A_d\quad\lor\quad B_{ca}\ne B_\eps\quad\lor\quad
+ (A_c\ne A_d\ \land\ B_{ca}\ne B_c).
+\]
+For $n$ copies with exactly $f$ failing this test, $R(2^n)=f$.
+\end{thm}
+\begin{proof}
+Name the root 0. The guard $c$ forces $b,d$ to 1 and $da$ to 0. The guard $d$ forces $c,cb$ to 1. Two codes are necessary. With update functions $\alpha,\beta$ this gives
+\[
+ \alpha(1,A_d)=0,\quad \beta(0,B_\eps)=1,\quad\beta(1,B_c)=1 .
+\]
+Convergence requires $\alpha(1,A_{cb})=\beta(\alpha(1,A_c),B_{ca})$. If the first two alternatives fail, both sides must be zero and the intermediate code after $ca$ must be 1. The third alternative follows.
+
+For the first alternative let $\beta$ always write 1 and $\alpha$ write 0 except at $(1,A_{cb})$, where it writes 1. For the second let $\alpha$ write 0 and let $\beta$ write 1 except at $(0,B_{ca})$, where it writes 0. If only the third holds use $\alpha=0$ except at $(1,A_c)$ and $\beta=1$ except at $(1,B_{ca})$, reversing the default at each exception. In every case $c,d$ write 1. On fresh queries enable $a$ if $c$ or $d$ has occurred, $b$ if $d$ has not occurred, $c$ at code 0 and $d$ at code 0 with $a$ absent. The blind defaults $\alpha=0,\beta=1$ are exact with width two.
+
+The empty and $d$ histories are anchors. In each failing copy every two-code table distinguishes the two orders. The block argument of Theorem 1 doubles the number of outputs for each such copy, using the very same class. Leave passing copies at the root. Independent tables give equality.
+\end{proof}
+Among the twelve directed raw flag reads exactly five work alone. Update $a$ can read $b,c$ or $d$, and $b$ can read $a$ or $c$. Arbitrary Boolean predicates may work jointly when neither works alone.
+
+\begin{table}[!htbp]
+\centering
+\caption{Codes at the ten local histories}\label{table:records0}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+
+\begin{tabular}{@{}lcccccccccc@{}}\toprule
+History&$\eps$&$b$&$d$&$da$&$dac$&$c$&$ca$&$cb$&$cab$&$cba$\\\midrule
+Blind, two codes&0&1&1&0&1&1&0&1&1&0\\
+$b$ reads $a$&0&1&1&0&1&1&0&1&0&0\\
+Blind, three codes&0&1&1&0&1&1&0&2&1&1\\\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+The final two columns measure convergence. The middle row lets $b$ write 0 when $a$ has occurred. The last row uses the implementation in Section IV.
+
+\section{Paying to eliminate every record}
+Now require width one. Let $A_n$ be the minimum code count on $n$ blind copies. A single three-code table starting at 0 uses updates
+\[
+ \alpha=(0,0,1),\quad\beta=(1,2,1),\quad
+ \gamma=\eta=(1,1,1)
+\]
+for $a,b,c,d$ in order, indexed by the old code. Use the guards in Section III. The two orders both end at 1.
+
+\begin{thm}[A background bound]
+Let $M(B)$ be the minimum width-one cost of any independent background $B$. Then
+\[
+ M(XB)\ge\lceil5M(B)/2\rceil,\qquad
+ (5/2)^n\le A_n\le3^n .
+\]
+\end{thm}
+\begin{proof}
+At a fixed local history $h$, let $V_h$ be the set of codes obtained by varying the background. Running $h$ first gives a background implementation, hence $|V_h|\ge M(B)$. Cross swaps give the same result if the background runs first. Write
+\[
+\begin{gathered}
+ E=V_\eps,\quad D=V_d,\quad F=V_{cab}=V_{cba},\\
+ U=K_{\rm set}\setminus(E\cup D),
+\end{gathered}
+\]
+where $K_{\rm set}$ denotes the full reachable code set. The fresh $c$ query separates $E$ from $D$, and $\alpha(D)$ from $D\cup\beta(E)$. For a fixed background let $x,z,t$ be the codes after local $c,cb,ca$. Then $z=\beta(x)$, $t=\alpha(x)$ and $v=\alpha(z)=\beta(t)$ is the final code. Neither $x$ nor $z$ lies in $E$, by the fresh $d$ query.
+
+For each $u\in U$ record the two candidate endpoints
+\[
+ P(u)=\alpha(u), \qquad
+ Q(u)=\begin{cases}\beta(\alpha(u))&\beta(u)\in D,\\
+ \beta(u)&\beta(u)\notin D.\end{cases}
+\]
+Complete unused inputs arbitrarily. When $z\in U$, use $P(z)$. Otherwise $z\in D$, whence $v\in\alpha(D)$ and $t\notin E$. If $t\in D$ then $x\notin D$ and $Q(x)=v$. If $t\in U$ then $\beta(t)=v\notin D$ and $Q(t)=v$. Thus $|F|\le2|U|$. Adding the two disjoint slices and the remainder proves the claim.
+\end{proof}
+The shared-start estimate gives an overhead of at least $\log_2(5/4)$ bits per copy. Article III improves the one-start lower bound to more than $\log_2(2.5627/2)$ bits, against the product upper bound $\log_2(3/2)$.
+
+\section{What finite certificates decide}
+\lead{Three copies.}
+Drop the terminal $dac$ and its incoming update, retaining the fresh $c$ answer at $da$. Keep eight classes per copy and only the $c$ queries and the $d$ queries with $a$ absent. Restricting a correct implementation gives a solution of this weaker problem. On the two-copy background, partition its 64 tuples by code, enforcing the retained guards and equal-key successors. Put a conflict edge on code blocks for a witnessed guard conflict and close backwards under common updates.
+
+An edge persists when arbitrary, possibly different, histories of an extra component are appended to its endpoints. Indeed, each old block has a unique image at each fixed extra history. A guard witness survives because it reads no extra flags. A propagated edge survives by performing its common step after the extra histories, using cross convergence and induction on edge derivation.
+
+\begin{table}[!htbp]
+\centering
+\caption{Partitional constraints and clique bounds}\label{table:records1}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+
+\begin{tabular}{@{}rrrr@{}}\toprule
+Blocks $e$ & Partitions up to renaming & Least clique $\omega$ & $e+9+\omega$\\\midrule
+9&225&9&27\\
+10&1,283&9&28\\
+11&10,556&8&28\\
+12&84,887&6&27\\\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+The two enumerators \src{concurrency/face.cpp}{face} and \src{concurrency/recheck.cpp}{recheck} find no partition below nine. Thus $A_2=9$. If three copies cost at most 26, section IV gives $|D|\ge9$ and $|U|\ge5$, so the restricted empty slice has $e\le12$. Every selected background contributes an image in $U$ by the case split in Section IV. A clique contributes distinct such images by persistence. The last column excludes 26 and proves $A_3=27$ with the product upper bound. This step relies on finite computation.
+
+\lead{From three to four.}
+The \src{concurrency/profile.md}{earlier recursion} gave $71\le A_4\le81$. Sections X--XII close this gap with a stronger two-copy test. The \src{concurrency/Sensors.lean}{sensor criterion} and \src{concurrency/Amplify.lean}{counting lemmas} have Lean checks. The \src{concurrency/results.txt}{reproduction log} includes both enumerations and an audit of all 4,096 raw read masks.
+
+\lead{What does one more bit buy?}
+With three copies, moving from three to four bits doubles capacity from 8 to 16 codes, but the worst class still has at least four records. Another two code values are needed to reach two records. Section VI proves each jump.
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tikzpicture}[x=.338cm,y=.57cm,font=\sffamily\footnotesize]
+  \draw[->,ink] (7,0)--(30,0) node[right] {$K$};
+  \draw[->,ink] (7,0)--(7,4) node[right] {Worst order record in bits};
+  \foreach \y in {0,1,2,3} {
+    \draw[ink!40] (6.86,\y)--(7,\y) node[left,xshift=-3pt,text=ink] {\y};
+    \ifnum\y>0 \draw[ink!15] (7.08,\y)--(29,\y);\fi
+  }
+  \foreach \x in {8,12,16,18,27} {
+    \draw[ink] (\x,0)--(\x,-.12) node[below] {\x};
+  }
+  \draw[teal,very thick] (8,3)--(12,3) (12,2)--(18,2) (18,1)--(27,1) (27,0)--(29,0);
+  \foreach \x/\y in {8/3,12/2,18/1,27/0} \fill[teal] (\x,\y) circle (2pt);
+  \foreach \x/\y in {12/3,18/2,27/1} \draw[teal,fill=white] (\x,\y) circle (2pt);
+  \draw[ink,dashed] (16,0)--(16,2);
+  \fill[ink] (16,2) circle (2.4pt) node[above] {4-bit budget};
+\end{tikzpicture}
+\end{adjustbox}
+\caption{The exact width curve for three independent copies.}\label{figure:records2}
+\end{figure}
+
+\section{The full three-copy curve}
+Let $Y$ have maximal words $abc,acb,bca$, with the swap after $a$ marked. Its guards and updates see no flags.
+\begin{thm}
+For three independent copies, each chosen from $X,Y$, with blind updates, the minimum width at each feasible budget is as follows.
+\begin{table}[!htbp]
+\centering
+\caption{Minimum width as a function of the code budget}\label{table:records3}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Budget & $8$--$11$ & $12$--$17$ & $18$--$26$ & $27$ or more\\
+Minimum width & $8$ & $4$ & $2$ & $1$\\\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+In particular $\min KW^\lambda=\min\{2^{1+\lambda},3\}^3$ for $\lambda\ge 0$.
+\end{thm}
+\begin{proof}
+First take three $X$ copies. Use the eight classes of section V, allowing several codes at each of the 512 tuples. Assign a type to each code in each coordinate. The pair of answers to $c$ and to $d$ with $a$ absent may be normalized to $(1,1),(0,0),(1,0)$, since a required positive answer to $d$ forces a positive answer to $c$. Call these types 0, 1 and 2. The allowed type sets in order $\eps,b,d,c,da,ca,cb,cab$ are
+\[
+ \{0\},\ \{1\},\ \{1\},\ \{1,2\},\ \{0,2\},\ \{0,1,2\},\ \{1,2\},\ \{0,1,2\}.
+\]
+Require tuples to have nonempty sets of at most $w$ compatible codes containing the initial code at the root. For each code and event choose one successor. Close the sets under every retained edge. Any genuine solution supplies these sets by reachability. Conversely any such sets bound reachable width in the relaxation, by induction on runs.
+
+Number eight codes by the distinct corners reached by firing selected $d$ events in increasing index order. Sort the remaining columns by types and tuple memberships. This only renames codes. The \src{width3/cnf.py}{encoding} at $K=17,w=3$ has 31,749 variables and 290,279 clauses. A \src{width3/rup.cpp}{separate checker} derives the empty clause by verifying each unit-propagation hint in a \src{width3/proof.py}{regenerated proof}. The same test excludes $K=11,w=7$. Section V excludes $K=26,w=1$. Direct products attain all four thresholds on the full language.
+
+To use a $Y$ controller for $X$, map $a,b,c,d$ to $c,b,a,b$, respectively. Legal words map to legal words and the marked square is reversed. Answer $c$ by the target $a$, and $d$ by the negation of target $c$ when $a$ is absent, rejecting it otherwise. The other guards use local flags. This works inside any independent background and cannot increase width. Thus the lower bounds transfer. For $Y$ itself the \src{width3/map_xy.py}{two- and three-code tables} attain the same upper bounds. Minimizing over the four entries gives the price formula.
+\end{proof}
+
+\section{Stability when memory is almost minimal}
+\begin{thm}
+For independent copies of $X$ with blind updates, put $s=(\log_2 K)/n-1$ and $r=(\log_2 W)/n$. For every sequence of exact controllers, $s\to0$ implies $r\to1$. The same holds for any mixture of $X$ and $Y$.
+\end{thm}
+The assertion concerns the largest class. No fixed interleaving distribution is required. The single-step projection in section VI transfers the bound from $X$ to mixtures. We prove the pure case using base-two entropy.
+
+\lead{An identification bound.}
+Given auxiliary data $L$, suppose the marks on eligible positions are independent with probability $u$. If $(Q,L)$ identifies a subset $S$ all of whose positions are marked, then
+\[
+ I(\text{marks};Q\mid L)\ge {\mathbb E}|S|\ell(u),\qquad
+ \ell(u)=\log_2(1/u).
+\]
+Indeed, given $(Q,L)$ the posterior is supported on an event of prior mass $u^{|S|}$, so its relative entropy from the prior is at least $|S|\ell(u)$. Average over the auxiliary data and the readout. The eligible set may depend on $L$.
+
+\lead{Experiment.}
+Complete unused guard entries arbitrarily. Write $C=G_c(q)$ and $D=G_d(q,0)$ in each coordinate. Read $\tau=0$ if $C=D=1$, $\tau=1$ if $C=0$, and $\tau=*$ otherwise. The empty history reads 0 and $d$ reads 1. At $c,cb$ only 1 or $*$ is possible. At $da$ one has $C=1$.
+
+Fix $0<p<1$ and $b=p/2$. Draw independent $J_i\in\{0,1,2\}$ with probabilities $1-p,b,b$ and an independent uniform bit vector $V^0$. The zero group supplies controls. Process each column of actions in increasing coordinate order, first initializing all positions, then processing batches 1 and 2 in turn, then finishing all positions.
+\begin{table}[!htbp]
+\centering
+\caption{The two batches of local histories}\label{table:records4}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+
+\begin{tabular}{@{}ccclcc@{}}\toprule
+$J_i$ & $V_i^0$ & Initial word & In its batch & Finish & Final word\\\midrule
+0&0&$\eps$&skip&$b$&$b$\\
+0&1&$d$&skip&$a$&$da$\\
+1 or 2&0&$\eps$&$cb$&$a$&$cba$\\
+1 or 2&1&$c$&$a$&$b$&$cab$\\\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+Write $Q_j$ for the code after batch $j$ and $Q_0$ for the initialised code. Flip the bit at each processed position to obtain $V_i^j=V_i^0\oplus{\bf1}_{1\le J_i\le j}$. Each $V^j$ is uniform and independent of $J$. Let $x_j=H(V^j\mid Q_j)/n$. The initial readout recovers $V^0$, so $x_0=0$. Also
+\[
+ I(J;Q_j\mid V^j)\le H(Q_j\mid V^j)\le n(s+x_j). \tag{1}
+\]
+Only the experimenter uses the random variables. The controller has its original interface.
+
+\section{One batch preserves near-perfect decoding}
+Write $V,Q$ for the bit vector and code just before batch $j$, and $V',Q'$ for their successors. Let $B=\{i:J_i=j\}$ and $A=\{i:0<J_i<j\}$. Put $a=(j-1)b$. Count two kinds of exceptional positions in a set $E$.
+
+\lead{Outside this batch.}
+Given $(V,B)$ and $Q$, replay the batch and flag each $i\notin B$ with $\tau_i(Q')\ne V_i$. A control would still read its bit. Each flag therefore identifies a noncontrol, with prior probability $(p-b)/(1-b)$ outside $B$.
+
+\lead{Inside this batch.}
+Flag $i\in B$ with $V_i=1$ and $C_i(Q')=0$. To bound their number, reveal $(V,A)$ instead. Every subset $S$ outside $A$ is a legal hypothetical batch. A zero bit denotes the empty word and accepts $cb$. A one bit denotes $c$ or $d$, both of which accept $a$. Starting at $Q$, replay each such batch and collect the union of all positions $i\in S$ with $V_i=1$ and resulting $C_i=0$. This contains every actual flag by taking $S=B$. Every collected position is a noncontrol, since a control at $d$ would reach $da$, forcing $C_i=1$. The prior probability outside $A$ is $(p-a)/(1-a)$.
+
+Revealing either set can only reduce the remaining conditional information in (1), by the chain rule since each is a function of $J$. Applying the identification bound twice gives, for $e=\mathbb E|E|/n$,
+\[
+ e\le(s+x_{j-1})\left(\frac{1}{\ell((p-b)/(1-b))}
+                      +\frac{1}{\ell((p-a)/(1-a))}\right). \tag{2}
+\]
+
+\lead{Stars.}
+Let $D_*=\{i\in B:\tau_i(Q')=*\}$ and $d_*=\mathbb E|D_*|/n$. Outside $E\cup D_*$ the readout equals $V'$. Indeed, a processed zero reaches $cb$ and a processed one reaches $ca$, with $C=1$ unless flagged. Deleting $E$ from all stars recovers $D_*$. Thus $Q',E$ and the bits on $E\cup D_*$ recover $V'$. For binary entropy $h$ we have $H(E)\le nh(e)$, hence $x_j\le h(e)+e+d_*$. Since $D_*$ identifies members of $B$ even given $V'$,
+\[
+\begin{gathered}
+ nd_*\ell(b)\le I(J;D_*\mid V')\\
+ {}\le I(J;Q',E\mid V')\le n(s+x_j+h(e)).
+\end{gathered}
+\]
+Eliminating $d_*$ yields
+\[
+ x_j\le \frac{(\ell(b)+1)h(e)+\ell(b)e+s}{\ell(b)-1}. \tag{3}
+\]
+The denominator is positive for both batches. For fixed $p<1$, (2) and (3) carry $s\to0$ first to $x_1\to0$ and then to $x_2\to0$. One batch alone would fail this argument at $p\ge1/2$.
+
+\section{Reading order and pricing it}
+\lead{Completing the stability proof.}
+Let $X'=V^2$ and $M_i={\bf1}_{J_i\ne0}$. Finish with $b$ at zeros of $X'$ and $a$ at ones. The vector $Y'$ of final $C$ entries is determined by $(Q_2,X')$. Each control satisfies $Y'_i=X'_i$ by the opposite answers at $b,da$. The set of errors thus identifies marked positions. For mean error $d_f$ on marked positions, (1) gives $p d_f\ell(p)\le s+x_2$.
+
+Given $M$ and the control bits, all final words are in a single swap class, even as the batch assignments change. Thus $H(Y'\mid M,X'_{M=0})\le\log_2 W$. The marked bits have conditional entropy $np$ and can be recovered from $Y'$ and the error vector, which has conditional entropy at most $np h(d_f)$. Therefore $r\ge p(1-h(d_f)).$
+For each fixed $p<1$, $d_f\to0$. Taking $p\uparrow1$ afterwards and using $r\le1+s$ proves the theorem. The decoder uses mathematical completions of stale queries, with no claim of external observability.
+
+\lead{Consequences.}
+If a fraction tending to $\theta$ of the copies of $X$ let $b$ see the local $a$ flag, freezing them at their binary anchors gives a blind slice with at most $K/2^j$ codes for $j$ such copies. For $\theta<1$ the remaining copies have vanishing normalized excess. Independent tables match the resulting minimum record rate $1-\theta$, including the trivial endpoint $\theta=1$.
+
+Write $f(\lambda)=\inf_{n,m}(1+s+\lambda r)$ over controllers on blind copies. Then $f(0)=1$ and $f'(0+)=1$. Indeed the binary product gives $f(\lambda)\le1+\lambda$. A controller within $\lambda^2$ of the infimum has $s\le\lambda+\lambda^2$, hence $r\to1$ by the uniform argument above. Now $f(\lambda)-1\ge\lambda r-\lambda^2$. The \src{stability/one.md}{single-batch calculation} also gives $f(\lambda)\ge1+\min(19,23\lambda)/1000$ and $\liminf (\log_2 K)/n>1.05$ for subexponential width.
+
+\lead{Scope.}
+History-independent concurrent objects \cite{hi} concern memory representations under progress and implementation constraints. Here a prescribed class of swaps and access to occurrence flags define the cost. The \src{stability/Stability.lean}{discrete probe lemmas} and \src{stability/bounds.py}{integer comparisons} have machine checks. The entropy argument is on paper.
+
+\section{Separation across two independent contexts}
+Use the eight-class relaxation of section V. Each table $T$ defines a diagram on its codes. At a vertex collect every required guard answer and every labelled update edge contributed by its representatives. A representation of this diagram maps its vertices into another deterministic table, preserving all the answers and edges. Several vertices may map to the same code.
+
+\lead{Persistent separation.}
+Call $i,j$ separated if every pair of representations $\phi,\psi$ of $T$ into a common table satisfies $\phi(i)\ne\psi(j)$. Write $p(T)$ for the maximum size of a set with every pair separated and $k(T)$ for the code count. To test a pair take two disjoint copies, identify $i$ in the first with $j$ in the second and merge successors of equal labels out of a common block until stable. Opposite guard answers in a block preclude the identification. Otherwise the stable quotient itself represents both copies.
+
+\begin{figure}[!htbp]
+\centering
+\begin{adjustbox}{max width=\columnwidth}
+\begin{tikzpicture}[x=1cm,y=.82cm,font=\sffamily\small]
+\node (x) at (0,1) [draw=teal,circle] {$x$};
+\draw[->,teal,thick] (x) edge[loop left] node[left] {$a$} (x);
+\node[ink] at (0,-.05) {First copy};
+\node (d) at (4,1) [draw=teal,circle] {$d$};
+\node (h) at (6,1) [draw=teal,circle] {$da$};
+\draw[->,teal,thick] (d)--node[above] {$a$} (h);
+\node[ink] at (4,-.05) {$c$ denied};
+\node[ink] at (6,-.05) {$c$ allowed};
+\draw[<->,dashed,ink] (x)--node[above] {Identify?} (d);
+\end{tikzpicture}
+\end{adjustbox}
+\caption{Local readouts used in the recovery argument. Equality would force $d$ and $da$ to agree.}\label{figure:records5}
+\end{figure}
+
+\lead{Why two copies matter.}
+If $x$ has an $a$ loop, identifying it with a code reached at $d$ would identify the latter with its own $a$ successor. Their fresh $c$ answers differ. The contradiction can occur within one of the two copies, even when a direct comparison along common paths misses it.
+
+\begin{lem}[Lifting]
+In a larger independent system, take two separated codes in the slice where the added coordinates are empty. Append arbitrary, possibly different, histories of the new coordinates to the two codes. Their images remain separated.
+\end{lem}
+\begin{proof}
+Each fixed appended history defines a map on the old codes by determinism. Local guards and convergence under cross swaps preserve all old answers and edges. Composing any two representations of the larger system with the respective maps gives representations of the old slice into a common table. Separation therefore persists. Separation within any fixed slice also holds in the larger table by restriction.
+\end{proof}
+
+\lead{A useful product inequality.}
+For $\lambda\ge0$ let $L_\lambda(B)$ minimize $k(T)+\lambda p(T)$ for a background $B$. A separated set of $j$ codes in an initial slice gives $j$ mutually separated implementations of any added system $B$. Within each implementation choose a largest separated set. Both code counts and the selected set sizes add across the $j$ implementations. Thus the whole product has $k+\lambda p\ge jL_\lambda(B)$. Section XII uses this inequality with $\lambda=2$ to avoid enumerating most pairs of axes.
+
+\section{One separated code or two outside codes}
+Add one copy of $X$ to a background. Retain $E,D,U$ from section IV, with sizes $e,d,u$. Write $p,q$ for the separation numbers of the two background diagrams at the empty history and at $d$, and $w$ for that of the whole system. Call a code strong when it is separated from all of $E\cup D$. It necessarily belongs to $U$.
+
+\begin{lem}
+At each background history the codes $x,z,t$ at $c,cb,ca$ contain a strong code or two distinct codes in $U$.
+\end{lem}
+\begin{proof}
+The fresh $d$ query separates $x,z$ from $E$. Write $z=\beta x$, $t=\alpha x$, and $v=\alpha z=\beta t$. A fresh $c$ separates $\alpha(D)$ from $D\cup\beta(E)$. Separation propagates backwards through common updates.
+
+If $t\in E$, then $v\in\beta(E)$, so $z$ separates from $D$ by the $a$ step. If $t\in D$, the same step separates $x$ from $D$. Suppose now that $t\in U$. If $x\in U$ differs from $t$, we are done. If $x=t$ the loop argument in section X separates $x$ from $D$.
+
+This leaves $x\in D$, so $t\in\alpha(D)$ separates from $D$. For $z\in D$ we have $\beta t\in\alpha(D)$, separating $t$ from $E$ by the $b$ step. If $z\in U$ equals $t$ then $t$ separates from $E$ as well. Otherwise $z,t$ are two different outside codes.
+\end{proof}
+
+\begin{prop}
+With $k=e+d+u$, every such extension satisfies $k\ge(e+p)+d,\quad k+w\ge(e+2p)+(d+2q).$
+\end{prop}
+\begin{proof}
+Use the lemma on a separated set of $p$ empty-slice codes. If $r$ have a strong witness, lifting gives $u\ge r+2(p-r)\ge p$. Next take $q$ separated codes of the $d$ slice. Their preimages in $E$ under the $d$ update are separated in the full diagram. These two sets and the $r$ strong witnesses together give $w\ge2q+r$, proving both inequalities.
+\end{proof}
+
+\lead{Adding the endpoint slice.}
+Let $f,s$ denote the size and separation number at the common endpoint. A separated set in this slice also lifts backwards to $E$. More precisely,
+\[
+\begin{gathered}
+ u\ge\max(p,\lceil f/2\rceil),\\
+ w\ge q+\max(p,q,s)+\max(0,2p-u,p+f-2u).
+\end{gathered}
+\]
+For the last term, each of the $p-r$ backgrounds with no strong witness uses two distinct recovery slots from section IV. Indeed $t\in U$. When $z\in D$, we have $x\in U$, $x\ne t$, and $Q(x)=Q(t)=v$. When $z\in U$, we have $v\notin D$ (otherwise $z$ is strong), so $P(z)=Q(t)=v$. The $p$ endpoints are distinct. Each of the $f$ endpoints uses at least one slot, so $2u\ge f+p-r$.
+
+\section{Four copies cost exactly 81 codes}
+Let $a_n,b_n,c_n$ minimize $k,k+p(T),k+2p(T)$ respectively over $n$-copy tables in the relaxation. Section XI gives $a_{n+1}\ge a_n+b_n,\quad b_{n+1}\ge2c_n .$
+The empty diagram with one reachable code gives $(a_0,b_0,c_0)=(1,2,3)$. At one copy $p(T)\ge2$ by the two anchors. The first finite check below gives $p(T)\ge3$ when $k\le4$, so $c_1\ge9$. The key finite inequality is $c_2\ge27$.
+
+\begin{table}[!htbp]
+\centering
+\caption{One-copy partitions by code count}\label{table:records6}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+One-copy code count &3&4&5&6&7&8\\\midrule
+Valid partitions &15&111&174&90&17&1\\
+Without a separated triple &0&0&8&20&9&1\\\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+For two copies, first hold each coordinate empty in turn. If either resulting axis has three separated codes, then running the other coordinate from each gives three mutually separated one-copy systems. Their $k+2p$ values add to at least 27. Otherwise only $38\cdot39/2=741$ unordered axis pairs remain.
+
+The full table factors through the product of its two axes. Equality at one axis persists on appending any fixed history of the other, and cross swaps let us apply this in both directions. Thus one can enumerate quotients of these grids, enforcing both original axis partitions. Since $k\ge9$ and the four anchor pairs give $p(T)\ge4$, a counterexample lies in one of five rectangles. The \src{lift/grids.cpp}{first search} and \src{lift/second.cpp}{independent search} exclude them all.
+
+\begin{table}[!htbp]
+\centering
+\caption{Upper bounds across the retention cuts}\label{table:records7}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{adjustbox}{max width=\columnwidth}
+
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+Upper bound on $p(T)$&8&7&6&5&4\\
+Upper bound on $k$&10&12&14&16&18\\\midrule
+Nodes, search I&6,715&20,992&62,477&128,687&660,131\\
+Nodes, search II&6,960&23,093&89,328&166,912&501,889\\\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+It follows that $b_1,b_2,b_3$ are at least $6,18,54$, so $a_4\ge81$. The full product achieves equality. The \src{lift/verify.py}{checks} include a positive instance with 14 codes and separation number 8. \src{lift/Lift.lean}{Lean} checks the lifting and local lemmas and the arithmetic, with the finite search facts as hypotheses. A \src{lift/five.md}{further calculation} gives $223\le A_5\le243$.
+
+\section{Mixing synchronising and independent components}
+Let $Z$ have maximal words $b,dab,dba,dbc,dc$, the one square $dab\sim dba$ and no flag reads. Its \src{translation/separation.md}{extended bundle, CSP and process algebra presentations} induce this same contract. For example, synchronise on $c,d$ a component with maximal words $da,dc$ over $a,c,d$ and a component with maximal words $b,dbc,dc$ over $b,c,d$. Only $a,b$ after $d$ are independent.
+
+\begin{thm}
+Any product of $i$ factors from $X,Y$ and $j$ copies of $Z$, with $i+j\le4$, costs exactly $3^i4^j$ codes at width one.
+\end{thm}
+\begin{proof}
+Reduce $Y$ to the lower bound for $X$ as before. In a $Z$ extension let $E,D,C$ be the code sets at $\eps,d,dc$, pairwise separated by queries $c,b$. Let $U$ be the remaining codes. Write $A=\alpha(D)$, $B=\beta(E)$ and $T=\beta(D)$. Fresh queries separate $A$ from $D,C$, separate $B$ from $E,D,T$ and separate $T$ from $E,C,A$.
+
+Fix a background and take $x,t$ at $da,db$ with $f=\beta x=\alpha t$. A strong code separates from all three anchors. If $x\in E,t\in D$, then $f\in A\cap B$ is strong. If $x\in E,t\in U$, then $f\in B$. Either $f\in C$ makes $t$ strong by the $a$ step, or $f,t$ are distinct outside codes. If $x\in U,t\in D$, then $f\in A$. Now $f\in E$ makes $x$ strong by the $b$ step. For $f\in U$, equality $x=f$ makes $x$ strong by the loop argument applied to $b$ at $E$. Finally if both $x,t$ lie outside, they differ by the $c$ query.
+
+Write $e,d,c,u$ for cardinalities, $p\le q\le s$ for separation numbers along $E,D,C$ and $w$ for that of the full table. As in section XI, $r$ strong witnesses among $p$ separated backgrounds give $u\ge2p-r\ge p$. Taking $s$ separated codes in $C$ and successive preimages gives $w\ge3s+r$. Thus $k\ge(e+p)+d+c,\quad k+w\ge(e+2p)+(d+q)+(c+2s).$
+Using section XII's three minima $a,b,c$ on backgrounds, adjoining a factor with $m=2$ or $3$ anchors gives $a'\ge b+(m-1)a$, $b'\ge2c+(m-2)b$. For each single factor these minima are at least $(1,2,3)$ times its cost $m+1$. For $Z$, only 7 of 70 partitions lack a separated quadruple and they cost at least six. For $ZZ$, the \src{lift/mixed.md}{two searches} on the 28 remaining axis pairs exclude $k\le47-2h,\ w\le h$ for $9\le h\le15$. Hence $c\ge48$ there.
+
+The two recurrences give the product bound for $a,b/2$ on each pair and $a$ on each triple. Every triple contains a homogeneous pair after reduction. Use it as the background with $c$ at least three times its product cost. This gives the triple bound for $b/2$, hence the four-factor bound for $a$. Full tables attain equality by \src{lift/witness.py}{direct products}.
+\end{proof}
+
+\lead{Concrete difference.}
+With both $Z$ squares, $XYZZ$ costs 144 codes. Dropping those squares leaves the same visible transitions and costs 81 by the three anchors in each such component and the nine-code bound for $XY$. This changes the minimum fixed register width from eight bits to seven.
+
+\section{Which factors can be removed from every budget?}
+Let $K_w(H)$ be the least code count at width at most $w$. Put an edge between two histories of $S$ for a direct query conflict, or whenever a common legal step with equal update views leads to an edge. Take the least such relation $G_S$. No convergence assumption is used. A nonnegative weight on its vertices is feasible when every independent set has weight at most one.
+
+\begin{prop}
+If $S$ has a feasible weight of total mass $s$ and a width-one implementation using $s$ codes, then for every independent $H$ and every $w\ge1$, $K_w(SH)=sK_w(H).$
+Every spectral point for the contextual price $\min K W^\lambda$ takes the value $s$ on $S$, as does every point for strict convergence.
+\end{prop}
+\begin{proof}
+For each history $x$ of $S$, run $x$ first, then run $H$. The resulting set $D_x$ of codes implements $H$ at width at most $w$, since a class of background histories stays in one joint class. Hence $|D_x|\ge K_w(H)$. Two adjacent histories of $S$ have disjoint sets even if the background histories differ. This follows by induction from local guard and update views. Thus each code occurs on a set of histories of total weight at most one. Summing $|D_x|$ with these weights gives the lower bound. The product with the width-one table attains it.
+
+Minimising over $w$ also multiplies the price by $s$ in every independent context, including any further product. This identifies $S$ in the cost preorder with a formal sum of $s$ units. Normalisation and additivity give the spectral statement.
+\end{proof}
+
+\lead{Arbitrarily many components.}
+Forget the local square of $Z$ to obtain $Z_0$. The three anchors have unit weight each, and the three-code table in the \src{translation/separation.md}{worked example} has width one for $Z_0$. Similarly $X_0,Y_0$ cost two each, with two incompatible prefixes. If a system contains $i$ marked $X,Y$ factors and $j$ marked $Z$ factors, plus $r$ unmarked $X,Y$ and $s$ unmarked $Z$, then $K_1=2^r3^s\,3^i4^j\quad(i+j\le4).$
+There is no limit on $r,s$. Each forgotten square leaves the ordinary visible transitions intact. Synchronising with another process is outside the independent-product hypothesis.
+
+\begin{thebibliography}{9}\small
+\bibitem{fsm} H. Higuchi and Y. Matsunaga. \href{https://www.cs.york.ac.uk/rts/docs/SIGDA-Compendium-1994-2004/papers/1996/dac96/pdffiles/30_3.pdf}{A fast state reduction algorithm for incompletely specified finite state machines}. DAC, 1996.
+\bibitem{entropy} J. Cardinal, S. Fiorini and G. Joret. \href{https://gjoret.be/papers/entropy-coloring.pdf}{Minimum entropy coloring}. J. Comb. Optim., 2008.
+\bibitem{hi} H. Attiya, M. Bender, M. Farach-Colton, R. Oshman and N. Schiller. \href{https://doi.org/10.1145/3662158.3662814}{History-Independent Concurrent Objects}. PODC, 2024.
+\end{thebibliography}
+
+\distributionpage
+\end{document}
