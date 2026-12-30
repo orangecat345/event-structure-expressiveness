@@ -49,18 +49,35 @@ def lean():
     default = Path.home()/'.cache/guard-lean/lean-4.34.1-windows/bin/lean.exe'
     exe = os.getenv('LEAN') or (str(default) if default.exists() else shutil.which('lean'))
     require(exe and '4.34.1' in subprocess.check_output([exe,'--version']).decode(), 'set LEAN to Lean 4.34.1')
-    file = 'ControllerAudit.lean'
+    expected = {
+        'ControllerAudit': ["least","sound","complete","budget","one_code","fold_frontier","functional","recode_ne"],
+        'ControllerProduct': ["max_certificate","together","left","right","max_product","projections","interleave","reach_product","rewrite_iff"],
+        'ControllerDiamond': ["exact_product","exact_repeat","used_repeat","correct_repeat","same_max_repeat","whole","max_exact","diagonal","narrow","wide","separation"],
+        'ControllerPacking': ["same_reach","test_distinct","same_plant_product","same_plant_repeat","packing_lower","packing_product","packing_repeat"],
+        'ControllerOptimal': ["invariant","used","unique_test","pack","greatest","width_one","width_two","minimum","common_contract","optimal_separation"],
+        'ControllerResidual': ["same_plant","map_step","factor","image_iff","collapse","strict","from_reports"],
+        'ControllerExtra': ["recover_all","direct_ok","visit","nine","extra_width","attainment","extra_minimum"],
+    }
     with TemporaryDirectory() as folder:
-        src = HERE/file
-        shutil.copyfile(src,Path(folder)/file)
         env = {**os.environ, 'LEAN_PATH':folder}
-        r = subprocess.run([exe,'-o','ControllerAudit.olean',file],cwd=folder,capture_output=True,env=env,timeout=180)
-        log = (r.stdout+r.stderr).decode('utf8')
-        require(r.returncode==0 and not re.search('sorry|warning|error',log,re.I),log)
-        expected = {'least','sound','complete','budget','one_code','fold_frontier','functional','recode_ne'}
-        found = set(re.findall(r"'ControllerAudit[.](\w+)' (?:does not depend on any axioms|depends on axioms: \[propext\])",log))
-        require(found==expected,log)
-        print(log, end='', flush=True)
+        for module,names in expected.items():
+            file = module+'.lean'
+            shutil.copyfile(HERE/file,Path(folder)/file)
+            r = subprocess.run([exe,'-o',module+'.olean',file],cwd=folder,capture_output=True,
+                               env=env,timeout=180)
+            log = (r.stdout+r.stderr).decode('utf8')
+            require(r.returncode==0 and not re.search('sorry|warning|error',log,re.I),log)
+            found = []
+            for line in log.splitlines():
+                hit = re.fullmatch(r"'ControllerAudit[.](?:\w+[.])*(\w+)' (?:does not depend on any axioms|depends on axioms: \[(.*?)\])",line)
+                if not hit:
+                    raise ValueError(line)
+                found.append(hit[1])
+                if hit[2]:
+                    require(set(hit[2].split(', '))<={'propext','Quot.sound','Classical.choice'},line)
+            require(found==names,log)
+            print(log, end='', flush=True)
+    print('PASS Lean',len(expected),'modules',sum(map(len,expected.values())),'declarations',flush=True)
 
 
 def main():
@@ -72,7 +89,7 @@ def main():
     interfaces()
     env = {**os.environ, 'PYTHONUTF8':'1'}
     env.pop('PYTHONPATH',None)
-    for name in ('design','faults','batch_audit','horizon_test'):
+    for name in ('design','faults','batch_audit','horizon_test','relations','nine'):
         subprocess.run([sys.executable,'-B','-u',name+'.py','--check'],cwd=HERE,env=env,check=True)
     if not opt.python_only:
         lean()

@@ -2,6 +2,8 @@
 
 [English overview](#english-overview) · [阶段结论](第九阶段/事件结构谱分类/合成算术上同调/阶段结论.md) · [证明与实验索引](第九阶段/事件结构谱分类/合成算术上同调/README.md) · [复核总表](第九阶段/事件结构谱分类/合成算术上同调/总复核.md) · [许可 MITNC-1.0](../LICENSE)
 
+**[存储最优、最大符合关系相同，记录宽度仍能相差多少？](optimal.md)**　同一个九切面合同，两族实现都只用 $8^q$ 个码，记录宽度分别为 1 与 $2^q$。[Lean 主例](ControllerOptimal.lean) · [五事件小表](evidence/nine.json)
+
 **[设计实验　验证时每个切面可以只留一条历史吗？](design.md)**　[运行检查器](audit.py) · [证书宽度定理](ControllerAudit.lean) · [31,512 次单处替换](evidence/faults.json) · [第 17 步反例](evidence/horizon.json)。这组新增结果单独用 `python -B controllers/verify_design.py` 重放。
 
 ## 先看设计问题
@@ -40,7 +42,7 @@ python -B controllers/replay.py --full
 
 ## English overview
 
-[Design audit](design.md#summary) · [Direct certificate theorem](ControllerAudit.lean) · Run `python -B controllers/verify_design.py` to check the new results separately.
+[Optimal separation](optimal.md#english-summary) · [Design audit](design.md#summary) · [Direct certificate theorem](ControllerAudit.lean) · Run `python -B controllers/verify_design.py` to check the new results separately.
 
 The unit of cost is a reachable controller code. With legal named inputs, no free cut sensor, and only registration and publication permissions as outputs, one cyclic example admits 50 codes with history and needs 52 with one code per cut. For three copies under 17 bits the minimum number of codes permitted at the same cut is exactly three. The exact cost under that width cap remains open.
 

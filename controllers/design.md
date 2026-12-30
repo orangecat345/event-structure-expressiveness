@@ -1,6 +1,6 @@
 # 验证一个控制器时，每个切面可以只留一条历史吗？
 
-[总览](README.md) · [循环合同](第九阶段/事件结构谱分类/合成算术上同调/循环接口/README.md) · [Lean 证明](ControllerAudit.lean) · [检查器](audit.py) · [复核入口](verify_design.py)
+[总览](README.md) · [最优实现的指数分离](optimal.md) · [循环合同](第九阶段/事件结构谱分类/合成算术上同调/循环接口/README.md) · [Lean 证明](ControllerAudit.lean) · [检查器](audit.py) · [复核入口](verify_design.py)
 
 **最直接的使用建议**　用切面生成规格。检查候选时先保留“切面、实现码”对。只有在证明了合并所需的条件之后，才压缩检查关系。判定某个实现能不能用一个码代表每个切面，要查从复位实际可达的关系。任取一个包含初态的最大模拟关系再数行，会把不可达的组合也算进去。
 
@@ -100,7 +100,7 @@ python -B controllers/verify_design.py
 
 `audit.py --input file.json` 可以检查相同固定接口下的其他确定表。JSON 顶层给出 `actions`、`start`、`table`。动作按第 3 节的正序，`start` 是整数行号。每行 `out` 依次给出三位登记许可掩码、发布许可位和两个固定为零的扩展字段。`next` 有 12 个后继行号，可用 `null` 表示未定义。只有合法输入会产生实现义务。`--certificate` 按 `[登记掩码, 待归还掩码, 码]` 导出最小关系。用 `--max-width 1` 可额外要求同切面同码。退出码 0 为通过，1 为行为失败，2 为检查未完成，3 为行为通过但记录超限，4 为输入或预算无效。完整输入例子在[冻结记录](第九阶段/事件结构谱分类/合成算术上同调/循环接口/verified.json) 的 `smoke.examples.history.test.machine` 字段。
 
-`verify_design.py` 默认复算本页的两个读表实验、变异检查及有限边界试验，并在空目录用 Lean 4.34.1 重编 8 条声明。`--python-only` 跳过 Lean。本组独立于此前的 32 组。具体输入提取、计数和有限表仍由程序核对。
+`verify_design.py` 默认复算本页的读表实验、变异检查、有限边界试验及[最优分离](optimal.md)的案例，并在空目录用 Lean 4.34.1 重编 7 个模块，检查 59 条声明。`--python-only` 跳过 Lean。本组独立于此前的 32 组。具体输入提取、计数和有限表仍由程序核对。
 
 ## Summary
 

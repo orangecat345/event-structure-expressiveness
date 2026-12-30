@@ -10,7 +10,7 @@
 
 ## 循环控制与结构子选择
 
-[验证时可以合并哪些历史](controllers/design.md) · [Lean 证书宽度定理](controllers/ControllerAudit.lean) · [研究结果与复核入口](controllers/README.md) · [32 组复核](controllers/第九阶段/事件结构谱分类/合成算术上同调/总复核.md)。给定循环许可合同，允许历史与强制同切面同码的代价分别为 50、52 码。三份共用 17 位时，同切面至少需要容纳三种内部码，且三种足够。公开版通过两份导出表独立核对有限模型。
+[同价最优实现的记录宽度能否相差指数倍](controllers/optimal.md) · [验证时可以合并哪些历史](controllers/design.md) · [Lean 证书宽度定理](controllers/ControllerAudit.lean) · [研究结果与复核入口](controllers/README.md) · [32 组复核](controllers/第九阶段/事件结构谱分类/合成算术上同调/总复核.md)。给定循环许可合同，允许历史与强制同切面同码的代价分别为 50、52 码。三份共用 17 位时，同切面至少需要容纳三种内部码，且三种足够。公开版通过两份导出表独立核对有限模型。
 
 ## 英文研究稿
 
