@@ -1,0 +1,1726 @@
+{
+  "extended": {
+    "charts": {
+      "expanded": {
+        "43": 12,
+        "44": 3540
+      },
+      "orbits": 636
+    },
+    "controllers": [
+      {
+        "bytes": 375109,
+        "cuts": 20123648,
+        "defined_slots": 2482682,
+        "edges": 254713248,
+        "hash": "91dd6088e3914c7780cb69fffab93d7671d8a55e5cb9663821a6f67c54c025a3",
+        "labels": 134056,
+        "pair": {
+          "codes": 2578,
+          "edges": 625456,
+          "pairs": 79952,
+          "rows": 73984,
+          "width": {
+            "1": 68016,
+            "2": 5968
+          }
+        },
+        "shift": 0,
+        "solo": {
+          "codes": 52,
+          "edges": 1058,
+          "pairs": 272,
+          "rows": 272,
+          "width": {
+            "1": 272
+          }
+        },
+        "start": 0,
+        "states": 21746944,
+        "table_slots": 4826016,
+        "width": {
+          "1": 18500352,
+          "2": 1623296
+        }
+      },
+      {
+        "bytes": 375109,
+        "cuts": 20123648,
+        "defined_slots": 2482682,
+        "edges": 254713248,
+        "hash": "61c1b16ab11d60e90dd6dc355aadd171d0c37e916a742dbc26baee004b621711",
+        "labels": 134056,
+        "pair": {
+          "codes": 2578,
+          "edges": 625456,
+          "pairs": 79952,
+          "rows": 73984,
+          "width": {
+            "1": 68016,
+            "2": 5968
+          }
+        },
+        "shift": 1,
+        "solo": {
+          "codes": 52,
+          "edges": 1058,
+          "pairs": 272,
+          "rows": 272,
+          "width": {
+            "1": 272
+          }
+        },
+        "start": 0,
+        "states": 21746944,
+        "table_slots": 4826016,
+        "width": {
+          "1": 18500352,
+          "2": 1623296
+        }
+      }
+    ],
+    "independent": {
+      "kept": [
+        4,
+        7,
+        10,
+        14,
+        17,
+        20,
+        23,
+        27,
+        31,
+        35,
+        39,
+        43,
+        47,
+        56,
+        67,
+        78,
+        87,
+        94,
+        102,
+        106,
+        110,
+        126,
+        130,
+        150,
+        190,
+        218,
+        222,
+        226,
+        229,
+        232,
+        284,
+        288,
+        294,
+        305,
+        317,
+        329,
+        343,
+        347,
+        351,
+        359,
+        367,
+        383,
+        391,
+        395,
+        399,
+        406,
+        412,
+        427,
+        439,
+        463,
+        472,
+        481,
+        499,
+        541,
+        544,
+        556
+      ],
+      "physical": 65536,
+      "variants": [
+        [
+          439,
+          4
+        ],
+        [
+          481,
+          1
+        ],
+        [
+          541,
+          39
+        ],
+        [
+          544,
+          28
+        ],
+        [
+          556,
+          13
+        ]
+      ]
+    },
+    "proof": {
+      "checked": [
+        "Python RUP",
+        "Lean LRAT"
+      ],
+      "clauses": 46675,
+      "cnf": "7dfb28117d22a27fd11d5c93500c3e6a495e94c4a254aaefd94af9c382ed2876",
+      "name": "centre",
+      "steps": 92045,
+      "variables": 9924
+    },
+    "propagation": {
+      "excluded": {
+        "clash": 134,
+        "motion": 439,
+        "none": 4
+      },
+      "expanded": {
+        "all": 276,
+        "restricted": 24
+      },
+      "kept": [
+        [
+          4,
+          3,
+          4,
+          1
+        ],
+        [
+          7,
+          3,
+          4,
+          1
+        ],
+        [
+          10,
+          6,
+          4,
+          1
+        ],
+        [
+          14,
+          3,
+          3,
+          1
+        ],
+        [
+          17,
+          3,
+          3,
+          1
+        ],
+        [
+          20,
+          3,
+          3,
+          1
+        ],
+        [
+          23,
+          6,
+          4,
+          1
+        ],
+        [
+          27,
+          6,
+          4,
+          1
+        ],
+        [
+          31,
+          6,
+          4,
+          1
+        ],
+        [
+          35,
+          6,
+          3,
+          1
+        ],
+        [
+          39,
+          6,
+          3,
+          1
+        ],
+        [
+          43,
+          6,
+          3,
+          1
+        ],
+        [
+          47,
+          3,
+          3,
+          1
+        ],
+        [
+          56,
+          3,
+          3,
+          1
+        ],
+        [
+          67,
+          3,
+          3,
+          1
+        ],
+        [
+          78,
+          3,
+          3,
+          1
+        ],
+        [
+          87,
+          3,
+          3,
+          1
+        ],
+        [
+          94,
+          6,
+          4,
+          1
+        ],
+        [
+          102,
+          6,
+          3,
+          1
+        ],
+        [
+          106,
+          6,
+          3,
+          1
+        ],
+        [
+          110,
+          6,
+          3,
+          1
+        ],
+        [
+          126,
+          6,
+          4,
+          1
+        ],
+        [
+          130,
+          6,
+          4,
+          1
+        ],
+        [
+          150,
+          6,
+          3,
+          1
+        ],
+        [
+          190,
+          6,
+          3,
+          1
+        ],
+        [
+          218,
+          6,
+          3,
+          1
+        ],
+        [
+          222,
+          6,
+          3,
+          1
+        ],
+        [
+          226,
+          3,
+          4,
+          1
+        ],
+        [
+          229,
+          3,
+          4,
+          1
+        ],
+        [
+          232,
+          6,
+          4,
+          1
+        ],
+        [
+          284,
+          6,
+          3,
+          1
+        ],
+        [
+          288,
+          3,
+          4,
+          1
+        ],
+        [
+          294,
+          3,
+          3,
+          1
+        ],
+        [
+          305,
+          6,
+          4,
+          1
+        ],
+        [
+          317,
+          6,
+          4,
+          1
+        ],
+        [
+          329,
+          6,
+          4,
+          1
+        ],
+        [
+          343,
+          6,
+          4,
+          1
+        ],
+        [
+          347,
+          6,
+          4,
+          1
+        ],
+        [
+          351,
+          6,
+          3,
+          1
+        ],
+        [
+          359,
+          6,
+          3,
+          1
+        ],
+        [
+          367,
+          6,
+          3,
+          1
+        ],
+        [
+          383,
+          6,
+          3,
+          1
+        ],
+        [
+          391,
+          6,
+          3,
+          1
+        ],
+        [
+          395,
+          6,
+          3,
+          1
+        ],
+        [
+          399,
+          6,
+          3,
+          1
+        ],
+        [
+          406,
+          3,
+          4,
+          1
+        ],
+        [
+          412,
+          3,
+          3,
+          1
+        ],
+        [
+          427,
+          6,
+          3,
+          1
+        ],
+        [
+          439,
+          6,
+          3,
+          0
+        ],
+        [
+          463,
+          6,
+          3,
+          1
+        ],
+        [
+          472,
+          3,
+          3,
+          1
+        ],
+        [
+          481,
+          3,
+          3,
+          0
+        ],
+        [
+          499,
+          3,
+          3,
+          1
+        ],
+        [
+          541,
+          6,
+          4,
+          0
+        ],
+        [
+          544,
+          3,
+          4,
+          0
+        ],
+        [
+          556,
+          6,
+          4,
+          0
+        ]
+      ],
+      "restricted": {
+        "439": {
+          "accepted": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "failed": {},
+          "slack": [
+            [
+              "0212/1201",
+              59
+            ],
+            [
+              "1201/2120",
+              236
+            ]
+          ]
+        },
+        "481": {
+          "accepted": [
+            0
+          ],
+          "failed": {},
+          "slack": []
+        },
+        "541": {
+          "accepted": [
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            73,
+            75,
+            77,
+            79,
+            86,
+            87,
+            95,
+            97,
+            99,
+            101,
+            103,
+            105,
+            107,
+            109,
+            111,
+            119,
+            127,
+            191,
+            197,
+            199,
+            205,
+            207,
+            215,
+            223,
+            229,
+            231,
+            237,
+            239,
+            247,
+            255
+          ],
+          "failed": {
+            "missing": 64,
+            "step": 153
+          },
+          "slack": [
+            [
+              "1102/2021",
+              198
+            ],
+            [
+              "1102/2021",
+              201
+            ],
+            [
+              "1102/2021",
+              202
+            ],
+            [
+              "1202",
+              123
+            ],
+            [
+              "1202",
+              183
+            ],
+            [
+              "1202",
+              187
+            ],
+            [
+              "2121",
+              187
+            ],
+            [
+              "2121",
+              206
+            ]
+          ]
+        },
+        "544": {
+          "accepted": [
+            30,
+            48,
+            50,
+            52,
+            54,
+            56,
+            58,
+            60,
+            62,
+            78,
+            94,
+            96,
+            97,
+            98,
+            100,
+            102,
+            104,
+            106,
+            108,
+            110,
+            112,
+            114,
+            116,
+            118,
+            120,
+            122,
+            124,
+            126
+          ],
+          "failed": {
+            "clash": 35,
+            "missing": 56,
+            "step": 9
+          },
+          "slack": [
+            [
+              "1222",
+              2
+            ],
+            [
+              "1222",
+              111
+            ],
+            [
+              "1222",
+              159
+            ],
+            [
+              "1222",
+              175
+            ],
+            [
+              "1222",
+              254
+            ],
+            [
+              "2211",
+              175
+            ],
+            [
+              "2211",
+              254
+            ]
+          ]
+        },
+        "556": {
+          "accepted": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            13,
+            14,
+            15,
+            26,
+            30,
+            31
+          ],
+          "failed": {
+            "step": 19
+          },
+          "slack": [
+            [
+              "1220",
+              231
+            ],
+            [
+              "2012",
+              54
+            ],
+            [
+              "2012",
+              57
+            ],
+            [
+              "2012",
+              58
+            ],
+            [
+              "2112",
+              62
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "extended_sha256": "6f5efaac7e9a17ff4f441a22fcb2c6c0fdf4ede7c17c38da11cf222d5459e798",
+  "inputs": {
+    "事件结构谱分类/合成算术上同调/ChartLRAT.lean": "94cbde89322b9dad20d4fa860ba8851edea4b9c33033564d4ed45df9bb79d9e2",
+    "事件结构谱分类/合成算术上同调/basis.py": "8d45634a26c584f6ec005466359568a230ed439197c40954dcb5b904773bf651",
+    "事件结构谱分类/合成算术上同调/erase.py": "4a5e883623a721a3897c1c6e7f844c5592afd8a6c4ff45b71eb1cbc98a7e11cf",
+    "事件结构谱分类/合成算术上同调/order.py": "8757e0464eff1b46d9eb56e449221ce7c94b4c3ecdc078c3b401beed62092eb1",
+    "事件结构谱分类/合成算术上同调/returns.py": "1bffd8f180b40d08ed0c9793d5bb5acd74fa943e22c0e970f7da13760d2eb41f",
+    "事件结构谱分类/合成算术上同调/三份两码/diagonal46.py": "038895006821187a154f68afa60b884d2ccc653e32ab0739f06fb25b80070483",
+    "事件结构谱分类/合成算术上同调/三份两码/planes.py": "2356b9d76abc0b1f1ba26199b69f89d4cf4dc02cb5d59cbbab359c9ac6e5431a",
+    "事件结构谱分类/合成算术上同调/三份两码/verified.json": "38085c561b9c4b2f4b526005b6c103704a232b0f8cfb0be501e852a770521b99",
+    "事件结构谱分类/合成算术上同调/两份两码/layout.py": "da204e72bd58407668caab4fb5a404bef34aeea2528c17bce1e042b3ea53eded",
+    "事件结构谱分类/合成算术上同调/两份两码/partners.py": "667cefa06ecd8118cd086780eb37868982a8171581e2e3a707ad5b753d350c40",
+    "事件结构谱分类/合成算术上同调/两份两码/verified.json": "9a2796ef402c1608c8a0dda30d33117983c0eff7b30f4839375e069944f63a91",
+    "事件结构谱分类/合成算术上同调/两码与截面/directed.py": "9f64401d1dd4812a5aa23c0e68bb53f146b5d3015d3907475781258aadbee291",
+    "事件结构谱分类/合成算术上同调/两码与截面/front.py": "fe63a4ea6fab8b4fd8bcd27b51534d0a1d2935e2f7d6d1da59621e7e586f162d",
+    "事件结构谱分类/合成算术上同调/两码与截面/verified.json": "4d0d3db5f3af08303353390e2a219085592251bf96cd968b57e4d692dc8094f5",
+    "事件结构谱分类/合成算术上同调/五十二类与三轴/anchors.py": "643953ec92f2f5fd7d95329d33b43a92663b47aabe1e834fab584d83de8a88d9",
+    "事件结构谱分类/合成算术上同调/五十二类与三轴/catalogue.py": "c8ab4de8c43d165bf069b3af9d7e9784bd48d26ee8ffa555ef97b27e9609b70c",
+    "事件结构谱分类/合成算术上同调/五十二类与三轴/verified.json": "5ba33fa4465dc1b9b418cab970b298399f79399e08999363cb4470ba8bd74873",
+    "事件结构谱分类/合成算术上同调/全表与共同归还/FinalBranch.lean": "dca6db6f2ab93cfc7c57dfb9ca4cba874d2912028ec91587145ad9bf2a4cab90",
+    "事件结构谱分类/合成算术上同调/全表与共同归还/NamedFibre.lean": "3493689ca21df9fdaf91643eea69f96aa632d6f5a4336d30427d257a284764cd",
+    "事件结构谱分类/合成算术上同调/全表与共同归还/ProductMachine.lean": "8e7a56619c14f67f7cf98fbfd57ff5822b2c55fa2084aa36db1db3bcbcc8c87e",
+    "事件结构谱分类/合成算术上同调/全表与共同归还/centre.lrat.xz": "3a2dd2db4cdc677550e756354d294f0393b841c200cb17897cb49ab818414261",
+    "事件结构谱分类/合成算术上同调/全表与共同归还/centre.py": "4ab8ea5362858745deb627d806ca89d85ff6659482672c087ff23aef60423525",
+    "事件结构谱分类/合成算术上同调/全表与共同归还/charts.txt": "09cc9e9c5d56efae6a1c32660d56ec75ae3b37b07e43df54d3524c2927266f72",
+    "事件结构谱分类/合成算术上同调/全表与共同归还/labelled.py": "fc2fcde42fd17b068e21b4d214878b16ccbfd3502d7c343a0008f8f168ee5503",
+    "事件结构谱分类/合成算术上同调/全表与共同归还/routes.py": "e4c6e7f2c9479f88185e9a5df24fd918ac9953002fad123010a54c1dfeff29db",
+    "事件结构谱分类/合成算术上同调/全表与共同归还/shadow.py": "da4291ddbcaaab51494a26cc83ea099c816642214535bf0a0897b88a2fe69cba",
+    "事件结构谱分类/合成算术上同调/全表与共同归还/upper.py": "473fb2ff72e824b24ee21c20302b3876fcadffa64784bfa0d8bd3bc8619ac45b",
+    "事件结构谱分类/合成算术上同调/全表与共同归还/verify.py": "f5e58485a2fa8003b7c7009f05528a4bb998611376b0079587eac75ccc62d5c4",
+    "事件结构谱分类/合成算术上同调/回程与记忆/certificate.py": "ab16840436c1bb87d7e55ff06ccb41f15d1898eeedbed09ef83e8fcafc50f201",
+    "事件结构谱分类/合成算术上同调/回程与记忆/cycle.py": "858505c71f4f752ef028a6ba6bdc8b3bdceb22b6d7b5daa8eabea9a5aadf9042",
+    "事件结构谱分类/合成算术上同调/最后一条保留轴/verified.json": "577018a580ef8ab00178b32dc39beb43a624abe993d905808c4c6ce034cc1843",
+    "事件结构谱分类/合成算术上同调/真实分叉/cones.py": "245e431502656389f928eee1908812a06b96c16fd63c26d28725b674d986adf8",
+    "事件结构谱分类/合成算术上同调/真实分叉/packing.py": "97e15ed00eac6e50996ee80a9d368701c671132c0a69bdff1e85b1dab2db746c",
+    "事件结构谱分类/合成算术上同调/真实分叉/verified.json": "d250f0a66cd165f992b464ac6fb1421e8f352416af7f739ffdc51743ec13a486",
+    "事件结构谱分类/合成算术上同调/联合划分/verified.json": "6517a1eb16292f5afc6e27ca8df24b2975a83d289226fbd3d6d0c3a7a8eb0f10"
+  },
+  "lean": {
+    "axioms": {
+      "FinalBranch": {
+        "Spectrum.History.Counter.AllSeen.bits": [],
+        "Spectrum.History.Counter.AllSeen.bothTags": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.AllSeen.commonTags": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.AllSeen.exactLower": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.AllSeen.fiveRoutes": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.AllSeen.isolatedCharge": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.AllSeen.manyRoutes": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.AllSeen.outsideChart": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.AllSeen.productOptimum": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.AllSeen.sectionCharge": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.AllSeen.unpricedSide": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "NamedFibre": {
+        "Spectrum.History.Counter.AllSeen.closeStep": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.AllSeen.forceOwner": [],
+        "Spectrum.History.Counter.AllSeen.forcedImage": [],
+        "Spectrum.History.Counter.AllSeen.noAdmissibleImage": [],
+        "Spectrum.History.Counter.AllSeen.someOwner": [],
+        "Spectrum.History.Counter.AllSeen.targetExists": [],
+        "Spectrum.History.Counter.AllSeen.twoForced": [],
+        "Spectrum.History.Counter.AllSeen.upperSeparated": []
+      },
+      "ProductMachine": {
+        "Spectrum.History.Counter.AllSeen.denseAll": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.AllSeen.denseBound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.AllSeen.denseOne": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.AllSeen.pairWalk": [],
+        "Spectrum.History.Counter.AllSeen.projectWalk": [],
+        "Spectrum.History.Counter.AllSeen.widthProduct": []
+      }
+    },
+    "version": "Lean (version 4.34.1)"
+  },
+  "smoke": {
+    "bills": {
+      "large": 134223,
+      "small": [
+        134284,
+        134239,
+        134342
+      ]
+    },
+    "census": 636,
+    "controls": [
+      "91dd6088e3914c7780cb69fffab93d7671d8a55e5cb9663821a6f67c54c025a3",
+      "61c1b16ab11d60e90dd6dc355aadd171d0c37e916a742dbc26baee004b621711"
+    ],
+    "formula": "7dfb28117d22a27fd11d5c93500c3e6a495e94c4a254aaefd94af9c382ed2876",
+    "profiles": {
+      "439": {
+        "summary": [
+          2,
+          9,
+          14
+        ],
+        "variants": 4,
+        "witnesses": {
+          "active": [
+            {
+              "apart": [],
+              "block": "0201/1120",
+              "points": [
+                76
+              ],
+              "route": [
+                53,
+                76,
+                0,
+                53,
+                76,
+                227
+              ]
+            },
+            {
+              "apart": [
+                [
+                  117,
+                  204,
+                  64,
+                  53,
+                  140,
+                  227
+                ]
+              ],
+              "block": "0202/1121/2110",
+              "points": [
+                204,
+                117
+              ],
+              "route": [
+                117,
+                204,
+                64,
+                53,
+                140,
+                227
+              ]
+            },
+            {
+              "apart": [],
+              "block": "0210/1102",
+              "points": [
+                28
+              ],
+              "route": [
+                197,
+                28,
+                0,
+                197,
+                28,
+                179
+              ]
+            },
+            {
+              "apart": [
+                [
+                  213,
+                  60,
+                  16,
+                  197,
+                  44,
+                  179
+                ]
+              ],
+              "block": "0220/1112/2101",
+              "points": [
+                60,
+                213
+              ],
+              "route": [
+                213,
+                60,
+                16,
+                197,
+                44,
+                179
+              ]
+            },
+            {
+              "apart": [
+                [
+                  199,
+                  29,
+                  1,
+                  198,
+                  28,
+                  179
+                ]
+              ],
+              "block": "0221/1210/2102",
+              "points": [
+                29,
+                199
+              ],
+              "route": [
+                199,
+                29,
+                1,
+                198,
+                28,
+                179
+              ]
+            },
+            {
+              "apart": [],
+              "block": "1102/2021",
+              "points": [
+                115
+              ],
+              "route": [
+                197,
+                115,
+                0,
+                197,
+                115,
+                44
+              ]
+            },
+            {
+              "apart": [],
+              "block": "1120/2012",
+              "points": [
+                211
+              ],
+              "route": [
+                53,
+                211,
+                0,
+                53,
+                211,
+                140
+              ]
+            },
+            {
+              "apart": [
+                [
+                  119,
+                  205,
+                  65,
+                  54,
+                  140,
+                  227
+                ]
+              ],
+              "block": "1202/2121",
+              "points": [
+                205,
+                119
+              ],
+              "route": [
+                119,
+                205,
+                65,
+                54,
+                140,
+                227
+              ]
+            },
+            {
+              "apart": [
+                [
+                  215,
+                  61,
+                  17,
+                  198,
+                  44,
+                  179
+                ]
+              ],
+              "block": "1220/2112",
+              "points": [
+                61,
+                215
+              ],
+              "route": [
+                215,
+                61,
+                17,
+                198,
+                44,
+                179
+              ]
+            }
+          ],
+          "nonisolated": [
+            "0212/1201",
+            "1201/2120"
+          ]
+        }
+      },
+      "481": {
+        "summary": [
+          2,
+          10,
+          14
+        ],
+        "variants": 1,
+        "witnesses": {
+          "active": [
+            {
+              "apart": [],
+              "block": "0201/1120",
+              "points": [
+                76
+              ],
+              "route": [
+                53,
+                76,
+                0,
+                53,
+                76,
+                227
+              ]
+            },
+            {
+              "apart": [
+                [
+                  117,
+                  204,
+                  64,
+                  53,
+                  140,
+                  227
+                ]
+              ],
+              "block": "0202/1121/2110",
+              "points": [
+                204,
+                117
+              ],
+              "route": [
+                117,
+                204,
+                64,
+                53,
+                140,
+                227
+              ]
+            },
+            {
+              "apart": [],
+              "block": "0210/1102",
+              "points": [
+                28
+              ],
+              "route": [
+                197,
+                28,
+                0,
+                197,
+                28,
+                179
+              ]
+            },
+            {
+              "apart": [],
+              "block": "0212/1201/2120",
+              "points": [
+                77
+              ],
+              "route": [
+                55,
+                77,
+                1,
+                54,
+                76,
+                227
+              ]
+            },
+            {
+              "apart": [
+                [
+                  213,
+                  60,
+                  16,
+                  197,
+                  44,
+                  179
+                ]
+              ],
+              "block": "0220/1112/2101",
+              "points": [
+                60,
+                213
+              ],
+              "route": [
+                213,
+                60,
+                16,
+                197,
+                44,
+                179
+              ]
+            },
+            {
+              "apart": [],
+              "block": "0221/1210/2102",
+              "points": [
+                29
+              ],
+              "route": [
+                199,
+                29,
+                1,
+                198,
+                28,
+                179
+              ]
+            },
+            {
+              "apart": [],
+              "block": "1102/2021",
+              "points": [
+                115
+              ],
+              "route": [
+                197,
+                115,
+                0,
+                197,
+                115,
+                44
+              ]
+            },
+            {
+              "apart": [],
+              "block": "1120/2012",
+              "points": [
+                211
+              ],
+              "route": [
+                53,
+                211,
+                0,
+                53,
+                211,
+                140
+              ]
+            },
+            {
+              "apart": [
+                [
+                  119,
+                  205,
+                  65,
+                  54,
+                  140,
+                  227
+                ]
+              ],
+              "block": "1202/2121",
+              "points": [
+                205,
+                119
+              ],
+              "route": [
+                119,
+                205,
+                65,
+                54,
+                140,
+                227
+              ]
+            },
+            {
+              "apart": [
+                [
+                  215,
+                  61,
+                  17,
+                  198,
+                  44,
+                  179
+                ]
+              ],
+              "block": "1220/2112",
+              "points": [
+                61,
+                215
+              ],
+              "route": [
+                215,
+                61,
+                17,
+                198,
+                44,
+                179
+              ]
+            }
+          ],
+          "nonisolated": [
+            "0222/1211",
+            "1211/2200"
+          ]
+        }
+      },
+      "541": {
+        "summary": [
+          2,
+          8,
+          9
+        ],
+        "variants": 39,
+        "witnesses": {
+          "active": [
+            {
+              "apart": [],
+              "block": "0201/1120",
+              "points": [
+                76
+              ],
+              "route": [
+                53,
+                76,
+                0,
+                53,
+                76,
+                227
+              ]
+            },
+            {
+              "apart": [],
+              "block": "0202/1121/2110",
+              "points": [
+                117
+              ],
+              "route": [
+                117,
+                204,
+                64,
+                53,
+                140,
+                227
+              ]
+            },
+            {
+              "apart": [],
+              "block": "0210/1102",
+              "points": [
+                28
+              ],
+              "route": [
+                197,
+                28,
+                0,
+                197,
+                28,
+                179
+              ]
+            },
+            {
+              "apart": [],
+              "block": "0212/1201/2120",
+              "points": [
+                77
+              ],
+              "route": [
+                55,
+                77,
+                1,
+                54,
+                76,
+                227
+              ]
+            },
+            {
+              "apart": [
+                [
+                  213,
+                  60,
+                  16,
+                  197,
+                  44,
+                  179
+                ]
+              ],
+              "block": "0220/1112/2101",
+              "points": [
+                60,
+                213
+              ],
+              "route": [
+                213,
+                60,
+                16,
+                197,
+                44,
+                179
+              ]
+            },
+            {
+              "apart": [],
+              "block": "1102/2021",
+              "points": [],
+              "route": [
+                197,
+                115,
+                0,
+                197,
+                115,
+                44
+              ]
+            },
+            {
+              "apart": [],
+              "block": "1120/2012",
+              "points": [
+                211
+              ],
+              "route": [
+                53,
+                211,
+                0,
+                53,
+                211,
+                140
+              ]
+            },
+            {
+              "apart": [
+                [
+                  61,
+                  215,
+                  4,
+                  57,
+                  211,
+                  140
+                ]
+              ],
+              "block": "1220/2112",
+              "points": [
+                61,
+                215
+              ],
+              "route": [
+                61,
+                215,
+                4,
+                57,
+                211,
+                140
+              ]
+            }
+          ],
+          "nonisolated": [
+            "1202",
+            "2121"
+          ]
+        }
+      },
+      "544": {
+        "summary": [
+          2,
+          10,
+          10
+        ],
+        "variants": 28,
+        "witnesses": {
+          "active": [
+            {
+              "apart": [],
+              "block": "0201/1120",
+              "points": [
+                76
+              ],
+              "route": [
+                53,
+                76,
+                0,
+                53,
+                76,
+                227
+              ]
+            },
+            {
+              "apart": [
+                [
+                  117,
+                  204,
+                  64,
+                  53,
+                  140,
+                  227
+                ]
+              ],
+              "block": "0202/1121/2110",
+              "points": [
+                204,
+                117
+              ],
+              "route": [
+                117,
+                204,
+                64,
+                53,
+                140,
+                227
+              ]
+            },
+            {
+              "apart": [],
+              "block": "0210/1102",
+              "points": [
+                28
+              ],
+              "route": [
+                197,
+                28,
+                0,
+                197,
+                28,
+                179
+              ]
+            },
+            {
+              "apart": [],
+              "block": "0212/1201/2120",
+              "points": [
+                77
+              ],
+              "route": [
+                55,
+                77,
+                1,
+                54,
+                76,
+                227
+              ]
+            },
+            {
+              "apart": [
+                [
+                  213,
+                  60,
+                  16,
+                  197,
+                  44,
+                  179
+                ]
+              ],
+              "block": "0220/1112/2101",
+              "points": [
+                60,
+                213
+              ],
+              "route": [
+                213,
+                60,
+                16,
+                197,
+                44,
+                179
+              ]
+            },
+            {
+              "apart": [],
+              "block": "0221/1210/2102",
+              "points": [
+                29
+              ],
+              "route": [
+                199,
+                29,
+                1,
+                198,
+                28,
+                179
+              ]
+            },
+            {
+              "apart": [],
+              "block": "1102/2021",
+              "points": [],
+              "route": [
+                197,
+                115,
+                0,
+                197,
+                115,
+                44
+              ]
+            },
+            {
+              "apart": [],
+              "block": "1120/2012",
+              "points": [],
+              "route": [
+                53,
+                211,
+                0,
+                53,
+                211,
+                140
+              ]
+            },
+            {
+              "apart": [],
+              "block": "1202/2121",
+              "points": [
+                205
+              ],
+              "route": [
+                119,
+                205,
+                65,
+                54,
+                140,
+                227
+              ]
+            },
+            {
+              "apart": [],
+              "block": "1220/2112",
+              "points": [
+                61
+              ],
+              "route": [
+                215,
+                61,
+                17,
+                198,
+                44,
+                179
+              ]
+            }
+          ],
+          "nonisolated": [
+            "1222",
+            "2211"
+          ]
+        }
+      },
+      "556": {
+        "summary": [
+          3,
+          5,
+          6
+        ],
+        "variants": 13,
+        "witnesses": {
+          "active": [
+            {
+              "apart": [],
+              "block": "0210/1102",
+              "points": [
+                28
+              ],
+              "route": [
+                197,
+                28,
+                0,
+                197,
+                28,
+                179
+              ]
+            },
+            {
+              "apart": [],
+              "block": "0220/1112/2101",
+              "points": [
+                213
+              ],
+              "route": [
+                213,
+                60,
+                16,
+                197,
+                44,
+                179
+              ]
+            },
+            {
+              "apart": [],
+              "block": "0221/1210/2102",
+              "points": [
+                29
+              ],
+              "route": [
+                199,
+                29,
+                1,
+                198,
+                28,
+                179
+              ]
+            },
+            {
+              "apart": [],
+              "block": "1102/2021",
+              "points": [
+                115
+              ],
+              "route": [
+                197,
+                115,
+                0,
+                197,
+                115,
+                44
+              ]
+            },
+            {
+              "apart": [
+                [
+                  205,
+                  119,
+                  4,
+                  201,
+                  115,
+                  44
+                ]
+              ],
+              "block": "1202/2121",
+              "points": [
+                205,
+                119
+              ],
+              "route": [
+                205,
+                119,
+                4,
+                201,
+                115,
+                44
+              ]
+            }
+          ],
+          "nonisolated": [
+            "1220",
+            "2012",
+            "2112"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -10,6 +10,10 @@ A research draft with reproducible proofs and finite experiments. No arXiv submi
 
 **[IEEE conference layout](paper/ieee/README.md)** · [All two-column PDFs, TeX sources and license in a ZIP](paper/ieee/event-structures-ieee.zip). The table below links to the reading editions.
 
+## Finite controller experiments
+
+[Concurrent control and memory](controllers/README.md) · [32 replay suites](controllers/第九阶段/事件结构谱分类/合成算术上同调/总复核.md). One cyclic permission contract costs 50 codes with history or 52 with one code per cut. At three copies the minimum same-cut width under 17 bits is three. The public replay checks two exported finite tables in place of the local compiler and interpreter.
+
 ## Research articles
 
 | Question | Main result | Article |

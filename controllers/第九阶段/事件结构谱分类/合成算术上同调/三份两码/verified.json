@@ -1,0 +1,794 @@
+{
+  "extended": {
+    "bounds": {
+      "corners": 249,
+      "minima": [
+        134206,
+        134297,
+        134266,
+        134171
+      ],
+      "nonsymmetric": 15438249
+    },
+    "certificates": [
+      {
+        "checked": [
+          "Python RUP",
+          "Lean LRAT"
+        ],
+        "clauses": 235600,
+        "cnf": "020b58dcf95b5790fa73df439d257d3d52826b35d003f8e78c4432e5b8604041",
+        "name": "diagonal46",
+        "steps": 132953,
+        "variables": 17020
+      },
+      {
+        "checked": [
+          "Python RUP",
+          "Lean LRAT"
+        ],
+        "clauses": 10753,
+        "cnf": "5b5437acb7616d1701cee16f5dcf2de136bf9b8463600cbeb8ee81b185ec6698",
+        "name": "degree",
+        "steps": 1296,
+        "variables": 4120
+      },
+      {
+        "checked": [
+          "Python RUP",
+          "Lean LRAT"
+        ],
+        "clauses": 11984,
+        "cnf": "49aaec353a02d315d3fd9ca96daa941c4276cd155108b95296ce65f36dbe4328",
+        "name": "double",
+        "steps": 5500,
+        "variables": 4417
+      },
+      {
+        "checked": [
+          "Python RUP",
+          "Lean LRAT"
+        ],
+        "clauses": 224227,
+        "cnf": "e9ac400edca432a1822df781e3c729714688b743717ec1c56d79337010f5e805",
+        "name": "lifted",
+        "steps": 8981,
+        "variables": 27657
+      }
+    ],
+    "tables": [
+      {
+        "center": 8,
+        "center_points": [
+          [
+            0,
+            240
+          ]
+        ],
+        "codes": 2807,
+        "full": false,
+        "labels": 53,
+        "leaves": [
+          29
+        ],
+        "legal_updates": 545462,
+        "physical_cuts": 69169,
+        "transitions": 32754
+      },
+      {
+        "center": 52,
+        "center_points": [
+          [
+            2,
+            48
+          ]
+        ],
+        "codes": 2801,
+        "full": true,
+        "labels": 53,
+        "leaves": [
+          10,
+          11,
+          19,
+          20,
+          29,
+          35,
+          38
+        ],
+        "legal_updates": 575552,
+        "physical_cuts": 73984,
+        "transitions": 33814
+      }
+    ]
+  },
+  "extended_sha256": "8812f8879545595f1c2dec7916ce90a875731adab88b445a5728b858aa055b5c",
+  "inputs": {
+    "事件结构谱分类/合成算术上同调/ChartLRAT.lean": "94cbde89322b9dad20d4fa860ba8851edea4b9c33033564d4ed45df9bb79d9e2",
+    "事件结构谱分类/合成算术上同调/basis.py": "8d45634a26c584f6ec005466359568a230ed439197c40954dcb5b904773bf651",
+    "事件结构谱分类/合成算术上同调/erase.py": "4a5e883623a721a3897c1c6e7f844c5592afd8a6c4ff45b71eb1cbc98a7e11cf",
+    "事件结构谱分类/合成算术上同调/order.py": "8757e0464eff1b46d9eb56e449221ce7c94b4c3ecdc078c3b401beed62092eb1",
+    "事件结构谱分类/合成算术上同调/returns.py": "1bffd8f180b40d08ed0c9793d5bb5acd74fa943e22c0e970f7da13760d2eb41f",
+    "事件结构谱分类/合成算术上同调/三份两码/CornerTransport.lean": "6f3582929b5840e7dc0a9e0cf4a638fdafbe53827fec7b8da523d245177062cb",
+    "事件结构谱分类/合成算术上同调/三份两码/PlaneBound.lean": "b45fe906fae000ab5b1d8d00a083ef76114c700ff9c0e16b0489df90a71ebebd",
+    "事件结构谱分类/合成算术上同调/三份两码/StarClasses.lean": "ed6db6035803023037be0abd6e304a864b432f719c4bf84247567fe554e54d3f",
+    "事件结构谱分类/合成算术上同调/三份两码/TripleLedger.lean": "2e93a012451d4370887f1cae1af33e95243a04cd80f4b411f68ef0e4e5337c4a",
+    "事件结构谱分类/合成算术上同调/三份两码/degree.lrat.xz": "2aa6acc3b4e9f0557cb507cd04d4364e10f5206e395f1e74695a6060773174c9",
+    "事件结构谱分类/合成算术上同调/三份两码/diagonal46.lrat.xz": "f782e3d4e295117d60e8ea410816adbf6ded0c7d7ceee9dd3fb2c8ebe671657b",
+    "事件结构谱分类/合成算术上同调/三份两码/diagonal46.py": "038895006821187a154f68afa60b884d2ccc653e32ab0739f06fb25b80070483",
+    "事件结构谱分类/合成算术上同调/三份两码/double.lrat.xz": "eeb2f22e768e8ed446d7b18b4d231d2417408eb0182501bf11c81d4037426dec",
+    "事件结构谱分类/合成算术上同调/三份两码/lifted.lrat.xz": "92bda2a653e4211eda3fe14810d25853a38f54c0455de37adba918e7b08b551f",
+    "事件结构谱分类/合成算术上同调/三份两码/planes.py": "2356b9d76abc0b1f1ba26199b69f89d4cf4dc02cb5d59cbbab359c9ac6e5431a",
+    "事件结构谱分类/合成算术上同调/三份两码/pure.py": "4409fc51fba9445f272dac6d1d5cb11beb67689531d652e5f6a8e961ce5cea1a",
+    "事件结构谱分类/合成算术上同调/三份两码/triples.py": "6a40b97ea26f4e5b8206a60d9ca1de1c8ba7f41d7f2e9e6b3be54436bafc068d",
+    "事件结构谱分类/合成算术上同调/三份两码/uniform.py": "3aab2e5b739bff44b8af6a67991af3c7855bc8656823e71b0533f0bb66f5f394",
+    "事件结构谱分类/合成算术上同调/三份两码/verify.py": "40eb6d2a7c79e8fd6a2cc205f1519be793d42f5277dffd6e45691641d561b858",
+    "事件结构谱分类/合成算术上同调/两份两码/layout.py": "da204e72bd58407668caab4fb5a404bef34aeea2528c17bce1e042b3ea53eded",
+    "事件结构谱分类/合成算术上同调/两份两码/overlap.py": "c8ca1383bff75b864049821610115cebc493cdc51e0c0b63583b2008ac812df9",
+    "事件结构谱分类/合成算术上同调/两份两码/partners.py": "667cefa06ecd8118cd086780eb37868982a8171581e2e3a707ad5b753d350c40",
+    "事件结构谱分类/合成算术上同调/两份两码/verified.json": "9a2796ef402c1608c8a0dda30d33117983c0eff7b30f4839375e069944f63a91",
+    "事件结构谱分类/合成算术上同调/两码与截面/directed.py": "9f64401d1dd4812a5aa23c0e68bb53f146b5d3015d3907475781258aadbee291",
+    "事件结构谱分类/合成算术上同调/两码与截面/front.py": "fe63a4ea6fab8b4fd8bcd27b51534d0a1d2935e2f7d6d1da59621e7e586f162d",
+    "事件结构谱分类/合成算术上同调/两码与截面/verified.json": "4d0d3db5f3af08303353390e2a219085592251bf96cd968b57e4d692dc8094f5",
+    "事件结构谱分类/合成算术上同调/回程与记忆/certificate.py": "ab16840436c1bb87d7e55ff06ccb41f15d1898eeedbed09ef83e8fcafc50f201",
+    "事件结构谱分类/合成算术上同调/回程与记忆/cycle.py": "858505c71f4f752ef028a6ba6bdc8b3bdceb22b6d7b5daa8eabea9a5aadf9042",
+    "事件结构谱分类/合成算术上同调/真实分叉/cones.py": "245e431502656389f928eee1908812a06b96c16fd63c26d28725b674d986adf8",
+    "事件结构谱分类/合成算术上同调/真实分叉/packing.py": "97e15ed00eac6e50996ee80a9d368701c671132c0a69bdff1e85b1dab2db746c",
+    "事件结构谱分类/合成算术上同调/真实分叉/verified.json": "d250f0a66cd165f992b464ac6fb1421e8f352416af7f739ffdc51743ec13a486",
+    "事件结构谱分类/合成算术上同调/联合划分/verified.json": "6517a1eb16292f5afc6e27ca8df24b2975a83d289226fbd3d6d0c3a7a8eb0f10"
+  },
+  "lean": {
+    "axioms": {
+      "CornerTransport": {
+        "Spectrum.History.Counter.Third.armSide": [],
+        "Spectrum.History.Counter.Third.coarseKeeps": [
+          "propext"
+        ],
+        "Spectrum.History.Counter.Third.coarseMove": [
+          "propext"
+        ],
+        "Spectrum.History.Counter.Third.fillTwo": [],
+        "Spectrum.History.Counter.Third.intersectSide": [],
+        "Spectrum.History.Counter.Third.labels": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.oddCycleImpossible": []
+      },
+      "PlaneBound": {
+        "Spectrum.History.Counter.Third.at51": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.at52": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.largeChart": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.markedPlane": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.maxClosure": [],
+        "Spectrum.History.Counter.Third.maxNarrow": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.pairNoFork": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.twoRestricted": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.uniqueMax": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "StarClasses": {
+        "Spectrum.History.Counter.Third.baseTwoPrice": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.fullTwoPrice": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.fuseMove": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.matchedLeaf": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.recoverIntersection": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.starDisjointInputs": [],
+        "Spectrum.History.Counter.Third.starInjection": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.starOfCore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.twoStars": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "TripleLedger": {
+        "Spectrum.History.Counter.Third.cannotImprove": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.fullTag": [],
+        "Spectrum.History.Counter.Third.losses": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.mixedStandard": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.noForkExpanded": [],
+        "Spectrum.History.Counter.Third.noForkRestricted": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.noForkSide": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.noForkStandard": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.retainedOne": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.retainedPair": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.roughSize": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.twoOfThree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Third.twoStandards": []
+      }
+    },
+    "version": "Lean (version 4.34.1)"
+  },
+  "smoke": {
+    "anchors": {
+      "active": [
+        [
+          53,
+          76
+        ],
+        [
+          23,
+          117,
+          204
+        ],
+        [
+          28,
+          197
+        ],
+        [
+          55,
+          77,
+          220
+        ],
+        [
+          60,
+          71,
+          213
+        ],
+        [
+          29,
+          124,
+          199
+        ],
+        [
+          115,
+          197
+        ],
+        [
+          53,
+          211
+        ],
+        [
+          119,
+          205
+        ],
+        [
+          61,
+          215
+        ]
+      ],
+      "anchors": [
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        4,
+        5,
+        12,
+        13,
+        16,
+        17,
+        21,
+        48,
+        49,
+        63,
+        64,
+        65,
+        69,
+        81,
+        85,
+        93,
+        113,
+        125,
+        127,
+        192,
+        193,
+        207,
+        209,
+        221,
+        223,
+        241,
+        243,
+        245,
+        247,
+        253,
+        255
+      ],
+      "isolated": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          48
+        ],
+        [
+          0,
+          192
+        ],
+        [
+          0,
+          255
+        ]
+      ]
+    },
+    "dual": {
+      "dual": {
+        "31": [
+          [
+            119,
+            205,
+            65,
+            54,
+            140
+          ],
+          [
+            123,
+            205,
+            65,
+            58,
+            140
+          ],
+          [
+            183,
+            205,
+            129,
+            54,
+            76
+          ],
+          [
+            187,
+            205,
+            129,
+            58,
+            76
+          ],
+          [
+            205,
+            119,
+            4,
+            201,
+            115
+          ],
+          [
+            206,
+            119,
+            4,
+            202,
+            115
+          ]
+        ],
+        "33": [
+          [
+            61,
+            215,
+            4,
+            57,
+            211
+          ],
+          [
+            62,
+            215,
+            4,
+            58,
+            211
+          ],
+          [
+            215,
+            61,
+            17,
+            198,
+            44
+          ],
+          [
+            219,
+            61,
+            17,
+            202,
+            44
+          ],
+          [
+            231,
+            61,
+            33,
+            198,
+            28
+          ],
+          [
+            235,
+            61,
+            33,
+            202,
+            28
+          ]
+        ]
+      },
+      "routes": [
+        [
+          0,
+          24,
+          213,
+          60,
+          16,
+          197,
+          44
+        ],
+        [
+          0,
+          25,
+          199,
+          29,
+          1,
+          198,
+          28
+        ],
+        [
+          0,
+          33,
+          61,
+          215,
+          4,
+          57,
+          211
+        ],
+        [
+          0,
+          33,
+          215,
+          61,
+          17,
+          198,
+          44
+        ],
+        [
+          1,
+          20,
+          117,
+          204,
+          64,
+          53,
+          140
+        ],
+        [
+          1,
+          23,
+          55,
+          77,
+          1,
+          54,
+          76
+        ],
+        [
+          1,
+          31,
+          119,
+          205,
+          65,
+          54,
+          140
+        ],
+        [
+          1,
+          31,
+          205,
+          119,
+          4,
+          201,
+          115
+        ]
+      ]
+    },
+    "limited": [
+      {
+        "center": 8,
+        "center_points": [
+          [
+            0,
+            240
+          ]
+        ],
+        "codes": 2807,
+        "full": false,
+        "labels": 53,
+        "leaves": [
+          29
+        ],
+        "legal_updates": 0,
+        "physical_cuts": 69169,
+        "transitions": 32754
+      },
+      {
+        "center": 52,
+        "center_points": [
+          [
+            2,
+            48
+          ]
+        ],
+        "codes": 2801,
+        "full": true,
+        "labels": 53,
+        "leaves": [
+          10,
+          11,
+          19,
+          20,
+          29,
+          35,
+          38
+        ],
+        "legal_updates": 0,
+        "physical_cuts": 73984,
+        "transitions": 33814
+      }
+    ],
+    "moves": 1058,
+    "tables": {
+      "AAA": {
+        "bound": 134520,
+        "extra": 0,
+        "miss": 460,
+        "ordinary": 2595,
+        "prices": [
+          2704,
+          2704
+        ]
+      },
+      "ASB": {
+        "bound": 134195,
+        "extra": 0,
+        "miss": 340,
+        "ordinary": 2595,
+        "prices": [
+          2756,
+          2779
+        ]
+      },
+      "ASB-large": {
+        "bound": 134075,
+        "extra": 0,
+        "miss": 300,
+        "ordinary": 2600,
+        "prices": [
+          2756,
+          2779
+        ]
+      },
+      "EEB": {
+        "bound": 134124,
+        "extra": 144,
+        "miss": 340,
+        "ordinary": 2599,
+        "prices": [
+          2704,
+          2756
+        ]
+      },
+      "EEB-large": {
+        "bound": 134500,
+        "extra": 0,
+        "miss": 300,
+        "ordinary": 2620,
+        "prices": [
+          2704,
+          2756
+        ]
+      }
+    },
+    "tags": {
+      "cross": [
+        [
+          117,
+          211,
+          1,
+          64,
+          53,
+          211,
+          147
+        ],
+        [
+          213,
+          115,
+          0,
+          16,
+          197,
+          115,
+          99
+        ]
+      ],
+      "private": [
+        {
+          "block": 21,
+          "label": 0,
+          "mask": [
+            28
+          ]
+        },
+        {
+          "block": 24,
+          "label": 0,
+          "mask": [
+            60,
+            213
+          ]
+        },
+        {
+          "block": 25,
+          "label": 0,
+          "mask": [
+            29,
+            199
+          ]
+        },
+        {
+          "block": 29,
+          "label": 0,
+          "mask": [
+            211
+          ]
+        },
+        {
+          "block": 33,
+          "label": 0,
+          "mask": [
+            61,
+            215
+          ]
+        },
+        {
+          "block": 19,
+          "label": 1,
+          "mask": [
+            76
+          ]
+        },
+        {
+          "block": 20,
+          "label": 1,
+          "mask": [
+            117,
+            204
+          ]
+        },
+        {
+          "block": 23,
+          "label": 1,
+          "mask": [
+            55,
+            77
+          ]
+        },
+        {
+          "block": 28,
+          "label": 1,
+          "mask": [
+            115
+          ]
+        },
+        {
+          "block": 31,
+          "label": 1,
+          "mask": [
+            119,
+            205
+          ]
+        }
+      ],
+      "rules": {
+        "direct": 62,
+        "route": 2
+      }
+    },
+    "vertices": 249
+  }
+}

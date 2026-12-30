@@ -1,0 +1,1442 @@
+{
+  "alternatives": {
+    "actions": 5,
+    "arcs": [
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        4,
+        0
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        4,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        3,
+        0,
+        1
+      ],
+      [
+        3,
+        1,
+        1
+      ],
+      [
+        4,
+        1,
+        1
+      ],
+      [
+        4,
+        3,
+        1
+      ]
+    ],
+    "base": 16,
+    "d": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "exact": true,
+    "extra": [
+      1,
+      3,
+      4
+    ],
+    "lower": 19,
+    "privateUpper": 19,
+    "proofs": [
+      {
+        "hold": [
+          2,
+          3,
+          0
+        ],
+        "lower": [
+          2,
+          3,
+          2,
+          2,
+          2
+        ],
+        "ready": [
+          3,
+          3,
+          2,
+          2,
+          2
+        ],
+        "result": [
+          4,
+          3,
+          3,
+          3,
+          2
+        ],
+        "source": 0,
+        "target": 4
+      },
+      {
+        "hold": [
+          0,
+          3
+        ],
+        "lower": [
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "ready": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "result": [
+          3,
+          2,
+          2,
+          3,
+          2
+        ],
+        "source": 3,
+        "target": 1
+      },
+      {
+        "hold": [
+          1,
+          2,
+          4
+        ],
+        "lower": [
+          3,
+          2,
+          2,
+          2,
+          1
+        ],
+        "ready": [
+          3,
+          2,
+          2,
+          2,
+          2
+        ],
+        "result": [
+          3,
+          3,
+          3,
+          2,
+          3
+        ],
+        "source": 4,
+        "target": 3
+      }
+    ]
+  },
+  "fan": {
+    "census": {
+      "checked": 211654,
+      "columns": 4550,
+      "interfaces": 682,
+      "words": 31094
+    },
+    "sample": [
+      {
+        "addresses": 14,
+        "fee": 13,
+        "m": 2,
+        "n": 2,
+        "reads": [
+          3,
+          3,
+          3,
+          2,
+          2
+        ],
+        "rows": [
+          3,
+          3
+        ]
+      },
+      {
+        "addresses": 18,
+        "fee": 11,
+        "m": 2,
+        "n": 2,
+        "reads": [
+          2,
+          2,
+          3,
+          2,
+          2
+        ],
+        "rows": [
+          1,
+          2
+        ]
+      },
+      {
+        "addresses": 24,
+        "fee": 12,
+        "m": 2,
+        "n": 2,
+        "reads": [
+          2,
+          2,
+          4,
+          2,
+          2
+        ],
+        "rows": [
+          0,
+          1
+        ]
+      },
+      {
+        "addresses": 56,
+        "fee": 18,
+        "m": 3,
+        "n": 3,
+        "reads": [
+          3,
+          2,
+          2,
+          5,
+          2,
+          2,
+          2
+        ],
+        "rows": [
+          7,
+          0,
+          1
+        ]
+      },
+      {
+        "addresses": 62,
+        "fee": 33,
+        "m": 4,
+        "n": 4,
+        "reads": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          2,
+          2,
+          2,
+          2
+        ],
+        "rows": [
+          15,
+          15,
+          15,
+          15
+        ]
+      }
+    ]
+  },
+  "gray": [
+    {
+      "codes": [
+        0,
+        1,
+        3
+      ],
+      "dirs": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "graph": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "metric": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "price": 2,
+      "taps": [
+        [
+          [
+            0
+          ]
+        ],
+        [
+          [
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "codes": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "dirs": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "graph": [
+        [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          2,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          3,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "metric": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "price": 8,
+      "taps": [
+        [
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    }
+  ],
+  "square": [
+    {
+      "cap": 1,
+      "dimensionBound": 13,
+      "exact": true,
+      "forcedFinal": 2,
+      "inputs": 2,
+      "lower": 13,
+      "returns": 2,
+      "unrecorded": 13,
+      "upper": {
+        "W": 1,
+        "bits": 5,
+        "family": "phase",
+        "price": 13
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 10,
+      "exact": true,
+      "forcedFinal": 1,
+      "inputs": 2,
+      "lower": 13,
+      "returns": 2,
+      "unrecorded": 13,
+      "upper": {
+        "W": 1,
+        "bits": 5,
+        "family": "phase",
+        "price": 13
+      }
+    },
+    {
+      "cap": 1,
+      "dimensionBound": 22,
+      "exact": true,
+      "forcedFinal": 3,
+      "inputs": 3,
+      "lower": 22,
+      "returns": 3,
+      "unrecorded": 22,
+      "upper": {
+        "W": 1,
+        "bits": 7,
+        "family": "phase",
+        "price": 22
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 18,
+      "exact": false,
+      "forcedFinal": 2,
+      "inputs": 3,
+      "lower": 18,
+      "returns": 3,
+      "unrecorded": 22,
+      "upper": {
+        "W": 1,
+        "bits": 7,
+        "family": "phase",
+        "price": 22
+      }
+    },
+    {
+      "cap": 3,
+      "dimensionBound": 14,
+      "exact": false,
+      "forcedFinal": 1,
+      "inputs": 3,
+      "lower": 14,
+      "returns": 3,
+      "unrecorded": 22,
+      "upper": {
+        "W": 1,
+        "bits": 7,
+        "family": "phase",
+        "price": 22
+      }
+    },
+    {
+      "cap": 1,
+      "dimensionBound": 33,
+      "exact": true,
+      "forcedFinal": 4,
+      "inputs": 4,
+      "lower": 33,
+      "returns": 4,
+      "unrecorded": 33,
+      "upper": {
+        "W": 1,
+        "bits": 9,
+        "family": "phase",
+        "price": 33
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 26,
+      "exact": false,
+      "forcedFinal": 3,
+      "inputs": 4,
+      "lower": 26,
+      "returns": 4,
+      "unrecorded": 33,
+      "upper": {
+        "W": 1,
+        "bits": 9,
+        "family": "phase",
+        "price": 33
+      }
+    },
+    {
+      "cap": 4,
+      "dimensionBound": 18,
+      "exact": false,
+      "forcedFinal": 1,
+      "inputs": 4,
+      "lower": 18,
+      "returns": 4,
+      "unrecorded": 33,
+      "upper": {
+        "W": 4,
+        "bits": 9,
+        "family": "carry",
+        "group": 4,
+        "price": 32
+      }
+    },
+    {
+      "cap": 1,
+      "dimensionBound": 46,
+      "exact": true,
+      "forcedFinal": 5,
+      "inputs": 5,
+      "lower": 46,
+      "returns": 5,
+      "unrecorded": 46,
+      "upper": {
+        "W": 1,
+        "bits": 11,
+        "family": "phase",
+        "price": 46
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 38,
+      "exact": false,
+      "forcedFinal": 4,
+      "inputs": 5,
+      "lower": 38,
+      "returns": 5,
+      "unrecorded": 46,
+      "upper": {
+        "W": 1,
+        "bits": 11,
+        "family": "phase",
+        "price": 46
+      }
+    },
+    {
+      "cap": 5,
+      "dimensionBound": 22,
+      "exact": false,
+      "forcedFinal": 1,
+      "inputs": 5,
+      "lower": 22,
+      "returns": 5,
+      "unrecorded": 46,
+      "upper": {
+        "W": 5,
+        "bits": 11,
+        "family": "carry",
+        "group": 5,
+        "price": 40
+      }
+    },
+    {
+      "cap": 1,
+      "dimensionBound": 97,
+      "exact": true,
+      "forcedFinal": 8,
+      "inputs": 8,
+      "lower": 97,
+      "returns": 8,
+      "unrecorded": 97,
+      "upper": {
+        "W": 1,
+        "bits": 17,
+        "family": "phase",
+        "price": 97
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 84,
+      "exact": false,
+      "forcedFinal": 7,
+      "inputs": 8,
+      "lower": 84,
+      "returns": 8,
+      "unrecorded": 97,
+      "upper": {
+        "W": 2,
+        "bits": 17,
+        "family": "carry",
+        "group": 2,
+        "price": 94
+      }
+    },
+    {
+      "cap": 4,
+      "dimensionBound": 50,
+      "exact": false,
+      "forcedFinal": 3,
+      "inputs": 8,
+      "lower": 50,
+      "returns": 8,
+      "unrecorded": 97,
+      "upper": {
+        "W": 4,
+        "bits": 17,
+        "family": "carry",
+        "group": 4,
+        "price": 84
+      }
+    },
+    {
+      "cap": 8,
+      "dimensionBound": 34,
+      "exact": false,
+      "forcedFinal": 1,
+      "inputs": 8,
+      "lower": 34,
+      "returns": 8,
+      "unrecorded": 97,
+      "upper": {
+        "W": 8,
+        "bits": 17,
+        "family": "carry",
+        "group": 8,
+        "price": 64
+      }
+    },
+    {
+      "cap": 1,
+      "dimensionBound": 321,
+      "exact": true,
+      "forcedFinal": 16,
+      "inputs": 16,
+      "lower": 321,
+      "returns": 16,
+      "unrecorded": 321,
+      "upper": {
+        "W": 1,
+        "bits": 33,
+        "family": "phase",
+        "price": 321
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 296,
+      "exact": false,
+      "forcedFinal": 15,
+      "inputs": 16,
+      "lower": 296,
+      "returns": 16,
+      "unrecorded": 321,
+      "upper": {
+        "W": 2,
+        "bits": 33,
+        "family": "carry",
+        "group": 2,
+        "price": 310
+      }
+    },
+    {
+      "cap": 8,
+      "dimensionBound": 98,
+      "exact": false,
+      "forcedFinal": 3,
+      "inputs": 16,
+      "lower": 98,
+      "returns": 16,
+      "unrecorded": 321,
+      "upper": {
+        "W": 8,
+        "bits": 33,
+        "family": "carry",
+        "group": 8,
+        "price": 232
+      }
+    },
+    {
+      "cap": 16,
+      "dimensionBound": 66,
+      "exact": false,
+      "forcedFinal": 1,
+      "inputs": 16,
+      "lower": 66,
+      "returns": 16,
+      "unrecorded": 321,
+      "upper": {
+        "W": 16,
+        "bits": 33,
+        "family": "carry",
+        "group": 16,
+        "price": 128
+      }
+    },
+    {
+      "cap": 1,
+      "dimensionBound": 4353,
+      "exact": true,
+      "forcedFinal": 64,
+      "inputs": 64,
+      "lower": 4353,
+      "returns": 64,
+      "unrecorded": 4353,
+      "upper": {
+        "W": 1,
+        "bits": 129,
+        "family": "phase",
+        "price": 4353
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 4256,
+      "exact": false,
+      "forcedFinal": 63,
+      "inputs": 64,
+      "lower": 4256,
+      "returns": 64,
+      "unrecorded": 4353,
+      "upper": {
+        "W": 2,
+        "bits": 129,
+        "family": "carry",
+        "group": 2,
+        "price": 4294
+      }
+    },
+    {
+      "cap": 32,
+      "dimensionBound": 386,
+      "exact": false,
+      "forcedFinal": 3,
+      "inputs": 64,
+      "lower": 386,
+      "returns": 64,
+      "unrecorded": 4353,
+      "upper": {
+        "W": 32,
+        "bits": 129,
+        "family": "carry",
+        "group": 32,
+        "price": 2464
+      }
+    },
+    {
+      "cap": 64,
+      "dimensionBound": 258,
+      "exact": false,
+      "forcedFinal": 1,
+      "inputs": 64,
+      "lower": 258,
+      "returns": 64,
+      "unrecorded": 4353,
+      "upper": {
+        "W": 64,
+        "bits": 129,
+        "family": "carry",
+        "group": 64,
+        "price": 512
+      }
+    },
+    {
+      "cap": 1,
+      "dimensionBound": 66561,
+      "exact": true,
+      "forcedFinal": 256,
+      "inputs": 256,
+      "lower": 66561,
+      "returns": 256,
+      "unrecorded": 66561,
+      "upper": {
+        "W": 1,
+        "bits": 513,
+        "family": "phase",
+        "price": 66561
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 66176,
+      "exact": false,
+      "forcedFinal": 255,
+      "inputs": 256,
+      "lower": 66176,
+      "returns": 256,
+      "unrecorded": 66561,
+      "upper": {
+        "W": 2,
+        "bits": 513,
+        "family": "carry",
+        "group": 2,
+        "price": 66310
+      }
+    },
+    {
+      "cap": 128,
+      "dimensionBound": 1538,
+      "exact": false,
+      "forcedFinal": 3,
+      "inputs": 256,
+      "lower": 1538,
+      "returns": 256,
+      "unrecorded": 66561,
+      "upper": {
+        "W": 128,
+        "bits": 513,
+        "family": "carry",
+        "group": 128,
+        "price": 34432
+      }
+    },
+    {
+      "cap": 256,
+      "dimensionBound": 1026,
+      "exact": false,
+      "forcedFinal": 1,
+      "inputs": 256,
+      "lower": 1026,
+      "returns": 256,
+      "unrecorded": 66561,
+      "upper": {
+        "W": 256,
+        "bits": 513,
+        "family": "carry",
+        "group": 256,
+        "price": 2048
+      }
+    },
+    {
+      "cap": 1,
+      "dimensionBound": 1052673,
+      "exact": true,
+      "forcedFinal": 1024,
+      "inputs": 1024,
+      "lower": 1052673,
+      "returns": 1024,
+      "unrecorded": 1052673,
+      "upper": {
+        "W": 1,
+        "bits": 2049,
+        "family": "phase",
+        "price": 1052673
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 1051136,
+      "exact": false,
+      "forcedFinal": 1023,
+      "inputs": 1024,
+      "lower": 1051136,
+      "returns": 1024,
+      "unrecorded": 1052673,
+      "upper": {
+        "W": 2,
+        "bits": 2049,
+        "family": "carry",
+        "group": 2,
+        "price": 1051654
+      }
+    },
+    {
+      "cap": 512,
+      "dimensionBound": 6146,
+      "exact": false,
+      "forcedFinal": 3,
+      "inputs": 1024,
+      "lower": 6146,
+      "returns": 1024,
+      "unrecorded": 1052673,
+      "upper": {
+        "W": 512,
+        "bits": 2049,
+        "family": "carry",
+        "group": 512,
+        "price": 530944
+      }
+    },
+    {
+      "cap": 1024,
+      "dimensionBound": 4098,
+      "exact": false,
+      "forcedFinal": 1,
+      "inputs": 1024,
+      "lower": 4098,
+      "returns": 1024,
+      "unrecorded": 1052673,
+      "upper": {
+        "W": 1024,
+        "bits": 2049,
+        "family": "carry",
+        "group": 1024,
+        "price": 8192
+      }
+    }
+  ],
+  "three": {
+    "metrics": 256,
+    "sharp": 18,
+    "wide": 238,
+    "witnesses": 900
+  },
+  "two": [
+    {
+      "cap": 2,
+      "dimensionBound": 8,
+      "exact": true,
+      "forcedFinal": 1,
+      "inputs": 1,
+      "lower": 9,
+      "returns": 2,
+      "unrecorded": 9,
+      "upper": {
+        "W": 1,
+        "bits": 4,
+        "family": "phase",
+        "price": 9
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 10,
+      "exact": true,
+      "forcedFinal": 1,
+      "inputs": 2,
+      "lower": 13,
+      "returns": 2,
+      "unrecorded": 13,
+      "upper": {
+        "W": 1,
+        "bits": 5,
+        "family": "phase",
+        "price": 13
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 13,
+      "exact": true,
+      "forcedFinal": 1,
+      "inputs": 3,
+      "lower": 17,
+      "returns": 2,
+      "unrecorded": 17,
+      "upper": {
+        "W": 1,
+        "bits": 6,
+        "family": "phase",
+        "price": 17
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 15,
+      "exact": true,
+      "forcedFinal": 1,
+      "inputs": 4,
+      "lower": 21,
+      "returns": 2,
+      "unrecorded": 21,
+      "upper": {
+        "W": 1,
+        "bits": 7,
+        "family": "phase",
+        "price": 21
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 18,
+      "exact": true,
+      "forcedFinal": 1,
+      "inputs": 5,
+      "lower": 24,
+      "returns": 2,
+      "unrecorded": 25,
+      "upper": {
+        "W": 2,
+        "bits": 9,
+        "family": "pair",
+        "price": 24
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 21,
+      "exact": true,
+      "forcedFinal": 1,
+      "inputs": 6,
+      "lower": 27,
+      "returns": 2,
+      "unrecorded": 29,
+      "upper": {
+        "W": 2,
+        "bits": 10,
+        "family": "pair",
+        "price": 27
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 24,
+      "exact": true,
+      "forcedFinal": 1,
+      "inputs": 7,
+      "lower": 30,
+      "returns": 2,
+      "unrecorded": 33,
+      "upper": {
+        "W": 2,
+        "bits": 11,
+        "family": "pair",
+        "price": 30
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 27,
+      "exact": true,
+      "forcedFinal": 1,
+      "inputs": 8,
+      "lower": 33,
+      "returns": 2,
+      "unrecorded": 37,
+      "upper": {
+        "W": 2,
+        "bits": 12,
+        "family": "pair",
+        "price": 33
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 30,
+      "exact": true,
+      "forcedFinal": 1,
+      "inputs": 9,
+      "lower": 36,
+      "returns": 2,
+      "unrecorded": 41,
+      "upper": {
+        "W": 2,
+        "bits": 13,
+        "family": "pair",
+        "price": 36
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 33,
+      "exact": true,
+      "forcedFinal": 1,
+      "inputs": 10,
+      "lower": 39,
+      "returns": 2,
+      "unrecorded": 45,
+      "upper": {
+        "W": 2,
+        "bits": 14,
+        "family": "pair",
+        "price": 39
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 36,
+      "exact": true,
+      "forcedFinal": 1,
+      "inputs": 11,
+      "lower": 42,
+      "returns": 2,
+      "unrecorded": 49,
+      "upper": {
+        "W": 2,
+        "bits": 15,
+        "family": "pair",
+        "price": 42
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 39,
+      "exact": true,
+      "forcedFinal": 1,
+      "inputs": 12,
+      "lower": 45,
+      "returns": 2,
+      "unrecorded": 53,
+      "upper": {
+        "W": 2,
+        "bits": 16,
+        "family": "pair",
+        "price": 45
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 42,
+      "exact": true,
+      "forcedFinal": 1,
+      "inputs": 13,
+      "lower": 48,
+      "returns": 2,
+      "unrecorded": 57,
+      "upper": {
+        "W": 2,
+        "bits": 17,
+        "family": "pair",
+        "price": 48
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 45,
+      "exact": true,
+      "forcedFinal": 1,
+      "inputs": 14,
+      "lower": 51,
+      "returns": 2,
+      "unrecorded": 61,
+      "upper": {
+        "W": 2,
+        "bits": 18,
+        "family": "pair",
+        "price": 51
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 48,
+      "exact": true,
+      "forcedFinal": 1,
+      "inputs": 15,
+      "lower": 54,
+      "returns": 2,
+      "unrecorded": 65,
+      "upper": {
+        "W": 2,
+        "bits": 19,
+        "family": "pair",
+        "price": 54
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 51,
+      "exact": true,
+      "forcedFinal": 1,
+      "inputs": 16,
+      "lower": 57,
+      "returns": 2,
+      "unrecorded": 69,
+      "upper": {
+        "W": 2,
+        "bits": 20,
+        "family": "pair",
+        "price": 57
+      }
+    },
+    {
+      "cap": 2,
+      "dimensionBound": 54,
+      "exact": true,
+      "forcedFinal": 1,
+      "inputs": 17,
+      "lower": 60,
+      "returns": 2,
+      "unrecorded": 73,
+      "upper": {
+        "W": 2,
+        "bits": 21,
+        "family": "pair",
+        "price": 60
+      }
+    }
+  ],
+  "wide": {
+    "actions": 4,
+    "arcs": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        3,
+        1
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        3,
+        1
+      ],
+      [
+        3,
+        0,
+        1
+      ],
+      [
+        3,
+        2,
+        0
+      ]
+    ],
+    "base": 12,
+    "d": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "exact": true,
+    "extra": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "lower": 16,
+    "privateUpper": 16,
+    "proofs": [
+      {
+        "hold": [
+          1,
+          0
+        ],
+        "lower": [
+          2,
+          2,
+          2,
+          3
+        ],
+        "ready": [
+          3,
+          2,
+          2,
+          3
+        ],
+        "result": [
+          4,
+          3,
+          2,
+          3
+        ],
+        "source": 0,
+        "target": 2
+      },
+      {
+        "hold": [
+          0,
+          1
+        ],
+        "lower": [
+          2,
+          1,
+          2,
+          2
+        ],
+        "ready": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "result": [
+          3,
+          3,
+          2,
+          2
+        ],
+        "source": 1,
+        "target": 3
+      },
+      {
+        "hold": [
+          3,
+          2
+        ],
+        "lower": [
+          3,
+          2,
+          1,
+          2
+        ],
+        "ready": [
+          3,
+          2,
+          2,
+          2
+        ],
+        "result": [
+          3,
+          2,
+          3,
+          3
+        ],
+        "source": 2,
+        "target": 1
+      },
+      {
+        "hold": [
+          2,
+          3
+        ],
+        "lower": [
+          3,
+          3,
+          2,
+          2
+        ],
+        "ready": [
+          3,
+          3,
+          2,
+          3
+        ],
+        "result": [
+          3,
+          3,
+          3,
+          4
+        ],
+        "source": 3,
+        "target": 0
+      }
+    ]
+  }
+}

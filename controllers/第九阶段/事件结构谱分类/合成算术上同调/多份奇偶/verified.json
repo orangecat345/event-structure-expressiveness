@@ -1,0 +1,1306 @@
+{
+  "extended": {
+    "difference": {
+      "checks": {
+        "inherited": 20883,
+        "lost": [
+          [
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              8
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              12
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              16
+            ],
+            [
+              5,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              32
+            ],
+            [
+              5,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              48
+            ],
+            [
+              5,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              64
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              128
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              192
+            ],
+            [
+              6,
+              0
+            ]
+          ]
+        ],
+        "pairs": 34453,
+        "weakened": 20874
+      },
+      "example": {
+        "labels": 2768,
+        "legal_updates": 545462,
+        "pruning": [
+          750,
+          374,
+          68,
+          8,
+          7,
+          7
+        ],
+        "stars": {
+          "48": [
+            9,
+            18
+          ],
+          "50": [
+            3,
+            6
+          ],
+          "51": [
+            1,
+            2
+          ],
+          "8": [
+            29
+          ]
+        }
+      },
+      "single": [
+        {
+          "arrows": 297,
+          "codes": 47,
+          "uses": 271,
+          "width": 2
+        },
+        {
+          "arrows": 305,
+          "codes": 49,
+          "uses": 263,
+          "width": 1
+        }
+      ]
+    },
+    "exhaustive": {
+      "extra": [
+        [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          2,
+          {
+            "cells": 32,
+            "counts": {
+              "2": 1
+            },
+            "nodes": 33,
+            "variables": 116
+          }
+        ],
+        [
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          31,
+          {
+            "cells": 81,
+            "counts": {
+              "31": 16
+            },
+            "nodes": 2468,
+            "variables": 304
+          }
+        ],
+        [
+          [
+            3,
+            3,
+            5
+          ],
+          [
+            3,
+            3,
+            1
+          ],
+          72,
+          {
+            "cells": 96,
+            "counts": {
+              "72": 54
+            },
+            "nodes": 1830,
+            "variables": 66
+          }
+        ],
+        [
+          [
+            3,
+            3,
+            4
+          ],
+          [
+            3,
+            3,
+            1
+          ],
+          60,
+          {
+            "cells": 80,
+            "counts": {
+              "60": 63
+            },
+            "nodes": 3037,
+            "variables": 66
+          }
+        ],
+        [
+          [
+            3,
+            3,
+            5
+          ],
+          [
+            3,
+            3,
+            2
+          ],
+          72,
+          {
+            "cells": 96,
+            "counts": {
+              "72": 54
+            },
+            "nodes": 13296,
+            "variables": 114
+          }
+        ],
+        [
+          [
+            2,
+            2,
+            8
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          54,
+          {
+            "cells": 81,
+            "counts": {
+              "54": 8
+            },
+            "nodes": 275,
+            "variables": 32
+          }
+        ]
+      ],
+      "matches": 2432,
+      "nodes": 33207,
+      "tests": 245
+    },
+    "groups": {
+      "cases": [
+        {
+          "bits": 29,
+          "codes": 415816853,
+          "copies": 5,
+          "groups": [
+            2,
+            2,
+            1
+          ],
+          "limit": 2,
+          "unrestricted": 415382813,
+          "unrestricted_bits": 29
+        },
+        {
+          "bits": 35,
+          "codes": 21975528401,
+          "copies": 6,
+          "groups": [
+            2,
+            2,
+            2
+          ],
+          "limit": 5,
+          "unrestricted": 21944931527,
+          "unrestricted_bits": 35
+        },
+        {
+          "bits": 58,
+          "codes": 172411227598414001,
+          "copies": 10,
+          "groups": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "limit": 5,
+          "unrestricted": 170067788070501047,
+          "unrestricted_bits": 58
+        },
+        {
+          "bits": 69,
+          "codes": 481580019724718551729,
+          "copies": 12,
+          "groups": [
+            6,
+            6
+          ],
+          "limit": 6,
+          "unrestricted": 472124668596878970191,
+          "unrestricted_bits": 69
+        },
+        {
+          "bits": 104,
+          "codes": 10612506748301361546189850265201,
+          "copies": 18,
+          "groups": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "limit": 2,
+          "unrestricted": 10007426388476522416448816110487,
+          "unrestricted_bits": 103
+        },
+        {
+          "bits": 104,
+          "codes": 10568240557630258007039512460183,
+          "copies": 18,
+          "groups": [
+            6,
+            6,
+            6
+          ],
+          "limit": 6,
+          "unrestricted": 10007426388476522416448816110487,
+          "unrestricted_bits": 103
+        },
+        {
+          "bits": 103,
+          "codes": 10007426388476522416448816110487,
+          "copies": 18,
+          "groups": [
+            18
+          ],
+          "limit": 18,
+          "unrestricted": 10007426388476522416448816110487,
+          "unrestricted_bits": 103
+        }
+      ],
+      "prices": 4128
+    },
+    "paired": {
+      "labels": 200704,
+      "profiles": 64,
+      "updates": 2309888
+    },
+    "paths": [
+      {
+        "base": true,
+        "check": 848970488,
+        "codes": 148565,
+        "mask": [
+          0,
+          0,
+          0
+        ],
+        "n": 3,
+        "updates": 180
+      },
+      {
+        "base": true,
+        "check": 111724870,
+        "codes": 415382813,
+        "mask": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 5,
+        "updates": 300
+      },
+      {
+        "base": false,
+        "check": 845675893,
+        "codes": 148453,
+        "mask": [
+          0,
+          0,
+          0
+        ],
+        "n": 3,
+        "updates": 182
+      },
+      {
+        "base": false,
+        "check": 48769018,
+        "codes": 9090189,
+        "mask": [
+          3,
+          1,
+          2,
+          0
+        ],
+        "n": 4,
+        "updates": 243
+      },
+      {
+        "base": false,
+        "check": 894010046,
+        "codes": 10136121,
+        "mask": [
+          1,
+          7,
+          2,
+          3
+        ],
+        "n": 4,
+        "updates": 242
+      },
+      {
+        "base": false,
+        "check": 45444565,
+        "codes": 537261283,
+        "mask": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "n": 5,
+        "updates": 304
+      },
+      {
+        "base": false,
+        "check": 823073579,
+        "codes": 8962567403493667445,
+        "mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": 11,
+        "updates": 664
+      },
+      {
+        "base": false,
+        "check": 789088118,
+        "codes": 69999159734556291750484662471119,
+        "mask": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "n": 18,
+        "updates": 1084
+      },
+      {
+        "base": false,
+        "check": 328229293,
+        "codes": 56461951805644070160907640932761702291204426305229250316682279227290116239343,
+        "mask": [
+          0,
+          1,
+          7,
+          6,
+          0,
+          1,
+          7,
+          6,
+          0,
+          1,
+          7,
+          6,
+          0,
+          1,
+          7,
+          6,
+          0,
+          1,
+          7,
+          6,
+          0,
+          1,
+          7,
+          6,
+          0,
+          1,
+          7,
+          6,
+          0,
+          1,
+          7,
+          6,
+          0,
+          1,
+          7,
+          6,
+          0,
+          1,
+          7,
+          6,
+          0,
+          1,
+          7,
+          6
+        ],
+        "n": 44,
+        "updates": 2653
+      }
+    ],
+    "prices": {
+      "corners": {
+        "1,0": [
+          -6,
+          -6
+        ],
+        "1,1": [
+          -148,
+          -88
+        ],
+        "1,2": [
+          2816,
+          6848
+        ],
+        "2,0": [
+          -15262,
+          -12430
+        ],
+        "2,1": [
+          359460,
+          712104
+        ],
+        "3,0": [
+          30596874,
+          49446978
+        ]
+      },
+      "examples": [
+        {
+          "alphabet": [
+            53,
+            53
+          ],
+          "base": false,
+          "bits": 12,
+          "codes": 2801,
+          "degrees": [
+            7,
+            7
+          ],
+          "independent": 2809,
+          "independent_bits": 12,
+          "masks": [
+            0,
+            0
+          ],
+          "parity_axes": [],
+          "parity_only": 2807,
+          "strong_pairs": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "alphabet": [
+            53,
+            53,
+            53
+          ],
+          "base": false,
+          "bits": 18,
+          "codes": 148453,
+          "degrees": [
+            7,
+            7,
+            7
+          ],
+          "independent": 148877,
+          "independent_bits": 18,
+          "masks": [
+            0,
+            0,
+            0
+          ],
+          "parity_axes": [
+            2
+          ],
+          "parity_only": 148565,
+          "strong_pairs": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "alphabet": [
+            53,
+            53,
+            53,
+            53
+          ],
+          "base": false,
+          "bits": 23,
+          "codes": 7845601,
+          "degrees": [
+            7,
+            7,
+            7,
+            7
+          ],
+          "independent": 7890481,
+          "independent_bits": 23,
+          "masks": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "parity_axes": [],
+          "parity_only": 7858031,
+          "strong_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "alphabet": [
+            53,
+            53,
+            53,
+            53,
+            53
+          ],
+          "base": false,
+          "bits": 29,
+          "codes": 415382813,
+          "degrees": [
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          "independent": 418195493,
+          "independent_bits": 29,
+          "masks": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "parity_axes": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "parity_only": 415382813,
+          "strong_pairs": []
+        },
+        {
+          "alphabet": [
+            53,
+            53,
+            53,
+            53,
+            53,
+            53,
+            53,
+            53,
+            53,
+            53,
+            53
+          ],
+          "base": false,
+          "bits": 63,
+          "codes": 8962567403493667445,
+          "degrees": [
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          "independent": 9269035929372191597,
+          "independent_bits": 64,
+          "masks": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "parity_axes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "parity_only": 8962567403493667445,
+          "strong_pairs": []
+        },
+        {
+          "alphabet": [
+            53,
+            53,
+            53,
+            53,
+            53,
+            53,
+            53,
+            53,
+            53,
+            53,
+            53,
+            53,
+            53,
+            53,
+            53,
+            53,
+            53,
+            53
+          ],
+          "base": false,
+          "bits": 103,
+          "codes": 10007426388476522416448816110487,
+          "degrees": [
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          "independent": 10888439761782913818722623349689,
+          "independent_bits": 104,
+          "masks": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "parity_axes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "parity_only": 10007426388476522416448816110487,
+          "strong_pairs": []
+        }
+      ],
+      "first_bit": [
+        11,
+        18
+      ],
+      "profiles": 714
+    },
+    "ranks": {
+      "cases": 364,
+      "codes": 18298,
+      "labels": 66430
+    }
+  },
+  "extended_sha256": "357d3c2fb9bfa887109a1a405f96047846b8c069a795f914d538fe0d11ea5cf5",
+  "inputs": {
+    "事件结构谱分类/合成算术上同调/basis.py": "8d45634a26c584f6ec005466359568a230ed439197c40954dcb5b904773bf651",
+    "事件结构谱分类/合成算术上同调/erase.py": "4a5e883623a721a3897c1c6e7f844c5592afd8a6c4ff45b71eb1cbc98a7e11cf",
+    "事件结构谱分类/合成算术上同调/order.py": "8757e0464eff1b46d9eb56e449221ce7c94b4c3ecdc078c3b401beed62092eb1",
+    "事件结构谱分类/合成算术上同调/returns.py": "1bffd8f180b40d08ed0c9793d5bb5acd74fa943e22c0e970f7da13760d2eb41f",
+    "事件结构谱分类/合成算术上同调/三份两码/planes.py": "2356b9d76abc0b1f1ba26199b69f89d4cf4dc02cb5d59cbbab359c9ac6e5431a",
+    "事件结构谱分类/合成算术上同调/三份两码/pure.py": "4409fc51fba9445f272dac6d1d5cb11beb67689531d652e5f6a8e961ce5cea1a",
+    "事件结构谱分类/合成算术上同调/三份两码/verified.json": "38085c561b9c4b2f4b526005b6c103704a232b0f8cfb0be501e852a770521b99",
+    "事件结构谱分类/合成算术上同调/两份两码/layout.py": "da204e72bd58407668caab4fb5a404bef34aeea2528c17bce1e042b3ea53eded",
+    "事件结构谱分类/合成算术上同调/两份两码/partners.py": "667cefa06ecd8118cd086780eb37868982a8171581e2e3a707ad5b753d350c40",
+    "事件结构谱分类/合成算术上同调/两码与截面/directed.py": "9f64401d1dd4812a5aa23c0e68bb53f146b5d3015d3907475781258aadbee291",
+    "事件结构谱分类/合成算术上同调/两码与截面/front.py": "fe63a4ea6fab8b4fd8bcd27b51534d0a1d2935e2f7d6d1da59621e7e586f162d",
+    "事件结构谱分类/合成算术上同调/回程与记忆/certificate.py": "ab16840436c1bb87d7e55ff06ccb41f15d1898eeedbed09ef83e8fcafc50f201",
+    "事件结构谱分类/合成算术上同调/回程与记忆/cycle.py": "858505c71f4f752ef028a6ba6bdc8b3bdceb22b6d7b5daa8eabea9a5aadf9042",
+    "事件结构谱分类/合成算术上同调/回程与记忆/verified.json": "7accc59161a74f503e5cad409f678bae86ee7ee2ebd7f1d24b8288eeba2bcce5",
+    "事件结构谱分类/合成算术上同调/多份奇偶/FifthCopy.lean": "f2ddf3a4f4f010589bbe0898f79eb10365532f38f046aae86bc18656df96353c",
+    "事件结构谱分类/合成算术上同调/多份奇偶/FlipBoundary.lean": "f5d464a00e9c32894769a560ce8bdd082b7c636cf68cfc09a9df63e4add543a3",
+    "事件结构谱分类/合成算术上同调/多份奇偶/ParityBank.lean": "efd048102f2307741fbd223613113309c1d7fd5ad772d5a3a12a45c82d23c885",
+    "事件结构谱分类/合成算术上同调/多份奇偶/StarFiber.lean": "780e44b21cbdc436e93902f920bd7463af681f970e3391978b6d061c71290fbe",
+    "事件结构谱分类/合成算术上同调/多份奇偶/codec.py": "fc9ceafeef13999b264452ac23dde949a223ad2aa149b7e15e44d7655f15b9b1",
+    "事件结构谱分类/合成算术上同调/多份奇偶/groups.py": "da59587ae7391b81ac25c44b902e21d9e9a19dff412986adb2ee925c1b9a23f2",
+    "事件结构谱分类/合成算术上同调/多份奇偶/palette.py": "98ce1257e9f1ef133d9c8e74eebf081f1c5f078c6d4f3af796624ba4224aa2b0",
+    "事件结构谱分类/合成算术上同调/多份奇偶/price.py": "a40d52106adb574a66c7b0f6289ccd77e4147df39f60b2659e7fa6b11f3cc935",
+    "事件结构谱分类/合成算术上同调/多份奇偶/replay.py": "7176fc58bf6def63b985dac183edf75c5b6393b6abef74b1ad9e0454b469d9d9",
+    "事件结构谱分类/合成算术上同调/多份奇偶/small.py": "cf32f1fdffcb5eac02d56f006529a6312e1444083cd24a900ccbcaba288f614c",
+    "事件结构谱分类/合成算术上同调/多份奇偶/verify.py": "42b8553ce96104bb4df045236fbaecc81fd4ccdd88ab98200e90c6e0051e7968",
+    "事件结构谱分类/合成算术上同调/多份奇偶/weakened.py": "7c0b73b8699499d85774bd68fa8df152bd85f826e3de3018cbeb8c88e3b39f5f",
+    "事件结构谱分类/合成算术上同调/真实分叉/cones.py": "245e431502656389f928eee1908812a06b96c16fd63c26d28725b674d986adf8",
+    "事件结构谱分类/合成算术上同调/真实分叉/packing.py": "97e15ed00eac6e50996ee80a9d368701c671132c0a69bdff1e85b1dab2db746c"
+  },
+  "lean": {
+    "axioms": {
+      "FifthCopy": {
+        "Spectrum.History.Counter.Spokes.addPair": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Spokes.beyondPair": [],
+        "Spectrum.History.Counter.Spokes.crossLoss": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Spokes.cut": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Spokes.firstBit": [],
+        "Spectrum.History.Counter.Spokes.fullMasks": [],
+        "Spectrum.History.Counter.Spokes.ratio": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Spokes.small": [],
+        "Spectrum.History.Counter.Spokes.starPair": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Spokes.threshold": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "FlipBoundary": {
+        "Spectrum.History.Counter.Spokes.BoundaryTheory.constantOnPath": [],
+        "Spectrum.History.Counter.Spokes.BoundaryTheory.dualDetect": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Spokes.BoundaryTheory.findTrue": [
+          "propext"
+        ],
+        "Spectrum.History.Counter.Spokes.BoundaryTheory.insert": [],
+        "Spectrum.History.Counter.Spokes.BoundaryTheory.pairedZero": [],
+        "Spectrum.History.Counter.Spokes.BoundaryTheory.pairingCriterion": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "ParityBank": {
+        "Spectrum.History.Counter.Spokes.fillUnique": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Spokes.lowerEmbedding": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Spokes.noCrossing": [],
+        "Spectrum.History.Counter.Spokes.oneHole": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Spokes.sameOutside": [
+          "Quot.sound"
+        ]
+      },
+      "StarFiber": {
+        "Spectrum.History.Counter.Spokes.doubleCorner": [],
+        "Spectrum.History.Counter.Spokes.lockFirst": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Spokes.meetCorner": [],
+        "Spectrum.History.Counter.Spokes.pairBank": [],
+        "Spectrum.History.Counter.Spokes.persistent": [],
+        "Spectrum.History.Counter.Spokes.tensorBank": []
+      }
+    },
+    "version": "Lean (version 4.34.1)"
+  },
+  "smoke": {
+    "example": {
+      "alphabet": [
+        53,
+        53,
+        53,
+        53,
+        53
+      ],
+      "base": false,
+      "bits": 29,
+      "codes": 415382813,
+      "degrees": [
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "independent": 418195493,
+      "independent_bits": 29,
+      "masks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parity_axes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "parity_only": 415382813,
+      "strong_pairs": []
+    },
+    "group": {
+      "bits": 104,
+      "codes": 10568240557630258007039512460183,
+      "copies": 18,
+      "groups": [
+        6,
+        6,
+        6
+      ],
+      "limit": 6,
+      "unrestricted": 10007426388476522416448816110487,
+      "unrestricted_bits": 103
+    },
+    "palettes": [
+      {
+        "center": [
+          [
+            0,
+            240
+          ]
+        ],
+        "cuts": 263,
+        "labels": 53,
+        "leaves": 1,
+        "mask": 0,
+        "moves": 1037,
+        "pruning": [
+          744,
+          368,
+          62,
+          2,
+          1,
+          1
+        ],
+        "transitions": 309
+      },
+      {
+        "center": [
+          [
+            2,
+            48
+          ]
+        ],
+        "cuts": 272,
+        "labels": 53,
+        "leaves": 7,
+        "mask": 0,
+        "moves": 1058,
+        "pruning": [
+          750,
+          323,
+          41,
+          10,
+          7,
+          7
+        ],
+        "transitions": 319
+      },
+      {
+        "center": [
+          [
+            2,
+            48
+          ]
+        ],
+        "cuts": 272,
+        "labels": 55,
+        "leaves": 7,
+        "mask": 1,
+        "moves": 1058,
+        "pruning": [
+          747,
+          347,
+          56,
+          10,
+          7,
+          7
+        ],
+        "transitions": 321
+      },
+      {
+        "center": [
+          [
+            1,
+            192
+          ]
+        ],
+        "cuts": 272,
+        "labels": 55,
+        "leaves": 7,
+        "mask": 2,
+        "moves": 1058,
+        "pruning": [
+          747,
+          347,
+          56,
+          10,
+          7,
+          7
+        ],
+        "transitions": 321
+      },
+      {
+        "center": [
+          [
+            4,
+            12
+          ]
+        ],
+        "cuts": 272,
+        "labels": 57,
+        "leaves": 7,
+        "mask": 3,
+        "moves": 1058,
+        "pruning": [
+          746,
+          372,
+          75,
+          13,
+          7,
+          7
+        ],
+        "transitions": 323
+      },
+      {
+        "center": [
+          [
+            2,
+            48
+          ]
+        ],
+        "cuts": 272,
+        "labels": 55,
+        "leaves": 7,
+        "mask": 4,
+        "moves": 1058,
+        "pruning": [
+          747,
+          347,
+          56,
+          10,
+          7,
+          7
+        ],
+        "transitions": 321
+      },
+      {
+        "center": [
+          [
+            2,
+            48
+          ]
+        ],
+        "cuts": 272,
+        "labels": 57,
+        "leaves": 7,
+        "mask": 5,
+        "moves": 1058,
+        "pruning": [
+          746,
+          372,
+          75,
+          13,
+          7,
+          7
+        ],
+        "transitions": 323
+      },
+      {
+        "center": [
+          [
+            1,
+            192
+          ]
+        ],
+        "cuts": 272,
+        "labels": 57,
+        "leaves": 7,
+        "mask": 6,
+        "moves": 1058,
+        "pruning": [
+          746,
+          372,
+          75,
+          13,
+          7,
+          7
+        ],
+        "transitions": 323
+      },
+      {
+        "center": [
+          [
+            0,
+            240
+          ]
+        ],
+        "cuts": 272,
+        "labels": 59,
+        "leaves": 1,
+        "mask": 7,
+        "moves": 1058,
+        "pruning": [
+          747,
+          368,
+          62,
+          2,
+          1,
+          1
+        ],
+        "transitions": 327
+      }
+    ],
+    "probes": {
+      "labels": 2768,
+      "legal_updates": 0,
+      "pruning": [
+        750,
+        374,
+        68,
+        8,
+        7,
+        7
+      ],
+      "stars": {
+        "48": [
+          9,
+          18
+        ],
+        "50": [
+          3,
+          6
+        ],
+        "51": [
+          1,
+          2
+        ],
+        "8": [
+          29
+        ]
+      }
+    },
+    "short": {
+      "base": false,
+      "check": 760692005,
+      "codes": 184493,
+      "mask": [
+        1,
+        7,
+        3
+      ],
+      "n": 3,
+      "updates": 72
+    }
+  }
+}

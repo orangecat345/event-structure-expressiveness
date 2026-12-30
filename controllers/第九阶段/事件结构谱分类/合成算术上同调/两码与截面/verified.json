@@ -1,0 +1,1140 @@
+{
+  "extended": {
+    "charts": {
+      "alternatives": {
+        "final": 3,
+        "neighbor_0": 3,
+        "neighbor_1": 111,
+        "neighbor_2": 111,
+        "neighbor_3": 111,
+        "nodes": 3183102,
+        "raw": 103275,
+        "same_chart": 405
+      },
+      "cover": [
+        [
+          "0000",
+          "0001",
+          "0002",
+          "0010",
+          "0011/1000",
+          "0012/1001",
+          "0020",
+          "0021/1010",
+          "0022/1011/2000",
+          "0100",
+          "0101/1020",
+          "0102/1021/2010",
+          "0110/1002",
+          "0111/1100",
+          "0112/1101/2020",
+          "0120/1012/2001",
+          "0121/1110/2002",
+          "0122/1111/2100",
+          "0200",
+          "0201/1120",
+          "0202/1121/2110",
+          "0210/1102",
+          "0211/1200",
+          "0212/1201/2120",
+          "0220/1112/2101",
+          "0221/1210/2102",
+          "0222/1211/2200",
+          "1022/2011",
+          "1102/2021",
+          "1120/2012",
+          "1122/2111",
+          "1202/2121",
+          "1212/2201",
+          "1220/2112",
+          "1221/2210",
+          "1222/2211",
+          "2022",
+          "2122",
+          "2202",
+          "2212",
+          "2220",
+          "2221",
+          "2222"
+        ],
+        [
+          "0000",
+          "0001",
+          "0002",
+          "0010",
+          "0011/1200",
+          "0012/1201",
+          "0020",
+          "0021/1210/2100",
+          "0022/1211/2101",
+          "0100",
+          "0101/1020",
+          "0102/1021",
+          "0110/1000",
+          "0111/1001",
+          "0112/1002",
+          "0120/1010",
+          "0121/1011/2200",
+          "0122/1012/2201",
+          "0200",
+          "0201/1120/2010",
+          "0202/1121/2011",
+          "0210/1100",
+          "0211/1101/2020",
+          "0212/1102/2021",
+          "0220/1110/2000",
+          "0221/1111/2001",
+          "0222/1112/2002",
+          "1021/2210",
+          "1022/2211",
+          "1122/2012",
+          "1201/2120",
+          "1202/2121",
+          "1212/2102",
+          "1220/2110",
+          "1221/2111",
+          "1222/2112",
+          "2022",
+          "2122",
+          "2202",
+          "2212",
+          "2220",
+          "2221",
+          "2222"
+        ],
+        [
+          "0000",
+          "0001",
+          "0002",
+          "0010",
+          "0011/1200",
+          "0012/1201/2100",
+          "0020",
+          "0021/1210",
+          "0022/1211/2110",
+          "0100",
+          "0101/1000",
+          "0102/1001",
+          "0110/1002",
+          "0111/1010",
+          "0112/1011/2200",
+          "0120/1012",
+          "0121/1020",
+          "0122/1021/2210",
+          "0200",
+          "0201/1100",
+          "0202/1101/2000",
+          "0210/1102/2001",
+          "0211/1110/2002",
+          "0212/1111/2010",
+          "0220/1112/2011",
+          "0221/1120/2012",
+          "0222/1121/2020",
+          "1012/2201",
+          "1022/2211",
+          "1122/2021",
+          "1202/2101",
+          "1210/2102",
+          "1212/2111",
+          "1220/2112",
+          "1221/2120",
+          "1222/2121",
+          "2022",
+          "2122",
+          "2202",
+          "2212",
+          "2220",
+          "2221",
+          "2222"
+        ]
+      ],
+      "face_sizes": [
+        [
+          43,
+          43,
+          43
+        ],
+        [
+          38,
+          39,
+          39
+        ],
+        [
+          38,
+          39,
+          39
+        ],
+        [
+          38,
+          39,
+          39
+        ]
+      ]
+    },
+    "refutation": {
+      "checked": [
+        "Python",
+        "Lean LRAT"
+      ],
+      "clauses": 49430,
+      "cnf": "17882c36e7fa543ebc91610da17454e6c4778382f6ba9817c48564563f664bda",
+      "key": "fork44",
+      "proof": "75d8665f65c70c43e9fef9a8eb8e9738eb452bf9f82a7adec98ec6a09b765a13",
+      "steps": 47528,
+      "variables": 9955
+    }
+  },
+  "extended_sha256": "0ac91fc619ca59d09d21c04aa8b0ed0f9c494b549e08c448e3ada5a72def4356",
+  "inputs": {
+    "事件结构谱分类/合成算术上同调/ChartLRAT.lean": "94cbde89322b9dad20d4fa860ba8851edea4b9c33033564d4ed45df9bb79d9e2",
+    "事件结构谱分类/合成算术上同调/basis.py": "8d45634a26c584f6ec005466359568a230ed439197c40954dcb5b904773bf651",
+    "事件结构谱分类/合成算术上同调/erase.py": "4a5e883623a721a3897c1c6e7f844c5592afd8a6c4ff45b71eb1cbc98a7e11cf",
+    "事件结构谱分类/合成算术上同调/order.py": "8757e0464eff1b46d9eb56e449221ce7c94b4c3ecdc078c3b401beed62092eb1",
+    "事件结构谱分类/合成算术上同调/returns.py": "1bffd8f180b40d08ed0c9793d5bb5acd74fa943e22c0e970f7da13760d2eb41f",
+    "事件结构谱分类/合成算术上同调/两码与截面/SectionBound.lean": "57c90603db1a1fd474024db76062ef774788cdfad33326bdfc28496b899d4a08",
+    "事件结构谱分类/合成算术上同调/两码与截面/SectionPair.lean": "46cb10537349f5965130b6e8a3d3d79fc2ff6b5ac0eaf4aa7661253ce8479bc1",
+    "事件结构谱分类/合成算术上同调/两码与截面/SectionPrice.lean": "c38a1f53b169fca5ca98c258512b8cb9ab3709aa7f7e77adc6b70a6387c0db29",
+    "事件结构谱分类/合成算术上同调/两码与截面/arithmetic.py": "e66003efa5fe5d656fc1395af33c26df4dc8127cca9d682a8653d249f1f7d5f0",
+    "事件结构谱分类/合成算术上同调/两码与截面/directed.py": "9f64401d1dd4812a5aa23c0e68bb53f146b5d3015d3907475781258aadbee291",
+    "事件结构谱分类/合成算术上同调/两码与截面/faces.py": "f531689169a4f4c63525f201d8f72833ade9680147ea647657368579e1fcf153",
+    "事件结构谱分类/合成算术上同调/两码与截面/fork.py": "3a30ea00997a74025ea2dffa56cf2bc913672500354b5cad34261ca642d7e6d3",
+    "事件结构谱分类/合成算术上同调/两码与截面/fork44.lrat.xz": "75d8665f65c70c43e9fef9a8eb8e9738eb452bf9f82a7adec98ec6a09b765a13",
+    "事件结构谱分类/合成算术上同调/两码与截面/front.py": "fe63a4ea6fab8b4fd8bcd27b51534d0a1d2935e2f7d6d1da59621e7e586f162d",
+    "事件结构谱分类/合成算术上同调/两码与截面/geometry.py": "a5a90732bb5f63f1f4415b49e06e8b13da747445067be74fa5152cde4fad7e40",
+    "事件结构谱分类/合成算术上同调/两码与截面/refutation.py": "b654e6f4b08c71f4d54f6252b4e708c7cd02633f86cad1eba8ee7e2c0f2bea36",
+    "事件结构谱分类/合成算术上同调/两码与截面/verify.py": "95e38dc343224f775e36eb9ff973b4a3e5d42d41f98bcc7546ffec33db5d9fac",
+    "事件结构谱分类/合成算术上同调/列与共同归还/verified.json": "ed610d8b39ad569efc716e124bfd5d62c84abf994e8e505842e962e56da26098",
+    "事件结构谱分类/合成算术上同调/回程与记忆/certificate.py": "ab16840436c1bb87d7e55ff06ccb41f15d1898eeedbed09ef83e8fcafc50f201",
+    "事件结构谱分类/合成算术上同调/回程与记忆/cycle.py": "858505c71f4f752ef028a6ba6bdc8b3bdceb22b6d7b5daa8eabea9a5aadf9042",
+    "事件结构谱分类/合成算术上同调/回程与记忆/return43.txt": "70dac74383da4bdcadd1c2890abfe8a77b0461fed7b227b03c40dba5695b7358",
+    "事件结构谱分类/合成算术上同调/回程与记忆/verified.json": "7accc59161a74f503e5cad409f678bae86ee7ee2ebd7f1d24b8288eeba2bcce5",
+    "事件结构谱分类/合成算术上同调/循环接口/verified.json": "5899b4ef5195f3fe6b5e6d26029e24d5ad59fef314ccfa9c91caac1691e88ed5",
+    "事件结构谱分类/合成算术上同调/最优表/FrozenColor.lean": "6d3e1c5ec900c410ceefac0bca55b860f05eec8e508a76322b8afede1914cecd",
+    "事件结构谱分类/合成算术上同调/最优表/verified.json": "90d5a6d99de0606e4bc52b336675f87b2fd8bcd4c00d9f07d42861d1f77e3439",
+    "事件结构谱分类/合成算术上同调/联合划分/verified.json": "6517a1eb16292f5afc6e27ca8df24b2975a83d289226fbd3d6d0c3a7a8eb0f10"
+  },
+  "lean": {
+    "axioms": {
+      "FrozenColor": {
+        "Spectrum.History.Counter.everywhere": [],
+        "Spectrum.History.Counter.sheets": [
+          "Classical.choice"
+        ],
+        "Spectrum.History.Counter.three_corners": [],
+        "Spectrum.History.Counter.triple_price": [],
+        "Spectrum.History.Counter.two_kernels": []
+      },
+      "SectionBound": {
+        "Spectrum.History.Counter.TwoCover.disjoint_at": [],
+        "Spectrum.History.Counter.TwoCover.image_disjoint": [],
+        "Spectrum.History.Counter.TwoCover.image_step": [],
+        "Spectrum.History.Counter.TwoCover.inherits": [],
+        "Spectrum.History.Counter.TwoCover.move": [],
+        "Spectrum.History.Counter.TwoCover.restricted": [],
+        "Spectrum.History.Counter.TwoCover.separated": [],
+        "Spectrum.History.Counter.TwoCover.singleton": [],
+        "Spectrum.History.Counter.TwoCover.tagged_price": [
+          "propext"
+        ]
+      },
+      "SectionPair": {
+        "Spectrum.History.Counter.TwoCover.common_refinement": [],
+        "Spectrum.History.Counter.TwoCover.directed": [],
+        "Spectrum.History.Counter.TwoCover.fork_partition": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.TwoCover.rectangle": [],
+        "Spectrum.History.Counter.TwoCover.split_row": [],
+        "Spectrum.History.Counter.TwoCover.stable_alignment": [],
+        "Spectrum.History.Counter.TwoCover.strict_rect": [],
+        "Spectrum.History.Counter.TwoCover.whole_face": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "SectionPrice": {
+        "Spectrum.History.Counter.TwoCover.bit_limit": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.TwoCover.cross": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.TwoCover.end_cases": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.TwoCover.expansion": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.TwoCover.high": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.TwoCover.opposite": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.TwoCover.product_expansion": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.TwoCover.product_price": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.TwoCover.restricted_pair": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.TwoCover.six": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.TwoCover.two_axes": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    "version": "Lean (version 4.34.1)"
+  },
+  "smoke": {
+    "cost": {
+      "marking": {
+        "feasible_counts": 308,
+        "upper": 6
+      },
+      "pairs": {
+        "averaged": 131300,
+        "gain": [
+          180,
+          180
+        ],
+        "samples": 65536
+      },
+      "restricted": {
+        "cross_extra": 260,
+        "large_projection": [
+          2779,
+          2826
+        ],
+        "minimal_projection": 2607
+      },
+      "threshold": {
+        "gap": 20,
+        "lower": 131092,
+        "minimum_width_17": 3,
+        "spare": 240,
+        "thresholds": {
+          "expanded": 131130,
+          "expensive": 131100,
+          "large": 131200,
+          "product": 131092,
+          "restricted": 131775,
+          "standard": 131300
+        },
+        "two": 2530,
+        "two_restricted": 2595,
+        "upper_width2": 135200,
+        "upper_width3": 130832
+      }
+    },
+    "finite": {
+      "extension": {
+        "collisions": {
+          "0201/2000": {
+            "other": "0022/1011/2000",
+            "point": "2000",
+            "terminal": "0201/1120"
+          },
+          "0201/2010": {
+            "other": "0102/1021/2010",
+            "point": "2010",
+            "terminal": "0201/1120"
+          },
+          "0210/2000": {
+            "other": "0022/1011/2000",
+            "point": "2000",
+            "terminal": "0210/1102"
+          },
+          "0210/2001": {
+            "other": "0120/1012/2001",
+            "point": "2001",
+            "terminal": "0210/1102"
+          },
+          "0212/2021": {
+            "delete": 3,
+            "image": "0211/2020",
+            "other": "0212/1201/2120",
+            "point": "0212",
+            "terminal": "1102/2021"
+          },
+          "0221/2012": {
+            "delete": 2,
+            "image": "0211/2002",
+            "other": "0221/1210/2102",
+            "point": "0221",
+            "terminal": "1120/2012"
+          },
+          "0222/2012": {
+            "other": "0222/1211/2200",
+            "point": "0222",
+            "terminal": "1120/2012"
+          },
+          "0222/2021": {
+            "other": "0222/1211/2200",
+            "point": "0222",
+            "terminal": "1102/2021"
+          }
+        },
+        "endpoints": {
+          "0201/1120": [
+            "2000",
+            "2010"
+          ],
+          "0210/1102": [
+            "2000",
+            "2001"
+          ],
+          "1102/2021": [
+            "0212",
+            "0222"
+          ],
+          "1120/2012": [
+            "0221",
+            "0222"
+          ]
+        },
+        "escape_paths": 32,
+        "extra_options": 798,
+        "ordinary": 40,
+        "predecessors": 6
+      },
+      "graph": {
+        "charts": {
+          "changed": 3456,
+          "compatibility_tests": 51840,
+          "unchanged": 1728
+        },
+        "graph": {
+          "arrows": 1058,
+          "cuts": 272
+        },
+        "sizes": [
+          32403,
+          25528,
+          19091,
+          15785,
+          14919,
+          14833
+        ]
+      },
+      "packing": {
+        "distinct_groups": [
+          48,
+          48,
+          48
+        ],
+        "markers": {
+          "1": 53,
+          "2": 373,
+          "3": 589
+        },
+        "neighbors": 2769,
+        "special": 21
+      }
+    },
+    "formula": {
+      "check44_same_table": "rejected",
+      "check45": "SAT",
+      "cnf": "17882c36e7fa543ebc91610da17454e6c4778382f6ba9817c48564563f664bda",
+      "deletions": 4185,
+      "distinct_deletions": 3267,
+      "relation_variables": 2970
+    },
+    "integer": {
+      "charged": 3375,
+      "contact": 101,
+      "exceptions": 1219,
+      "lower": 43,
+      "min_gap": 984,
+      "min_regular": 1968,
+      "regular": 71,
+      "reps": [
+        "0000",
+        "0001",
+        "0002",
+        "0011/1000",
+        "0011/1200",
+        "0012/1001",
+        "0012/1201",
+        "0012/1201/2000",
+        "0012/1201/2100",
+        "0022/1011/2000",
+        "0022/1211/2101",
+        "0111/1001",
+        "0112/1002",
+        "0112/1011/2200",
+        "0122/1012/2201",
+        "0122/1111/2100",
+        "0222/1112/2002",
+        "1012/2201",
+        "1022/2011",
+        "1022/2211",
+        "1122/2012",
+        "1122/2111",
+        "1222/2112",
+        "2022",
+        "2122",
+        "2222"
+      ],
+      "rhs": 126936000,
+      "rotated": 2952000,
+      "rotations": 6,
+      "rows": 87,
+      "scale": 492000,
+      "strict": 914
+    },
+    "routes": {
+      "choices": [
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          5,
+          1,
+          2,
+          4,
+          5,
+          1,
+          2,
+          4,
+          5,
+          1,
+          2,
+          4,
+          5,
+          1,
+          2
+        ],
+        [
+          5,
+          4,
+          2,
+          1,
+          5,
+          4,
+          2,
+          1,
+          5,
+          4,
+          2,
+          1,
+          5,
+          4,
+          2,
+          1
+        ],
+        [
+          6,
+          6,
+          0,
+          0,
+          6,
+          6,
+          0,
+          0,
+          6,
+          6,
+          0,
+          0,
+          6,
+          6,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          1,
+          2,
+          4,
+          5,
+          1,
+          2,
+          4,
+          5,
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          2,
+          4,
+          2,
+          4,
+          2,
+          4,
+          2,
+          4,
+          2,
+          4,
+          2,
+          4,
+          2,
+          4
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          5,
+          1,
+          2,
+          4,
+          5,
+          1,
+          2,
+          4,
+          5,
+          1,
+          2,
+          4,
+          5,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          5,
+          4,
+          2,
+          1,
+          5,
+          4,
+          2,
+          1,
+          5,
+          4,
+          2,
+          1,
+          5,
+          4
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          2,
+          4,
+          2,
+          4,
+          2,
+          4,
+          2,
+          4,
+          2,
+          4,
+          2,
+          4,
+          2,
+          4,
+          2
+        ],
+        [
+          5,
+          4,
+          2,
+          1,
+          5,
+          4,
+          2,
+          1,
+          5,
+          4,
+          2,
+          1,
+          5,
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          6,
+          6,
+          0,
+          0,
+          6,
+          6,
+          0,
+          0,
+          6,
+          6,
+          0,
+          0,
+          6,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          1,
+          2,
+          4,
+          5,
+          1,
+          2,
+          4,
+          5,
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          1,
+          5,
+          4,
+          2,
+          1,
+          5,
+          4,
+          2,
+          1,
+          5,
+          4,
+          2,
+          1,
+          5,
+          4
+        ],
+        [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "colors": 112,
+      "components": [
+        28,
+        28,
+        28,
+        28
+      ],
+      "named_checks": 192,
+      "partner_tests": 128,
+      "routes": {
+        "0201/1120": [
+          {
+            "actions": [],
+            "bits": 0,
+            "marginal": [
+              [
+                53,
+                4
+              ],
+              [
+                54,
+                4
+              ],
+              [
+                57,
+                4
+              ],
+              [
+                58,
+                4
+              ]
+            ],
+            "target": "0201/1120"
+          }
+        ],
+        "0202/1121/2110": [
+          {
+            "actions": [
+              6
+            ],
+            "bits": 8,
+            "marginal": [
+              [
+                53,
+                4
+              ],
+              [
+                54,
+                4
+              ],
+              [
+                57,
+                4
+              ],
+              [
+                58,
+                4
+              ]
+            ],
+            "target": "0201/1120"
+          }
+        ],
+        "0210/1102": [
+          {
+            "actions": [],
+            "bits": 0,
+            "marginal": [
+              [
+                197,
+                4
+              ],
+              [
+                198,
+                4
+              ],
+              [
+                201,
+                4
+              ],
+              [
+                202,
+                4
+              ]
+            ],
+            "target": "0210/1102"
+          }
+        ],
+        "0212/1201/2120": [
+          {
+            "actions": [
+              0
+            ],
+            "bits": 1,
+            "marginal": [
+              [
+                53,
+                4
+              ],
+              [
+                54,
+                4
+              ],
+              [
+                57,
+                4
+              ],
+              [
+                58,
+                4
+              ]
+            ],
+            "target": "0201/1120"
+          }
+        ],
+        "0220/1112/2101": [
+          {
+            "actions": [
+              4
+            ],
+            "bits": 4,
+            "marginal": [
+              [
+                197,
+                4
+              ],
+              [
+                198,
+                4
+              ],
+              [
+                201,
+                4
+              ],
+              [
+                202,
+                4
+              ]
+            ],
+            "target": "0210/1102"
+          }
+        ],
+        "0221/1210/2102": [
+          {
+            "actions": [
+              0
+            ],
+            "bits": 1,
+            "marginal": [
+              [
+                197,
+                4
+              ],
+              [
+                198,
+                4
+              ],
+              [
+                201,
+                4
+              ],
+              [
+                202,
+                4
+              ]
+            ],
+            "target": "0210/1102"
+          }
+        ],
+        "1102/2021": [
+          {
+            "actions": [],
+            "bits": 0,
+            "marginal": [
+              [
+                197,
+                4
+              ],
+              [
+                198,
+                4
+              ],
+              [
+                201,
+                4
+              ],
+              [
+                202,
+                4
+              ]
+            ],
+            "target": "1102/2021"
+          }
+        ],
+        "1120/2012": [
+          {
+            "actions": [],
+            "bits": 0,
+            "marginal": [
+              [
+                53,
+                4
+              ],
+              [
+                54,
+                4
+              ],
+              [
+                57,
+                4
+              ],
+              [
+                58,
+                4
+              ]
+            ],
+            "target": "1120/2012"
+          }
+        ],
+        "1202/2121": [
+          {
+            "actions": [
+              2
+            ],
+            "bits": 2,
+            "marginal": [
+              [
+                197,
+                4
+              ],
+              [
+                198,
+                4
+              ],
+              [
+                201,
+                4
+              ],
+              [
+                202,
+                4
+              ]
+            ],
+            "target": "1102/2021"
+          },
+          {
+            "actions": [
+              0,
+              6
+            ],
+            "bits": 9,
+            "marginal": [
+              [
+                53,
+                4
+              ],
+              [
+                54,
+                4
+              ],
+              [
+                57,
+                4
+              ],
+              [
+                58,
+                4
+              ]
+            ],
+            "target": "0201/1120"
+          }
+        ],
+        "1220/2112": [
+          {
+            "actions": [
+              2
+            ],
+            "bits": 2,
+            "marginal": [
+              [
+                53,
+                4
+              ],
+              [
+                54,
+                4
+              ],
+              [
+                57,
+                4
+              ],
+              [
+                58,
+                4
+              ]
+            ],
+            "target": "1120/2012"
+          },
+          {
+            "actions": [
+              0,
+              4
+            ],
+            "bits": 5,
+            "marginal": [
+              [
+                197,
+                4
+              ],
+              [
+                198,
+                4
+              ],
+              [
+                201,
+                4
+              ],
+              [
+                202,
+                4
+              ]
+            ],
+            "target": "0210/1102"
+          }
+        ]
+      },
+      "targets": {
+        "1102": [
+          197,
+          198,
+          201,
+          202
+        ],
+        "1120": [
+          53,
+          54,
+          57,
+          58
+        ]
+      }
+    }
+  }
+}

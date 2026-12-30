@@ -1,0 +1,1354 @@
+{
+  "extended": {
+    "clocks": {
+      "10": {
+        "history": {
+          "pairs": 50,
+          "states": 30,
+          "used_transitions": 89,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 40,
+          "different": 160,
+          "far": 100,
+          "period": 80,
+          "report": 400
+        }
+      },
+      "11": {
+        "history": {
+          "pairs": 55,
+          "states": 33,
+          "used_transitions": 98,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 44,
+          "different": 198,
+          "far": 132,
+          "period": 88,
+          "report": 484
+        }
+      },
+      "12": {
+        "history": {
+          "pairs": 60,
+          "states": 36,
+          "used_transitions": 107,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 48,
+          "different": 240,
+          "far": 168,
+          "period": 96,
+          "report": 576
+        }
+      },
+      "13": {
+        "history": {
+          "pairs": 65,
+          "states": 39,
+          "used_transitions": 116,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 52,
+          "different": 286,
+          "far": 208,
+          "period": 104,
+          "report": 676
+        }
+      },
+      "14": {
+        "history": {
+          "pairs": 70,
+          "states": 42,
+          "used_transitions": 125,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 56,
+          "different": 336,
+          "far": 252,
+          "period": 112,
+          "report": 784
+        }
+      },
+      "15": {
+        "history": {
+          "pairs": 75,
+          "states": 45,
+          "used_transitions": 134,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 60,
+          "different": 390,
+          "far": 300,
+          "period": 120,
+          "report": 900
+        }
+      },
+      "16": {
+        "history": {
+          "pairs": 80,
+          "states": 48,
+          "used_transitions": 143,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 64,
+          "different": 448,
+          "far": 352,
+          "period": 128,
+          "report": 1024
+        }
+      },
+      "17": {
+        "history": {
+          "pairs": 85,
+          "states": 51,
+          "used_transitions": 152,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 68,
+          "different": 510,
+          "far": 408,
+          "period": 136,
+          "report": 1156
+        }
+      },
+      "18": {
+        "history": {
+          "pairs": 90,
+          "states": 54,
+          "used_transitions": 161,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 72,
+          "different": 576,
+          "far": 468,
+          "period": 144,
+          "report": 1296
+        }
+      },
+      "19": {
+        "history": {
+          "pairs": 95,
+          "states": 57,
+          "used_transitions": 170,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 76,
+          "different": 646,
+          "far": 532,
+          "period": 152,
+          "report": 1444
+        }
+      },
+      "20": {
+        "history": {
+          "pairs": 100,
+          "states": 60,
+          "used_transitions": 179,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 80,
+          "different": 720,
+          "far": 600,
+          "period": 160,
+          "report": 1600
+        }
+      },
+      "21": {
+        "history": {
+          "pairs": 105,
+          "states": 63,
+          "used_transitions": 188,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 84,
+          "different": 798,
+          "far": 672,
+          "period": 168,
+          "report": 1764
+        }
+      },
+      "22": {
+        "history": {
+          "pairs": 110,
+          "states": 66,
+          "used_transitions": 197,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 88,
+          "different": 880,
+          "far": 748,
+          "period": 176,
+          "report": 1936
+        }
+      },
+      "23": {
+        "history": {
+          "pairs": 115,
+          "states": 69,
+          "used_transitions": 206,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 92,
+          "different": 966,
+          "far": 828,
+          "period": 184,
+          "report": 2116
+        }
+      },
+      "24": {
+        "history": {
+          "pairs": 120,
+          "states": 72,
+          "used_transitions": 215,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 96,
+          "different": 1056,
+          "far": 912,
+          "period": 192,
+          "report": 2304
+        }
+      },
+      "25": {
+        "history": {
+          "pairs": 125,
+          "states": 75,
+          "used_transitions": 224,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 100,
+          "different": 1150,
+          "far": 1000,
+          "period": 200,
+          "report": 2500
+        }
+      },
+      "26": {
+        "history": {
+          "pairs": 130,
+          "states": 78,
+          "used_transitions": 233,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 104,
+          "different": 1248,
+          "far": 1092,
+          "period": 208,
+          "report": 2704
+        }
+      },
+      "27": {
+        "history": {
+          "pairs": 135,
+          "states": 81,
+          "used_transitions": 242,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 108,
+          "different": 1350,
+          "far": 1188,
+          "period": 216,
+          "report": 2916
+        }
+      },
+      "28": {
+        "history": {
+          "pairs": 140,
+          "states": 84,
+          "used_transitions": 251,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 112,
+          "different": 1456,
+          "far": 1288,
+          "period": 224,
+          "report": 3136
+        }
+      },
+      "29": {
+        "history": {
+          "pairs": 145,
+          "states": 87,
+          "used_transitions": 260,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 116,
+          "different": 1566,
+          "far": 1392,
+          "period": 232,
+          "report": 3364
+        }
+      },
+      "30": {
+        "history": {
+          "pairs": 150,
+          "states": 90,
+          "used_transitions": 269,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 120,
+          "different": 1680,
+          "far": 1500,
+          "period": 240,
+          "report": 3600
+        }
+      },
+      "7": {
+        "history": {
+          "pairs": 35,
+          "states": 21,
+          "used_transitions": 62,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 28,
+          "different": 70,
+          "far": 28,
+          "period": 56,
+          "report": 196
+        }
+      },
+      "8": {
+        "history": {
+          "pairs": 40,
+          "states": 24,
+          "used_transitions": 71,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 32,
+          "different": 96,
+          "far": 48,
+          "period": 64,
+          "report": 256
+        }
+      },
+      "9": {
+        "history": {
+          "pairs": 45,
+          "states": 27,
+          "used_transitions": 80,
+          "width": 2
+        },
+        "tests": {
+          "bridge": 36,
+          "different": 126,
+          "far": 72,
+          "period": 72,
+          "report": 324
+        }
+      }
+    },
+    "errors": {
+      "coefficient": "undominated viable term",
+      "exclusion": "not exclusive",
+      "external": "same command on second factor",
+      "injection": "repeated column",
+      "local": "wrong bound",
+      "price": "overweight clique",
+      "section": "anchor",
+      "sign": "coefficients"
+    },
+    "exclusions": {
+      "ceiling": 21,
+      "edges": 19275,
+      "nodes": 636,
+      "tags": 431
+    },
+    "independent_cliques": {
+      "edges": 567,
+      "triangles": 367
+    },
+    "machines": [
+      {
+        "columns": {
+          "cross": [
+            8,
+            14
+          ],
+          "edges": 290,
+          "intersections": {
+            "01_1": [
+              [
+                [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  2,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  2,
+                  1
+                ],
+                [
+                  1,
+                  2,
+                  1,
+                  0
+                ]
+              ]
+            ],
+            "01_2": [
+              [
+                [
+                  0,
+                  0,
+                  2,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            ]
+          },
+          "labels": 88,
+          "prices": [
+            45,
+            45
+          ],
+          "sizes": {
+            "1": 31,
+            "2": 40,
+            "3": 17
+          },
+          "within": [
+            [
+              36,
+              9
+            ],
+            [
+              32,
+              11
+            ]
+          ]
+        },
+        "cycle": {
+          "bits": [
+            11,
+            11
+          ],
+          "first": "C",
+          "initial": 0,
+          "joint": 1428,
+          "modulus": 7,
+          "physical": 7616,
+          "second": 28,
+          "separate": 1456,
+          "steps": [
+            29624,
+            17408
+          ],
+          "used_transitions": 12994
+        },
+        "external": {
+          "columns": 28,
+          "commands": 15,
+          "contradiction_rounds": {
+            "0": 196,
+            "1": 36,
+            "2": 42,
+            "3": 34,
+            "4": 28,
+            "5": 18,
+            "6": 14,
+            "7": 4,
+            "8": 4,
+            "9": 2
+          },
+          "moves": 64,
+          "pairs": 378
+        },
+        "window": {
+          "bits": [
+            11,
+            11
+          ],
+          "first": "A",
+          "initial": 1204,
+          "joint": 1232,
+          "modulus": 7,
+          "physical": 7168,
+          "second": 28,
+          "separate": 1260,
+          "steps": [
+            28672,
+            16384
+          ],
+          "used_transitions": 11846
+        }
+      },
+      {
+        "columns": {
+          "cross": [
+            8,
+            14
+          ],
+          "edges": 290,
+          "intersections": {
+            "01_1": [
+              [
+                [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  2,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  2,
+                  1
+                ],
+                [
+                  1,
+                  2,
+                  1,
+                  0
+                ]
+              ]
+            ],
+            "01_2": [
+              [
+                [
+                  0,
+                  0,
+                  2,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            ]
+          },
+          "labels": 88,
+          "prices": [
+            45,
+            45
+          ],
+          "sizes": {
+            "1": 31,
+            "2": 40,
+            "3": 17
+          },
+          "within": [
+            [
+              36,
+              9
+            ],
+            [
+              32,
+              11
+            ]
+          ]
+        },
+        "cycle": {
+          "bits": [
+            11,
+            11
+          ],
+          "first": "C",
+          "initial": 0,
+          "joint": 1632,
+          "modulus": 8,
+          "physical": 8704,
+          "second": 32,
+          "separate": 1664,
+          "steps": [
+            33856,
+            20128
+          ],
+          "used_transitions": 14770
+        },
+        "external": {
+          "columns": 32,
+          "commands": 15,
+          "contradiction_rounds": {
+            "0": 256,
+            "1": 48,
+            "10": 2,
+            "2": 48,
+            "3": 40,
+            "4": 34,
+            "5": 24,
+            "6": 20,
+            "7": 16,
+            "8": 4,
+            "9": 4
+          },
+          "moves": 74,
+          "pairs": 496
+        },
+        "window": {
+          "bits": [
+            11,
+            11
+          ],
+          "first": "A",
+          "initial": 1376,
+          "joint": 1408,
+          "modulus": 8,
+          "physical": 8192,
+          "second": 32,
+          "separate": 1440,
+          "steps": [
+            32768,
+            18944
+          ],
+          "used_transitions": 13452
+        }
+      },
+      {
+        "columns": {
+          "cross": [
+            8,
+            14
+          ],
+          "edges": 290,
+          "intersections": {
+            "01_1": [
+              [
+                [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  2,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  2,
+                  1
+                ],
+                [
+                  1,
+                  2,
+                  1,
+                  0
+                ]
+              ]
+            ],
+            "01_2": [
+              [
+                [
+                  0,
+                  0,
+                  2,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            ]
+          },
+          "labels": 88,
+          "prices": [
+            45,
+            45
+          ],
+          "sizes": {
+            "1": 31,
+            "2": 40,
+            "3": 17
+          },
+          "within": [
+            [
+              36,
+              9
+            ],
+            [
+              32,
+              11
+            ]
+          ]
+        },
+        "cycle": {
+          "bits": [
+            11,
+            12
+          ],
+          "first": "C",
+          "initial": 0,
+          "joint": 2040,
+          "modulus": 10,
+          "physical": 10880,
+          "second": 40,
+          "separate": 2080,
+          "steps": [
+            42320,
+            25568
+          ],
+          "used_transitions": 18322
+        },
+        "external": {
+          "columns": 40,
+          "commands": 15,
+          "contradiction_rounds": {
+            "0": 400,
+            "1": 72,
+            "10": 4,
+            "11": 4,
+            "12": 2,
+            "2": 60,
+            "3": 52,
+            "4": 46,
+            "5": 36,
+            "6": 32,
+            "7": 28,
+            "8": 24,
+            "9": 20
+          },
+          "moves": 94,
+          "pairs": 780
+        },
+        "window": {
+          "bits": [
+            11,
+            11
+          ],
+          "first": "A",
+          "initial": 1720,
+          "joint": 1760,
+          "modulus": 10,
+          "physical": 10240,
+          "second": 40,
+          "separate": 1800,
+          "steps": [
+            40960,
+            24064
+          ],
+          "used_transitions": 16664
+        }
+      },
+      {
+        "columns": {
+          "cross": [
+            8,
+            14
+          ],
+          "edges": 290,
+          "intersections": {
+            "01_1": [
+              [
+                [
+                  0,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  2,
+                  0,
+                  0
+                ]
+              ],
+              [
+                [
+                  0,
+                  0,
+                  2,
+                  1
+                ],
+                [
+                  1,
+                  2,
+                  1,
+                  0
+                ]
+              ]
+            ],
+            "01_2": [
+              [
+                [
+                  0,
+                  0,
+                  2,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  0,
+                  0
+                ]
+              ]
+            ]
+          },
+          "labels": 88,
+          "prices": [
+            45,
+            45
+          ],
+          "sizes": {
+            "1": 31,
+            "2": 40,
+            "3": 17
+          },
+          "within": [
+            [
+              36,
+              9
+            ],
+            [
+              32,
+              11
+            ]
+          ]
+        },
+        "cycle": {
+          "bits": [
+            13,
+            13
+          ],
+          "first": "C",
+          "initial": 0,
+          "joint": 4692,
+          "modulus": 23,
+          "physical": 25024,
+          "second": 92,
+          "separate": 4784,
+          "steps": [
+            97336,
+            60928
+          ],
+          "used_transitions": 41410
+        },
+        "external": {
+          "columns": 92,
+          "commands": 15,
+          "contradiction_rounds": {
+            "0": 2116,
+            "1": 228,
+            "10": 94,
+            "11": 90,
+            "12": 86,
+            "13": 82,
+            "14": 78,
+            "15": 74,
+            "16": 70,
+            "17": 66,
+            "18": 62,
+            "19": 58,
+            "2": 138,
+            "20": 54,
+            "21": 50,
+            "22": 46,
+            "23": 4,
+            "24": 4,
+            "25": 2,
+            "3": 130,
+            "4": 124,
+            "5": 114,
+            "6": 110,
+            "7": 106,
+            "8": 102,
+            "9": 98
+          },
+          "moves": 224,
+          "pairs": 4186
+        },
+        "window": {
+          "bits": [
+            12,
+            13
+          ],
+          "first": "A",
+          "initial": 3956,
+          "joint": 4048,
+          "modulus": 23,
+          "physical": 23552,
+          "second": 92,
+          "separate": 4140,
+          "steps": [
+            94208,
+            57344
+          ],
+          "used_transitions": 37542
+        }
+      }
+    ],
+    "named": {
+      "arrows": 3456,
+      "translations": 186624
+    },
+    "repeated": [
+      {
+        "bits": 17,
+        "contexts": 2,
+        "copies": 1,
+        "states": 81600
+      },
+      {
+        "bits": 28,
+        "contexts": 3,
+        "copies": 2,
+        "states": 166464000
+      },
+      {
+        "bits": 39,
+        "contexts": 4,
+        "copies": 3,
+        "states": 339586560000
+      },
+      {
+        "bits": 50,
+        "contexts": 5,
+        "copies": 4,
+        "states": 692756582400000
+      },
+      {
+        "bits": 61,
+        "contexts": 6,
+        "copies": 5,
+        "states": 1413223428096000000
+      },
+      {
+        "bits": 72,
+        "contexts": 7,
+        "copies": 6,
+        "states": 2882975793315840000000
+      },
+      {
+        "bits": 83,
+        "contexts": 8,
+        "copies": 7,
+        "states": 5881270618364313600000000
+      }
+    ]
+  },
+  "extended_sha256": "cb3d20914ad22a6fc7363e23d6ae8272e0b24e88d746e56090fcc8170ee6c6b2",
+  "inputs": {
+    "事件结构谱分类/合成算术上同调/basis.py": "8d45634a26c584f6ec005466359568a230ed439197c40954dcb5b904773bf651",
+    "事件结构谱分类/合成算术上同调/multiplier.py": "3f4d98df66e25ff6dc9d909ae5c5e2f7e3a34a16ddf019d8c3470d8d0f99680e",
+    "事件结构谱分类/合成算术上同调/order.py": "8757e0464eff1b46d9eb56e449221ce7c94b4c3ecdc078c3b401beed62092eb1",
+    "事件结构谱分类/合成算术上同调/returns.py": "1bffd8f180b40d08ed0c9793d5bb5acd74fa943e22c0e970f7da13760d2eb41f",
+    "事件结构谱分类/合成算术上同调/transport.py": "ad6b7f1f9a63a183482a6d5e047d961c91ac44c60a5d080b0bf98d14ab76efad",
+    "事件结构谱分类/合成算术上同调/verified.json": "fa457a843f6b69d6fd6a8774c4a5cb7ab44b309a24a5f120b61492a6bfebc219",
+    "事件结构谱分类/合成算术上同调/列与共同归还/MovingColumns.lean": "6bd57a758d529194c06443c8fd0888f03141c26b8c7299881aff6d8a6604bf95",
+    "事件结构谱分类/合成算术上同调/列与共同归还/SectionLift.lean": "7c7afef0a5f21163967b1742b8fd8ff38d1855455c24b391fc761ae31bf82ceb",
+    "事件结构谱分类/合成算术上同调/列与共同归还/bill44.json": "01e76860c3232de24cc068f8ff2e6d1453f305697e88c3ed4c44b72cc612f794",
+    "事件结构谱分类/合成算术上同调/列与共同归还/clocks.py": "0742683eb2c5e4e533d01666899099b879a9f00ebaf05663015e67e12b293bf3",
+    "事件结构谱分类/合成算术上同调/列与共同归还/column.py": "fc321be1f32b5d0106e3c41fd7b58546f8cf7d82283177b188471187c9c874d8",
+    "事件结构谱分类/合成算术上同调/列与共同归还/column307.txt": "c030d9b372cfa816a62584fcf5ce452c8039b5c4f522cd2cbb56563821e525d6",
+    "事件结构谱分类/合成算术上同调/列与共同归还/lift.py": "c9e0dd801b19bfd34bf4d88fd93858bb5dd402d63a1452d75301dcc434cf3816",
+    "事件结构谱分类/合成算术上同调/列与共同归还/live.py": "bae9b14c2fea1b55b6e5801ae83a3f725b96139df73915a5e0e3120364c629ee",
+    "事件结构谱分类/合成算术上同调/列与共同归还/sections12.json": "ca7428a2ccc6b507943b3b27457a0fa16c07f50392ce8320774c958052227398",
+    "事件结构谱分类/合成算术上同调/列与共同归还/two.json": "d1511cd4a6f6c70eaf7febd69543ab8be273798ef19079ced3182e2e5f315abd",
+    "事件结构谱分类/合成算术上同调/列与共同归还/verify.py": "38af43b0450193943e06dd00dd5bbddaaa5c215db3aa9bc77814ef622c611eac",
+    "事件结构谱分类/合成算术上同调/循环接口/cyclic.py": "728cbb279a206f27640af3501b85068d833c51765061b9332d8338eafaed9a1d",
+    "事件结构谱分类/合成算术上同调/循环接口/verified.json": "5899b4ef5195f3fe6b5e6d26029e24d5ad59fef314ccfa9c91caac1691e88ed5",
+    "事件结构谱分类/合成算术上同调/重数分界/threshold.py": "a122f608b1c4c572ff81ddd9d5917de2ba897803ccd8cf3cb287dea730f97a48"
+  },
+  "lean": {
+    "axioms": {
+      "MovingColumns": {
+        "Spectrum.History.Counter.MovingColumns.bits": [],
+        "Spectrum.History.Counter.MovingColumns.count": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.MovingColumns.escape": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.MovingColumns.full": [],
+        "Spectrum.History.Counter.MovingColumns.orbit": [],
+        "Spectrum.History.Counter.MovingColumns.powers": [
+          "propext"
+        ],
+        "Spectrum.History.Counter.MovingColumns.update": []
+      },
+      "SectionLift": {
+        "Spectrum.History.Counter.Sections.coefficient": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Sections.compose": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Sections.cyclic": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Sections.lift": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Sections.meet": [],
+        "Spectrum.History.Counter.Sections.price": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Sections.slide": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Sections.weaker": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    "version": "Lean (version 4.34.1)"
+  },
+  "smoke": {
+    "clock": {
+      "pairs": 50,
+      "states": 30,
+      "used_transitions": 89,
+      "width": 2
+    },
+    "example": {
+      "columns": {
+        "cross": [
+          8,
+          14
+        ],
+        "edges": 290,
+        "intersections": {
+          "01_1": [
+            [
+              [
+                0,
+                0,
+                1,
+                1
+              ],
+              [
+                1,
+                2,
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                0,
+                2,
+                1
+              ],
+              [
+                1,
+                2,
+                1,
+                0
+              ]
+            ]
+          ],
+          "01_2": [
+            [
+              [
+                0,
+                0,
+                2,
+                1
+              ],
+              [
+                2,
+                1,
+                0,
+                0
+              ]
+            ]
+          ]
+        },
+        "labels": 88,
+        "prices": [
+          45,
+          45
+        ],
+        "sizes": {
+          "1": 31,
+          "2": 40,
+          "3": 17
+        },
+        "within": [
+          [
+            36,
+            9
+          ],
+          [
+            32,
+            11
+          ]
+        ]
+      },
+      "cycle": {
+        "bits": [
+          11,
+          12
+        ],
+        "first": "C",
+        "initial": 0,
+        "joint": 2040,
+        "modulus": 10,
+        "physical": 10880,
+        "second": 40,
+        "separate": 2080,
+        "steps": [
+          42320,
+          25568
+        ],
+        "used_transitions": 18322
+      },
+      "external": {
+        "columns": 40,
+        "commands": 15,
+        "contradiction_rounds": {
+          "0": 400,
+          "1": 72,
+          "10": 4,
+          "11": 4,
+          "12": 2,
+          "2": 60,
+          "3": 52,
+          "4": 46,
+          "5": 36,
+          "6": 32,
+          "7": 28,
+          "8": 24,
+          "9": 20
+        },
+        "moves": 94,
+        "pairs": 780
+      },
+      "window": {
+        "bits": [
+          11,
+          11
+        ],
+        "first": "A",
+        "initial": 1720,
+        "joint": 1760,
+        "modulus": 10,
+        "physical": 10240,
+        "second": 40,
+        "separate": 1800,
+        "steps": [
+          40960,
+          24064
+        ],
+        "used_transitions": 16664
+      }
+    },
+    "first": {
+      "charges": [
+        21,
+        21,
+        21,
+        21,
+        21,
+        21
+      ],
+      "cliques": 1015,
+      "dual": [
+        3864,
+        180,
+        84
+      ],
+      "exclusive": {
+        "descent": 15,
+        "meet": 42,
+        "row": 9
+      },
+      "legal_projections": 1005,
+      "marginal": [
+        921,
+        21
+      ],
+      "old": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22
+      ],
+      "positions": 12,
+      "rates": [
+        "307/7",
+        "356/7"
+      ],
+      "rows": 81,
+      "support": 191,
+      "top": 603
+    },
+    "price": {
+      "charge": 207639168,
+      "coefficients": 1294,
+      "conditional_exclusions": 6,
+      "events": [
+        {
+          "event": 1945,
+          "impossible": 75,
+          "price": 291486,
+          "unit": 1,
+          "weights": 169
+        },
+        {
+          "event": 1945,
+          "impossible": 61,
+          "price": 13032,
+          "unit": 1,
+          "weights": 250
+        },
+        {
+          "event": 270,
+          "impossible": 16,
+          "price": 221178,
+          "unit": 2,
+          "weights": 35
+        },
+        {
+          "event": 6,
+          "impossible": 24,
+          "price": 344742,
+          "unit": 1,
+          "weights": 19
+        },
+        {
+          "event": 1945,
+          "impossible": 66,
+          "price": 235404,
+          "unit": 1,
+          "weights": 156
+        },
+        {
+          "event": 2214,
+          "impossible": 19,
+          "price": 541500,
+          "unit": 1,
+          "weights": 24
+        },
+        {
+          "event": 9,
+          "impossible": 41,
+          "price": 13824,
+          "unit": 2,
+          "weights": 244
+        },
+        {
+          "event": 1945,
+          "impossible": 87,
+          "price": 84522,
+          "unit": 1,
+          "weights": 304
+        },
+        {
+          "event": 1945,
+          "impossible": 42,
+          "price": 110592,
+          "unit": 1,
+          "weights": 48
+        },
+        {
+          "event": 21,
+          "impossible": 38,
+          "price": 51918,
+          "unit": 1,
+          "weights": 45
+        }
+      ],
+      "order": 2178,
+      "prices": [
+        44,
+        51
+      ],
+      "scores": 1015,
+      "tags": 2316,
+      "tight": 671,
+      "unit": 4719072
+    },
+    "protocol": {
+      "cuts": 272,
+      "steps": 1058
+    },
+    "sections": {
+      "exclusive": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "marginal": 528,
+      "multiplicities": {
+        "1": 66,
+        "12": 14,
+        "2": 63,
+        "3": 6,
+        "4": 33,
+        "6": 3
+      },
+      "observations": 972,
+      "sections": 12,
+      "support": 185
+    }
+  }
+}

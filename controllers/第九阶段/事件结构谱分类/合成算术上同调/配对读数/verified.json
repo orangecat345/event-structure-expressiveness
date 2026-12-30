@@ -1,0 +1,1905 @@
+{
+  "extended": {
+    "minimax": [
+      {
+        "e": 0,
+        "goal": "one",
+        "m": 1,
+        "nodes": 47,
+        "optimal": 3
+      },
+      {
+        "e": 0,
+        "goal": "sum",
+        "m": 1,
+        "nodes": 36,
+        "optimal": 3
+      },
+      {
+        "e": 0,
+        "goal": "table",
+        "m": 1,
+        "nodes": 32,
+        "optimal": 3
+      },
+      {
+        "e": 0,
+        "goal": "slope",
+        "m": 1,
+        "nodes": 32,
+        "optimal": 3
+      },
+      {
+        "e": 1,
+        "goal": "one",
+        "m": 1,
+        "nodes": 20,
+        "optimal": null
+      },
+      {
+        "e": 1,
+        "goal": "sum",
+        "m": 1,
+        "nodes": 20,
+        "optimal": null
+      },
+      {
+        "e": 1,
+        "goal": "table",
+        "m": 1,
+        "nodes": 20,
+        "optimal": null
+      },
+      {
+        "e": 1,
+        "goal": "slope",
+        "m": 1,
+        "nodes": 20,
+        "optimal": null
+      },
+      {
+        "e": 0,
+        "goal": "one",
+        "m": 2,
+        "nodes": 47,
+        "optimal": 3
+      },
+      {
+        "e": 0,
+        "goal": "sum",
+        "m": 2,
+        "nodes": 36,
+        "optimal": 3
+      },
+      {
+        "e": 0,
+        "goal": "table",
+        "m": 2,
+        "nodes": 32,
+        "optimal": 3
+      },
+      {
+        "e": 0,
+        "goal": "slope",
+        "m": 2,
+        "nodes": 32,
+        "optimal": 3
+      },
+      {
+        "e": 1,
+        "goal": "one",
+        "m": 2,
+        "nodes": 489,
+        "optimal": 5
+      },
+      {
+        "e": 1,
+        "goal": "sum",
+        "m": 2,
+        "nodes": 533,
+        "optimal": 6
+      },
+      {
+        "e": 1,
+        "goal": "table",
+        "m": 2,
+        "nodes": 303,
+        "optimal": 7
+      },
+      {
+        "e": 1,
+        "goal": "slope",
+        "m": 2,
+        "nodes": 303,
+        "optimal": 7
+      },
+      {
+        "e": 2,
+        "goal": "one",
+        "m": 2,
+        "nodes": 131,
+        "optimal": null
+      },
+      {
+        "e": 2,
+        "goal": "sum",
+        "m": 2,
+        "nodes": 107,
+        "optimal": null
+      },
+      {
+        "e": 2,
+        "goal": "table",
+        "m": 2,
+        "nodes": 107,
+        "optimal": null
+      },
+      {
+        "e": 2,
+        "goal": "slope",
+        "m": 2,
+        "nodes": 107,
+        "optimal": null
+      },
+      {
+        "e": 0,
+        "goal": "one",
+        "m": 3,
+        "nodes": 47,
+        "optimal": 3
+      },
+      {
+        "e": 0,
+        "goal": "sum",
+        "m": 3,
+        "nodes": 36,
+        "optimal": 3
+      },
+      {
+        "e": 0,
+        "goal": "table",
+        "m": 3,
+        "nodes": 32,
+        "optimal": 3
+      },
+      {
+        "e": 0,
+        "goal": "slope",
+        "m": 3,
+        "nodes": 32,
+        "optimal": 3
+      },
+      {
+        "e": 1,
+        "goal": "one",
+        "m": 3,
+        "nodes": 675,
+        "optimal": 5
+      },
+      {
+        "e": 1,
+        "goal": "sum",
+        "m": 3,
+        "nodes": 730,
+        "optimal": 6
+      },
+      {
+        "e": 1,
+        "goal": "table",
+        "m": 3,
+        "nodes": 382,
+        "optimal": 7
+      },
+      {
+        "e": 1,
+        "goal": "slope",
+        "m": 3,
+        "nodes": 382,
+        "optimal": 7
+      },
+      {
+        "e": 2,
+        "goal": "one",
+        "m": 3,
+        "nodes": 2519,
+        "optimal": 9
+      },
+      {
+        "e": 2,
+        "goal": "sum",
+        "m": 3,
+        "nodes": 2737,
+        "optimal": 10
+      },
+      {
+        "e": 2,
+        "goal": "table",
+        "m": 3,
+        "nodes": 1791,
+        "optimal": 11
+      },
+      {
+        "e": 2,
+        "goal": "slope",
+        "m": 3,
+        "nodes": 1791,
+        "optimal": 11
+      },
+      {
+        "e": 3,
+        "goal": "one",
+        "m": 3,
+        "nodes": 492,
+        "optimal": null
+      },
+      {
+        "e": 3,
+        "goal": "sum",
+        "m": 3,
+        "nodes": 346,
+        "optimal": null
+      },
+      {
+        "e": 3,
+        "goal": "table",
+        "m": 3,
+        "nodes": 346,
+        "optimal": null
+      },
+      {
+        "e": 3,
+        "goal": "slope",
+        "m": 3,
+        "nodes": 346,
+        "optimal": null
+      },
+      {
+        "e": 0,
+        "goal": "one",
+        "m": 4,
+        "nodes": 47,
+        "optimal": 3
+      },
+      {
+        "e": 0,
+        "goal": "sum",
+        "m": 4,
+        "nodes": 36,
+        "optimal": 3
+      },
+      {
+        "e": 0,
+        "goal": "table",
+        "m": 4,
+        "nodes": 32,
+        "optimal": 3
+      },
+      {
+        "e": 0,
+        "goal": "slope",
+        "m": 4,
+        "nodes": 32,
+        "optimal": 3
+      },
+      {
+        "e": 1,
+        "goal": "one",
+        "m": 4,
+        "nodes": 675,
+        "optimal": 5
+      },
+      {
+        "e": 1,
+        "goal": "sum",
+        "m": 4,
+        "nodes": 730,
+        "optimal": 6
+      },
+      {
+        "e": 1,
+        "goal": "table",
+        "m": 4,
+        "nodes": 382,
+        "optimal": 7
+      },
+      {
+        "e": 1,
+        "goal": "slope",
+        "m": 4,
+        "nodes": 382,
+        "optimal": 7
+      },
+      {
+        "e": 2,
+        "goal": "one",
+        "m": 4,
+        "nodes": 5907,
+        "optimal": 9
+      },
+      {
+        "e": 2,
+        "goal": "sum",
+        "m": 4,
+        "nodes": 5949,
+        "optimal": 9
+      },
+      {
+        "e": 2,
+        "goal": "table",
+        "m": 4,
+        "nodes": 2350,
+        "optimal": 11
+      },
+      {
+        "e": 2,
+        "goal": "slope",
+        "m": 4,
+        "nodes": 2350,
+        "optimal": 11
+      },
+      {
+        "e": 3,
+        "goal": "one",
+        "m": 4,
+        "nodes": 10696,
+        "optimal": 13
+      },
+      {
+        "e": 3,
+        "goal": "sum",
+        "m": 4,
+        "nodes": 10903,
+        "optimal": 14
+      },
+      {
+        "e": 3,
+        "goal": "table",
+        "m": 4,
+        "nodes": 7536,
+        "optimal": 15
+      },
+      {
+        "e": 3,
+        "goal": "slope",
+        "m": 4,
+        "nodes": 7536,
+        "optimal": 15
+      },
+      {
+        "e": 4,
+        "goal": "one",
+        "m": 4,
+        "nodes": 1379,
+        "optimal": null
+      },
+      {
+        "e": 4,
+        "goal": "sum",
+        "m": 4,
+        "nodes": 937,
+        "optimal": null
+      },
+      {
+        "e": 4,
+        "goal": "table",
+        "m": 4,
+        "nodes": 937,
+        "optimal": null
+      },
+      {
+        "e": 4,
+        "goal": "slope",
+        "m": 4,
+        "nodes": 937,
+        "optimal": null
+      },
+      {
+        "e": 0,
+        "goal": "one",
+        "m": 5,
+        "nodes": 47,
+        "optimal": 3
+      },
+      {
+        "e": 0,
+        "goal": "sum",
+        "m": 5,
+        "nodes": 36,
+        "optimal": 3
+      },
+      {
+        "e": 0,
+        "goal": "table",
+        "m": 5,
+        "nodes": 32,
+        "optimal": 3
+      },
+      {
+        "e": 0,
+        "goal": "slope",
+        "m": 5,
+        "nodes": 32,
+        "optimal": 3
+      },
+      {
+        "e": 1,
+        "goal": "one",
+        "m": 5,
+        "nodes": 675,
+        "optimal": 5
+      },
+      {
+        "e": 1,
+        "goal": "sum",
+        "m": 5,
+        "nodes": 730,
+        "optimal": 6
+      },
+      {
+        "e": 1,
+        "goal": "table",
+        "m": 5,
+        "nodes": 382,
+        "optimal": 7
+      },
+      {
+        "e": 1,
+        "goal": "slope",
+        "m": 5,
+        "nodes": 382,
+        "optimal": 7
+      },
+      {
+        "e": 2,
+        "goal": "one",
+        "m": 5,
+        "nodes": 6323,
+        "optimal": 9
+      },
+      {
+        "e": 2,
+        "goal": "sum",
+        "m": 5,
+        "nodes": 6392,
+        "optimal": 9
+      },
+      {
+        "e": 2,
+        "goal": "table",
+        "m": 5,
+        "nodes": 2472,
+        "optimal": 11
+      },
+      {
+        "e": 2,
+        "goal": "slope",
+        "m": 5,
+        "nodes": 2472,
+        "optimal": 11
+      },
+      {
+        "e": 3,
+        "goal": "one",
+        "m": 5,
+        "nodes": 17182,
+        "optimal": 11
+      },
+      {
+        "e": 3,
+        "goal": "sum",
+        "m": 5,
+        "nodes": 22084,
+        "optimal": 13
+      },
+      {
+        "e": 3,
+        "goal": "table",
+        "m": 5,
+        "nodes": 9959,
+        "optimal": 15
+      },
+      {
+        "e": 3,
+        "goal": "slope",
+        "m": 5,
+        "nodes": 9959,
+        "optimal": 15
+      },
+      {
+        "e": 4,
+        "goal": "one",
+        "m": 5,
+        "nodes": 38206,
+        "optimal": 17
+      },
+      {
+        "e": 4,
+        "goal": "sum",
+        "m": 5,
+        "nodes": 35220,
+        "optimal": 18
+      },
+      {
+        "e": 4,
+        "goal": "table",
+        "m": 5,
+        "nodes": 24424,
+        "optimal": 19
+      },
+      {
+        "e": 4,
+        "goal": "slope",
+        "m": 5,
+        "nodes": 24424,
+        "optimal": 19
+      },
+      {
+        "e": 5,
+        "goal": "one",
+        "m": 5,
+        "nodes": 3186,
+        "optimal": null
+      },
+      {
+        "e": 5,
+        "goal": "sum",
+        "m": 5,
+        "nodes": 1900,
+        "optimal": null
+      },
+      {
+        "e": 5,
+        "goal": "table",
+        "m": 5,
+        "nodes": 1900,
+        "optimal": null
+      },
+      {
+        "e": 5,
+        "goal": "slope",
+        "m": 5,
+        "nodes": 1900,
+        "optimal": null
+      }
+    ],
+    "threshold": [
+      {
+        "mode": "sum",
+        "worst": 62
+      },
+      {
+        "mode": "one",
+        "worst": 61
+      },
+      {
+        "mode": "table",
+        "worst": 63
+      }
+    ],
+    "traces": [
+      {
+        "e": 0,
+        "goal": "one",
+        "height": 3,
+        "leaves": 6,
+        "m": 16,
+        "max_layer": 4,
+        "nodes": 11,
+        "pruned": 0,
+        "shared": 0
+      },
+      {
+        "e": 0,
+        "goal": "sum",
+        "height": 3,
+        "leaves": 8,
+        "m": 16,
+        "max_layer": 8,
+        "nodes": 15,
+        "pruned": 0,
+        "shared": 0
+      },
+      {
+        "e": 1,
+        "goal": "one",
+        "height": 5,
+        "leaves": 24,
+        "m": 16,
+        "max_layer": 16,
+        "nodes": 47,
+        "pruned": 0,
+        "shared": 0
+      },
+      {
+        "e": 1,
+        "goal": "sum",
+        "height": 6,
+        "leaves": 36,
+        "m": 16,
+        "max_layer": 28,
+        "nodes": 73,
+        "pruned": 0,
+        "shared": 2
+      },
+      {
+        "e": 2,
+        "goal": "one",
+        "height": 9,
+        "leaves": 86,
+        "m": 16,
+        "max_layer": 46,
+        "nodes": 195,
+        "pruned": 2,
+        "shared": 22
+      },
+      {
+        "e": 2,
+        "goal": "sum",
+        "height": 9,
+        "leaves": 144,
+        "m": 16,
+        "max_layer": 80,
+        "nodes": 307,
+        "pruned": 0,
+        "shared": 20
+      },
+      {
+        "e": 3,
+        "goal": "one",
+        "height": 11,
+        "leaves": 192,
+        "m": 16,
+        "max_layer": 100,
+        "nodes": 464,
+        "pruned": 2,
+        "shared": 79
+      },
+      {
+        "e": 3,
+        "goal": "sum",
+        "height": 12,
+        "leaves": 496,
+        "m": 16,
+        "max_layer": 288,
+        "nodes": 1109,
+        "pruned": 0,
+        "shared": 118
+      },
+      {
+        "e": 4,
+        "goal": "one",
+        "height": 15,
+        "leaves": 412,
+        "m": 16,
+        "max_layer": 186,
+        "nodes": 1089,
+        "pruned": 0,
+        "shared": 266
+      },
+      {
+        "e": 4,
+        "goal": "sum",
+        "height": 15,
+        "leaves": 1196,
+        "m": 16,
+        "max_layer": 616,
+        "nodes": 2868,
+        "pruned": 0,
+        "shared": 477
+      },
+      {
+        "e": 5,
+        "goal": "one",
+        "height": 17,
+        "leaves": 718,
+        "m": 16,
+        "max_layer": 328,
+        "nodes": 2042,
+        "pruned": 0,
+        "shared": 607
+      },
+      {
+        "e": 5,
+        "goal": "sum",
+        "height": 18,
+        "leaves": 2996,
+        "m": 16,
+        "max_layer": 1476,
+        "nodes": 7334,
+        "pruned": 0,
+        "shared": 1343
+      },
+      {
+        "e": 6,
+        "goal": "one",
+        "height": 21,
+        "leaves": 1250,
+        "m": 16,
+        "max_layer": 520,
+        "nodes": 3850,
+        "pruned": 18,
+        "shared": 1333
+      },
+      {
+        "e": 6,
+        "goal": "sum",
+        "height": 21,
+        "leaves": 5912,
+        "m": 16,
+        "max_layer": 2712,
+        "nodes": 15244,
+        "pruned": 0,
+        "shared": 3421
+      },
+      {
+        "e": 7,
+        "goal": "one",
+        "height": 23,
+        "leaves": 1918,
+        "m": 16,
+        "max_layer": 796,
+        "nodes": 6320,
+        "pruned": 22,
+        "shared": 2463
+      },
+      {
+        "e": 7,
+        "goal": "sum",
+        "height": 24,
+        "leaves": 12016,
+        "m": 16,
+        "max_layer": 5140,
+        "nodes": 31718,
+        "pruned": 0,
+        "shared": 7687
+      },
+      {
+        "e": 8,
+        "goal": "one",
+        "height": 27,
+        "leaves": 3008,
+        "m": 16,
+        "max_layer": 1154,
+        "nodes": 10493,
+        "pruned": 34,
+        "shared": 4444
+      },
+      {
+        "e": 8,
+        "goal": "sum",
+        "height": 27,
+        "leaves": 21252,
+        "m": 16,
+        "max_layer": 8678,
+        "nodes": 58493,
+        "pruned": 0,
+        "shared": 15990
+      },
+      {
+        "e": 9,
+        "goal": "one",
+        "height": 29,
+        "leaves": 4256,
+        "m": 16,
+        "max_layer": 1630,
+        "nodes": 15797,
+        "pruned": 38,
+        "shared": 7248
+      },
+      {
+        "e": 9,
+        "goal": "sum",
+        "height": 32,
+        "leaves": 38060,
+        "m": 16,
+        "max_layer": 14884,
+        "nodes": 107161,
+        "pruned": 0,
+        "shared": 31042
+      },
+      {
+        "e": 10,
+        "goal": "one",
+        "height": 33,
+        "leaves": 6170,
+        "m": 16,
+        "max_layer": 2236,
+        "nodes": 24095,
+        "pruned": 80,
+        "shared": 11676
+      },
+      {
+        "e": 10,
+        "goal": "sum",
+        "height": 37,
+        "leaves": 62348,
+        "m": 16,
+        "max_layer": 23748,
+        "nodes": 182111,
+        "pruned": 0,
+        "shared": 57416
+      },
+      {
+        "e": 11,
+        "goal": "one",
+        "height": 37,
+        "leaves": 8264,
+        "m": 16,
+        "max_layer": 2994,
+        "nodes": 34162,
+        "pruned": 88,
+        "shared": 17547
+      },
+      {
+        "e": 11,
+        "goal": "sum",
+        "height": 42,
+        "leaves": 101464,
+        "m": 16,
+        "max_layer": 36568,
+        "nodes": 305123,
+        "pruned": 0,
+        "shared": 102196
+      },
+      {
+        "e": 12,
+        "goal": "one",
+        "height": 43,
+        "leaves": 11398,
+        "m": 16,
+        "max_layer": 3932,
+        "nodes": 49155,
+        "pruned": 130,
+        "shared": 26230
+      },
+      {
+        "e": 12,
+        "goal": "sum",
+        "height": 47,
+        "leaves": 153968,
+        "m": 16,
+        "max_layer": 55036,
+        "nodes": 484088,
+        "pruned": 0,
+        "shared": 176153
+      },
+      {
+        "e": 13,
+        "goal": "one",
+        "height": 49,
+        "leaves": 14900,
+        "m": 16,
+        "max_layer": 5064,
+        "nodes": 67356,
+        "pruned": 148,
+        "shared": 37409
+      },
+      {
+        "e": 13,
+        "goal": "sum",
+        "height": 52,
+        "leaves": 229400,
+        "m": 16,
+        "max_layer": 80784,
+        "nodes": 753616,
+        "pruned": 0,
+        "shared": 294817
+      },
+      {
+        "e": 14,
+        "goal": "one",
+        "height": 55,
+        "leaves": 19940,
+        "m": 16,
+        "max_layer": 6462,
+        "nodes": 93650,
+        "pruned": 432,
+        "shared": 53339
+      },
+      {
+        "e": 14,
+        "goal": "sum",
+        "height": 57,
+        "leaves": 321724,
+        "m": 16,
+        "max_layer": 112508,
+        "nodes": 1114920,
+        "pruned": 0,
+        "shared": 471473
+      },
+      {
+        "e": 15,
+        "goal": "one",
+        "height": 61,
+        "leaves": 25940,
+        "m": 16,
+        "max_layer": 8066,
+        "nodes": 126650,
+        "pruned": 630,
+        "shared": 74141
+      },
+      {
+        "e": 15,
+        "goal": "sum",
+        "height": 62,
+        "leaves": 439252,
+        "m": 16,
+        "max_layer": 151500,
+        "nodes": 1607484,
+        "pruned": 0,
+        "shared": 728981
+      },
+      {
+        "e": 1,
+        "goal": "one",
+        "height": 5,
+        "leaves": 24,
+        "m": 2,
+        "max_layer": 16,
+        "nodes": 47,
+        "pruned": 0,
+        "shared": 0
+      },
+      {
+        "e": 1,
+        "goal": "sum",
+        "height": 6,
+        "leaves": 36,
+        "m": 2,
+        "max_layer": 28,
+        "nodes": 73,
+        "pruned": 0,
+        "shared": 2
+      },
+      {
+        "e": 1,
+        "goal": "one",
+        "height": 5,
+        "leaves": 24,
+        "m": 3,
+        "max_layer": 16,
+        "nodes": 47,
+        "pruned": 0,
+        "shared": 0
+      },
+      {
+        "e": 1,
+        "goal": "sum",
+        "height": 6,
+        "leaves": 36,
+        "m": 3,
+        "max_layer": 28,
+        "nodes": 73,
+        "pruned": 0,
+        "shared": 2
+      },
+      {
+        "e": 1,
+        "goal": "one",
+        "height": 5,
+        "leaves": 24,
+        "m": 7,
+        "max_layer": 16,
+        "nodes": 47,
+        "pruned": 0,
+        "shared": 0
+      },
+      {
+        "e": 1,
+        "goal": "sum",
+        "height": 6,
+        "leaves": 36,
+        "m": 7,
+        "max_layer": 28,
+        "nodes": 73,
+        "pruned": 0,
+        "shared": 2
+      },
+      {
+        "e": 2,
+        "goal": "one",
+        "height": 9,
+        "leaves": 80,
+        "m": 3,
+        "max_layer": 46,
+        "nodes": 189,
+        "pruned": 2,
+        "shared": 28
+      },
+      {
+        "e": 2,
+        "goal": "sum",
+        "height": 10,
+        "leaves": 156,
+        "m": 3,
+        "max_layer": 80,
+        "nodes": 335,
+        "pruned": 0,
+        "shared": 24
+      },
+      {
+        "e": 2,
+        "goal": "one",
+        "height": 9,
+        "leaves": 86,
+        "m": 4,
+        "max_layer": 46,
+        "nodes": 195,
+        "pruned": 2,
+        "shared": 22
+      },
+      {
+        "e": 2,
+        "goal": "sum",
+        "height": 9,
+        "leaves": 144,
+        "m": 4,
+        "max_layer": 80,
+        "nodes": 307,
+        "pruned": 0,
+        "shared": 20
+      },
+      {
+        "e": 2,
+        "goal": "one",
+        "height": 9,
+        "leaves": 86,
+        "m": 11,
+        "max_layer": 46,
+        "nodes": 195,
+        "pruned": 2,
+        "shared": 22
+      },
+      {
+        "e": 2,
+        "goal": "sum",
+        "height": 9,
+        "leaves": 144,
+        "m": 11,
+        "max_layer": 80,
+        "nodes": 307,
+        "pruned": 0,
+        "shared": 20
+      },
+      {
+        "e": 3,
+        "goal": "one",
+        "height": 13,
+        "leaves": 202,
+        "m": 4,
+        "max_layer": 100,
+        "nodes": 490,
+        "pruned": 2,
+        "shared": 85
+      },
+      {
+        "e": 3,
+        "goal": "sum",
+        "height": 14,
+        "leaves": 564,
+        "m": 4,
+        "max_layer": 310,
+        "nodes": 1259,
+        "pruned": 0,
+        "shared": 132
+      },
+      {
+        "e": 3,
+        "goal": "one",
+        "height": 11,
+        "leaves": 192,
+        "m": 5,
+        "max_layer": 100,
+        "nodes": 464,
+        "pruned": 2,
+        "shared": 79
+      },
+      {
+        "e": 3,
+        "goal": "sum",
+        "height": 13,
+        "leaves": 496,
+        "m": 5,
+        "max_layer": 288,
+        "nodes": 1125,
+        "pruned": 0,
+        "shared": 134
+      },
+      {
+        "e": 3,
+        "goal": "one",
+        "height": 11,
+        "leaves": 192,
+        "m": 15,
+        "max_layer": 100,
+        "nodes": 464,
+        "pruned": 2,
+        "shared": 79
+      },
+      {
+        "e": 3,
+        "goal": "sum",
+        "height": 12,
+        "leaves": 496,
+        "m": 15,
+        "max_layer": 288,
+        "nodes": 1109,
+        "pruned": 0,
+        "shared": 118
+      },
+      {
+        "e": 4,
+        "goal": "one",
+        "height": 17,
+        "leaves": 416,
+        "m": 5,
+        "max_layer": 186,
+        "nodes": 1115,
+        "pruned": 6,
+        "shared": 278
+      },
+      {
+        "e": 4,
+        "goal": "sum",
+        "height": 18,
+        "leaves": 1240,
+        "m": 5,
+        "max_layer": 616,
+        "nodes": 3082,
+        "pruned": 0,
+        "shared": 603
+      },
+      {
+        "e": 4,
+        "goal": "one",
+        "height": 15,
+        "leaves": 406,
+        "m": 6,
+        "max_layer": 186,
+        "nodes": 1083,
+        "pruned": 0,
+        "shared": 272
+      },
+      {
+        "e": 4,
+        "goal": "sum",
+        "height": 17,
+        "leaves": 1256,
+        "m": 6,
+        "max_layer": 624,
+        "nodes": 3008,
+        "pruned": 0,
+        "shared": 497
+      },
+      {
+        "e": 4,
+        "goal": "one",
+        "height": 15,
+        "leaves": 412,
+        "m": 19,
+        "max_layer": 186,
+        "nodes": 1089,
+        "pruned": 0,
+        "shared": 266
+      },
+      {
+        "e": 4,
+        "goal": "sum",
+        "height": 15,
+        "leaves": 1196,
+        "m": 19,
+        "max_layer": 616,
+        "nodes": 2868,
+        "pruned": 0,
+        "shared": 477
+      },
+      {
+        "e": 6,
+        "goal": "one",
+        "height": 25,
+        "leaves": 1280,
+        "m": 7,
+        "max_layer": 520,
+        "nodes": 3976,
+        "pruned": 26,
+        "shared": 1391
+      },
+      {
+        "e": 6,
+        "goal": "sum",
+        "height": 26,
+        "leaves": 5924,
+        "m": 7,
+        "max_layer": 2556,
+        "nodes": 15864,
+        "pruned": 0,
+        "shared": 4017
+      },
+      {
+        "e": 6,
+        "goal": "one",
+        "height": 23,
+        "leaves": 1254,
+        "m": 8,
+        "max_layer": 520,
+        "nodes": 3876,
+        "pruned": 24,
+        "shared": 1345
+      },
+      {
+        "e": 6,
+        "goal": "sum",
+        "height": 25,
+        "leaves": 5956,
+        "m": 8,
+        "max_layer": 2672,
+        "nodes": 15670,
+        "pruned": 0,
+        "shared": 3759
+      },
+      {
+        "e": 6,
+        "goal": "one",
+        "height": 21,
+        "leaves": 1250,
+        "m": 27,
+        "max_layer": 520,
+        "nodes": 3850,
+        "pruned": 18,
+        "shared": 1333
+      },
+      {
+        "e": 6,
+        "goal": "sum",
+        "height": 21,
+        "leaves": 5912,
+        "m": 27,
+        "max_layer": 2712,
+        "nodes": 15244,
+        "pruned": 0,
+        "shared": 3421
+      },
+      {
+        "e": 8,
+        "goal": "one",
+        "height": 33,
+        "leaves": 3124,
+        "m": 9,
+        "max_layer": 1154,
+        "nodes": 10947,
+        "pruned": 102,
+        "shared": 4598
+      },
+      {
+        "e": 8,
+        "goal": "sum",
+        "height": 34,
+        "leaves": 20128,
+        "m": 9,
+        "max_layer": 8272,
+        "nodes": 58785,
+        "pruned": 0,
+        "shared": 18530
+      },
+      {
+        "e": 8,
+        "goal": "one",
+        "height": 31,
+        "leaves": 3038,
+        "m": 10,
+        "max_layer": 1154,
+        "nodes": 10619,
+        "pruned": 42,
+        "shared": 4502
+      },
+      {
+        "e": 8,
+        "goal": "sum",
+        "height": 33,
+        "leaves": 21108,
+        "m": 10,
+        "max_layer": 8550,
+        "nodes": 59821,
+        "pruned": 0,
+        "shared": 17606
+      },
+      {
+        "e": 8,
+        "goal": "one",
+        "height": 27,
+        "leaves": 3008,
+        "m": 35,
+        "max_layer": 1154,
+        "nodes": 10493,
+        "pruned": 34,
+        "shared": 4444
+      },
+      {
+        "e": 8,
+        "goal": "sum",
+        "height": 27,
+        "leaves": 21252,
+        "m": 35,
+        "max_layer": 8678,
+        "nodes": 58493,
+        "pruned": 0,
+        "shared": 15990
+      }
+    ]
+  },
+  "extended_sha256": "b8e1742103fffca0bd66ce3d6615aa443e91583a5745fb4a553479d63082554b",
+  "inputs": {
+    "事件结构谱分类/合成算术上同调/真实分叉/verified.json": "d250f0a66cd165f992b464ac6fb1421e8f352416af7f739ffdc51743ec13a486",
+    "事件结构谱分类/合成算术上同调/配对读数/QueryBounds.lean": "cb56ff30ac707d26399313fb663bf79a9167b9f610a723628e11285ee6f618db",
+    "事件结构谱分类/合成算术上同调/配对读数/Vote.lean": "cefad282751333726b4da5b87f40ba00e112c2af4dc03ce7de37ff319e58d0b8",
+    "事件结构谱分类/合成算术上同调/配对读数/adversary.py": "8936a704e7a08bf5560133f6d920f7004b43a745a02bb091671fb7c9ebde3745",
+    "事件结构谱分类/合成算术上同调/配对读数/reader.py": "5617ab0c4ef21908d7cf819e7074a12663bdac72d0b861619b5afcbbdb094607",
+    "事件结构谱分类/合成算术上同调/配对读数/verify.py": "a5acdbffb6e150595dfeb93a85c772ce50bbe0f2e9f2f8172d192854b9245141"
+  },
+  "lean": {
+    "axioms": {
+      "QueryBounds": {
+        "Spectrum.History.Counter.Noisy.bit_cap": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.dominates": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.fixed_lower": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.fixed_upper": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.honest_lower": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.majority": [],
+        "Spectrum.History.Counter.Noisy.no_second": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.odd_two": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.quota": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.real_size": [],
+        "Spectrum.History.Counter.Noisy.rival": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.saturated": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.sum_cap": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.three_weights": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "Vote": {
+        "Spectrum.History.Counter.Noisy.available": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.finish": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.not_full": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.one_live": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.one_rival": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.separate": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.slack": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.spare": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.terminal": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Noisy.two_live": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    "version": "Lean (version 4.34.1)"
+  },
+  "smoke": {
+    "actual": {
+      "noiseless": {
+        "none": 56,
+        "one": 456,
+        "slope": 352,
+        "sum": 160,
+        "table": 512
+      },
+      "noisy": {
+        "bits": 32,
+        "codes": 64,
+        "table": 32
+      }
+    },
+    "codes": {
+      "ambiguous": "00110011/00110011/11001100/11001100/11110000/11110000/11110000/11110000",
+      "classes": [
+        [
+          [
+            57,
+            57
+          ],
+          [
+            57,
+            58
+          ],
+          [
+            57,
+            197
+          ],
+          [
+            57,
+            198
+          ],
+          [
+            58,
+            57
+          ],
+          [
+            58,
+            58
+          ],
+          [
+            58,
+            197
+          ],
+          [
+            58,
+            198
+          ],
+          [
+            197,
+            57
+          ],
+          [
+            197,
+            58
+          ],
+          [
+            197,
+            197
+          ],
+          [
+            197,
+            198
+          ],
+          [
+            198,
+            57
+          ],
+          [
+            198,
+            58
+          ],
+          [
+            198,
+            197
+          ],
+          [
+            198,
+            198
+          ]
+        ],
+        [
+          [
+            57,
+            53
+          ],
+          [
+            57,
+            54
+          ],
+          [
+            57,
+            201
+          ],
+          [
+            57,
+            202
+          ],
+          [
+            58,
+            53
+          ],
+          [
+            58,
+            54
+          ],
+          [
+            58,
+            201
+          ],
+          [
+            58,
+            202
+          ],
+          [
+            197,
+            53
+          ],
+          [
+            197,
+            54
+          ],
+          [
+            197,
+            201
+          ],
+          [
+            197,
+            202
+          ],
+          [
+            198,
+            53
+          ],
+          [
+            198,
+            54
+          ],
+          [
+            198,
+            201
+          ],
+          [
+            198,
+            202
+          ]
+        ],
+        [
+          [
+            53,
+            57
+          ],
+          [
+            53,
+            58
+          ],
+          [
+            53,
+            197
+          ],
+          [
+            53,
+            198
+          ],
+          [
+            54,
+            57
+          ],
+          [
+            54,
+            58
+          ],
+          [
+            54,
+            197
+          ],
+          [
+            54,
+            198
+          ],
+          [
+            201,
+            57
+          ],
+          [
+            201,
+            58
+          ],
+          [
+            201,
+            197
+          ],
+          [
+            201,
+            198
+          ],
+          [
+            202,
+            57
+          ],
+          [
+            202,
+            58
+          ],
+          [
+            202,
+            197
+          ],
+          [
+            202,
+            198
+          ]
+        ],
+        [
+          [
+            53,
+            53
+          ],
+          [
+            53,
+            54
+          ],
+          [
+            53,
+            201
+          ],
+          [
+            53,
+            202
+          ],
+          [
+            54,
+            53
+          ],
+          [
+            54,
+            54
+          ],
+          [
+            54,
+            201
+          ],
+          [
+            54,
+            202
+          ],
+          [
+            201,
+            53
+          ],
+          [
+            201,
+            54
+          ],
+          [
+            201,
+            201
+          ],
+          [
+            201,
+            202
+          ],
+          [
+            202,
+            53
+          ],
+          [
+            202,
+            54
+          ],
+          [
+            202,
+            201
+          ],
+          [
+            202,
+            202
+          ]
+        ]
+      ],
+      "pivots": [
+        53,
+        54,
+        57,
+        58,
+        197,
+        198,
+        201,
+        202
+      ],
+      "within16": [
+        [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          16
+        ],
+        [
+          [
+            0,
+            1,
+            1,
+            0
+          ],
+          16
+        ]
+      ]
+    },
+    "fixed": [
+      {
+        "e": 2,
+        "goal": "one",
+        "height": 9,
+        "leaves": 80,
+        "m": 3,
+        "max_layer": 46,
+        "nodes": 189,
+        "pruned": 2,
+        "shared": 28
+      },
+      {
+        "e": 2,
+        "goal": "sum",
+        "height": 10,
+        "leaves": 156,
+        "m": 3,
+        "max_layer": 80,
+        "nodes": 335,
+        "pruned": 0,
+        "shared": 24
+      }
+    ],
+    "orthogonal": {
+      "all_static": {
+        "0": {
+          "none": 0,
+          "one": 3,
+          "slope": 3,
+          "sum": 3,
+          "table": 3
+        },
+        "1": {
+          "none": 0,
+          "one": 5,
+          "slope": 7,
+          "sum": 6,
+          "table": 7
+        },
+        "10": {
+          "none": 0,
+          "one": 33,
+          "slope": 43,
+          "sum": 37,
+          "table": 43
+        },
+        "11": {
+          "none": 0,
+          "one": 37,
+          "slope": 47,
+          "sum": 42,
+          "table": 47
+        },
+        "12": {
+          "none": 0,
+          "one": 43,
+          "slope": 51,
+          "sum": 47,
+          "table": 51
+        },
+        "13": {
+          "none": 0,
+          "one": 49,
+          "slope": 55,
+          "sum": 52,
+          "table": 55
+        },
+        "14": {
+          "none": 0,
+          "one": 55,
+          "slope": 59,
+          "sum": 57,
+          "table": 59
+        },
+        "15": {
+          "none": 0,
+          "one": 61,
+          "slope": 63,
+          "sum": 62,
+          "table": 63
+        },
+        "16": {
+          "none": 0,
+          "one": null,
+          "slope": null,
+          "sum": null,
+          "table": null
+        },
+        "2": {
+          "none": 0,
+          "one": 9,
+          "slope": 11,
+          "sum": 9,
+          "table": 11
+        },
+        "3": {
+          "none": 0,
+          "one": 11,
+          "slope": 15,
+          "sum": 12,
+          "table": 15
+        },
+        "4": {
+          "none": 0,
+          "one": 15,
+          "slope": 19,
+          "sum": 15,
+          "table": 19
+        },
+        "5": {
+          "none": 0,
+          "one": 17,
+          "slope": 23,
+          "sum": 18,
+          "table": 23
+        },
+        "6": {
+          "none": 0,
+          "one": 21,
+          "slope": 27,
+          "sum": 21,
+          "table": 27
+        },
+        "7": {
+          "none": 0,
+          "one": 23,
+          "slope": 31,
+          "sum": 24,
+          "table": 31
+        },
+        "8": {
+          "none": 0,
+          "one": 27,
+          "slope": 35,
+          "sum": 27,
+          "table": 35
+        },
+        "9": {
+          "none": 0,
+          "one": 29,
+          "slope": 39,
+          "sum": 32,
+          "table": 39
+        }
+      },
+      "column_certificates": 192
+    }
+  }
+}

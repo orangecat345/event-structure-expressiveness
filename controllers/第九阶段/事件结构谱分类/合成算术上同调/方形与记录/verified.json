@@ -1,0 +1,1189 @@
+{
+  "extended": {
+    "bases": [
+      {
+        "edges": 4,
+        "integral_rank": 1,
+        "outcomes": 2,
+        "p": 2,
+        "vertices": 4
+      },
+      {
+        "edges": 7,
+        "integral_rank": 2,
+        "outcomes": 3,
+        "p": 3,
+        "vertices": 6
+      },
+      {
+        "edges": 10,
+        "integral_rank": 3,
+        "outcomes": 4,
+        "p": 4,
+        "vertices": 8
+      },
+      {
+        "edges": 13,
+        "integral_rank": 4,
+        "outcomes": 5,
+        "p": 5,
+        "vertices": 10
+      },
+      {
+        "edges": 16,
+        "integral_rank": 5,
+        "outcomes": 6,
+        "p": 6,
+        "vertices": 12
+      },
+      {
+        "edges": 19,
+        "integral_rank": 6,
+        "outcomes": 7,
+        "p": 7,
+        "vertices": 14
+      },
+      {
+        "edges": 22,
+        "integral_rank": 7,
+        "outcomes": 8,
+        "p": 8,
+        "vertices": 16
+      },
+      {
+        "edges": 25,
+        "integral_rank": 8,
+        "outcomes": 9,
+        "p": 9,
+        "vertices": 18
+      },
+      {
+        "edges": 28,
+        "integral_rank": 9,
+        "outcomes": 10,
+        "p": 10,
+        "vertices": 20
+      },
+      {
+        "edges": 31,
+        "integral_rank": 10,
+        "outcomes": 11,
+        "p": 11,
+        "vertices": 22
+      },
+      {
+        "edges": 34,
+        "integral_rank": 11,
+        "outcomes": 12,
+        "p": 12,
+        "vertices": 24
+      },
+      {
+        "edges": 37,
+        "integral_rank": 12,
+        "outcomes": 13,
+        "p": 13,
+        "vertices": 26
+      },
+      {
+        "edges": 40,
+        "integral_rank": 13,
+        "outcomes": 14,
+        "p": 14,
+        "vertices": 28
+      },
+      {
+        "edges": 43,
+        "integral_rank": 14,
+        "outcomes": 15,
+        "p": 15,
+        "vertices": 30
+      },
+      {
+        "edges": 46,
+        "integral_rank": 15,
+        "outcomes": 16,
+        "p": 16,
+        "vertices": 32
+      },
+      {
+        "edges": 49,
+        "integral_rank": 16,
+        "outcomes": 17,
+        "p": 17,
+        "vertices": 34
+      },
+      {
+        "edges": 52,
+        "integral_rank": 17,
+        "outcomes": 18,
+        "p": 18,
+        "vertices": 36
+      },
+      {
+        "edges": 55,
+        "integral_rank": 18,
+        "outcomes": 19,
+        "p": 19,
+        "vertices": 38
+      },
+      {
+        "edges": 58,
+        "integral_rank": 19,
+        "outcomes": 20,
+        "p": 20,
+        "vertices": 40
+      },
+      {
+        "edges": 61,
+        "integral_rank": 20,
+        "outcomes": 21,
+        "p": 21,
+        "vertices": 42
+      },
+      {
+        "edges": 64,
+        "integral_rank": 21,
+        "outcomes": 22,
+        "p": 22,
+        "vertices": 44
+      },
+      {
+        "edges": 67,
+        "integral_rank": 22,
+        "outcomes": 23,
+        "p": 23,
+        "vertices": 46
+      },
+      {
+        "edges": 70,
+        "integral_rank": 23,
+        "outcomes": 24,
+        "p": 24,
+        "vertices": 48
+      },
+      {
+        "edges": 73,
+        "integral_rank": 24,
+        "outcomes": 25,
+        "p": 25,
+        "vertices": 50
+      },
+      {
+        "edges": 76,
+        "integral_rank": 25,
+        "outcomes": 26,
+        "p": 26,
+        "vertices": 52
+      },
+      {
+        "edges": 79,
+        "integral_rank": 26,
+        "outcomes": 27,
+        "p": 27,
+        "vertices": 54
+      },
+      {
+        "edges": 82,
+        "integral_rank": 27,
+        "outcomes": 28,
+        "p": 28,
+        "vertices": 56
+      },
+      {
+        "edges": 85,
+        "integral_rank": 28,
+        "outcomes": 29,
+        "p": 29,
+        "vertices": 58
+      },
+      {
+        "edges": 88,
+        "integral_rank": 29,
+        "outcomes": 30,
+        "p": 30,
+        "vertices": 60
+      },
+      {
+        "edges": 91,
+        "integral_rank": 30,
+        "outcomes": 31,
+        "p": 31,
+        "vertices": 62
+      },
+      {
+        "edges": 94,
+        "integral_rank": 31,
+        "outcomes": 32,
+        "p": 32,
+        "vertices": 64
+      },
+      {
+        "edges": 97,
+        "integral_rank": 32,
+        "outcomes": 33,
+        "p": 33,
+        "vertices": 66
+      }
+    ],
+    "direct": [
+      {
+        "depth": 4,
+        "direct_audit": 124,
+        "events": 114,
+        "forks": 9,
+        "ideals": 124,
+        "implemented": [
+          3,
+          5
+        ],
+        "k": 2,
+        "moves": 132,
+        "p": 2,
+        "replayed_moves": 132,
+        "seed_conflicts": 77,
+        "width": 2
+      },
+      {
+        "depth": 4,
+        "direct_audit": 220,
+        "events": 201,
+        "forks": 9,
+        "ideals": 220,
+        "implemented": [
+          4,
+          6
+        ],
+        "k": 2,
+        "moves": 237,
+        "p": 3,
+        "replayed_moves": 246,
+        "seed_conflicts": 107,
+        "width": 3
+      },
+      {
+        "depth": 4,
+        "direct_audit": 352,
+        "events": 324,
+        "forks": 9,
+        "ideals": 352,
+        "implemented": [
+          5,
+          7
+        ],
+        "k": 2,
+        "moves": 378,
+        "p": 4,
+        "replayed_moves": 405,
+        "seed_conflicts": 143,
+        "width": 4
+      },
+      {
+        "depth": 4,
+        "direct_audit": 526,
+        "events": 489,
+        "forks": 9,
+        "ideals": 526,
+        "implemented": [
+          6,
+          8
+        ],
+        "k": 2,
+        "moves": 561,
+        "p": 5,
+        "replayed_moves": 615,
+        "seed_conflicts": 185,
+        "width": 5
+      },
+      {
+        "depth": 4,
+        "direct_audit": 132,
+        "events": 123,
+        "forks": 8,
+        "ideals": 132,
+        "implemented": [
+          3,
+          6
+        ],
+        "k": 3,
+        "moves": 139,
+        "p": 2,
+        "replayed_moves": 139,
+        "seed_conflicts": 84,
+        "width": 2
+      },
+      {
+        "depth": 4,
+        "direct_audit": 239,
+        "events": 222,
+        "forks": 8,
+        "ideals": 239,
+        "implemented": [
+          4,
+          7
+        ],
+        "k": 3,
+        "moves": 254,
+        "p": 3,
+        "replayed_moves": 262,
+        "seed_conflicts": 119,
+        "width": 3
+      },
+      {
+        "depth": 4,
+        "direct_audit": 388,
+        "events": 363,
+        "forks": 8,
+        "ideals": 388,
+        "implemented": [
+          5,
+          8
+        ],
+        "k": 3,
+        "moves": 411,
+        "p": 4,
+        "replayed_moves": 435,
+        "seed_conflicts": 161,
+        "width": 4
+      },
+      {
+        "depth": 4,
+        "direct_audit": 586,
+        "events": 553,
+        "forks": 8,
+        "ideals": 586,
+        "implemented": [
+          6,
+          9
+        ],
+        "k": 3,
+        "moves": 617,
+        "p": 5,
+        "replayed_moves": 665,
+        "seed_conflicts": 210,
+        "width": 5
+      },
+      {
+        "depth": 4,
+        "direct_audit": 140,
+        "events": 132,
+        "forks": 7,
+        "ideals": 140,
+        "implemented": [
+          3,
+          7
+        ],
+        "k": 4,
+        "moves": 146,
+        "p": 2,
+        "replayed_moves": 146,
+        "seed_conflicts": 89,
+        "width": 2
+      },
+      {
+        "depth": 4,
+        "direct_audit": 258,
+        "events": 243,
+        "forks": 7,
+        "ideals": 258,
+        "implemented": [
+          4,
+          8
+        ],
+        "k": 4,
+        "moves": 271,
+        "p": 3,
+        "replayed_moves": 278,
+        "seed_conflicts": 129,
+        "width": 3
+      },
+      {
+        "depth": 4,
+        "direct_audit": 424,
+        "events": 402,
+        "forks": 7,
+        "ideals": 424,
+        "implemented": [
+          5,
+          9
+        ],
+        "k": 4,
+        "moves": 444,
+        "p": 4,
+        "replayed_moves": 465,
+        "seed_conflicts": 177,
+        "width": 4
+      },
+      {
+        "depth": 4,
+        "direct_audit": 646,
+        "events": 617,
+        "forks": 7,
+        "ideals": 646,
+        "implemented": [
+          6,
+          10
+        ],
+        "k": 4,
+        "moves": 673,
+        "p": 5,
+        "replayed_moves": 715,
+        "seed_conflicts": 233,
+        "width": 5
+      }
+    ],
+    "enumerations": [
+      {
+        "cases": [
+          {
+            "cap": 2,
+            "counts": {
+              "nodes": 4,
+              "wrong_bit": 1
+            },
+            "tables": [],
+            "width": 2
+          },
+          {
+            "cap": 3,
+            "counts": {
+              "nodes": 23,
+              "solutions": 1,
+              "wrong_bit": 8
+            },
+            "tables": [
+              [
+                3,
+                2,
+                12,
+                1
+              ]
+            ],
+            "width": 2
+          },
+          {
+            "cap": 4,
+            "counts": {
+              "nodes": 329,
+              "too_wide": 44,
+              "wrong_bit": 123
+            },
+            "tables": [],
+            "width": 1
+          },
+          {
+            "cap": 5,
+            "counts": {
+              "nodes": 8659,
+              "solutions": 48,
+              "too_wide": 1703,
+              "wrong_bit": 3777
+            },
+            "tables": [
+              [
+                5,
+                1,
+                18,
+                8
+              ],
+              [
+                5,
+                1,
+                19,
+                40
+              ]
+            ],
+            "width": 1
+          }
+        ],
+        "depth": 7,
+        "k": 2,
+        "p": 2
+      },
+      {
+        "cases": [
+          {
+            "cap": 3,
+            "counts": {
+              "nodes": 17,
+              "wrong_bit": 6
+            },
+            "tables": [],
+            "width": 3
+          },
+          {
+            "cap": 4,
+            "counts": {
+              "nodes": 381,
+              "solutions": 1,
+              "wrong_bit": 196
+            },
+            "tables": [
+              [
+                4,
+                3,
+                17,
+                1
+              ]
+            ],
+            "width": 3
+          },
+          {
+            "cap": 5,
+            "counts": {
+              "nodes": 7155,
+              "too_wide": 826,
+              "wrong_bit": 3730
+            },
+            "tables": [],
+            "width": 1
+          },
+          {
+            "cap": 5,
+            "counts": {
+              "nodes": 9422,
+              "too_wide": 175,
+              "wrong_bit": 5848
+            },
+            "tables": [],
+            "width": 2
+          }
+        ],
+        "depth": 6,
+        "k": 2,
+        "p": 3
+      },
+      {
+        "cases": [
+          {
+            "cap": 3,
+            "counts": {
+              "nodes": 23,
+              "solutions": 1,
+              "wrong_bit": 8
+            },
+            "tables": [
+              [
+                3,
+                2,
+                12,
+                1
+              ]
+            ],
+            "width": 2
+          },
+          {
+            "cap": 5,
+            "counts": {
+              "nodes": 7333,
+              "too_wide": 1586,
+              "wrong_bit": 3109
+            },
+            "tables": [],
+            "width": 1
+          }
+        ],
+        "depth": 6,
+        "k": 3,
+        "p": 2
+      }
+    ],
+    "full": {
+      "depth": 12,
+      "direct_audit": 0,
+      "events": 34524,
+      "forks": 2079,
+      "ideals": 36604,
+      "implemented": [
+        3,
+        5
+      ],
+      "k": 2,
+      "moves": 38682,
+      "p": 2,
+      "replayed_moves": 38682,
+      "seed_conflicts": 24347,
+      "width": 2
+    },
+    "prices": 27400,
+    "products": [
+      {
+        "factors": [
+          2,
+          3,
+          4
+        ],
+        "rank": 24,
+        "tests": 6
+      },
+      {
+        "factors": [
+          3,
+          3,
+          5
+        ],
+        "rank": 45,
+        "tests": 8
+      },
+      {
+        "factors": [
+          7,
+          2
+        ],
+        "rank": 14,
+        "tests": 7
+      },
+      {
+        "factors": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "rank": 64,
+        "tests": 6
+      }
+    ],
+    "unpruned": 3905
+  },
+  "extended_sha256": "880b8bcd95ccf2b37f7345d4654844c01983cbda1327a65e92001eb98e331572",
+  "inputs": {
+    "事件结构谱分类/合成算术上同调/basis.py": "8d45634a26c584f6ec005466359568a230ed439197c40954dcb5b904773bf651",
+    "事件结构谱分类/合成算术上同调/方形与记录/LadderBasis.lean": "35082543a2cc885507815328de63ac93cbb364216a77e2b3fc589b399788afd1",
+    "事件结构谱分类/合成算术上同调/方形与记录/PairedOrders.lean": "96a7b6365e982c4de14095e098f601016deec32e8384e73c7249f051cfbe25ea",
+    "事件结构谱分类/合成算术上同调/方形与记录/RigidCore.lean": "a22d16db9b2e9744a443b8288d66c2381ff25f44a2ab1e0b10ad25f197b620be",
+    "事件结构谱分类/合成算术上同调/方形与记录/checks.py": "fd8331d1610fb3ab696a639114e3dc7ea21323a9bf4aa233bd79053737a44ff8",
+    "事件结构谱分类/合成算术上同调/方形与记录/force.py": "213061e53720ba82f38ed8d6b4b18146b03b7c09591afbb177625f42a9c2489e",
+    "事件结构谱分类/合成算术上同调/方形与记录/ladder.py": "6d6c1b72628fcebe79eaa42bdb2afb3f408d13ec9104ae5c32e8761882a5abe0",
+    "事件结构谱分类/合成算术上同调/方形与记录/pes.py": "f871418880d31d453b700fe3c23cb87f4240d2002de1fe9843d2a174f74ec5c7",
+    "事件结构谱分类/合成算术上同调/方形与记录/square.py": "5c92b5fe2db522925f67a56bf5b0f1e81b36504f08c1a63ea2bcdcfce6fa52cb",
+    "事件结构谱分类/合成算术上同调/方形与记录/tiny.py": "0c3b7bb138f5bc9e16618d7cde1c95007352571ed6691e2bad2765fdf52d0a4a",
+    "事件结构谱分类/合成算术上同调/方形与记录/verify.py": "ad871e939bef38c3c46dd97bac0a0367f78beb22e9150d70447b51d9eb3d2dd2"
+  },
+  "lean": {
+    "axioms": {
+      "LadderBasis": {
+        "Spectrum.History.Counter.SquareLadder.distinguish": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.SquareLadder.gradient": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.SquareLadder.horiz": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.SquareLadder.integrate": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.SquareLadder.reconstruct": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.SquareLadder.stairs": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.SquareLadder.unit": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "PairedOrders": {
+        "Spectrum.History.Counter.SquareBudget.both": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.SquareBudget.count": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.SquareBudget.follow": [],
+        "Spectrum.History.Counter.SquareBudget.plateau": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.SquareBudget.price": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.SquareBudget.sensitivity": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.SquareBudget.width": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "RigidCore": {
+        "Spectrum.History.Counter.RigidCore.arbitraryGap": [
+          "propext"
+        ],
+        "Spectrum.History.Counter.RigidCore.noShadow": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.RigidCore.normalized": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.RigidCore.products": [],
+        "Spectrum.History.Counter.RigidCore.uniqueStep": [
+          "Quot.sound"
+        ]
+      }
+    },
+    "version": "Lean (version 4.34.1)"
+  },
+  "smoke": {
+    "budgets": [
+      {
+        "E": 60,
+        "M": 9,
+        "cheapest": {
+          "bits": 4,
+          "codes": 9,
+          "compact": [
+            0,
+            1
+          ],
+          "width": 4
+        },
+        "depth": [
+          21,
+          33
+        ],
+        "feasible": true,
+        "forced_at_M": 4,
+        "frontier": [
+          {
+            "bits": 6,
+            "codes": 60,
+            "compact": [],
+            "width": 1
+          },
+          {
+            "bits": 5,
+            "codes": 18,
+            "compact": [
+              1
+            ],
+            "width": 2
+          },
+          {
+            "bits": 4,
+            "codes": 9,
+            "compact": [
+              0,
+              1
+            ],
+            "width": 4
+          }
+        ],
+        "narrowest": {
+          "bits": 4,
+          "codes": 9,
+          "compact": [
+            0,
+            1
+          ],
+          "width": 4
+        },
+        "parameters": [
+          [
+            3,
+            2
+          ],
+          [
+            7,
+            2
+          ]
+        ]
+      },
+      {
+        "E": 60,
+        "M": 9,
+        "cheapest": {
+          "bits": 4,
+          "codes": 9,
+          "compact": [
+            0,
+            1
+          ],
+          "width": 4
+        },
+        "depth": [
+          18,
+          39
+        ],
+        "feasible": true,
+        "forced_at_M": 4,
+        "frontier": [
+          {
+            "bits": 6,
+            "codes": 60,
+            "compact": [],
+            "width": 1
+          },
+          {
+            "bits": 4,
+            "codes": 15,
+            "compact": [
+              1
+            ],
+            "width": 2
+          },
+          {
+            "bits": 4,
+            "codes": 9,
+            "compact": [
+              0,
+              1
+            ],
+            "width": 4
+          }
+        ],
+        "narrowest": {
+          "bits": 4,
+          "codes": 15,
+          "compact": [
+            1
+          ],
+          "width": 2
+        },
+        "parameters": [
+          [
+            2,
+            2
+          ],
+          [
+            9,
+            2
+          ]
+        ]
+      }
+    ],
+    "extraction": {
+      "controllers": 20,
+      "example": {
+        "active": [
+          0,
+          1
+        ],
+        "codes": 9,
+        "different_orders": [
+          {
+            "code": 4,
+            "orders": [
+              "RS",
+              "RS"
+            ]
+          },
+          {
+            "code": 5,
+            "orders": [
+              "RS",
+              "SR"
+            ]
+          },
+          {
+            "code": 7,
+            "orders": [
+              "SR",
+              "RS"
+            ]
+          },
+          {
+            "code": 8,
+            "orders": [
+              "SR",
+              "SR"
+            ]
+          }
+        ],
+        "forced_width": 4,
+        "paired_prefixes": [
+          [
+            [
+              0,
+              "G"
+            ],
+            [
+              1,
+              "G"
+            ]
+          ],
+          [
+            [
+              1,
+              "N"
+            ],
+            [
+              0,
+              "N"
+            ],
+            [
+              0,
+              "G"
+            ],
+            [
+              1,
+              "G"
+            ]
+          ]
+        ],
+        "price": 9,
+        "result": "witness",
+        "stages": [
+          {
+            "different": [],
+            "price": 60
+          },
+          {
+            "different": [
+              1
+            ],
+            "price": 18
+          },
+          {
+            "different": [
+              0,
+              1
+            ],
+            "price": 9
+          }
+        ],
+        "state": 4,
+        "transitions_read": 46
+      },
+      "fault": {
+        "expected": [
+          1,
+          1
+        ],
+        "result": "refuted",
+        "state": 1,
+        "summary": [
+          4,
+          8
+        ],
+        "trace": [
+          [
+            1,
+            "N"
+          ],
+          [
+            0,
+            "N"
+          ],
+          [
+            0,
+            "G"
+          ],
+          [
+            1,
+            "G"
+          ],
+          [
+            0,
+            "S"
+          ],
+          [
+            0,
+            "R"
+          ],
+          [
+            1,
+            "R"
+          ],
+          [
+            1,
+            "S"
+          ],
+          [
+            0,
+            "P"
+          ]
+        ],
+        "transitions_read": 40
+      },
+      "orders": 87
+    },
+    "ladder": {
+      "edges": 10,
+      "integral_rank": 3,
+      "inverse": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          1
+        ]
+      ],
+      "outcomes": 4,
+      "p": 4,
+      "periods": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "vertical": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "vertices": 8
+    },
+    "profiles": {
+      "families": 169,
+      "totals": {
+        "compatible": 14534,
+        "orders": 1352,
+        "probes": 11830,
+        "simulation_moves": 14872
+      },
+      "weighted": {
+        "1": [
+          [
+            30240,
+            15
+          ],
+          [
+            15120,
+            14
+          ]
+        ],
+        "100": [
+          [
+            261376027726272612179356937446894336715240496647765357943678301951028027706970531635022576489854640744288265608012808383418342056241815636143293316570612416811014595225179706620639434641130236859086182749034250240,
+            706
+          ],
+          [
+            206189329835219692899651068827262093204049809030464249617347437329461350989043411701883555830267516756632989461994077744353786644445111006021940069470729379463535118295871104104960240,
+            606
+          ]
+        ],
+        "19": [
+          [
+            1937544112387690515492966362249048610570240,
+            141
+          ],
+          [
+            3695572113776570349679882740495774480,
+            122
+          ]
+        ],
+        "2": [
+          [
+            3810240,
+            22
+          ],
+          [
+            952560,
+            20
+          ]
+        ],
+        "3": [
+          [
+            480090240,
+            29
+          ],
+          [
+            60011280,
+            26
+          ]
+        ],
+        "8": [
+          [
+            15246691139636490240,
+            64
+          ],
+          [
+            59557387264205040,
+            56
+          ]
+        ]
+      }
+    },
+    "small": {
+      "depth": 3,
+      "direct_audit": 88,
+      "events": 77,
+      "forks": 5,
+      "ideals": 88,
+      "implemented": [
+        4,
+        6
+      ],
+      "k": 2,
+      "moves": 97,
+      "p": 3,
+      "replayed_moves": 102,
+      "seed_conflicts": 41,
+      "width": 3
+    }
+  }
+}

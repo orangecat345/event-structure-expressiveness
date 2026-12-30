@@ -1,0 +1,584 @@
+{
+  "extended": {
+    "charges": [
+      {
+        "control": {
+          "cap": 45,
+          "clauses": 612154,
+          "positive": 32478,
+          "rounds": 2,
+          "variables": 144650
+        },
+        "negative": {
+          "checked": [
+            "Python",
+            "Lean LRAT"
+          ],
+          "clauses": 610634,
+          "cnf": "5a8807d2f75550d30b046d2d00b6caebf4ea2dbe5e6bc903d819e3c7597f655f",
+          "key": "overlap45",
+          "proof": "bbed59a0bd1869fb12ac79fdec83271f67f7a6a90d87f55b3e4cd69ada0ebe5c",
+          "steps": 87903,
+          "variables": 143880
+        }
+      },
+      {
+        "control": {
+          "cap": 45,
+          "clauses": 470898,
+          "positive": 31728,
+          "rounds": 2,
+          "variables": 124374
+        },
+        "negative": {
+          "checked": [
+            "Python",
+            "Lean LRAT"
+          ],
+          "clauses": 469378,
+          "cnf": "a4d8fae144b8dc5faf6ed79a87492d8ba9cb19befdf35fcd4b302c4dc0069792",
+          "key": "common45",
+          "proof": "7eed052a267c0db6c9c098dfd6eb2856887e3e2d3533f657cfc6252f5bfc51b0",
+          "steps": 291743,
+          "variables": 123604
+        }
+      }
+    ],
+    "controllers": [
+      {
+        "codes": 2578,
+        "complete_images": 8836,
+        "counts": {
+          "1": 8314,
+          "2": 522
+        },
+        "cuts": 8836,
+        "edges": 48316,
+        "fold": true,
+        "pairs": 9358,
+        "shift": 0
+      },
+      {
+        "codes": 2578,
+        "complete_images": 73984,
+        "counts": {
+          "1": 68016,
+          "2": 5968
+        },
+        "cuts": 73984,
+        "edges": 625456,
+        "fold": false,
+        "pairs": 79952,
+        "shift": 0
+      },
+      {
+        "codes": 2578,
+        "complete_images": 8836,
+        "counts": {
+          "1": 8314,
+          "2": 522
+        },
+        "cuts": 8836,
+        "edges": 48316,
+        "fold": true,
+        "pairs": 9358,
+        "shift": 1
+      },
+      {
+        "codes": 2578,
+        "complete_images": 73984,
+        "counts": {
+          "1": 68016,
+          "2": 5968
+        },
+        "cuts": 73984,
+        "edges": 625456,
+        "fold": false,
+        "pairs": 79952,
+        "shift": 1
+      }
+    ],
+    "masks": {
+      "masks": {
+        "2578": 1,
+        "2678": 6,
+        "2778": 6,
+        "2782": 9,
+        "2878": 2,
+        "2886": 18,
+        "2990": 6,
+        "2994": 9,
+        "3102": 6,
+        "3214": 1
+      },
+      "named": [
+        {
+          "codes": 2578,
+          "edges": 625456,
+          "visits": 79952,
+          "width": 2
+        },
+        {
+          "codes": 2578,
+          "edges": 625456,
+          "visits": 79952,
+          "width": 2
+        },
+        {
+          "codes": 3214,
+          "edges": 625456,
+          "visits": 79952,
+          "width": 2
+        },
+        {
+          "codes": 2886,
+          "edges": 625456,
+          "visits": 79952,
+          "width": 2
+        }
+      ]
+    }
+  },
+  "extended_sha256": "1cc03a73c2b097e97092b6bdfded4674c87f00f3eb087f781e612523dcccd42c",
+  "inputs": {
+    "事件结构谱分类/合成算术上同调/ChartLRAT.lean": "94cbde89322b9dad20d4fa860ba8851edea4b9c33033564d4ed45df9bb79d9e2",
+    "事件结构谱分类/合成算术上同调/basis.py": "8d45634a26c584f6ec005466359568a230ed439197c40954dcb5b904773bf651",
+    "事件结构谱分类/合成算术上同调/erase.py": "4a5e883623a721a3897c1c6e7f844c5592afd8a6c4ff45b71eb1cbc98a7e11cf",
+    "事件结构谱分类/合成算术上同调/order.py": "8757e0464eff1b46d9eb56e449221ce7c94b4c3ecdc078c3b401beed62092eb1",
+    "事件结构谱分类/合成算术上同调/returns.py": "1bffd8f180b40d08ed0c9793d5bb5acd74fa943e22c0e970f7da13760d2eb41f",
+    "事件结构谱分类/合成算术上同调/两份两码/PairedBudget.lean": "c04f2f6cd5df566d3397b747a4d060cd6449ba3c4eb5510fd2d78c71a47f857d",
+    "事件结构谱分类/合成算术上同调/两份两码/PartitionFaces.lean": "ed2a64a8041381f8bb33149649a161ee80befa34b6fe5ff122a625d421ceb068",
+    "事件结构谱分类/合成算术上同调/两份两码/common45.lrat.xz": "7eed052a267c0db6c9c098dfd6eb2856887e3e2d3533f657cfc6252f5bfc51b0",
+    "事件结构谱分类/合成算术上同调/两份两码/layout.py": "da204e72bd58407668caab4fb5a404bef34aeea2528c17bce1e042b3ea53eded",
+    "事件结构谱分类/合成算术上同调/两份两码/overlap.py": "c8ca1383bff75b864049821610115cebc493cdc51e0c0b63583b2008ac812df9",
+    "事件结构谱分类/合成算术上同调/两份两码/overlap45.lrat.xz": "bbed59a0bd1869fb12ac79fdec83271f67f7a6a90d87f55b3e4cd69ada0ebe5c",
+    "事件结构谱分类/合成算术上同调/两份两码/partners.py": "667cefa06ecd8118cd086780eb37868982a8171581e2e3a707ad5b753d350c40",
+    "事件结构谱分类/合成算术上同调/两份两码/probes.py": "b49764a29dc5944fee72ebded66b6bfc6dab30ad307122aae5991add309a9eda",
+    "事件结构谱分类/合成算术上同调/两份两码/refute.py": "1ca1ef223199548241eb879fd40c25493b1ac636f5a3961b87460e71ccc83abf",
+    "事件结构谱分类/合成算术上同调/两份两码/verify.py": "181086903ee0f34382eefb11fa4b0863bec8372e739bcf6641eafda6c5fee5db",
+    "事件结构谱分类/合成算术上同调/两码与截面/directed.py": "9f64401d1dd4812a5aa23c0e68bb53f146b5d3015d3907475781258aadbee291",
+    "事件结构谱分类/合成算术上同调/两码与截面/front.py": "fe63a4ea6fab8b4fd8bcd27b51534d0a1d2935e2f7d6d1da59621e7e586f162d",
+    "事件结构谱分类/合成算术上同调/两码与截面/verified.json": "4d0d3db5f3af08303353390e2a219085592251bf96cd968b57e4d692dc8094f5",
+    "事件结构谱分类/合成算术上同调/回程与记忆/certificate.py": "ab16840436c1bb87d7e55ff06ccb41f15d1898eeedbed09ef83e8fcafc50f201",
+    "事件结构谱分类/合成算术上同调/回程与记忆/cycle.py": "858505c71f4f752ef028a6ba6bdc8b3bdceb22b6d7b5daa8eabea9a5aadf9042",
+    "事件结构谱分类/合成算术上同调/循环接口/verified.json": "5899b4ef5195f3fe6b5e6d26029e24d5ad59fef314ccfa9c91caac1691e88ed5",
+    "事件结构谱分类/合成算术上同调/最优表/verified.json": "90d5a6d99de0606e4bc52b336675f87b2fd8bcd4c00d9f07d42861d1f77e3439",
+    "事件结构谱分类/合成算术上同调/联合划分/verified.json": "6517a1eb16292f5afc6e27ca8df24b2975a83d289226fbd3d6d0c3a7a8eb0f10"
+  },
+  "lean": {
+    "axioms": {
+      "PairedBudget": {
+        "Spectrum.History.Counter.TwoPrices.add_reports": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.TwoPrices.bounds": [],
+        "Spectrum.History.Counter.TwoPrices.corner_conflict": [],
+        "Spectrum.History.Counter.TwoPrices.cross_route": [],
+        "Spectrum.History.Counter.TwoPrices.horizontal": [],
+        "Spectrum.History.Counter.TwoPrices.overlay_floor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.TwoPrices.restricted": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.TwoPrices.restricted_short": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.TwoPrices.three_broad": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.TwoPrices.three_cases": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.TwoPrices.three_extra": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.TwoPrices.two_count": [],
+        "Spectrum.History.Counter.TwoPrices.two_lower": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.TwoPrices.vertical": []
+      },
+      "PartitionFaces": {
+        "Spectrum.History.Counter.TwoPrices.crossing": [],
+        "Spectrum.History.Counter.TwoPrices.distinct_cells": [],
+        "Spectrum.History.Counter.TwoPrices.exclude": [],
+        "Spectrum.History.Counter.TwoPrices.merge_eq": [
+          "propext"
+        ],
+        "Spectrum.History.Counter.TwoPrices.merge_read": [
+          "propext"
+        ],
+        "Spectrum.History.Counter.TwoPrices.merge_step": [
+          "propext"
+        ],
+        "Spectrum.History.Counter.TwoPrices.whole_exclusion": []
+      }
+    },
+    "version": "Lean (version 4.34.1)"
+  },
+  "smoke": {
+    "partitions": [
+      {
+        "faces": 52,
+        "missed": [
+          0,
+          0
+        ],
+        "multiple": 0,
+        "p": 52,
+        "q": 52,
+        "shared": 52
+      },
+      {
+        "faces": 51,
+        "missed": [
+          2,
+          3
+        ],
+        "multiple": 4,
+        "p": 52,
+        "q": 53,
+        "shared": 46
+      },
+      {
+        "faces": 50,
+        "missed": [
+          5,
+          5
+        ],
+        "multiple": 8,
+        "p": 53,
+        "q": 53,
+        "shared": 40
+      }
+    ],
+    "paths": {
+      "all_actions": 1058,
+      "cases": [
+        {
+          "action_types": [
+            3
+          ],
+          "block": "0202/1121/2110",
+          "compatible": [],
+          "opposite": "2012",
+          "source": "1121",
+          "target": "0201/1120"
+        },
+        {
+          "action_types": [
+            0
+          ],
+          "block": "0212/1201/2120",
+          "compatible": [
+            "1202"
+          ],
+          "opposite": "2012",
+          "source": "2120",
+          "target": "0201/1120"
+        },
+        {
+          "action_types": [
+            2
+          ],
+          "block": "0220/1112/2101",
+          "compatible": [],
+          "opposite": "2021",
+          "source": "1112",
+          "target": "0210/1102"
+        },
+        {
+          "action_types": [
+            0
+          ],
+          "block": "0221/1210/2102",
+          "compatible": [
+            "1220"
+          ],
+          "opposite": "2021",
+          "source": "2102",
+          "target": "0210/1102"
+        },
+        {
+          "action_types": [
+            1
+          ],
+          "block": "1202/2121",
+          "compatible": [
+            "2120",
+            "2121"
+          ],
+          "opposite": "0210",
+          "source": "1202",
+          "target": "1102/2021"
+        },
+        {
+          "action_types": [
+            0,
+            3
+          ],
+          "block": "1202/2121",
+          "compatible": [
+            "1202"
+          ],
+          "opposite": "2012",
+          "source": "2121",
+          "target": "0201/1120"
+        },
+        {
+          "action_types": [
+            1
+          ],
+          "block": "1220/2112",
+          "compatible": [
+            "2102",
+            "2112"
+          ],
+          "opposite": "0201",
+          "source": "1220",
+          "target": "1120/2012"
+        },
+        {
+          "action_types": [
+            0,
+            2
+          ],
+          "block": "1220/2112",
+          "compatible": [
+            "1220"
+          ],
+          "opposite": "2021",
+          "source": "2112",
+          "target": "0210/1102"
+        }
+      ],
+      "core": 263,
+      "pair_tests": 128,
+      "universal": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          48
+        ],
+        [
+          0,
+          192
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "prices": {
+      "excess": 703,
+      "lower": 131775,
+      "pair": {
+        "expanded": 2581,
+        "large": 2600,
+        "mixed": 2580,
+        "restricted": 2595,
+        "standard": 2578
+      },
+      "threshold_17": 3,
+      "triple": {
+        "big": 131923,
+        "global53": 132500,
+        "large": 133120,
+        "pattern": 132240,
+        "small": 131840,
+        "three_restricted": 131775
+      },
+      "upper": 134056
+    },
+    "profiles": {
+      "extra": 78,
+      "off_diagonal": 1280,
+      "per_block": [
+        4,
+        9,
+        13
+      ]
+    },
+    "quotient": {
+      "codes": 2578,
+      "complete_images": 8836,
+      "counts": {
+        "1": 8314,
+        "2": 522
+      },
+      "cuts": 8836,
+      "edges": 48316,
+      "fold": true,
+      "pairs": 9358,
+      "shift": 0
+    },
+    "upper": {
+      "blocks": {
+        "19": {
+          "name": "0201/1120",
+          "side": 0,
+          "split": [
+            "1120",
+            "0201"
+          ]
+        },
+        "20": {
+          "name": "0202/1121/2110",
+          "side": 0,
+          "split": [
+            "1121/2110",
+            "0202"
+          ]
+        },
+        "21": {
+          "name": "0210/1102",
+          "side": 1,
+          "split": [
+            "1102",
+            "0210"
+          ]
+        },
+        "23": {
+          "name": "0212/1201/2120",
+          "side": 0,
+          "split": [
+            "2120",
+            "0212/1201"
+          ]
+        },
+        "24": {
+          "name": "0220/1112/2101",
+          "side": 1,
+          "split": [
+            "1112/2101",
+            "0220"
+          ]
+        },
+        "25": {
+          "name": "0221/1210/2102",
+          "side": 1,
+          "split": [
+            "2102",
+            "0221/1210"
+          ]
+        },
+        "28": {
+          "name": "1102/2021",
+          "side": 0,
+          "split": [
+            "1102",
+            "2021"
+          ]
+        },
+        "29": {
+          "name": "1120/2012",
+          "side": 1,
+          "split": [
+            "1120",
+            "2012"
+          ]
+        },
+        "31": {
+          "name": "1202/2121",
+          "side": 0,
+          "split": [
+            "1202",
+            "2121"
+          ]
+        },
+        "33": {
+          "name": "1220/2112",
+          "side": 1,
+          "split": [
+            "1220",
+            "2112"
+          ]
+        }
+      },
+      "upper": [
+        {
+          "bad_elbows": 40,
+          "codes": 2578,
+          "cost_by_kind": {
+            "L": 32,
+            "col0": 30,
+            "col1": 18,
+            "full": 2450,
+            "row0": 30,
+            "row1": 18
+          },
+          "export_bytes": 372207,
+          "export_sha256": "470ca138682b41131f93fdb57b995df5107d49170cd05cfefbf5987e2e6bfa27",
+          "rows": 8836,
+          "shift": 0,
+          "used": 16964
+        },
+        {
+          "bad_elbows": 40,
+          "codes": 2578,
+          "cost_by_kind": {
+            "L": 32,
+            "col0": 30,
+            "col1": 18,
+            "full": 2450,
+            "row0": 30,
+            "row1": 18
+          },
+          "export_bytes": 372207,
+          "export_sha256": "1720e08b8047b061228155e4eab2b0c6527e62b154590856e3435c320276bb82",
+          "rows": 8836,
+          "shift": 1,
+          "used": 16964
+        }
+      ]
+    }
+  }
+}

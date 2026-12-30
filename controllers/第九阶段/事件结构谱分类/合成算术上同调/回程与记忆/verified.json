@@ -1,0 +1,1004 @@
+{
+  "extended": {
+    "align": {
+      "blocking_returns": 36,
+      "face_sizes": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          5,
+          3
+        ]
+      ],
+      "faces": 12,
+      "matches_tested": 375,
+      "strict_extensions": 18
+    },
+    "charts": {
+      "changed": 3456,
+      "compatibility_tests": 51840,
+      "unchanged": 1728
+    },
+    "core": {
+      "core": [
+        {
+          "J": 0,
+          "core": {
+            "edges": 1069,
+            "first": 264,
+            "pairs": 271
+          },
+          "count": 2358,
+          "exceptional": [
+            [
+              2
+            ],
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          "states": 50
+        },
+        {
+          "J": 1,
+          "core": {
+            "edges": 1076,
+            "first": 264,
+            "pairs": 274
+          },
+          "count": 1573,
+          "exceptional": [
+            [
+              2
+            ],
+            [],
+            [
+              1
+            ]
+          ],
+          "states": 52
+        },
+        {
+          "J": 2,
+          "core": {
+            "edges": 1076,
+            "first": 264,
+            "pairs": 274
+          },
+          "count": 1573,
+          "exceptional": [
+            [
+              2
+            ],
+            [
+              0
+            ],
+            []
+          ],
+          "states": 52
+        },
+        {
+          "J": 3,
+          "core": {
+            "edges": 1083,
+            "first": 264,
+            "pairs": 277
+          },
+          "count": 788,
+          "exceptional": [
+            [
+              2
+            ],
+            [],
+            []
+          ],
+          "states": 54
+        },
+        {
+          "J": 4,
+          "core": {
+            "edges": 1076,
+            "first": 264,
+            "pairs": 274
+          },
+          "count": 1573,
+          "exceptional": [
+            [],
+            [
+              0
+            ],
+            [
+              1
+            ]
+          ],
+          "states": 52
+        },
+        {
+          "J": 5,
+          "core": {
+            "edges": 1083,
+            "first": 264,
+            "pairs": 277
+          },
+          "count": 788,
+          "exceptional": [
+            [],
+            [],
+            [
+              1
+            ]
+          ],
+          "states": 54
+        },
+        {
+          "J": 6,
+          "core": {
+            "edges": 1083,
+            "first": 264,
+            "pairs": 277
+          },
+          "count": 788,
+          "exceptional": [
+            [],
+            [
+              0
+            ],
+            []
+          ],
+          "states": 54
+        },
+        {
+          "J": 7,
+          "core": {
+            "edges": 1090,
+            "first": 264,
+            "pairs": 280
+          },
+          "count": 3,
+          "exceptional": [
+            [],
+            [],
+            []
+          ],
+          "states": 56
+        }
+      ],
+      "double_digits": 416,
+      "double_first_last": [
+        "226996659198989940431280714683",
+        "673700287357960407989146952644"
+      ],
+      "graph": {
+        "arrows": 1058,
+        "cuts": 272
+      }
+    },
+    "enum": {
+      "final": 3,
+      "neighbor_0": 3,
+      "neighbor_1": 111,
+      "neighbor_2": 111,
+      "neighbor_3": 111,
+      "nodes": 3183102,
+      "raw": 103275,
+      "same_chart": 405
+    },
+    "equivariant": {
+      "arrows": 718848,
+      "checks": 2304,
+      "orientation_interfaces": 24,
+      "renamings": 96
+    },
+    "forced": {
+      "diagonal_cases": 303,
+      "regular_rows": 71,
+      "source_pair_label_actual_partner": [
+        [
+          93,
+          240,
+          4,
+          77,
+          224
+        ],
+        [
+          205,
+          183,
+          7,
+          77,
+          55
+        ]
+      ],
+      "squares": 96
+    },
+    "models": {
+      "pairs": [
+        {
+          "edges": 610400,
+          "histogram": [
+            [
+              1,
+              69696
+            ],
+            [
+              2,
+              4224
+            ],
+            [
+              4,
+              64
+            ]
+          ],
+          "pairs": 78400,
+          "states": 2500
+        },
+        {
+          "edges": 654624,
+          "histogram": [
+            [
+              1,
+              68121
+            ],
+            [
+              2,
+              4176
+            ],
+            [
+              4,
+              64
+            ],
+            [
+              6,
+              1566
+            ],
+            [
+              12,
+              49
+            ],
+            [
+              18,
+              2
+            ],
+            [
+              24,
+              2
+            ],
+            [
+              36,
+              4
+            ]
+          ],
+          "pairs": 86941,
+          "states": 2500
+        }
+      ],
+      "single": [
+        {
+          "edges": 1090,
+          "histogram": [
+            [
+              1,
+              264
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          "pairs": 280,
+          "states": 50
+        },
+        {
+          "edges": 1090,
+          "histogram": [
+            [
+              1,
+              264
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          "pairs": 280,
+          "states": 52
+        },
+        {
+          "edges": 1090,
+          "histogram": [
+            [
+              1,
+              264
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          "pairs": 280,
+          "states": 52
+        },
+        {
+          "edges": 1090,
+          "histogram": [
+            [
+              1,
+              264
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          "pairs": 280,
+          "states": 54
+        },
+        {
+          "edges": 1090,
+          "histogram": [
+            [
+              1,
+              264
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          "pairs": 280,
+          "states": 52
+        },
+        {
+          "edges": 1090,
+          "histogram": [
+            [
+              1,
+              264
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          "pairs": 280,
+          "states": 54
+        },
+        {
+          "edges": 1090,
+          "histogram": [
+            [
+              1,
+              264
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          "pairs": 280,
+          "states": 54
+        },
+        {
+          "edges": 1090,
+          "histogram": [
+            [
+              1,
+              264
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          "pairs": 280,
+          "states": 56
+        }
+      ],
+      "tests": [
+        {
+          "cuts": [
+            [
+              4,
+              8
+            ],
+            [
+              0,
+              202
+            ]
+          ],
+          "flex": [
+            0
+          ],
+          "occurrences": 20,
+          "width": 12
+        },
+        {
+          "cuts": [
+            [
+              0,
+              202
+            ],
+            [
+              1,
+              128
+            ]
+          ],
+          "flex": [
+            1
+          ],
+          "occurrences": 20,
+          "width": 12
+        },
+        {
+          "cuts": [
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              8
+            ]
+          ],
+          "flex": [
+            0,
+            1,
+            2
+          ],
+          "occurrences": 36,
+          "width": 216
+        },
+        {
+          "cuts": [
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              1,
+              128
+            ]
+          ],
+          "flex": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "occurrences": 48,
+          "width": 1296
+        },
+        {
+          "cuts": [
+            [
+              0,
+              202
+            ],
+            [
+              0,
+              202
+            ],
+            [
+              0,
+              202
+            ]
+          ],
+          "flex": [],
+          "occurrences": 24,
+          "width": 8
+        },
+        {
+          "cuts": [
+            [
+              0,
+              202
+            ],
+            [
+              0,
+              202
+            ],
+            [
+              4,
+              8
+            ]
+          ],
+          "flex": [
+            2
+          ],
+          "occurrences": 28,
+          "width": 24
+        },
+        {
+          "cuts": [
+            [
+              1,
+              128
+            ],
+            [
+              0,
+              202
+            ],
+            [
+              4,
+              8
+            ]
+          ],
+          "flex": [
+            0,
+            2
+          ],
+          "occurrences": 32,
+          "width": 72
+        },
+        {
+          "cuts": [
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              8
+            ]
+          ],
+          "flex": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "occurrences": 60,
+          "width": 7776
+        }
+      ]
+    },
+    "replay": {
+      "incidences": 324000,
+      "replays": 8352,
+      "required": 2030976000,
+      "scale": 47232000,
+      "strict_count": 914
+    }
+  },
+  "extended_sha256": "dc19deccf04a61a59c733ff2ff3dcd8cc4c934aa6e462ad5b24b028179358598",
+  "inputs": {
+    "事件结构谱分类/合成算术上同调/basis.py": "8d45634a26c584f6ec005466359568a230ed439197c40954dcb5b904773bf651",
+    "事件结构谱分类/合成算术上同调/order.py": "8757e0464eff1b46d9eb56e449221ce7c94b4c3ecdc078c3b401beed62092eb1",
+    "事件结构谱分类/合成算术上同调/returns.py": "1bffd8f180b40d08ed0c9793d5bb5acd74fa943e22c0e970f7da13760d2eb41f",
+    "事件结构谱分类/合成算术上同调/回程与记忆/BacktrackBill.lean": "97a5b5a05faa01c53e7285564fbf33dea35c8ceeb798cc3fef26861ab2a446c6",
+    "事件结构谱分类/合成算术上同调/回程与记忆/BacktrackCost.lean": "a889ae638ef448f068f527861faab7f856bd9856bae4beb90d7ea1628e9df8de",
+    "事件结构谱分类/合成算术上同调/回程与记忆/BacktrackGrid.lean": "f92a4affa853a253e34f40262f1fffa10912d83e291e1f908597a42c386414e2",
+    "事件结构谱分类/合成算术上同调/回程与记忆/certificate.py": "ab16840436c1bb87d7e55ff06ccb41f15d1898eeedbed09ef83e8fcafc50f201",
+    "事件结构谱分类/合成算术上同调/回程与记忆/checks.py": "951f1a19dc50fa453f14152f2e49a28551ffb0602e59da52ea607545cb90f299",
+    "事件结构谱分类/合成算术上同调/回程与记忆/cycle.py": "858505c71f4f752ef028a6ba6bdc8b3bdceb22b6d7b5daa8eabea9a5aadf9042",
+    "事件结构谱分类/合成算术上同调/回程与记忆/direction.py": "727bddfdb2b94f895fd0293e380ebbdb3c5113813e390c36ccd7775a525cd9da",
+    "事件结构谱分类/合成算术上同调/回程与记忆/machine.py": "99bbfe949c1fdfb744cbffcb079e83e8ab1715625797403aa24cc0862cbe5d57",
+    "事件结构谱分类/合成算术上同调/回程与记忆/regular.py": "bb89e0002c4a242f0106d85b5c12e573eb831f80aaf87766014f7e4c21552a55",
+    "事件结构谱分类/合成算术上同调/回程与记忆/return43.txt": "70dac74383da4bdcadd1c2890abfe8a77b0461fed7b227b03c40dba5695b7358",
+    "事件结构谱分类/合成算术上同调/回程与记忆/verify.py": "a7f7db80227df087c59b4e62fa5b2f48f06629a821f7dbf2409b613992fad970",
+    "事件结构谱分类/合成算术上同调/换份作用/monodromy.py": "3de68f6d4ba58c0ccf7f9d98b52d3e4e97443674b4ba738e4ea7055991f20473"
+  },
+  "lean": {
+    "axioms": {
+      "BacktrackBill": {
+        "Spectrum.History.Counter.Backtrack.aggregate": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Backtrack.cyclic_price": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Backtrack.flip": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Backtrack.mono": [
+          "propext"
+        ],
+        "Spectrum.History.Counter.Backtrack.plus": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Backtrack.return_price": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Backtrack.scale": [
+          "propext"
+        ],
+        "Spectrum.History.Counter.Backtrack.tensor_floor": [],
+        "Spectrum.History.Counter.Backtrack.tight": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "BacktrackCost": {
+        "Spectrum.History.Counter.Backtrack.cap_down": [],
+        "Spectrum.History.Counter.Backtrack.grid_kernel": [],
+        "Spectrum.History.Counter.Backtrack.return_step": [],
+        "Spectrum.History.Counter.Backtrack.survivors": [],
+        "Spectrum.History.Counter.Backtrack.weighted_cut": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "BacktrackGrid": {
+        "Spectrum.History.Counter.Backtrack.benchmark": [],
+        "Spectrum.History.Counter.Backtrack.bound_B": [],
+        "Spectrum.History.Counter.Backtrack.grid_separates": [
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Backtrack.no_extra": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Backtrack.preserve_others": [],
+        "Spectrum.History.Counter.Backtrack.six_schedules": [],
+        "Spectrum.History.Counter.Backtrack.split_bits": [
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Backtrack.vary_context": []
+      }
+    },
+    "version": "Lean (version 4.34.1)"
+  },
+  "smoke": {
+    "bad": 7,
+    "bill": {
+      "charged": 3375,
+      "contact": 101,
+      "exceptions": 1219,
+      "lower": 43,
+      "min_gap": 984,
+      "min_regular": 1968,
+      "regular": 71,
+      "reps": [
+        "0000",
+        "0001",
+        "0002",
+        "0011/1000",
+        "0011/1200",
+        "0012/1001",
+        "0012/1201",
+        "0012/1201/2000",
+        "0012/1201/2100",
+        "0022/1011/2000",
+        "0022/1211/2101",
+        "0111/1001",
+        "0112/1002",
+        "0112/1011/2200",
+        "0122/1012/2201",
+        "0122/1111/2100",
+        "0222/1112/2002",
+        "1012/2201",
+        "1022/2011",
+        "1022/2211",
+        "1122/2012",
+        "1122/2111",
+        "1222/2112",
+        "2022",
+        "2122",
+        "2222"
+      ],
+      "rhs": 126936000,
+      "rotated": 2952000,
+      "rotations": 6,
+      "rows": 87,
+      "scale": 492000,
+      "strict": 914
+    },
+    "mix": {
+      "M": 436800,
+      "bits": 19,
+      "external_M": 3,
+      "minimum_width_at_M": null,
+      "report": [
+        0,
+        7,
+        1
+      ]
+    },
+    "pair": [
+      {
+        "cuts": [
+          [
+            4,
+            8
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        "flex": [
+          0,
+          1
+        ],
+        "occurrences": 24,
+        "width": 36
+      },
+      {
+        "cuts": [
+          [
+            0,
+            202
+          ],
+          [
+            0,
+            202
+          ]
+        ],
+        "flex": [],
+        "occurrences": 16,
+        "width": 4
+      }
+    ],
+    "price": {
+      "M": 125000,
+      "bits": 17,
+      "external_M": 1,
+      "minimum_width_at_M": 8,
+      "report": [
+        0,
+        0,
+        0
+      ]
+    },
+    "swap": [
+      {
+        "M": [
+          125000,
+          125000
+        ],
+        "base": 125000,
+        "bits": [
+          17,
+          17
+        ],
+        "copies": 3,
+        "directions": [
+          0,
+          0,
+          0
+        ],
+        "fits": true,
+        "fixed": 27,
+        "kappa_order": 1,
+        "witness": null
+      },
+      {
+        "M": [
+          135000,
+          135000
+        ],
+        "base": 125000,
+        "bits": [
+          18,
+          18
+        ],
+        "copies": 3,
+        "directions": [
+          0,
+          0,
+          null
+        ],
+        "fits": false,
+        "fixed": 0,
+        "kappa_order": 3,
+        "witness": {
+          "effective_support": [
+            2
+          ],
+          "slot": 2,
+          "word": [
+            1
+          ]
+        }
+      },
+      {
+        "M": [
+          6250000,
+          6250000
+        ],
+        "base": 6250000,
+        "bits": [
+          23,
+          23
+        ],
+        "copies": 4,
+        "directions": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "fits": true,
+        "fixed": 9,
+        "kappa_order": 1,
+        "witness": null
+      },
+      {
+        "M": [
+          6250004,
+          6750000
+        ],
+        "base": 6250000,
+        "bits": [
+          23,
+          23
+        ],
+        "copies": 4,
+        "directions": [
+          0,
+          0,
+          0,
+          null
+        ],
+        "fits": false,
+        "fixed": 0,
+        "kappa_order": 3,
+        "witness": {
+          "effective_support": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "slot": 3,
+          "word": [
+            1
+          ]
+        }
+      },
+      {
+        "M": [
+          82397460937500000000000000000,
+          82397460937500000000000000000
+        ],
+        "base": 76293945312500000000000000000,
+        "bits": [
+          97,
+          97
+        ],
+        "copies": 17,
+        "directions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          null
+        ],
+        "fits": false,
+        "fixed": 0,
+        "kappa_order": 3,
+        "witness": {
+          "effective_support": [
+            16
+          ],
+          "slot": 16,
+          "word": [
+            1
+          ]
+        }
+      },
+      {
+        "M": [
+          90949528384953737258911132812500000000000000000000000000000000000000,
+          98225427791476249694824218750000000000000000000000000000000000000000
+        ],
+        "base": 90949470177292823791503906250000000000000000000000000000000000000000,
+        "bits": [
+          226,
+          226
+        ],
+        "copies": 40,
+        "directions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          null
+        ],
+        "fits": false,
+        "fixed": 0,
+        "kappa_order": 3,
+        "witness": {
+          "effective_support": [
+            0,
+            1,
+            2,
+            39
+          ],
+          "slot": 39,
+          "word": [
+            1
+          ]
+        }
+      }
+    ]
+  }
+}

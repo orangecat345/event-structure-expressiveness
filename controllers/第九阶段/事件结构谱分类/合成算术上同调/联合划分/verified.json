@@ -1,0 +1,331 @@
+{
+  "extended": {
+    "audit": {
+      "anchors": {
+        "anchors": [
+          41,
+          41,
+          41
+        ],
+        "changed_name": 10800,
+        "chart_pairs": 51840,
+        "delete_checks": 13392,
+        "edges": 567,
+        "extra_pairs": 109632,
+        "memberships": {
+          "1": 53,
+          "2": 14,
+          "3": 14
+        }
+      },
+      "contracts": 584,
+      "corners": {
+        "corner_gap": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            55
+          ],
+          [
+            3,
+            1069
+          ],
+          [
+            4,
+            -113585
+          ]
+        ],
+        "large_min": 2144,
+        "vertices": 125
+      },
+      "graph": {
+        "compatible": 14833,
+        "cuts": 272,
+        "longest": 7,
+        "pairs": 36856,
+        "passes": 5
+      },
+      "phases": [
+        [
+          1,
+          272,
+          1058
+        ],
+        [
+          2,
+          544,
+          2116
+        ],
+        [
+          3,
+          816,
+          3174
+        ],
+        [
+          5,
+          1360,
+          5290
+        ],
+        [
+          8,
+          2176,
+          8464
+        ],
+        [
+          13,
+          3536,
+          13754
+        ]
+      ],
+      "selectors": 233,
+      "upper": [
+        {
+          "cuts": 272,
+          "edges": 1058,
+          "moves": 1058,
+          "pairs": 272,
+          "split": [],
+          "states": 52,
+          "width": 1
+        },
+        {
+          "cuts": 272,
+          "edges": 1058,
+          "moves": 1058,
+          "pairs": 272,
+          "split": [],
+          "states": 54,
+          "width": 1
+        },
+        {
+          "cuts": 272,
+          "edges": 1058,
+          "moves": 1058,
+          "pairs": 272,
+          "split": [],
+          "states": 54,
+          "width": 1
+        },
+        {
+          "cuts": 272,
+          "edges": 1058,
+          "moves": 1058,
+          "pairs": 272,
+          "split": [],
+          "states": 56,
+          "width": 1
+        },
+        {
+          "cuts": 272,
+          "edges": 1058,
+          "moves": 1058,
+          "pairs": 272,
+          "split": [],
+          "states": 54,
+          "width": 1
+        },
+        {
+          "cuts": 272,
+          "edges": 1058,
+          "moves": 1058,
+          "pairs": 272,
+          "split": [],
+          "states": 56,
+          "width": 1
+        },
+        {
+          "cuts": 272,
+          "edges": 1058,
+          "moves": 1058,
+          "pairs": 272,
+          "split": [],
+          "states": 56,
+          "width": 1
+        },
+        {
+          "cuts": 272,
+          "edges": 1058,
+          "moves": 1058,
+          "pairs": 272,
+          "split": [],
+          "states": 58,
+          "width": 1
+        }
+      ]
+    },
+    "proof": {
+      "checked": [
+        "Python RUP",
+        "Lean LRAT"
+      ],
+      "clauses": 166205,
+      "cnf": "c22d987ca1cf60c705483d1423c4d877314248b19365ecf92a304e36efbaa7a2",
+      "name": "diagonal45",
+      "steps": 130025,
+      "variables": 11875
+    }
+  },
+  "extended_sha256": "3413311a5e54afdd3f590f10593592ffa5c6687610955cc2617cfd2a828e76f0",
+  "inputs": {
+    "事件结构谱分类/合成算术上同调/ChartLRAT.lean": "94cbde89322b9dad20d4fa860ba8851edea4b9c33033564d4ed45df9bb79d9e2",
+    "事件结构谱分类/合成算术上同调/basis.py": "8d45634a26c584f6ec005466359568a230ed439197c40954dcb5b904773bf651",
+    "事件结构谱分类/合成算术上同调/erase.py": "4a5e883623a721a3897c1c6e7f844c5592afd8a6c4ff45b71eb1cbc98a7e11cf",
+    "事件结构谱分类/合成算术上同调/order.py": "8757e0464eff1b46d9eb56e449221ce7c94b4c3ecdc078c3b401beed62092eb1",
+    "事件结构谱分类/合成算术上同调/returns.py": "1bffd8f180b40d08ed0c9793d5bb5acd74fa943e22c0e970f7da13760d2eb41f",
+    "事件结构谱分类/合成算术上同调/循环接口/cyclic.py": "728cbb279a206f27640af3501b85068d833c51765061b9332d8338eafaed9a1d",
+    "事件结构谱分类/合成算术上同调/循环接口/packing.py": "fd94a54577d1e9f98faf83c6a0e62125b1a6b9ac8d6aba2fd89e64d65ec5706f",
+    "事件结构谱分类/合成算术上同调/联合划分/JointPrice.lean": "2710b554b006a65de389589e9ae4ac04270569cc04890d8553dc3121440f6528",
+    "事件结构谱分类/合成算术上同调/联合划分/SameAxis.lean": "11f825a6e6a678116a5a5f4dd66a9a78c438c74b6e73843c17021a8c7e2614d9",
+    "事件结构谱分类/合成算术上同调/联合划分/Selector.lean": "2c62d28b5cb3672ab8bc33ff44adf46f81c11c2fdaba3fb96d6e2ce2009fe21a",
+    "事件结构谱分类/合成算术上同调/联合划分/diagonal.py": "7ab58468c4ae1163819b3591d37a62c864bd40d6287b6b8684cd599fc8b26861",
+    "事件结构谱分类/合成算术上同调/联合划分/diagonal45.lrat.xz": "e7ec20832d56cf6d05eb48e2e492bb34ffb0eed13a4266fabfdb3a8f5fac71f0",
+    "事件结构谱分类/合成算术上同调/联合划分/joint.py": "e89042faa4b67d95c3ef9d4063fe85342741afccc438d56fa6f5fecf57db249d",
+    "事件结构谱分类/合成算术上同调/联合划分/verify.py": "d3e37d1c423fd25d603d0a0ac66fbd0d5eed208518a3a91d778a19ebd04f3911",
+    "事件结构谱分类/合成算术上同调/重数分界/threshold.py": "a122f608b1c4c572ff81ddd9d5917de2ba897803ccd8cf3cb287dea730f97a48"
+  },
+  "lean": {
+    "axioms": {
+      "JointPrice": {
+        "Spectrum.History.Counter.Price.combine": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Price.free_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Price.vertices": [
+          "propext"
+        ],
+        "Spectrum.History.Counter.Price.wide_good": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "SameAxis": {
+        "Spectrum.History.Counter.Axis.common": [],
+        "Spectrum.History.Counter.Axis.common_diag": [],
+        "Spectrum.History.Counter.Axis.lift_left": [],
+        "Spectrum.History.Counter.Axis.propagate": [],
+        "Spectrum.History.Counter.Axis.repeat_right": [],
+        "Spectrum.History.Counter.Axis.same_start": [],
+        "Spectrum.History.Counter.Axis.swap": []
+      },
+      "Selector": {
+        "Spectrum.History.Counter.Selector.counts": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Selector.inject": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Selector.two_of_three": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    "version": "Lean (version 4.34.1)"
+  },
+  "smoke": {
+    "corners": {
+      "corner_gap": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          55
+        ],
+        [
+          3,
+          1069
+        ],
+        [
+          4,
+          -113585
+        ]
+      ],
+      "large_min": 2144,
+      "vertices": 125
+    },
+    "mixed": {
+      "bits": 18,
+      "factorization": "forced at equality",
+      "history_upper": 151200,
+      "registered": [
+        0,
+        3,
+        7
+      ],
+      "single": [
+        52,
+        56,
+        58
+      ],
+      "states": 168896
+    },
+    "negative": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "tables": [
+      {
+        "bits": 6,
+        "factorization": "forced at equality",
+        "history_upper": 50,
+        "registered": [
+          0
+        ],
+        "single": [
+          52
+        ],
+        "states": 52
+      },
+      {
+        "bits": 12,
+        "factorization": "forced at equality",
+        "history_upper": 2500,
+        "registered": [
+          0,
+          0
+        ],
+        "single": [
+          52,
+          52
+        ],
+        "states": 2704
+      },
+      {
+        "bits": 18,
+        "factorization": "forced at equality",
+        "history_upper": 125000,
+        "registered": [
+          0,
+          0,
+          0
+        ],
+        "single": [
+          52,
+          52,
+          52
+        ],
+        "states": 140608
+      }
+    ]
+  }
+}

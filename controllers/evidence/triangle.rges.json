@@ -1,0 +1,1145 @@
+{
+  "V": {},
+  "channels": {},
+  "composition": {
+    "launches": [],
+    "restart_rules": [
+      {
+        "exit_clauses": [
+          [
+            "e11_a03"
+          ]
+        ],
+        "process": "Control",
+        "restart": false
+      }
+    ],
+    "schema": "process_composition_v1"
+  },
+  "constant_false_events": [],
+  "contract": {
+    "assumptions": [
+      "stable input until free",
+      "one outstanding transaction",
+      "reset before initial sample"
+    ],
+    "choice_checks": [],
+    "delays_U": {},
+    "observation": "channel, direction, occurrence, payload",
+    "open": [
+      "independent circuit occurrences",
+      "cross-round capacity and arbitration",
+      "data widths and overflow",
+      "pulse width, setup/hold and matched delay",
+      "progress and trace coverage"
+    ],
+    "ports": [],
+    "processes": [
+      {
+        "activation": "root",
+        "entry": [
+          "v2",
+          "v4",
+          "v8"
+        ],
+        "exit_clauses": [
+          [
+            "v11"
+          ]
+        ],
+        "name": "Control",
+        "restart": false
+      }
+    ],
+    "rounds": 1,
+    "source_check": "MATCHED_ONE_ROUND",
+    "source_schema": "finite_process_ges_v1",
+    "source_to_event": {
+      "v0": "e0_a00",
+      "v1": "e1_a06",
+      "v10": "e10_a02",
+      "v11": "e11_a03",
+      "v12": "e12_a09",
+      "v13": "e13_a03",
+      "v14": "e14_a11",
+      "v15": "e15_a10",
+      "v2": "e2_a05",
+      "v3": "e3_a01",
+      "v4": "e4_a11",
+      "v5": "e5_a07",
+      "v6": "e6_a05",
+      "v7": "e7_a04",
+      "v8": "e8_a08",
+      "v9": "e9_a08"
+    },
+    "status": "CANDIDATE"
+  },
+  "decomposition": {
+    "applied": false,
+    "diagnostics": [],
+    "main_process": "Control",
+    "origin": "Synthetic occurrence indices. One finite acyclic experiment, no CHP source.",
+    "sub_processes": []
+  },
+  "domains": {},
+  "ebes": {
+    "bundles": [
+      {
+        "alternatives": [
+          "e13_a03"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e12_a09"
+      },
+      {
+        "alternatives": [
+          "e0_a00"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e14_a11"
+      },
+      {
+        "alternatives": [
+          "e13_a03"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e11_a03"
+      },
+      {
+        "alternatives": [
+          "e3_a01"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e6_a05"
+      },
+      {
+        "alternatives": [
+          "e13_a03"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e5_a07"
+      },
+      {
+        "alternatives": [
+          "e0_a00"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e9_a08"
+      },
+      {
+        "alternatives": [
+          "e13_a03"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e15_a10"
+      },
+      {
+        "alternatives": [
+          "e7_a04"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e6_a05"
+      },
+      {
+        "alternatives": [
+          "e2_a05"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e13_a03"
+      },
+      {
+        "alternatives": [
+          "e4_a11"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e13_a03"
+      },
+      {
+        "alternatives": [
+          "e3_a01"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e9_a08"
+      },
+      {
+        "alternatives": [
+          "e12_a09"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e6_a05"
+      },
+      {
+        "alternatives": [
+          "e15_a10"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e9_a08"
+      },
+      {
+        "alternatives": [
+          "e13_a03"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e0_a00"
+      },
+      {
+        "alternatives": [
+          "e10_a02"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e14_a11"
+      },
+      {
+        "alternatives": [
+          "e1_a06"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e14_a11"
+      },
+      {
+        "alternatives": [
+          "e3_a01"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e14_a11"
+      },
+      {
+        "alternatives": [
+          "e1_a06"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e9_a08"
+      },
+      {
+        "alternatives": [
+          "e6_a05"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e11_a03"
+      },
+      {
+        "alternatives": [
+          "e12_a09"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e14_a11"
+      },
+      {
+        "alternatives": [
+          "e10_a02"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e6_a05"
+      },
+      {
+        "alternatives": [
+          "e14_a11"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e11_a03"
+      },
+      {
+        "alternatives": [
+          "e5_a07"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e9_a08"
+      },
+      {
+        "alternatives": [
+          "e13_a03"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e1_a06"
+      },
+      {
+        "alternatives": [
+          "e15_a10"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e14_a11"
+      },
+      {
+        "alternatives": [
+          "e8_a08"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e9_a08"
+      },
+      {
+        "alternatives": [
+          "e4_a11"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e14_a11"
+      },
+      {
+        "alternatives": [
+          "e9_a08"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e11_a03"
+      },
+      {
+        "alternatives": [
+          "e13_a03"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e10_a02"
+      },
+      {
+        "alternatives": [
+          "e13_a03"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e7_a04"
+      },
+      {
+        "alternatives": [
+          "e0_a00"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e6_a05"
+      },
+      {
+        "alternatives": [
+          "e13_a03"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e3_a01"
+      },
+      {
+        "alternatives": [
+          "e5_a07"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e6_a05"
+      },
+      {
+        "alternatives": [
+          "e2_a05"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e6_a05"
+      },
+      {
+        "alternatives": [
+          "e7_a04"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e9_a08"
+      },
+      {
+        "alternatives": [
+          "e8_a08"
+        ],
+        "basis": "GES causal clause",
+        "kind": "bundle",
+        "target": "e13_a03"
+      }
+    ],
+    "disabling": [],
+    "events": [
+      {
+        "click_hint": {
+          "action": "a00",
+          "primitive": "cFifo1_action"
+        },
+        "id": "e0_a00",
+        "identity": {
+          "reset_epoch": 0,
+          "seq": 0,
+          "site": "Control.e0_a00",
+          "tag": "a00"
+        },
+        "is_sub_process": false,
+        "label": "a00",
+        "process_group": "Control",
+        "role": "action",
+        "site": "Control.e0_a00"
+      },
+      {
+        "click_hint": {
+          "action": "a06",
+          "primitive": "cFifo1_action"
+        },
+        "id": "e1_a06",
+        "identity": {
+          "reset_epoch": 0,
+          "seq": 1,
+          "site": "Control.e1_a06",
+          "tag": "a06"
+        },
+        "is_sub_process": false,
+        "label": "a06",
+        "process_group": "Control",
+        "role": "action",
+        "site": "Control.e1_a06"
+      },
+      {
+        "click_hint": {
+          "action": "a05",
+          "primitive": "cFifo1_action"
+        },
+        "id": "e2_a05",
+        "identity": {
+          "reset_epoch": 0,
+          "seq": 2,
+          "site": "Control.e2_a05",
+          "tag": "a05"
+        },
+        "is_sub_process": false,
+        "label": "a05",
+        "process_group": "Control",
+        "role": "action",
+        "site": "Control.e2_a05"
+      },
+      {
+        "click_hint": {
+          "action": "a01",
+          "primitive": "cFifo1_action"
+        },
+        "id": "e3_a01",
+        "identity": {
+          "reset_epoch": 0,
+          "seq": 3,
+          "site": "Control.e3_a01",
+          "tag": "a01"
+        },
+        "is_sub_process": false,
+        "label": "a01",
+        "process_group": "Control",
+        "role": "action",
+        "site": "Control.e3_a01"
+      },
+      {
+        "click_hint": {
+          "action": "a11",
+          "primitive": "cFifo1_action"
+        },
+        "id": "e4_a11",
+        "identity": {
+          "reset_epoch": 0,
+          "seq": 4,
+          "site": "Control.e4_a11",
+          "tag": "a11"
+        },
+        "is_sub_process": false,
+        "label": "a11",
+        "process_group": "Control",
+        "role": "action",
+        "site": "Control.e4_a11"
+      },
+      {
+        "click_hint": {
+          "action": "a07",
+          "primitive": "cFifo1_action"
+        },
+        "id": "e5_a07",
+        "identity": {
+          "reset_epoch": 0,
+          "seq": 5,
+          "site": "Control.e5_a07",
+          "tag": "a07"
+        },
+        "is_sub_process": false,
+        "label": "a07",
+        "process_group": "Control",
+        "role": "action",
+        "site": "Control.e5_a07"
+      },
+      {
+        "click_hint": {
+          "action": "a05",
+          "primitive": "cFifo1_action"
+        },
+        "id": "e6_a05",
+        "identity": {
+          "reset_epoch": 0,
+          "seq": 6,
+          "site": "Control.e6_a05",
+          "tag": "a05"
+        },
+        "is_sub_process": false,
+        "label": "a05",
+        "process_group": "Control",
+        "role": "action",
+        "site": "Control.e6_a05"
+      },
+      {
+        "click_hint": {
+          "action": "a04",
+          "primitive": "cFifo1_action"
+        },
+        "id": "e7_a04",
+        "identity": {
+          "reset_epoch": 0,
+          "seq": 7,
+          "site": "Control.e7_a04",
+          "tag": "a04"
+        },
+        "is_sub_process": false,
+        "label": "a04",
+        "process_group": "Control",
+        "role": "action",
+        "site": "Control.e7_a04"
+      },
+      {
+        "click_hint": {
+          "action": "a08",
+          "primitive": "cFifo1_action"
+        },
+        "id": "e8_a08",
+        "identity": {
+          "reset_epoch": 0,
+          "seq": 8,
+          "site": "Control.e8_a08",
+          "tag": "a08"
+        },
+        "is_sub_process": false,
+        "label": "a08",
+        "process_group": "Control",
+        "role": "action",
+        "site": "Control.e8_a08"
+      },
+      {
+        "click_hint": {
+          "action": "a08",
+          "primitive": "cFifo1_action"
+        },
+        "id": "e9_a08",
+        "identity": {
+          "reset_epoch": 0,
+          "seq": 9,
+          "site": "Control.e9_a08",
+          "tag": "a08"
+        },
+        "is_sub_process": false,
+        "label": "a08",
+        "process_group": "Control",
+        "role": "action",
+        "site": "Control.e9_a08"
+      },
+      {
+        "click_hint": {
+          "action": "a02",
+          "primitive": "cFifo1_action"
+        },
+        "id": "e10_a02",
+        "identity": {
+          "reset_epoch": 0,
+          "seq": 10,
+          "site": "Control.e10_a02",
+          "tag": "a02"
+        },
+        "is_sub_process": false,
+        "label": "a02",
+        "process_group": "Control",
+        "role": "action",
+        "site": "Control.e10_a02"
+      },
+      {
+        "click_hint": {
+          "action": "a03",
+          "primitive": "cFifo1_action"
+        },
+        "id": "e11_a03",
+        "identity": {
+          "reset_epoch": 0,
+          "seq": 11,
+          "site": "Control.e11_a03",
+          "tag": "a03"
+        },
+        "is_sub_process": false,
+        "label": "a03",
+        "process_group": "Control",
+        "role": "action",
+        "site": "Control.e11_a03"
+      },
+      {
+        "click_hint": {
+          "action": "a09",
+          "primitive": "cFifo1_action"
+        },
+        "id": "e12_a09",
+        "identity": {
+          "reset_epoch": 0,
+          "seq": 12,
+          "site": "Control.e12_a09",
+          "tag": "a09"
+        },
+        "is_sub_process": false,
+        "label": "a09",
+        "process_group": "Control",
+        "role": "action",
+        "site": "Control.e12_a09"
+      },
+      {
+        "click_hint": {
+          "action": "a03",
+          "primitive": "cFifo1_action"
+        },
+        "id": "e13_a03",
+        "identity": {
+          "reset_epoch": 0,
+          "seq": 13,
+          "site": "Control.e13_a03",
+          "tag": "a03"
+        },
+        "is_sub_process": false,
+        "label": "a03",
+        "process_group": "Control",
+        "role": "action",
+        "site": "Control.e13_a03"
+      },
+      {
+        "click_hint": {
+          "action": "a11",
+          "primitive": "cFifo1_action"
+        },
+        "id": "e14_a11",
+        "identity": {
+          "reset_epoch": 0,
+          "seq": 14,
+          "site": "Control.e14_a11",
+          "tag": "a11"
+        },
+        "is_sub_process": false,
+        "label": "a11",
+        "process_group": "Control",
+        "role": "action",
+        "site": "Control.e14_a11"
+      },
+      {
+        "click_hint": {
+          "action": "a10",
+          "primitive": "cFifo1_action"
+        },
+        "id": "e15_a10",
+        "identity": {
+          "reset_epoch": 0,
+          "seq": 15,
+          "site": "Control.e15_a10",
+          "tag": "a10"
+        },
+        "is_sub_process": false,
+        "label": "a10",
+        "process_group": "Control",
+        "role": "action",
+        "site": "Control.e15_a10"
+      }
+    ]
+  },
+  "guards": {
+    "e0_a00": "true",
+    "e10_a02": "true",
+    "e11_a03": "true",
+    "e12_a09": "true",
+    "e13_a03": "true",
+    "e14_a11": "true",
+    "e15_a10": "true",
+    "e1_a06": "true",
+    "e2_a05": "true",
+    "e3_a01": "true",
+    "e4_a11": "true",
+    "e5_a07": "true",
+    "e6_a05": "true",
+    "e7_a04": "true",
+    "e8_a08": "true",
+    "e9_a08": "true"
+  },
+  "mode": "modular",
+  "module_name": "Control",
+  "nu_0": {},
+  "ports": [],
+  "schema": "rges_formal_v1",
+  "updates": {
+    "e0_a00": {
+      "D_e": [],
+      "P_e": [],
+      "reads": [],
+      "same_value_preserved": true,
+      "writes": {}
+    },
+    "e10_a02": {
+      "D_e": [],
+      "P_e": [],
+      "reads": [],
+      "same_value_preserved": true,
+      "writes": {}
+    },
+    "e11_a03": {
+      "D_e": [],
+      "P_e": [],
+      "reads": [],
+      "same_value_preserved": true,
+      "writes": {}
+    },
+    "e12_a09": {
+      "D_e": [],
+      "P_e": [],
+      "reads": [],
+      "same_value_preserved": true,
+      "writes": {}
+    },
+    "e13_a03": {
+      "D_e": [],
+      "P_e": [],
+      "reads": [],
+      "same_value_preserved": true,
+      "writes": {}
+    },
+    "e14_a11": {
+      "D_e": [],
+      "P_e": [],
+      "reads": [],
+      "same_value_preserved": true,
+      "writes": {}
+    },
+    "e15_a10": {
+      "D_e": [],
+      "P_e": [],
+      "reads": [],
+      "same_value_preserved": true,
+      "writes": {}
+    },
+    "e1_a06": {
+      "D_e": [],
+      "P_e": [],
+      "reads": [],
+      "same_value_preserved": true,
+      "writes": {}
+    },
+    "e2_a05": {
+      "D_e": [],
+      "P_e": [],
+      "reads": [],
+      "same_value_preserved": true,
+      "writes": {}
+    },
+    "e3_a01": {
+      "D_e": [],
+      "P_e": [],
+      "reads": [],
+      "same_value_preserved": true,
+      "writes": {}
+    },
+    "e4_a11": {
+      "D_e": [],
+      "P_e": [],
+      "reads": [],
+      "same_value_preserved": true,
+      "writes": {}
+    },
+    "e5_a07": {
+      "D_e": [],
+      "P_e": [],
+      "reads": [],
+      "same_value_preserved": true,
+      "writes": {}
+    },
+    "e6_a05": {
+      "D_e": [],
+      "P_e": [],
+      "reads": [],
+      "same_value_preserved": true,
+      "writes": {}
+    },
+    "e7_a04": {
+      "D_e": [],
+      "P_e": [],
+      "reads": [],
+      "same_value_preserved": true,
+      "writes": {}
+    },
+    "e8_a08": {
+      "D_e": [],
+      "P_e": [],
+      "reads": [],
+      "same_value_preserved": true,
+      "writes": {}
+    },
+    "e9_a08": {
+      "D_e": [],
+      "P_e": [],
+      "reads": [],
+      "same_value_preserved": true,
+      "writes": {}
+    }
+  },
+  "witness_I": {
+    "alpha_C": {
+      "a00": "cFifo1_action",
+      "a01": "cFifo1_action",
+      "a02": "cFifo1_action",
+      "a03": "cFifo1_action",
+      "a04": "cFifo1_action",
+      "a05": "cFifo1_action",
+      "a06": "cFifo1_action",
+      "a07": "cFifo1_action",
+      "a08": "cFifo1_action",
+      "a09": "cFifo1_action",
+      "a10": "cFifo1_action",
+      "a11": "cFifo1_action"
+    },
+    "alpha_P": {
+      "a00": "action",
+      "a01": "action",
+      "a02": "action",
+      "a03": "action",
+      "a04": "action",
+      "a05": "action",
+      "a06": "action",
+      "a07": "action",
+      "a08": "action",
+      "a09": "action",
+      "a10": "action",
+      "a11": "action"
+    },
+    "kappa_C": {
+      "e0_a00": {
+        "meso_primitive": "cFifo1_action",
+        "site": "Control.e0_a00"
+      },
+      "e10_a02": {
+        "meso_primitive": "cFifo1_action",
+        "site": "Control.e10_a02"
+      },
+      "e11_a03": {
+        "meso_primitive": "cFifo1_action",
+        "site": "Control.e11_a03"
+      },
+      "e12_a09": {
+        "meso_primitive": "cFifo1_action",
+        "site": "Control.e12_a09"
+      },
+      "e13_a03": {
+        "meso_primitive": "cFifo1_action",
+        "site": "Control.e13_a03"
+      },
+      "e14_a11": {
+        "meso_primitive": "cFifo1_action",
+        "site": "Control.e14_a11"
+      },
+      "e15_a10": {
+        "meso_primitive": "cFifo1_action",
+        "site": "Control.e15_a10"
+      },
+      "e1_a06": {
+        "meso_primitive": "cFifo1_action",
+        "site": "Control.e1_a06"
+      },
+      "e2_a05": {
+        "meso_primitive": "cFifo1_action",
+        "site": "Control.e2_a05"
+      },
+      "e3_a01": {
+        "meso_primitive": "cFifo1_action",
+        "site": "Control.e3_a01"
+      },
+      "e4_a11": {
+        "meso_primitive": "cFifo1_action",
+        "site": "Control.e4_a11"
+      },
+      "e5_a07": {
+        "meso_primitive": "cFifo1_action",
+        "site": "Control.e5_a07"
+      },
+      "e6_a05": {
+        "meso_primitive": "cFifo1_action",
+        "site": "Control.e6_a05"
+      },
+      "e7_a04": {
+        "meso_primitive": "cFifo1_action",
+        "site": "Control.e7_a04"
+      },
+      "e8_a08": {
+        "meso_primitive": "cFifo1_action",
+        "site": "Control.e8_a08"
+      },
+      "e9_a08": {
+        "meso_primitive": "cFifo1_action",
+        "site": "Control.e9_a08"
+      }
+    },
+    "kappa_P": {
+      "e0_a00": {
+        "ast_op": "action",
+        "token_indices": [
+          0
+        ]
+      },
+      "e10_a02": {
+        "ast_op": "action",
+        "token_indices": [
+          10
+        ]
+      },
+      "e11_a03": {
+        "ast_op": "action",
+        "token_indices": [
+          11
+        ]
+      },
+      "e12_a09": {
+        "ast_op": "action",
+        "token_indices": [
+          12
+        ]
+      },
+      "e13_a03": {
+        "ast_op": "action",
+        "token_indices": [
+          13
+        ]
+      },
+      "e14_a11": {
+        "ast_op": "action",
+        "token_indices": [
+          14
+        ]
+      },
+      "e15_a10": {
+        "ast_op": "action",
+        "token_indices": [
+          15
+        ]
+      },
+      "e1_a06": {
+        "ast_op": "action",
+        "token_indices": [
+          1
+        ]
+      },
+      "e2_a05": {
+        "ast_op": "action",
+        "token_indices": [
+          2
+        ]
+      },
+      "e3_a01": {
+        "ast_op": "action",
+        "token_indices": [
+          3
+        ]
+      },
+      "e4_a11": {
+        "ast_op": "action",
+        "token_indices": [
+          4
+        ]
+      },
+      "e5_a07": {
+        "ast_op": "action",
+        "token_indices": [
+          5
+        ]
+      },
+      "e6_a05": {
+        "ast_op": "action",
+        "token_indices": [
+          6
+        ]
+      },
+      "e7_a04": {
+        "ast_op": "action",
+        "token_indices": [
+          7
+        ]
+      },
+      "e8_a08": {
+        "ast_op": "action",
+        "token_indices": [
+          8
+        ]
+      },
+      "e9_a08": {
+        "ast_op": "action",
+        "token_indices": [
+          9
+        ]
+      }
+    },
+    "relation_justifications": [
+      {
+        "basis": "GES causal clause",
+        "relation": "['e13_a03'] -> e12_a09"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e0_a00'] -> e14_a11"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e13_a03'] -> e11_a03"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e3_a01'] -> e6_a05"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e13_a03'] -> e5_a07"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e0_a00'] -> e9_a08"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e13_a03'] -> e15_a10"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e7_a04'] -> e6_a05"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e2_a05'] -> e13_a03"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e4_a11'] -> e13_a03"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e3_a01'] -> e9_a08"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e12_a09'] -> e6_a05"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e15_a10'] -> e9_a08"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e13_a03'] -> e0_a00"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e10_a02'] -> e14_a11"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e1_a06'] -> e14_a11"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e3_a01'] -> e14_a11"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e1_a06'] -> e9_a08"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e6_a05'] -> e11_a03"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e12_a09'] -> e14_a11"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e10_a02'] -> e6_a05"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e14_a11'] -> e11_a03"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e5_a07'] -> e9_a08"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e13_a03'] -> e1_a06"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e15_a10'] -> e14_a11"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e8_a08'] -> e9_a08"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e4_a11'] -> e14_a11"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e9_a08'] -> e11_a03"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e13_a03'] -> e10_a02"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e13_a03'] -> e7_a04"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e0_a00'] -> e6_a05"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e13_a03'] -> e3_a01"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e5_a07'] -> e6_a05"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e2_a05'] -> e6_a05"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e7_a04'] -> e9_a08"
+      },
+      {
+        "basis": "GES causal clause",
+        "relation": "['e8_a08'] -> e13_a03"
+      }
+    ]
+  }
+}

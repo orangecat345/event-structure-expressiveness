@@ -1,0 +1,500 @@
+{
+  "schema": "finite_process_ges_v1",
+  "name": "Control",
+  "rounds": 1,
+  "ebes": {
+    "events": [
+      {
+        "id": "v0",
+        "label": "action",
+        "action": "a00",
+        "process": "Control",
+        "tokens": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "v1",
+        "label": "action",
+        "action": "a06",
+        "process": "Control",
+        "tokens": [
+          1,
+          1
+        ]
+      },
+      {
+        "id": "v2",
+        "label": "action",
+        "action": "a05",
+        "process": "Control",
+        "tokens": [
+          2,
+          2
+        ]
+      },
+      {
+        "id": "v3",
+        "label": "action",
+        "action": "a01",
+        "process": "Control",
+        "tokens": [
+          3,
+          3
+        ]
+      },
+      {
+        "id": "v4",
+        "label": "action",
+        "action": "a11",
+        "process": "Control",
+        "tokens": [
+          4,
+          4
+        ]
+      },
+      {
+        "id": "v5",
+        "label": "action",
+        "action": "a07",
+        "process": "Control",
+        "tokens": [
+          5,
+          5
+        ]
+      },
+      {
+        "id": "v6",
+        "label": "action",
+        "action": "a05",
+        "process": "Control",
+        "tokens": [
+          6,
+          6
+        ]
+      },
+      {
+        "id": "v7",
+        "label": "action",
+        "action": "a04",
+        "process": "Control",
+        "tokens": [
+          7,
+          7
+        ]
+      },
+      {
+        "id": "v8",
+        "label": "action",
+        "action": "a08",
+        "process": "Control",
+        "tokens": [
+          8,
+          8
+        ]
+      },
+      {
+        "id": "v9",
+        "label": "action",
+        "action": "a08",
+        "process": "Control",
+        "tokens": [
+          9,
+          9
+        ]
+      },
+      {
+        "id": "v10",
+        "label": "action",
+        "action": "a02",
+        "process": "Control",
+        "tokens": [
+          10,
+          10
+        ]
+      },
+      {
+        "id": "v11",
+        "label": "action",
+        "action": "a03",
+        "process": "Control",
+        "tokens": [
+          11,
+          11
+        ]
+      },
+      {
+        "id": "v12",
+        "label": "action",
+        "action": "a09",
+        "process": "Control",
+        "tokens": [
+          12,
+          12
+        ]
+      },
+      {
+        "id": "v13",
+        "label": "action",
+        "action": "a03",
+        "process": "Control",
+        "tokens": [
+          13,
+          13
+        ]
+      },
+      {
+        "id": "v14",
+        "label": "action",
+        "action": "a11",
+        "process": "Control",
+        "tokens": [
+          14,
+          14
+        ]
+      },
+      {
+        "id": "v15",
+        "label": "action",
+        "action": "a10",
+        "process": "Control",
+        "tokens": [
+          15,
+          15
+        ]
+      }
+    ],
+    "bundles": [
+      {
+        "alternatives": [
+          "v13"
+        ],
+        "target": "v12"
+      },
+      {
+        "alternatives": [
+          "v0"
+        ],
+        "target": "v14"
+      },
+      {
+        "alternatives": [
+          "v13"
+        ],
+        "target": "v11"
+      },
+      {
+        "alternatives": [
+          "v3"
+        ],
+        "target": "v6"
+      },
+      {
+        "alternatives": [
+          "v13"
+        ],
+        "target": "v5"
+      },
+      {
+        "alternatives": [
+          "v0"
+        ],
+        "target": "v9"
+      },
+      {
+        "alternatives": [
+          "v13"
+        ],
+        "target": "v15"
+      },
+      {
+        "alternatives": [
+          "v7"
+        ],
+        "target": "v6"
+      },
+      {
+        "alternatives": [
+          "v2"
+        ],
+        "target": "v13"
+      },
+      {
+        "alternatives": [
+          "v4"
+        ],
+        "target": "v13"
+      },
+      {
+        "alternatives": [
+          "v3"
+        ],
+        "target": "v9"
+      },
+      {
+        "alternatives": [
+          "v12"
+        ],
+        "target": "v6"
+      },
+      {
+        "alternatives": [
+          "v15"
+        ],
+        "target": "v9"
+      },
+      {
+        "alternatives": [
+          "v13"
+        ],
+        "target": "v0"
+      },
+      {
+        "alternatives": [
+          "v10"
+        ],
+        "target": "v14"
+      },
+      {
+        "alternatives": [
+          "v1"
+        ],
+        "target": "v14"
+      },
+      {
+        "alternatives": [
+          "v3"
+        ],
+        "target": "v14"
+      },
+      {
+        "alternatives": [
+          "v1"
+        ],
+        "target": "v9"
+      },
+      {
+        "alternatives": [
+          "v6"
+        ],
+        "target": "v11"
+      },
+      {
+        "alternatives": [
+          "v12"
+        ],
+        "target": "v14"
+      },
+      {
+        "alternatives": [
+          "v10"
+        ],
+        "target": "v6"
+      },
+      {
+        "alternatives": [
+          "v14"
+        ],
+        "target": "v11"
+      },
+      {
+        "alternatives": [
+          "v5"
+        ],
+        "target": "v9"
+      },
+      {
+        "alternatives": [
+          "v13"
+        ],
+        "target": "v1"
+      },
+      {
+        "alternatives": [
+          "v15"
+        ],
+        "target": "v14"
+      },
+      {
+        "alternatives": [
+          "v8"
+        ],
+        "target": "v9"
+      },
+      {
+        "alternatives": [
+          "v4"
+        ],
+        "target": "v14"
+      },
+      {
+        "alternatives": [
+          "v9"
+        ],
+        "target": "v11"
+      },
+      {
+        "alternatives": [
+          "v13"
+        ],
+        "target": "v10"
+      },
+      {
+        "alternatives": [
+          "v13"
+        ],
+        "target": "v7"
+      },
+      {
+        "alternatives": [
+          "v0"
+        ],
+        "target": "v6"
+      },
+      {
+        "alternatives": [
+          "v13"
+        ],
+        "target": "v3"
+      },
+      {
+        "alternatives": [
+          "v5"
+        ],
+        "target": "v6"
+      },
+      {
+        "alternatives": [
+          "v2"
+        ],
+        "target": "v6"
+      },
+      {
+        "alternatives": [
+          "v7"
+        ],
+        "target": "v9"
+      },
+      {
+        "alternatives": [
+          "v8"
+        ],
+        "target": "v13"
+      }
+    ],
+    "disabling": []
+  },
+  "V": {},
+  "nu_0": {},
+  "guards": {
+    "v0": true,
+    "v1": true,
+    "v2": true,
+    "v3": true,
+    "v4": true,
+    "v5": true,
+    "v6": true,
+    "v7": true,
+    "v8": true,
+    "v9": true,
+    "v10": true,
+    "v11": true,
+    "v12": true,
+    "v13": true,
+    "v14": true,
+    "v15": true
+  },
+  "raw_guards": {
+    "v0": "true",
+    "v1": "true",
+    "v2": "true",
+    "v3": "true",
+    "v4": "true",
+    "v5": "true",
+    "v6": "true",
+    "v7": "true",
+    "v8": "true",
+    "v9": "true",
+    "v10": "true",
+    "v11": "true",
+    "v12": "true",
+    "v13": "true",
+    "v14": "true",
+    "v15": "true"
+  },
+  "updates": {
+    "v0": {},
+    "v1": {},
+    "v2": {},
+    "v3": {},
+    "v4": {},
+    "v5": {},
+    "v6": {},
+    "v7": {},
+    "v8": {},
+    "v9": {},
+    "v10": {},
+    "v11": {},
+    "v12": {},
+    "v13": {},
+    "v14": {},
+    "v15": {}
+  },
+  "raw_updates": {
+    "v0": {},
+    "v1": {},
+    "v2": {},
+    "v3": {},
+    "v4": {},
+    "v5": {},
+    "v6": {},
+    "v7": {},
+    "v8": {},
+    "v9": {},
+    "v10": {},
+    "v11": {},
+    "v12": {},
+    "v13": {},
+    "v14": {},
+    "v15": {}
+  },
+  "delay_units": {},
+  "choices": [],
+  "domains": {},
+  "ports": {},
+  "entry": [
+    "v2",
+    "v4",
+    "v8"
+  ],
+  "exit_clauses": [
+    [
+      "v11"
+    ]
+  ],
+  "processes": [
+    {
+      "name": "Control",
+      "activation": "root",
+      "entry": [
+        "v2",
+        "v4",
+        "v8"
+      ],
+      "exit_clauses": [
+        [
+          "v11"
+        ]
+      ],
+      "restart": false
+    }
+  ],
+  "normalization": {
+    "applied": false,
+    "diagnostics": [],
+    "sub_processes": [],
+    "main_process": "Control",
+    "origin": "Synthetic occurrence indices. One finite acyclic experiment, no CHP source."
+  }
+}

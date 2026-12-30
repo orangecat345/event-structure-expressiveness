@@ -1,0 +1,1090 @@
+{
+  "extended": {
+    "census": [
+      {
+        "ambient": 6,
+        "bad": {
+          "0": 4,
+          "1": 2
+        },
+        "copies": 1,
+        "digest": "37c230cd332cda3007600b38095da9f398c58d9b0c3115266c70b500b7228ddc",
+        "groups": 6,
+        "invariant_pairs": 4,
+        "linear": 2,
+        "minimum_orbit": {
+          "1": 4,
+          "3": 2
+        },
+        "rows": [
+          [
+            0,
+            0,
+            0,
+            4
+          ],
+          [
+            1,
+            1,
+            0,
+            2
+          ]
+        ],
+        "size": {
+          "1": 1,
+          "2": 3,
+          "3": 1,
+          "6": 1
+        },
+        "subspaces": 2
+      },
+      {
+        "ambient": 72,
+        "bad": {
+          "0": 58,
+          "1": 22,
+          "2": 32
+        },
+        "copies": 2,
+        "digest": "02c3e29e21a70c73480b78f1996ab4faf8c3533dd7a6db90c64d12507ad84928",
+        "groups": 112,
+        "invariant_pairs": 40,
+        "linear": 10,
+        "minimum_orbit": {
+          "1": 58,
+          "3": 44,
+          "9": 10
+        },
+        "rows": [
+          [
+            0,
+            0,
+            0,
+            58
+          ],
+          [
+            1,
+            1,
+            0,
+            22
+          ],
+          [
+            2,
+            1,
+            0,
+            22
+          ],
+          [
+            2,
+            2,
+            0,
+            10
+          ]
+        ],
+        "size": {
+          "1": 1,
+          "12": 12,
+          "18": 5,
+          "2": 21,
+          "3": 4,
+          "36": 3,
+          "4": 27,
+          "6": 28,
+          "72": 1,
+          "8": 9,
+          "9": 1
+        },
+        "subspaces": 6
+      },
+      {
+        "ambient": 1296,
+        "bad": {
+          "0": 1774,
+          "1": 681,
+          "2": 807,
+          "3": 902
+        },
+        "copies": 3,
+        "digest": "f62b29c29669ef81aa610887fdea3f09076bd9dcfac39b86fc04858e7c58cd9a",
+        "groups": 4164,
+        "invariant_pairs": 726,
+        "linear": 98,
+        "minimum_orbit": {
+          "1": 1774,
+          "27": 130,
+          "3": 1585,
+          "9": 675
+        },
+        "rows": [
+          [
+            0,
+            0,
+            0,
+            1774
+          ],
+          [
+            1,
+            1,
+            0,
+            681
+          ],
+          [
+            2,
+            1,
+            0,
+            552
+          ],
+          [
+            2,
+            2,
+            0,
+            255
+          ],
+          [
+            3,
+            1,
+            0,
+            352
+          ],
+          [
+            3,
+            1,
+            1,
+            48
+          ],
+          [
+            3,
+            2,
+            0,
+            372
+          ],
+          [
+            3,
+            2,
+            1,
+            32
+          ],
+          [
+            3,
+            3,
+            0,
+            98
+          ]
+        ],
+        "size": {
+          "1": 1,
+          "108": 43,
+          "12": 882,
+          "1296": 1,
+          "144": 9,
+          "16": 81,
+          "162": 12,
+          "18": 327,
+          "2": 135,
+          "216": 19,
+          "24": 324,
+          "27": 13,
+          "3": 49,
+          "324": 5,
+          "36": 303,
+          "4": 567,
+          "432": 3,
+          "48": 54,
+          "54": 71,
+          "6": 675,
+          "648": 3,
+          "72": 75,
+          "8": 459,
+          "81": 4,
+          "9": 49
+        },
+        "subspaces": 28
+      },
+      {
+        "ambient": 31104,
+        "bad": {
+          "0": 95107,
+          "1": 42704,
+          "2": 51726,
+          "3": 34664,
+          "4": 54291
+        },
+        "copies": 4,
+        "digest": "c3117006bedafbc0dbd2fb1dcbe51640762a5564f3ad49118979fc6f6a1339f6",
+        "groups": 278492,
+        "invariant_pairs": 21916,
+        "linear": 1659,
+        "minimum_orbit": {
+          "1": 95107,
+          "27": 16160,
+          "3": 106544,
+          "81": 2771,
+          "9": 57910
+        },
+        "rows": [
+          [
+            0,
+            0,
+            0,
+            95107
+          ],
+          [
+            1,
+            0,
+            1,
+            9576
+          ],
+          [
+            1,
+            1,
+            0,
+            33128
+          ],
+          [
+            2,
+            1,
+            0,
+            34800
+          ],
+          [
+            2,
+            2,
+            0,
+            16926
+          ],
+          [
+            3,
+            1,
+            0,
+            13120
+          ],
+          [
+            3,
+            1,
+            1,
+            1056
+          ],
+          [
+            3,
+            2,
+            0,
+            15432
+          ],
+          [
+            3,
+            2,
+            1,
+            800
+          ],
+          [
+            3,
+            3,
+            0,
+            4256
+          ],
+          [
+            4,
+            0,
+            1,
+            1728
+          ],
+          [
+            4,
+            1,
+            0,
+            14192
+          ],
+          [
+            4,
+            1,
+            1,
+            3168
+          ],
+          [
+            4,
+            2,
+            0,
+            21328
+          ],
+          [
+            4,
+            2,
+            1,
+            2304
+          ],
+          [
+            4,
+            3,
+            0,
+            8800
+          ],
+          [
+            4,
+            3,
+            1,
+            1112
+          ],
+          [
+            4,
+            4,
+            0,
+            1659
+          ]
+        ],
+        "size": {
+          "1": 1,
+          "10368": 3,
+          "108": 7512,
+          "12": 43380,
+          "128": 243,
+          "1296": 395,
+          "144": 5634,
+          "15552": 3,
+          "16": 20655,
+          "162": 1419,
+          "18": 15286,
+          "192": 243,
+          "1944": 76,
+          "2": 939,
+          "216": 3904,
+          "24": 38340,
+          "243": 16,
+          "2592": 91,
+          "27": 616,
+          "288": 1026,
+          "3": 472,
+          "31104": 1,
+          "32": 6399,
+          "324": 1275,
+          "36": 29394,
+          "384": 81,
+          "3888": 44,
+          "4": 13527,
+          "432": 1152,
+          "48": 13716,
+          "486": 112,
+          "5184": 19,
+          "54": 5592,
+          "576": 54,
+          "6": 14824,
+          "64": 1539,
+          "648": 803,
+          "72": 16890,
+          "7776": 5,
+          "8": 30375,
+          "81": 193,
+          "864": 72,
+          "9": 994,
+          "96": 1053,
+          "972": 124
+        },
+        "subspaces": 212
+      }
+    ],
+    "cycles": {
+      "double": 145536,
+      "single": {
+        "10": {
+          "invisible": 15,
+          "order_loss": 75,
+          "pairs": 400
+        },
+        "11": {
+          "invisible": 0,
+          "order_loss": 0,
+          "pairs": 484
+        },
+        "12": {
+          "invisible": 18,
+          "order_loss": 54,
+          "pairs": 576
+        },
+        "2": {
+          "invisible": 3,
+          "order_loss": 3,
+          "pairs": 16
+        },
+        "3": {
+          "invisible": 0,
+          "order_loss": 0,
+          "pairs": 36
+        },
+        "4": {
+          "invisible": 6,
+          "order_loss": 6,
+          "pairs": 64
+        },
+        "5": {
+          "invisible": 0,
+          "order_loss": 0,
+          "pairs": 100
+        },
+        "6": {
+          "invisible": 9,
+          "order_loss": 27,
+          "pairs": 144
+        },
+        "7": {
+          "invisible": 0,
+          "order_loss": 0,
+          "pairs": 196
+        },
+        "8": {
+          "invisible": 12,
+          "order_loss": 12,
+          "pairs": 256
+        },
+        "9": {
+          "invisible": 0,
+          "order_loss": 0,
+          "pairs": 324
+        }
+      }
+    }
+  },
+  "extended_sha256": "faad20f6e6c62440c15ef5b98f1c292f42cd9817e0dadb5fd235d683e7aabde0",
+  "inputs": {
+    "WaitMerge无模板推导/blind.py": "0b47be242e2270a7de71aa921705cb301cc589d9bf81330b2641a3139e1b2018",
+    "WaitMerge无模板推导/common.py": "28f2c8abe8c3fe3cd48d3114d63ad6d25af32d61bf5e225b65069a2368a7c11f",
+    "WaitMerge无模板推导/distances.py": "ac6648c80eecbb5b00d5183e049d18fbfc7ff4266a1e052513578c608e492433",
+    "WaitMerge无模板推导/out/observed-constant.poset.json": "2378249f0c318725cdd649e9b5b5e742fafb4ba743dd72b1e4978e7a776ef6d4",
+    "WaitMerge无模板推导/out/observed-guard.poset.json": "d07d37d72a526916de7b82f5d09893f2a4056677fbc3c9762ddde9c670c9ceee",
+    "WaitMerge无模板推导/out/observed-left.poset.json": "d8da2b6a674af9ce3f4997e4ee4430f6673253025de0b3eecd67eecf18c0138a",
+    "WaitMerge无模板推导/out/observed-middle.poset.json": "185ee6fdd4aad31e9131dfea2256e045461bc7bd9ff40221b56533aeae9f8cfa",
+    "WaitMerge无模板推导/out/observed-mix.poset.json": "d75cdb81a0fe866f4b337caf13dc47b83e6870cb7ba5708982b3d0a08e6d2ef1",
+    "WaitMerge无模板推导/out/observed-network.poset.json": "291c56bb6193c88a7b2d12e93bbc5754a3393665598997e1fe44d0b13206fd40",
+    "WaitMerge无模板推导/out/observed-offset.poset.json": "bf82781a50bc7bb406e916ce8376d829c5f9f99f3b4fc6841b19ffd98f081117",
+    "WaitMerge无模板推导/out/observed-parallel.poset.json": "78327bac720d23f6a39785bcfaa682e0a14f7822f493f12a91ffe46d3ffe89b9",
+    "WaitMerge无模板推导/out/observed-parity8.poset.json": "3b51680bb9153e5413685b60607d26592ed4633eb6df8b6de24161e39db85e93",
+    "WaitMerge无模板推导/out/observed.json": "e74ee48597024ed03b7a5e489c90753d0749234e159db3324f0af02138cf1de3",
+    "WaitMerge无模板推导/taps.py": "ea5fbfbf6fb393213ccf146e212e2af1fd4e671ee5f2ddaa7b75840c5a8c2c1f",
+    "事件结构谱分类/合成算术上同调/Budget.lean": "8128f3e3cd2883e0a522c595e2b355cdccccda6b98c54c24efd9ecb7939533e1",
+    "事件结构谱分类/合成算术上同调/ChartLRAT.lean": "94cbde89322b9dad20d4fa860ba8851edea4b9c33033564d4ed45df9bb79d9e2",
+    "事件结构谱分类/合成算术上同调/DualSlot.lean": "a5efc9ad8c17f77c9500e795e04a0cb1892d952d9d7ee7278f6ef9838a5853e2",
+    "事件结构谱分类/合成算术上同调/FlagSpectra.lean": "66ce1a06e26efeb426165a7067953678220770991b57ec0d117e2fd9273ba844",
+    "事件结构谱分类/合成算术上同调/PhaseParity.lean": "38722f1f9d868c3a7cb94094f7adcda7e2a19b78b8d85a60e13cf602185d2a8e",
+    "事件结构谱分类/合成算术上同调/ProbeBasis.lean": "bbc28725b89bdf18e01e62431939c4a6722159d5fff0aeb8db1096c4232df3d7",
+    "事件结构谱分类/合成算术上同调/ProbeInject.lean": "eb2642893c7dc18eda7cc96ab35030d3bf308c26414b92d9bd4f5fa80a53b7ca",
+    "事件结构谱分类/合成算术上同调/ProbeIntegral.lean": "1cec140c5ecc7e40ae9193a52cbc333790114fbdae7e89e103c45f6449576454",
+    "事件结构谱分类/合成算术上同调/ReturnCost.lean": "7f7e1e8cf525cdfca8c7f4da897f7cae79ca799cd8019ee192900392b138f2df",
+    "事件结构谱分类/合成算术上同调/adaptive.py": "63e7f7229d52a0f40eba26cbda7e979ca8ba586931b6a80e1d679d3df5317e89",
+    "事件结构谱分类/合成算术上同调/audit.py": "f4022a5945532e3293a97ca50221092e4f4b5fa6fe44f413e8d2a06f909f66a5",
+    "事件结构谱分类/合成算术上同调/basis.py": "8d45634a26c584f6ec005466359568a230ed439197c40954dcb5b904773bf651",
+    "事件结构谱分类/合成算术上同调/challenge.py": "bd31ca786df3dfef42a33c39293576f9b82a2c19b7ffcf729fa4e0faf2e5a2bc",
+    "事件结构谱分类/合成算术上同调/condition.py": "d833f07c542321fc8dcfdfa183b40da683fedcce27aefb906c2707cd7ea16096",
+    "事件结构谱分类/合成算术上同调/erase.py": "4a5e883623a721a3897c1c6e7f844c5592afd8a6c4ff45b71eb1cbc98a7e11cf",
+    "事件结构谱分类/合成算术上同调/five.py": "8bdf858e76a4b8782be03a1206f086ccd3b1364a3b75480cbb4095689c64d48a",
+    "事件结构谱分类/合成算术上同调/forest.py": "d7db9820e0c61953827761c9cb0e548370d260f1ef67c6d1726aa52f095a4225",
+    "事件结构谱分类/合成算术上同调/lab.py": "add09b6cfbb38291050f9c68e6348f1df0a7073296f99248a65f1d56552f4b80",
+    "事件结构谱分类/合成算术上同调/local_44.lrat.xz": "dcdf2c8c93db0a3814e15369b1958d5ef63a10fe812942cb9569bdae8555b475",
+    "事件结构谱分类/合成算术上同调/local_witnesses.json": "067b0870eace9b0ba6bba95059c819dd0175df064a7e569b6d6fc1ab36954372",
+    "事件结构谱分类/合成算术上同调/monitor.py": "5bf5e99e2f9db45f5caf47fbda1001883fe4c87364b5e0cc4fb2b7f987a2c123",
+    "事件结构谱分类/合成算术上同调/multiplier.py": "3f4d98df66e25ff6dc9d909ae5c5e2f7e3a34a16ddf019d8c3470d8d0f99680e",
+    "事件结构谱分类/合成算术上同调/order.py": "8757e0464eff1b46d9eb56e449221ce7c94b4c3ecdc078c3b401beed62092eb1",
+    "事件结构谱分类/合成算术上同调/pricing.py": "dc079e150216beda9fe991d234fac83d129d09c47d18966fcb838dbe44ce0b0a",
+    "事件结构谱分类/合成算术上同调/rankcounts.py": "ca6d09674505038543b6f930309767ed4a41c289ac41ec00cd425c0991f9c86b",
+    "事件结构谱分类/合成算术上同调/returns.py": "1bffd8f180b40d08ed0c9793d5bb5acd74fa943e22c0e970f7da13760d2eb41f",
+    "事件结构谱分类/合成算术上同调/six.py": "3aa4604220d1754056a801411ded88ec17f7243c7776816364cc9f821cca7b2d",
+    "事件结构谱分类/合成算术上同调/transport.py": "ad6b7f1f9a63a183482a6d5e047d961c91ac44c60a5d080b0bf98d14ab76efad",
+    "事件结构谱分类/合成算术上同调/verified.json": "fa457a843f6b69d6fd6a8774c4a5cb7ab44b309a24a5f120b61492a6bfebc219",
+    "事件结构谱分类/合成算术上同调/verify.py": "c02e5b8caa10dfd6d7daffbac911029832251b07986cb83dc2ac47a9e8e1db80",
+    "事件结构谱分类/合成算术上同调/对称性/CoupledCost.lean": "52333d0fecd43c171d6268c0e41b381583be8b17cf6d2e1745b7ef2d38f059bf",
+    "事件结构谱分类/合成算术上同调/对称性/OrbitPrice.lean": "86c6be798e3d43319960193dd8f1ab48def8ef4958ab3d0c450a02227cd842e2",
+    "事件结构谱分类/合成算术上同调/对称性/OrientationClass.lean": "333fac27164f13df5a671626b022f9aa991659371122168c125b44bd1e2499ed",
+    "事件结构谱分类/合成算术上同调/对称性/balanced3.txt": "1f2f36786f98997bcc134c576d6798cb411789abfa867380f7055010a3f49abf",
+    "事件结构谱分类/合成算术上同调/对称性/balanced6.txt": "6b67addc51067996f6de43df5d6f00704354e53c41c4e9458833db0964288573",
+    "事件结构谱分类/合成算术上同调/对称性/catalog.py": "d7fa48d014d80523ca52f03db5a4291d5ffd13421700b128ad1b44323691fda0",
+    "事件结构谱分类/合成算术上同调/对称性/counts.py": "21a46fd35db2342848a0a5dc4e6829cb5fa43d15ac4f0a89ad7bd6ee810d0fec",
+    "事件结构谱分类/合成算术上同调/对称性/coupled.py": "1f79fb088878c88eddde41be334dd9e5b5b11b7267a82cce4056d651653329f7",
+    "事件结构谱分类/合成算术上同调/对称性/cover46.lrat.xz": "1bfd9e5087e1ec8dcaf6d75b74f28d148317e20403c07f03fdb81cb4b4a2b26c",
+    "事件结构谱分类/合成算术上同调/对称性/lower.py": "4d074771b23b5b8822b2103186a1b5c2dcf017d4c011bf0adf92133aa56267a0",
+    "事件结构谱分类/合成算术上同调/对称性/multiplier_sym.py": "81c3ffa2b16f4a9324d69371232444a89aefb385f5173caf7b49059246fad71d",
+    "事件结构谱分类/合成算术上同调/对称性/online.py": "554f1d81532471485279499c8ab5cb4380cc25d9eefd3e97c64e3c1273d90793",
+    "事件结构谱分类/合成算术上同调/对称性/only47.lrat.xz": "869aa2087ee7f3aa3ca4358df04f12b403784e85d209c0f613b736c5a2600b6f",
+    "事件结构谱分类/合成算术上同调/对称性/only50.lrat.xz": "bdd2b98b2c2057b0f7caa945e38a4430315e8d88f22e1530b71665219fd37619",
+    "事件结构谱分类/合成算术上同调/对称性/orbits.py": "791012c35440266708465d711360382bad1c9514a14dead35d9f875a9e5782da",
+    "事件结构谱分类/合成算术上同调/对称性/partition49.lrat.xz": "42a02532354ce44dbb33d654456ed193648dccdde674f571b05a862d0bc1f59f",
+    "事件结构谱分类/合成算术上同调/对称性/tables.py": "23500c4b2e63cc680a94aee0496d25af9964ee648e96e0c74758100bc18d4f23",
+    "事件结构谱分类/合成算术上同调/对称性/torsion.py": "069268bfc761bca023baa7915596d385f9a083e8cd64a9b95b8dc9c08e591dc1",
+    "事件结构谱分类/合成算术上同调/对称性/verified.json": "49a1d7a6ac0fbbd145edd7b55938acb4c16bb7468aba7c19b1e5ac02a405b3a5",
+    "事件结构谱分类/合成算术上同调/对称性/verify.py": "7a333c32d04d520830a1836b2acb2b23abd9d455893ca3d60f4a5497c112727a",
+    "事件结构谱分类/合成算术上同调/循环接口/cyclic.py": "728cbb279a206f27640af3501b85068d833c51765061b9332d8338eafaed9a1d",
+    "事件结构谱分类/合成算术上同调/循环接口/packing.py": "fd94a54577d1e9f98faf83c6a0e62125b1a6b9ac8d6aba2fd89e64d65ec5706f",
+    "事件结构谱分类/合成算术上同调/换份作用/OddLift.lean": "6fc6f942d550a386b8d75b0944835faa5cb4c1b0c66cff1881d788d45b240f71",
+    "事件结构谱分类/合成算术上同调/换份作用/WreathBounds.lean": "b287ea6e59acb0b9516df2a1cac43d2ea7f8abb8f27814d14bc545afad32d963",
+    "事件结构谱分类/合成算术上同调/换份作用/moduli.py": "c582860dfc1bcbb5a0ca76f41b8d946e5034f348c4ee2b7942e6174647aa04a5",
+    "事件结构谱分类/合成算术上同调/换份作用/monodromy.py": "3de68f6d4ba58c0ccf7f9d98b52d3e4e97443674b4ba738e4ea7055991f20473",
+    "事件结构谱分类/合成算术上同调/换份作用/verify.py": "b488101f9826852f9b7a3e8708e1a7c089e9520ddba8efc28831fd819cfa8239",
+    "事件结构谱分类/合成算术上同调/换份作用/wreath.py": "eaf9328793f62f39119e62f81edfa98a996b114f5b89eea364d29a773a4fce01",
+    "事件结构谱分类/合成算术上同调/最优表/extensions.py": "c5f0f2e69385285c7fd2234cd4f0636701f99db9c9d6e54a99ad4b822d22d641",
+    "事件结构谱分类/合成算术上同调/最优表/starproof.py": "b87254a557bfa373e51ed5dba89f74ec849c83dfb823b7552c38897cb50cde6b",
+    "事件结构谱分类/合成算术上同调/联合划分/JointPrice.lean": "2710b554b006a65de389589e9ae4ac04270569cc04890d8553dc3121440f6528",
+    "事件结构谱分类/合成算术上同调/联合划分/SameAxis.lean": "11f825a6e6a678116a5a5f4dd66a9a78c438c74b6e73843c17021a8c7e2614d9",
+    "事件结构谱分类/合成算术上同调/联合划分/Selector.lean": "2c62d28b5cb3672ab8bc33ff44adf46f81c11c2fdaba3fb96d6e2ce2009fe21a",
+    "事件结构谱分类/合成算术上同调/联合划分/diagonal.py": "7ab58468c4ae1163819b3591d37a62c864bd40d6287b6b8684cd599fc8b26861",
+    "事件结构谱分类/合成算术上同调/联合划分/diagonal45.lrat.xz": "e7ec20832d56cf6d05eb48e2e492bb34ffb0eed13a4266fabfdb3a8f5fac71f0",
+    "事件结构谱分类/合成算术上同调/联合划分/joint.py": "e89042faa4b67d95c3ef9d4063fe85342741afccc438d56fa6f5fecf57db249d",
+    "事件结构谱分类/合成算术上同调/联合划分/verified.json": "6517a1eb16292f5afc6e27ca8df24b2975a83d289226fbd3d6d0c3a7a8eb0f10",
+    "事件结构谱分类/合成算术上同调/联合划分/verify.py": "d3e37d1c423fd25d603d0a0ac66fbd0d5eed208518a3a91d778a19ebd04f3911",
+    "事件结构谱分类/合成算术上同调/重数分界/threshold.py": "a122f608b1c4c572ff81ddd9d5917de2ba897803ccd8cf3cb287dea730f97a48"
+  },
+  "lean": {
+    "axioms": {
+      "OddLift": {
+        "Spectrum.History.Counter.OddLift.bounded": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.OddLift.center": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.OddLift.cocycle": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.OddLift.descent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.OddLift.even_counter": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.OddLift.finite_odd": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.OddLift.iff_fixed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "WreathBounds": {
+        "Spectrum.History.Counter.Wreath.ends": [],
+        "Spectrum.History.Counter.Wreath.four": [],
+        "Spectrum.History.Counter.Wreath.multiply_negatives": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Wreath.price_crossing": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Wreath.recurrence": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Wreath.smallest": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    "version": "Lean (version 4.34.1)"
+  },
+  "smoke": {
+    "certificate": {
+      "classes": 1015,
+      "doubling": 60,
+      "dual_scale": 8,
+      "dual_value": 348,
+      "entries": 291,
+      "maximum": 8,
+      "primal_scale": 18,
+      "primal_value": 783,
+      "rate": "87/2",
+      "smallest": -4,
+      "tested": 1005,
+      "top": 599
+    },
+    "large_word": [
+      -1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "lower": [
+      {
+        "bits": [
+          6,
+          6
+        ],
+        "budget": 52,
+        "interval": [
+          57,
+          57
+        ],
+        "result": "exceeds"
+      },
+      {
+        "bits": [
+          12,
+          12
+        ],
+        "budget": 2704,
+        "interval": [
+          2879,
+          2964
+        ],
+        "result": "exceeds"
+      },
+      {
+        "bits": [
+          18,
+          18
+        ],
+        "budget": 140608,
+        "interval": [
+          145390,
+          154128
+        ],
+        "result": "exceeds"
+      },
+      {
+        "bits": [
+          23,
+          23
+        ],
+        "budget": 7311616,
+        "interval": [
+          7342195,
+          8014656
+        ],
+        "result": "exceeds"
+      },
+      {
+        "bits": [
+          29,
+          29
+        ],
+        "budget": 380204032,
+        "interval": [
+          370780848,
+          416762112
+        ],
+        "result": "open"
+      }
+    ],
+    "reflect": {
+      "bad": 1,
+      "components": [
+        {
+          "copies": [
+            0
+          ],
+          "root": 0,
+          "root_choices": [],
+          "shift": 1,
+          "witness": [
+            1,
+            2
+          ]
+        }
+      ],
+      "copies": 1,
+      "direction": [
+        null
+      ],
+      "fixed_directions": 0,
+      "obstruction": true,
+      "price": {
+        "bits": [
+          6,
+          6
+        ],
+        "budget": 52,
+        "interval": [
+          57,
+          57
+        ],
+        "result": "exceeds"
+      }
+    },
+    "rejected": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "witness": {
+      "bits": [
+        31,
+        32
+      ],
+      "independent_counter": 293,
+      "intervals": [
+        [
+          2080506272,
+          2142303488
+        ],
+        [
+          2151263135,
+          2348294208
+        ]
+      ],
+      "plain": {
+        "bad": 0,
+        "components": [
+          {
+            "copies": [
+              0,
+              1,
+              2
+            ],
+            "root": 0,
+            "root_choices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "copies": [
+              3
+            ],
+            "root": 3,
+            "root_choices": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "copies": 4,
+        "direction": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "fixed_directions": 9,
+        "obstruction": false,
+        "price": {
+          "bits": [
+            23,
+            23
+          ],
+          "budget": 7311616,
+          "interval": [
+            7100704,
+            7311616
+          ],
+          "result": "fits"
+        }
+      },
+      "rotated": {
+        "bad": 1,
+        "components": [
+          {
+            "copies": [
+              0,
+              1,
+              2
+            ],
+            "root": 0,
+            "root_choices": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "copies": [
+              3
+            ],
+            "root": 3,
+            "root_choices": [],
+            "shift": 1,
+            "witness": [
+              1
+            ]
+          }
+        ],
+        "copies": 4,
+        "direction": [
+          0,
+          0,
+          0,
+          null
+        ],
+        "fixed_directions": 0,
+        "obstruction": true,
+        "price": {
+          "bits": [
+            23,
+            23
+          ],
+          "budget": 7311616,
+          "interval": [
+            7342195,
+            8014656
+          ],
+          "result": "exceeds"
+        }
+      }
+    }
+  }
+}

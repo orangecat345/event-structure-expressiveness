@@ -1,0 +1,1030 @@
+{
+  "extended": {
+    "cohomology": {
+      "edges": [
+        {
+          "hist": {
+            "2": 8,
+            "4": 8
+          },
+          "m": 2,
+          "n": 2,
+          "orbits": 2
+        },
+        {
+          "hist": {
+            "4": 48,
+            "6": 16
+          },
+          "m": 2,
+          "n": 3,
+          "orbits": 4
+        },
+        {
+          "hist": {
+            "4": 48,
+            "6": 16
+          },
+          "m": 3,
+          "n": 2,
+          "orbits": 4
+        },
+        {
+          "hist": {
+            "4": 192,
+            "6": 288,
+            "9": 32
+          },
+          "m": 3,
+          "n": 3,
+          "orbits": 16
+        }
+      ],
+      "triangle_solutions": 32
+    },
+    "controllers": {
+      "enabled_updates": 2220178,
+      "reachable_pairs": 98948,
+      "systems": {
+        "irregular": 4,
+        "many": 3,
+        "pair": 20,
+        "product": 16,
+        "three": 136,
+        "two": 8
+      },
+      "trials": 187
+    },
+    "products": {
+      "Walsh_orders": 4,
+      "checked_fibers": 40256,
+      "powers": 23,
+      "products": 256,
+      "tariffs": [
+        {
+          "min_bad": 22,
+          "min_codes": 512,
+          "min_private_sides": 24,
+          "pairs": 20,
+          "power": 1,
+          "z_modes": 2
+        },
+        {
+          "min_bad": 638,
+          "min_codes": 10816,
+          "min_private_sides": 672,
+          "pairs": 400,
+          "power": 2,
+          "z_modes": 2
+        },
+        {
+          "min_bad": 6281902,
+          "min_codes": 89403392,
+          "min_private_sides": 6334464,
+          "pairs": 3200000,
+          "power": 5,
+          "z_modes": 2
+        },
+        {
+          "min_bad": 209715175684669081886142398,
+          "min_codes": 2936012793082470972358918144,
+          "min_private_sides": 209715197694156990786306048,
+          "pairs": 104857600000000000000000000,
+          "power": 20,
+          "z_modes": 2
+        }
+      ]
+    },
+    "tradeoff": {
+      "controllers": [
+        {
+          "bad": 24,
+          "codes": 512,
+          "cut_histogram": [
+            [
+              1,
+              176
+            ],
+            [
+              2,
+              552
+            ],
+            [
+              3,
+              352
+            ]
+          ],
+          "cuts": 1080,
+          "failures": 24,
+          "legal_updates": 81320,
+          "machine_updates": 18384,
+          "missing": 24,
+          "mode_costs": [
+            [
+              11,
+              16
+            ],
+            [
+              14,
+              24
+            ]
+          ],
+          "pairs": 2336,
+          "sections": [
+            {
+              "bad": 12,
+              "cols": [
+                0,
+                1
+              ],
+              "cost": 256,
+              "lower": 256,
+              "missing": 12,
+              "mode": 0,
+              "policy": "common",
+              "rows": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "bad": 12,
+              "cols": [
+                0,
+                1
+              ],
+              "cost": 256,
+              "lower": 256,
+              "missing": 12,
+              "mode": 1,
+              "policy": "common",
+              "rows": [
+                0,
+                1,
+                2,
+                3
+              ]
+            }
+          ],
+          "width": 3
+        },
+        {
+          "bad": 23,
+          "codes": 515,
+          "cut_histogram": [
+            [
+              1,
+              177
+            ],
+            [
+              2,
+              554
+            ],
+            [
+              3,
+              349
+            ]
+          ],
+          "cuts": 1080,
+          "failures": 23,
+          "legal_updates": 81180,
+          "machine_updates": 18486,
+          "missing": 25,
+          "mode_costs": [
+            [
+              11,
+              17
+            ],
+            [
+              14,
+              21
+            ],
+            [
+              17,
+              2
+            ]
+          ],
+          "pairs": 2332,
+          "sections": [
+            {
+              "bad": 11,
+              "cols": [
+                0,
+                1,
+                2
+              ],
+              "cost": 259,
+              "lower": 259,
+              "missing": 13,
+              "mode": 0,
+              "policy": "common",
+              "rows": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "bad": 12,
+              "cols": [
+                0,
+                1
+              ],
+              "cost": 256,
+              "lower": 256,
+              "missing": 12,
+              "mode": 1,
+              "policy": "common",
+              "rows": [
+                0,
+                1,
+                2,
+                3
+              ]
+            }
+          ],
+          "width": 3
+        },
+        {
+          "bad": 22,
+          "codes": 518,
+          "cut_histogram": [
+            [
+              1,
+              178
+            ],
+            [
+              2,
+              556
+            ],
+            [
+              3,
+              346
+            ]
+          ],
+          "cuts": 1080,
+          "failures": 22,
+          "legal_updates": 81040,
+          "machine_updates": 18588,
+          "missing": 26,
+          "mode_costs": [
+            [
+              11,
+              18
+            ],
+            [
+              14,
+              18
+            ],
+            [
+              17,
+              4
+            ]
+          ],
+          "pairs": 2328,
+          "sections": [
+            {
+              "bad": 11,
+              "cols": [
+                0,
+                1,
+                2
+              ],
+              "cost": 259,
+              "lower": 259,
+              "missing": 13,
+              "mode": 0,
+              "policy": "common",
+              "rows": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "bad": 11,
+              "cols": [
+                0,
+                1,
+                2
+              ],
+              "cost": 259,
+              "lower": 259,
+              "missing": 13,
+              "mode": 1,
+              "policy": "common",
+              "rows": [
+                0,
+                1,
+                2
+              ]
+            }
+          ],
+          "width": 3
+        }
+      ],
+      "frontier": [
+        [
+          512,
+          24,
+          24
+        ],
+        [
+          515,
+          23,
+          25
+        ],
+        [
+          518,
+          22,
+          26
+        ]
+      ],
+      "matrix": {
+        "area": 9,
+        "bad_per_z": 11,
+        "cols": [
+          0,
+          1,
+          2
+        ],
+        "dimension": 12,
+        "odd_probes": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "pairing": [
+          "00000",
+          "00001",
+          "00010",
+          "00100"
+        ],
+        "rows": [
+          0,
+          1,
+          2
+        ],
+        "strict_width": 4,
+        "tree_normal_form": [
+          "00000",
+          "00001",
+          "00010",
+          "00100"
+        ],
+        "weak_width": 3,
+        "weighted_cols": [
+          0,
+          1
+        ],
+        "weighted_rows": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "width_three_min_per_z": 256
+      },
+      "shape": [
+        [
+          4,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ]
+    }
+  },
+  "extended_sha256": "0868148134cd1a07c755f3a8d7043eac60c45ae0d360a1d58a9ea66cef4530af",
+  "inputs": {
+    "事件结构谱分类/合成算术上同调/分叉配对与上同调/ForkCharge.lean": "08482915a8e9002ba35519834f48353200b524fa9c6738265572aec7162b601f",
+    "事件结构谱分类/合成算术上同调/分叉配对与上同调/ForkLocal.lean": "978370df2cf4cb457057f51ae1110abbcdb8a4ac395d7e25e48b8d122502e75e",
+    "事件结构谱分类/合成算术上同调/分叉配对与上同调/ForkParity.lean": "6d89705bffef04f1ace87c8534d5b3c9939afc2efe2d54d609b949c768355d37",
+    "事件结构谱分类/合成算术上同调/分叉配对与上同调/ForkPrice.lean": "fa150dd672776937d8a62114898d073f30d8d57e354f3bb7451f14c98172b4e3",
+    "事件结构谱分类/合成算术上同调/分叉配对与上同调/ForkSection.lean": "186a80f38482a91114fdf45f1daa50ccafddc53bf9c08d085df74430bc6d9fd5",
+    "事件结构谱分类/合成算术上同调/分叉配对与上同调/ForkSum.lean": "c9578e315aff73e44f866e8675b5b3383bf1021434a6627b8ee2ff8ae88d7f9c",
+    "事件结构谱分类/合成算术上同调/分叉配对与上同调/ForkTile.lean": "eabcdb9ea4b8c4e87e7e572266aa47b276c45dc08fbb63750ebf705886907b20",
+    "事件结构谱分类/合成算术上同调/分叉配对与上同调/ForkTransport.lean": "24e19f80af5a1aa221d08c587f7e0caced7f0b074816886ebc5448e8dc9995f3",
+    "事件结构谱分类/合成算术上同调/分叉配对与上同调/cases.py": "c890f080b41544e5b9c1b1e2e7aea3fbe7cfef5e1e1dc65e3abef4169af3fe12",
+    "事件结构谱分类/合成算术上同调/分叉配对与上同调/check.py": "26339539f074e027cc0e306da35e2923d2cd969a0be078aabfaab2a9f68081dc",
+    "事件结构谱分类/合成算术上同调/分叉配对与上同调/marks.py": "0622ed8f62deec6c838971ac987d586fc83ccacf2c3d38cf3dfb81409eeff38c",
+    "事件结构谱分类/合成算术上同调/分叉配对与上同调/model.py": "dce461fecc5921f5f931fa2886f073778346c658d06a065f6497f920a1b94371",
+    "事件结构谱分类/合成算术上同调/分叉配对与上同调/parity.py": "b616ff57e6d3d5ecb9a914327311ba8a598572e3d96b2ce1edaaaadee1c8fce6",
+    "事件结构谱分类/合成算术上同调/分叉配对与上同调/verify.py": "05e6d7744e65035dc139008f2e45b46936d86135c325aef29d70ad02acb2215d"
+  },
+  "lean": {
+    "axioms": {
+      "ForkCharge": {
+        "Spectrum.History.Counter.Fork.absent_sign": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.corner": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.four": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.layer_floor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.line_add": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.line_total": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.one": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.opposite_missing": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.plus": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.rev_stock": [],
+        "Spectrum.History.Counter.Fork.rotate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.seven": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.seven_extra": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.spare_line": [],
+        "Spectrum.History.Counter.Fork.spare_star": [],
+        "Spectrum.History.Counter.Fork.split_corner": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.two": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.y_split": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "ForkLocal": {
+        "Spectrum.History.Counter.Fork.flip": [],
+        "Spectrum.History.Counter.Fork.lower_forces": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.mark_match": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.mark_unique": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.simultaneous": [],
+        "Spectrum.History.Counter.Fork.spare": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.thick_lift": [],
+        "Spectrum.History.Counter.Fork.thick_match": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "ForkParity": {
+        "Spectrum.History.Counter.Fork.cancel4": [],
+        "Spectrum.History.Counter.Fork.coboundary": [
+          "propext"
+        ],
+        "Spectrum.History.Counter.Fork.column_lift": [
+          "propext"
+        ],
+        "Spectrum.History.Counter.Fork.complete": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.fiber_price": [
+          "propext"
+        ],
+        "Spectrum.History.Counter.Fork.gauge": [
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.row_lift": [
+          "propext"
+        ],
+        "Spectrum.History.Counter.Fork.strict_flat": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.tensor_square": [],
+        "Spectrum.History.Counter.Fork.xor4": []
+      },
+      "ForkPrice": {
+        "Spectrum.History.Counter.Fork.charge": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.double_cover": [],
+        "Spectrum.History.Counter.Fork.narrow": [],
+        "Spectrum.History.Counter.Fork.no_crossing": [],
+        "Spectrum.History.Counter.Fork.no_literal": [],
+        "Spectrum.History.Counter.Fork.no_lower": [],
+        "Spectrum.History.Counter.Fork.refusal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.ten": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.ten_core": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.thirteen": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "ForkSection": {
+        "Spectrum.History.Counter.Fork.alternate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.complementary": [],
+        "Spectrum.History.Counter.Fork.pick_ok": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.prevents": [],
+        "Spectrum.History.Counter.Fork.rectangle": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.remove_shift": [],
+        "Spectrum.History.Counter.Fork.reverse_zone": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.uniform": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "ForkSum": {
+        "Spectrum.History.Counter.Fork.accounting": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.area": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.row_price": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.tot_le": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.total_price": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.totals": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "ForkTile": {
+        "Spectrum.History.Counter.Fork.blank_iff": [],
+        "Spectrum.History.Counter.Fork.cover_labels": [],
+        "Spectrum.History.Counter.Fork.no_twice": [],
+        "Spectrum.History.Counter.Fork.side_exists": [],
+        "Spectrum.History.Counter.Fork.tile_of_cube": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.transposed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.wide_iff": [
+          "propext"
+        ]
+      },
+      "ForkTransport": {
+        "Spectrum.History.Counter.Fork.cut_rectangle": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Spectrum.History.Counter.Fork.move_lower": [],
+        "Spectrum.History.Counter.Fork.move_mark": [],
+        "Spectrum.History.Counter.Fork.move_sign": [],
+        "Spectrum.History.Counter.Fork.move_sound": [],
+        "Spectrum.History.Counter.Fork.move_thick": []
+      }
+    },
+    "version": "Lean (version 4.34.1)"
+  },
+  "smoke": {
+    "contracts": {
+      "flat": [
+        {
+          "bad": 0,
+          "codes": 112,
+          "cut_histogram": [
+            [
+              1,
+              16
+            ],
+            [
+              2,
+              200
+            ]
+          ],
+          "cuts": 216,
+          "failures": 0,
+          "legal_updates": 8304,
+          "machine_updates": 2352,
+          "missing": 0,
+          "mode_costs": [
+            [
+              14,
+              8
+            ]
+          ],
+          "pairs": 416,
+          "sections": [
+            {
+              "bad": 0,
+              "cols": [
+                0,
+                1
+              ],
+              "cost": 56,
+              "lower": 44,
+              "missing": 0,
+              "mode": 0,
+              "policy": "common",
+              "rows": [
+                0,
+                1
+              ]
+            },
+            {
+              "bad": 0,
+              "cols": [
+                0,
+                1
+              ],
+              "cost": 56,
+              "lower": 44,
+              "missing": 0,
+              "mode": 1,
+              "policy": "common",
+              "rows": [
+                0,
+                1
+              ]
+            }
+          ],
+          "width": 2
+        },
+        {
+          "bad": 0,
+          "codes": 88,
+          "cut_histogram": [
+            [
+              1,
+              40
+            ],
+            [
+              2,
+              120
+            ],
+            [
+              3,
+              56
+            ]
+          ],
+          "cuts": 216,
+          "failures": 0,
+          "legal_updates": 8872,
+          "machine_updates": 1848,
+          "missing": 0,
+          "mode_costs": [
+            [
+              11,
+              8
+            ]
+          ],
+          "pairs": 448,
+          "sections": [
+            {
+              "bad": 0,
+              "cols": [
+                0,
+                1
+              ],
+              "cost": 44,
+              "lower": 44,
+              "missing": 0,
+              "mode": 0,
+              "policy": "common",
+              "rows": [
+                0,
+                1
+              ]
+            },
+            {
+              "bad": 0,
+              "cols": [
+                0,
+                1
+              ],
+              "cost": 44,
+              "lower": 44,
+              "missing": 0,
+              "mode": 1,
+              "policy": "common",
+              "rows": [
+                0,
+                1
+              ]
+            }
+          ],
+          "width": 3
+        },
+        {
+          "bad": 0,
+          "codes": 64,
+          "cut_histogram": [
+            [
+              1,
+              64
+            ],
+            [
+              2,
+              112
+            ],
+            [
+              4,
+              40
+            ]
+          ],
+          "cuts": 216,
+          "failures": 0,
+          "legal_updates": 8800,
+          "machine_updates": 1344,
+          "missing": 0,
+          "mode_costs": [
+            [
+              8,
+              8
+            ]
+          ],
+          "pairs": 448,
+          "width": 4
+        }
+      ],
+      "twisted": [
+        {
+          "bad": 0,
+          "codes": 16,
+          "cut_histogram": [
+            [
+              1,
+              16
+            ],
+            [
+              2,
+              20
+            ]
+          ],
+          "cuts": 36,
+          "failures": 0,
+          "legal_updates": 736,
+          "machine_updates": 224,
+          "missing": 0,
+          "mode_costs": [
+            [
+              4,
+              4
+            ]
+          ],
+          "pairs": 56,
+          "width": 2
+        },
+        {
+          "bad": 4,
+          "codes": 100,
+          "cut_histogram": [
+            [
+              1,
+              36
+            ],
+            [
+              2,
+              112
+            ],
+            [
+              3,
+              68
+            ]
+          ],
+          "cuts": 216,
+          "failures": 4,
+          "legal_updates": 9192,
+          "machine_updates": 2092,
+          "missing": 4,
+          "mode_costs": [
+            [
+              11,
+              4
+            ],
+            [
+              14,
+              4
+            ]
+          ],
+          "pairs": 464,
+          "sections": [
+            {
+              "bad": 2,
+              "cols": [
+                0,
+                1
+              ],
+              "cost": 50,
+              "lower": 50,
+              "missing": 2,
+              "mode": 0,
+              "policy": "common",
+              "rows": [
+                0
+              ]
+            },
+            {
+              "bad": 2,
+              "cols": [
+                0,
+                1
+              ],
+              "cost": 50,
+              "lower": 50,
+              "missing": 2,
+              "mode": 1,
+              "policy": "common",
+              "rows": [
+                0
+              ]
+            }
+          ],
+          "width": 3
+        },
+        {
+          "bad": 0,
+          "codes": 64,
+          "cut_histogram": [
+            [
+              1,
+              64
+            ],
+            [
+              2,
+              112
+            ],
+            [
+              4,
+              40
+            ]
+          ],
+          "cuts": 216,
+          "failures": 0,
+          "legal_updates": 8800,
+          "machine_updates": 1344,
+          "missing": 0,
+          "mode_costs": [
+            [
+              8,
+              8
+            ]
+          ],
+          "pairs": 448,
+          "width": 4
+        }
+      ],
+      "without_retention": {
+        "bad": 0,
+        "codes": 64,
+        "cut_histogram": [
+          [
+            1,
+            216
+          ]
+        ],
+        "cuts": 216,
+        "failures": 0,
+        "legal_updates": 4320,
+        "machine_updates": 1344,
+        "missing": 0,
+        "mode_costs": [
+          [
+            8,
+            8
+          ]
+        ],
+        "pairs": 216,
+        "width": 1
+      }
+    },
+    "faults": [
+      "private partner",
+      "incorrect pairing",
+      "lost branch",
+      "unbalanced",
+      "one rectangle",
+      "wrong output"
+    ],
+    "selectors": [
+      "common",
+      "row",
+      "column"
+    ]
+  }
+}
