@@ -2,6 +2,8 @@
 
 [English overview](#english-overview) · [阶段结论](第九阶段/事件结构谱分类/合成算术上同调/阶段结论.md) · [证明与实验索引](第九阶段/事件结构谱分类/合成算术上同调/README.md) · [复核总表](第九阶段/事件结构谱分类/合成算术上同调/总复核.md) · [许可 MITNC-1.0](../LICENSE)
 
+**[设计实验　验证时每个切面可以只留一条历史吗？](design.md)**　[运行检查器](audit.py) · [证书宽度定理](ControllerAudit.lean) · [31,512 次单处替换](evidence/faults.json) · [第 17 步反例](evidence/horizon.json)。这组新增结果单独用 `python -B controllers/verify_design.py` 重放。
+
 ## 先看设计问题
 
 一个控制器要报告三个登记许可和一个共同发布许可。八份归还有各自的名字，环境保证输入合法且不会重复归还。每次只能根据旧码和当前动作名更新，没有免费读取物理切面的通道。切面记录哪些登记已经发生、哪些归还仍未完成。用 $M$ 计从复位可达的内部码总数，用 $W$ 计到达**同一具名切面**的所有前缀最多会留下多少种不同内部码。
@@ -37,6 +39,8 @@ python -B controllers/replay.py --full
 编译器记录为 `MATCHED_ONE_ROUND` 与 `CANDIDATE`。公开回放核对导出内容，无法重新运行未发布的编译器或确认其编译过程。第一次和第二次发布之间有 272 个切面。重复循环的结论另依赖稳定重复模型及其从复位开始的可达性检查。没有据此证明独立 RTL、握手活性或物理时序。
 
 ## English overview
+
+[Design audit](design.md#summary) · [Direct certificate theorem](ControllerAudit.lean) · Run `python -B controllers/verify_design.py` to check the new results separately.
 
 The unit of cost is a reachable controller code. With legal named inputs, no free cut sensor, and only registration and publication permissions as outputs, one cyclic example admits 50 codes with history and needs 52 with one code per cut. For three copies under 17 bits the minimum number of codes permitted at the same cut is exactly three. The exact cost under that width cap remains open.
 

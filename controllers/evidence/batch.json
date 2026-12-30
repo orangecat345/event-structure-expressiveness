@@ -1,0 +1,46 @@
+{
+  "history": {
+    "trials": 15141,
+    "exact_pass": 0,
+    "decisions": "1a8acec8f4726a2b2f6e8ab7ea0af66aacd4254e661da2da21e8d233545b49e6",
+    "first_failure_by_length": {
+      "1": 147,
+      "2": 282,
+      "3": 159,
+      "4": 14,
+      "5": 128,
+      "6": 590,
+      "7": 1492,
+      "8": 2115,
+      "9": 2366,
+      "10": 4592,
+      "11": 2266,
+      "12": 506,
+      "13": 484
+    },
+    "shortest_prefix_then_one_missed": 0,
+    "one_missed": null
+  },
+  "erased": {
+    "trials": 16371,
+    "exact_pass": 2,
+    "decisions": "2abe07eb36ec5c5ecf49da71d97fad3b48083cdef80f70a8a198952b8d7b3219",
+    "first_failure_by_length": {
+      "1": 153,
+      "2": 294,
+      "3": 165,
+      "4": 14,
+      "5": 130,
+      "6": 607,
+      "7": 1559,
+      "8": 2387,
+      "9": 2576,
+      "10": 4920,
+      "11": 2530,
+      "12": 528,
+      "13": 506
+    },
+    "shortest_prefix_then_one_missed": 0,
+    "one_missed": null
+  }
+}

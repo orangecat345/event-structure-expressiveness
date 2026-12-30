@@ -1,0 +1,81 @@
+{
+  "history": {
+    "table_rows": 50,
+    "bits": 6,
+    "configurations": 281,
+    "source_edges": 1071,
+    "reached_nodes": 289,
+    "checked_steps": 1103,
+    "nonterminal_pairs": 280,
+    "post_codes": [
+      49
+    ],
+    "missing_for_induction": []
+  },
+  "erased": {
+    "table_rows": 52,
+    "bits": 6,
+    "configurations": 281,
+    "source_edges": 1071,
+    "reached_nodes": 281,
+    "checked_steps": 1071,
+    "nonterminal_pairs": 272,
+    "post_codes": [
+      51
+    ],
+    "missing_for_induction": []
+  },
+  "mutant": {
+    "table_rows": 57,
+    "bits": 6,
+    "configurations": 281,
+    "source_edges": 1071,
+    "reached_nodes": 286,
+    "checked_steps": 1078,
+    "nonterminal_pairs": 276,
+    "post_codes": [
+      51,
+      56
+    ],
+    "missing_for_induction": [
+      56
+    ]
+  },
+  "first_cyclic_failure": {
+    "counterexample": [
+      "T1",
+      "T2",
+      "T3",
+      "F",
+      "a0",
+      "a1",
+      "b0",
+      "b1",
+      "c0",
+      "c1",
+      "d0",
+      "d1",
+      "T1",
+      "T2",
+      "T3",
+      "F",
+      "a0"
+    ],
+    "cut": [
+      0,
+      254
+    ],
+    "expected": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "actual": [
+      7,
+      0,
+      0,
+      0
+    ]
+  }
+}
