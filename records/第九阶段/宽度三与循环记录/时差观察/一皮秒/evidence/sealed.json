@@ -1,0 +1,111 @@
+{
+ "check": "exact category, complete ordered notification intervals, and their conjunction. Count every difference.",
+ "corners": [
+  "ssg_v0p81_-40c",
+  "ssg_v0p81_125c",
+  "ffg_v0p99_-40c",
+  "ffg_v0p99_125c"
+ ],
+ "counts": [
+  [
+   {
+    "1": 3163,
+    "2": 533,
+    "?": 400
+   },
+   {
+    "1": 2844,
+    "2": 192,
+    "?": 858,
+    "M": 202
+   },
+   {
+    "1": 2012,
+    "2": 463,
+    "?": 789,
+    "D": 829,
+    "M": 3
+   }
+  ],
+  [
+   {
+    "1": 2764,
+    "2": 886,
+    "?": 446
+   },
+   {
+    "1": 2446,
+    "2": 309,
+    "?": 1251,
+    "M": 90
+   },
+   {
+    "1": 1350,
+    "2": 836,
+    "?": 787,
+    "D": 1123
+   }
+  ],
+  [
+   {
+    "1": 2733,
+    "2": 721,
+    "?": 642
+   },
+   {
+    "1": 2473,
+    "2": 628,
+    "?": 995
+   },
+   {
+    "1": 464,
+    "2": 562,
+    "?": 1292,
+    "D": 1778
+   }
+  ],
+  [
+   {
+    "1": 2742,
+    "2": 443,
+    "?": 911
+   },
+   {
+    "1": 2430,
+    "2": 381,
+    "?": 1285
+   },
+   {
+    "1": 600,
+    "2": 334,
+    "?": 1425,
+    "D": 1737
+   }
+  ]
+ ],
+ "design": "raw",
+ "files": {
+  "blind.py": "3183bf88a92c711f959481eecedb27bc464afba157fb3cf1a050a82348742464",
+  "blind.steps.sv": "38015a79e9c6945d12991be2e5a6eb4a424e19453ac77b9d243b5b67c30d6a57",
+  "dynamics.py": "6549d05b4e387961e684870634109b3937c3bf094640fd56b03a1d709cbdfb47",
+  "evidence/stages.json": "8ae800e79c932ac17846c34b3351f8df07bed1767575a05c90ebe70d03fbf7a3",
+  "window.py": "93d66bef3ad037d0cc491919df5deaab57d38a2c0957e23e32732cbda2b318d3"
+ },
+ "memory": "adcda4aa7c94291b0ac5adde3d4711d1e0494dc80e0e86bb9bd0cf414af5855b",
+ "per_stratum": 4096,
+ "predictions": "b818aee8bb0e03831e3ce442addd2040cfa8ad89d2b0606ad84b56b4711b8b18",
+ "priority": [
+  "? if unknown and timing warning",
+  "M if zero",
+  "2 if double",
+  "D if wrong",
+  "1 if clean"
+ ],
+ "selected": "unequal widths; compare signal and data-edge boundaries; focus every 16th; same vectors at each corner",
+ "strata": [
+  "stable",
+  "thin",
+  "late"
+ ],
+ "version": 1
+}

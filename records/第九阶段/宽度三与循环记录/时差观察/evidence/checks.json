@@ -1,0 +1,609 @@
+{
+ "deadlines": {
+  "feedback": 800,
+  "lower_pairs": 2230,
+  "rows": 3245748,
+  "schedules": 164,
+  "uniform": 1928
+ },
+ "formal": {
+  "Boundaries.lean": [
+   [
+    "BoundaryBudget.bracket",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "BoundaryBudget.sufficient",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "BoundaryBudget.hidden",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "BoundaryBudget.incompatible",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "BoundaryBudget.minimal",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "BoundaryBudget.achieved",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "DecisionTree.lean": [
+   [
+    "Adaptive.slots",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Adaptive.necessary",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Adaptive.base",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Adaptive.branch",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Adaptive.bounded",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Adaptive.simulate",
+    [
+     "propext"
+    ]
+   ],
+   [
+    "Adaptive.reduce",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "Prefix.lean": [
+   [
+    "PrefixBudget.decode_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "PrefixBudget.same_path",
+    []
+   ],
+   [
+    "PrefixBudget.necessary",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "PrefixBudget.possible",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "PrefixBudget.path_formula",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "Simultaneous.lean": [
+   [
+    "SameContext.firstDifference",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "SameContext.forces_distinct",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "SameContext.countWords",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "SameContext.allWords",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "SameContext.differentWords",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "SameContext.commonContextLower",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "SameContext.enumerateWords",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "SameContext.useIndividually",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "Timing.lean": [
+   [
+    "Timing.positive",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Timing.enough",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Timing.twoTests",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Timing.nextSurvives",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Timing.clipTail",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Timing.splits",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Timing.collision",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Timing.disjoint",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Timing.separates",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Timing.twoLevels",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Timing.extraQuestion",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ]
+ },
+ "fresh_trees": {
+  "curves": {
+   "binary": 7,
+   "fine": 12
+  },
+  "labels": {
+   "1": 30366,
+   "2": 284,
+   "?": 325,
+   "D": 1294,
+   "M": 27
+  },
+  "precise": 6,
+  "tariffs": {
+   "binary": 15,
+   "fine": 15
+  },
+  "worst": {
+   "binary": -943,
+   "fine": -943
+  }
+ },
+ "ideal_model": {
+  "common_base": 2043,
+  "integer_triples": 54756,
+  "long": 6,
+  "one_bit_pairs": 23245,
+  "random": 6000
+ },
+ "interval_piercing": 1024,
+ "observations": {
+  "additional": 1008,
+  "combined": {
+   "1": 28788,
+   "2": 284,
+   "?": 216
+  },
+  "fifo": {
+   "aset0d0": {
+    "ffg_v0p99_-40c": {
+     "1": 1536
+    },
+    "ffg_v0p99_125c": {
+     "1": 1536
+    },
+    "ssg_v0p81_-40c": {
+     "1": 1536
+    },
+    "ssg_v0p81_125c": {
+     "1": 1536
+    }
+   },
+   "raw": {
+    "ffg_v0p99_-40c": {
+     "1": 1510,
+     "2": 18,
+     "?": 8
+    },
+    "ffg_v0p99_125c": {
+     "1": 1510,
+     "2": 18,
+     "?": 8
+    },
+    "ssg_v0p81_-40c": {
+     "1": 1468,
+     "2": 34,
+     "?": 34
+    },
+    "ssg_v0p81_125c": {
+     "1": 1486,
+     "2": 34,
+     "?": 16
+    }
+   },
+   "set0d0": {
+    "ffg_v0p99_-40c": {
+     "1": 1536
+    },
+    "ffg_v0p99_125c": {
+     "1": 1536
+    },
+    "ssg_v0p81_-40c": {
+     "1": 1536
+    },
+    "ssg_v0p81_125c": {
+     "1": 1536
+    }
+   }
+  },
+  "first_side": "13f486bff1c53b928178b22ede9cf4901421e195f7be61c777dab0347b4acc8e",
+  "grid": 5136,
+  "pins": {
+   "1": 19248,
+   "2": 1476,
+   "3": 2420,
+   "5": 1080,
+   "6": 1928
+  }
+ },
+ "precision": {
+  "binary_absolute": [
+   [
+    "0",
+    17,
+    422
+   ]
+  ],
+  "binary_mixed": [
+   [
+    "0",
+    10,
+    192
+   ],
+   [
+    "10/71",
+    11,
+    254
+   ],
+   [
+    "115/118",
+    12,
+    262
+   ],
+   [
+    "82/71",
+    13,
+    270
+   ],
+   [
+    "223/105",
+    14,
+    278
+   ]
+  ],
+  "binary_scaled": [
+   [
+    "0",
+    10,
+    192
+   ],
+   [
+    "10/71",
+    11,
+    204
+   ],
+   [
+    "115/118",
+    12,
+    212
+   ],
+   [
+    "82/71",
+    13,
+    220
+   ],
+   [
+    "223/105",
+    14,
+    228
+   ],
+   [
+    "162/71",
+    15,
+    236
+   ]
+  ],
+  "fine_absolute": [
+   [
+    "0",
+    24,
+    522
+   ]
+  ],
+  "fine_mixed": [
+   [
+    "0",
+    15,
+    274
+   ],
+   [
+    "10/71",
+    16,
+    360
+   ],
+   [
+    "24/35",
+    17,
+    370
+   ],
+   [
+    "245/243",
+    18,
+    378
+   ],
+   [
+    "82/71",
+    19,
+    386
+   ],
+   [
+    "23/15",
+    20,
+    394
+   ],
+   [
+    "755/413",
+    21,
+    402
+   ],
+   [
+    "223/105",
+    22,
+    410
+   ]
+  ],
+  "fine_scaled": [
+   [
+    "0",
+    15,
+    274
+   ],
+   [
+    "10/71",
+    16,
+    288
+   ],
+   [
+    "24/35",
+    17,
+    298
+   ],
+   [
+    "245/243",
+    18,
+    306
+   ],
+   [
+    "82/71",
+    19,
+    314
+   ],
+   [
+    "23/15",
+    20,
+    322
+   ],
+   [
+    "755/413",
+    21,
+    330
+   ],
+   [
+    "223/105",
+    22,
+    336
+   ],
+   [
+    "32/15",
+    23,
+    342
+   ],
+   [
+    "775/354",
+    24,
+    352
+   ],
+   [
+    "162/71",
+    25,
+    360
+   ],
+   [
+    "171/71",
+    26,
+    368
+   ]
+  ]
+ },
+ "sources": {
+  "../纸带/DecisionTree.lean": "4fa021640e1d9730a26a1228d6cb07358b074a1c6c1d12e6b8c651947ce1f4e7",
+  "Boundaries.lean": "38d51ae53f1b8dc149f6004a42ea0f12f0b728497b5c75dedecdb14e43b62dc3",
+  "Prefix.lean": "9b667aa89baf5c2943a58aa03c49c762e5e2a031cc324941f38bb0dcd7389135",
+  "Simultaneous.lean": "3590185802094c143366ef537947024796ca00e70884442bf158b36739bae842",
+  "Timing.lean": "6f23979b2364982061c61ab65b8bc60a3b07532d8c4e441df78a53923d7aa27d",
+  "alphabet.py": "8f95ced21564993474b2760a26d2fae1b29ed5b9e8c7290a79744b766729168c",
+  "evidence/alphabet.json": "991c9f77d9a093983c40829969f4015fcd901418f25deb6f930ebfad1deda241",
+  "evidence/classification.json": "4578e98f58cc82b7cc370b252bafa4794a576e2c87a906ba7d8c2dace8bdda6b",
+  "evidence/gap.json": "6d577e8bdac039777e1cb1f2cc8a2beb9b7121c02b39c003dd0bb580299c41b6",
+  "evidence/online.json": "ef99dbfa276ee7eecfbcc52a7680a03fd514f57eb816ea13b232a953f6d08002",
+  "evidence/origin.json": "bb7d28ada37f76dd4ff1dd292296e0adfb1c15fe7cb49b3ac15895cafd56a6b2",
+  "evidence/pin.jsonl.xz": "0ebe87bee918def61f6d6c881ba042ffb96cb824ee7862d9ae68cab359ef54f8",
+  "evidence/pins.json": "c7f7536a4a6bf0b59080fd35e29fa2375cdbe6379111c490b972f9df52668554",
+  "evidence/precision.json.xz": "6b5792e2fbf4b64b4a61851d146b2440d346f6c1a738b2ea2ef4f3c9d19f6057",
+  "evidence/sensors.json": "3cbb3a9a47b2381571c84e6c7e861ae5fcb86172c220f2ec1c72e4d6aefbd54c",
+  "evidence/signals.json": "a65411a1461188dd57aa15b7ac72d25a043c7191573d3b604cb7b838ece2b60f",
+  "evidence/transactions.jsonl.xz": "347176af7644c77f7d681b33d932bf6a8825e8cab33da7d515c735885fea8ddc",
+  "intervals.py": "88ac493915d7ab91a3f6cbcb6b42645082e6a2ab2046bd6b2cca3bfcc0ddc40e",
+  "meter.py": "219bea89b2336c1a90faa8ed9b0d67d2f40888db4d243da48d50e505c8847df4",
+  "monitor.py": "953eea6cd9c979e67a636f892d79dde3cda76030c574218432455555c7815ab2",
+  "online.py": "515805b62e51e0f88f44d86aba1a6f134d894cfb6e56069b01719ec3bb46aaad",
+  "pins.py": "dc3b0557fe0c98d59f5ff5611a88502987160f77983658178529244e8fa68f07",
+  "precision.py": "ba773ee02235dc82962f82fd110b211ba25fe6074a454c677fae74905921f795",
+  "prefixcheck.py": "dd567f8dd0996fc783bb5de7d6f478fc6d217aa9803f98c0fd8278529a930932",
+  "proofcheck.py": "1ed1342e0e5f46a4c3b8df788fe41c53ec37df676a46aed6fe2c1fbb26322045",
+  "reader_data.py": "8e26344359e03e664b149fc4e39eaddef391df2900c0390dbb56384e5025a15a",
+  "readings.py": "6ac689e3b25615ea23ba1587d734e592d54c6ea0581ac3bbccd4d484755e974c",
+  "sensors.py": "9d71220a5ca6034bf549a4ca64c7f1c82c0af40df0b1710a4a145fd7573a0c81",
+  "signals.py": "774133492c4ebfaec7c57bd7ef363a33247ab4a47fcb8e135c260ee76a1a5848",
+  "transfer.py": "c22d019e821554835ba5aeb08fdc76860305892648498a1849af531d8a5b3460",
+  "verify.py": "1c236bf45aa1aa146ffdc801e66f52c926b9941b043015e9599d14d4a9460774"
+ }
+}

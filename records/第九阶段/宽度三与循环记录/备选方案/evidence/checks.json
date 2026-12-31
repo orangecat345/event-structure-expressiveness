@@ -1,0 +1,82 @@
+{
+  "audits": {
+    "roots": {
+      "15": [
+        1,
+        6912
+      ],
+      "16": [
+        14,
+        432000
+      ],
+      "17": [
+        309,
+        19865088
+      ]
+    },
+    "rows": [
+      668,
+      357
+    ],
+    "totals": [
+      [
+        315418684,
+        8328089,
+        21,
+        1
+      ],
+      [
+        432243757,
+        4608400552,
+        21,
+        1
+      ]
+    ],
+    "witness": [
+      9223512775291043840,
+      293299403928633636,
+      82195170702918209,
+      162412317839983634
+    ]
+  },
+  "family": {
+    "labelled": 165888,
+    "no71": 1303,
+    "tradeoffs": [
+      [
+        "45.864",
+        "1412.964",
+        24
+      ],
+      [
+        "46.998",
+        "1391.418",
+        32
+      ],
+      [
+        "47.124",
+        "1374.408",
+        8
+      ]
+    ]
+  },
+  "sources": {
+    "code": {
+      "colors.cpp": "7057845b74a8e5a96a648693b3f48212e4c8382e1b74f23a21f0fa48f186bc93",
+      "layers.py": "563260d0f752bf6d6dabb9f9745394fb1e576470716e7ec6709bbf0cc6449895",
+      "library.py": "05047ad9c1177ac1a936434afe49b2a7968748b4d77e21f492fcd51c4c10ff78",
+      "overlap.cpp": "687ffb70bc6aa88f0802800355542a85b7dd0c5645f5d2c11e104e66dbf27ccd",
+      "plans.py": "5ebba86bf3d2288870e3ef45f1ee2a952a37e86d15457da7bb6a088f6301c058",
+      "verify.py": "3b292c53decab8aa2f8f343373ca01d2c01a93f150b594f79dccbc3e297e2a59"
+    },
+    "evidence": {
+      "colors.txt": "bbf2b3e293f2898f4c7b18cc014113d9088452f259fe65149893db670cda713c",
+      "library.json": "2008ae2d0d485674c9ed032c26332c10d2da1bae3eb88e573b50385e7ef1c73f",
+      "overlap.txt": "b9a52c00ac020d245af0815dbe9f1c78a06cfee44bd496ab09cec91aad8caa92",
+      "plans.json": "8d2b013bd21d33b9b84d4e6e2fe93aa502edc778a081e75839ea084d9b058b12",
+      "representatives.txt": "f63c4dcb079140857318358e4f50bce9c7c0c529eaa4857db4616a1cde16cc31"
+    },
+    "quotes": "8ffc2879e65e009c8e30eb948d6798d6f2cac9d09a89145900c00ac561ff233d",
+    "upstream": "7cd0c9b353debe22669669887c877f47da5b56c8d986168aa68bc4ce90775d4c"
+  }
+}

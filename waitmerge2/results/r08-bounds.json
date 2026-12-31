@@ -1,0 +1,266 @@
+{
+  "ssg_v0p81_-40c": {
+    "set0d0": {
+      "core": "set0d0",
+      "ck_rise": [
+        113,
+        114
+      ],
+      "input_min_high": 128,
+      "oa": "OA112V0",
+      "oa_rise": [
+        60,
+        67
+      ],
+      "oa_fall": [
+        88,
+        92
+      ],
+      "buf": [
+        47,
+        40
+      ],
+      "ck_limit": 76,
+      "w_sufficient": 182,
+      "penalty": 100,
+      "max_lag": 228,
+      "min_lag": 220,
+      "vectors": 5786,
+      "W": 500,
+      "min_width_bound": 400,
+      "margin_bound": 324,
+      "measured_margin": 327,
+      "ack_after_both_fall_min": null
+    },
+    "aset0d0": {
+      "core": "aset0d0",
+      "ck_rise": [
+        114,
+        114
+      ],
+      "input_min_high": 128,
+      "oa": "OA112V4",
+      "oa_rise": [
+        89,
+        98
+      ],
+      "oa_fall": [
+        106,
+        111
+      ],
+      "buf": [
+        0,
+        0
+      ],
+      "ck_limit": 139,
+      "w_sufficient": 245,
+      "penalty": 106,
+      "max_lag": 212,
+      "min_lag": 203,
+      "vectors": 5786,
+      "W": 500,
+      "min_width_bound": 394,
+      "margin_bound": 255,
+      "measured_margin": 258,
+      "ack_after_both_fall_min": null
+    }
+  },
+  "ssg_v0p81_125c": {
+    "set0d0": {
+      "core": "set0d0",
+      "ck_rise": [
+        84,
+        84
+      ],
+      "input_min_high": 121,
+      "oa": "OA112V0",
+      "oa_rise": [
+        51,
+        58
+      ],
+      "oa_fall": [
+        67,
+        68
+      ],
+      "buf": [
+        37,
+        34
+      ],
+      "ck_limit": 55,
+      "w_sufficient": 143,
+      "penalty": 78,
+      "max_lag": 179,
+      "min_lag": 172,
+      "vectors": 5786,
+      "W": 500,
+      "min_width_bound": 422,
+      "margin_bound": 367,
+      "measured_margin": 368,
+      "ack_after_both_fall_min": null
+    },
+    "aset0d0": {
+      "core": "aset0d0",
+      "ck_rise": [
+        85,
+        85
+      ],
+      "input_min_high": 121,
+      "oa": "OA112V4",
+      "oa_rise": [
+        76,
+        84
+      ],
+      "oa_fall": [
+        86,
+        87
+      ],
+      "buf": [
+        0,
+        0
+      ],
+      "ck_limit": 116,
+      "w_sufficient": 199,
+      "penalty": 83,
+      "max_lag": 169,
+      "min_lag": 161,
+      "vectors": 5786,
+      "W": 500,
+      "min_width_bound": 417,
+      "margin_bound": 301,
+      "measured_margin": 302,
+      "ack_after_both_fall_min": null
+    }
+  },
+  "ffg_v0p99_-40c": {
+    "set0d0": {
+      "core": "set0d0",
+      "ck_rise": [
+        46,
+        46
+      ],
+      "input_min_high": 121,
+      "oa": "OA112V0",
+      "oa_rise": [
+        26,
+        31
+      ],
+      "oa_fall": [
+        42,
+        43
+      ],
+      "buf": [
+        21,
+        19
+      ],
+      "ck_limit": 35,
+      "w_sufficient": 121,
+      "penalty": 37,
+      "max_lag": 98,
+      "min_lag": 93,
+      "vectors": 5786,
+      "W": 500,
+      "min_width_bound": 463,
+      "margin_bound": 428,
+      "measured_margin": 429,
+      "ack_after_both_fall_min": null
+    },
+    "aset0d0": {
+      "core": "aset0d0",
+      "ck_rise": [
+        47,
+        47
+      ],
+      "input_min_high": 121,
+      "oa": "OA112V4",
+      "oa_rise": [
+        43,
+        47
+      ],
+      "oa_fall": [
+        55,
+        56
+      ],
+      "buf": [
+        0,
+        0
+      ],
+      "ck_limit": 63,
+      "w_sufficient": 121,
+      "penalty": 39,
+      "max_lag": 94,
+      "min_lag": 90,
+      "vectors": 5786,
+      "W": 500,
+      "min_width_bound": 461,
+      "margin_bound": 398,
+      "measured_margin": 399,
+      "ack_after_both_fall_min": null
+    }
+  },
+  "ffg_v0p99_125c": {
+    "set0d0": {
+      "core": "set0d0",
+      "ck_rise": [
+        42,
+        42
+      ],
+      "input_min_high": 121,
+      "oa": "OA112V0",
+      "oa_rise": [
+        28,
+        32
+      ],
+      "oa_fall": [
+        37,
+        38
+      ],
+      "buf": [
+        21,
+        19
+      ],
+      "ck_limit": 36,
+      "w_sufficient": 121,
+      "penalty": 39,
+      "max_lag": 95,
+      "min_lag": 91,
+      "vectors": 5786,
+      "W": 500,
+      "min_width_bound": 461,
+      "margin_bound": 425,
+      "measured_margin": 425,
+      "ack_after_both_fall_min": null
+    },
+    "aset0d0": {
+      "core": "aset0d0",
+      "ck_rise": [
+        42,
+        42
+      ],
+      "input_min_high": 121,
+      "oa": "OA112V4",
+      "oa_rise": [
+        44,
+        48
+      ],
+      "oa_fall": [
+        51,
+        52
+      ],
+      "buf": [
+        0,
+        0
+      ],
+      "ck_limit": 66,
+      "w_sufficient": 121,
+      "penalty": 39,
+      "max_lag": 90,
+      "min_lag": 86,
+      "vectors": 5786,
+      "W": 500,
+      "min_width_bound": 461,
+      "margin_bound": 395,
+      "measured_margin": 395,
+      "ack_after_both_fall_min": null
+    }
+  }
+}

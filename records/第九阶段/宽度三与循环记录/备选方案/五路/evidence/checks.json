@@ -1,0 +1,116 @@
+{
+  "bits40": [
+    42,
+    46
+  ],
+  "cross": {
+    "degree": [
+      [
+        90,
+        12,
+        1
+      ],
+      [
+        108,
+        16,
+        12
+      ]
+    ],
+    "fill_nodes": 14984835,
+    "pack_fallback_raw": 15473,
+    "pack_open_raw": 156,
+    "spares": {
+      "0": 7224809,
+      "1": 4155632,
+      "2": 2275429,
+      "3": 1154192,
+      "4": 149688,
+      "5": 13801,
+      "6": 180,
+      "7": 0
+    },
+    "tables": 35778,
+    "tried": 14973731
+  },
+  "lower": 76,
+  "sources": {
+    "data": {
+      "cores.txt": "7c8566e87b11fb0012cdd5326d5df093e04fb1a206063eecdfb00d6e205f9908",
+      "covers.txt": "5e673baf3ef6e38bdae940d0d1be220557520273df4c409806f15bb4eafa03de",
+      "cross.txt": "4c3d8e0f045ef80e0c57092b76233e3331ad27e89c67a06cedd90b25c698b4ad",
+      "gaps.txt": "368be2785a1e59c23a55e53b9fbea4e882704f3a690f9a8592510b706cb1896f",
+      "packs.txt": "4bed40b50ec8a97de8de50592658bf1982780bde8e080744763491d925a5f348",
+      "pairs.txt": "0a40cac564684637e6f313e45057a04624b1f50b6ece7ecd0c7b8229d3a212e2",
+      "roots.txt": "e8b86e5265317fe35d86313035f2c0c9cc13be26285b86255157ecbaadf58b15",
+      "sweep.txt": "6577b004e234dfd3d199a9218e7dbb61fecae575e25344e32623a2adf06e7e20",
+      "sweep37.txt": "8343ea5d6dad8de8276ab9d6ee14b29c7c1a725ec7297a9a3e8e672c77e0da59"
+    },
+    "local": {
+      "enumerate36.py": "38e6e2e4b0ff6edb4300b36bbf542425a0d1689d242ea3d49632ec71e96380de",
+      "extend.cpp": "6dbf50cd998373ac52df33c373892757db2b08d2da79df393eb1f35ea1e8f1c0",
+      "orbit.py": "b8139929d3974cd1d0987189c6de4780100e3a4d254de7ae4201b9a494c580db",
+      "pairings.py": "cf7056d2377eac899c25089b849b7021291e6c40241e57e45f1759defc4bacc0",
+      "pairs.cpp": "88a49543f93a521573c37754d1799448a5e328922758f51a78f039472a41ae54",
+      "second.cpp": "ac701772e898fc82d027abae3cc3eb6226516fb16c5addbff92b2043014f88ce",
+      "verify.py": "4611c5cb662f8f4c4b3dc357bd44480eb5e01d1caf9b20f69565158e5c12fddb"
+    },
+    "parent": "aa6ecf5284d5489c256cc501fbc37869593fecb6cd64ef6c8e737e3202a03f25"
+  },
+  "summary": {
+    "minimal": {
+      "35": [
+        1,
+        165888
+      ],
+      "36": [
+        11,
+        18247680
+      ],
+      "37": [
+        255,
+        1231884288
+      ]
+    },
+    "roots": {
+      "15": [
+        1,
+        6912
+      ],
+      "16": [
+        14,
+        432000
+      ],
+      "17": [
+        309,
+        19865088
+      ],
+      "18": [
+        13038,
+        1020327168
+      ]
+    },
+    "sweep36": {
+      "counts": [
+        24984093303,
+        2215837974,
+        13215,
+        1816597,
+        269
+      ],
+      "nonminimal": 196,
+      "rows": 21094
+    },
+    "sweep37": {
+      "counts": [
+        28303742011,
+        2593797565,
+        83202,
+        1323007803,
+        28521
+      ],
+      "nonminimal": 25870,
+      "rows": 21733
+    }
+  },
+  "upper": 91
+}

@@ -1,0 +1,138 @@
+{
+  "raw": {
+    "area": 26.334,
+    "integrated_area": 26.964,
+    "per_corner_errors": [
+      68,
+      50,
+      26,
+      26
+    ],
+    "multi": 170,
+    "clean_double": 104,
+    "peak_delay": 607,
+    "min_width_margin": -52,
+    "stream_errors": 47,
+    "stream_timeouts": 45,
+    "words_checked": 3904
+  },
+  "buf": {
+    "area": 27.09,
+    "integrated_area": 27.72,
+    "per_corner_errors": [
+      86,
+      68,
+      42,
+      42
+    ],
+    "multi": 238,
+    "clean_double": 204,
+    "peak_delay": 623,
+    "min_width_margin": -13,
+    "stream_errors": 55,
+    "stream_timeouts": 51,
+    "words_checked": 3392
+  },
+  "phase": {
+    "area": 33.516,
+    "integrated_area": 33.516,
+    "per_corner_errors": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "multi": 0,
+    "clean_double": 0,
+    "peak_delay": 980,
+    "min_width_margin": 173,
+    "stream_errors": 0,
+    "stream_timeouts": 0,
+    "words_checked": 6912
+  },
+  "aset0d0": {
+    "area": 7.308,
+    "integrated_area": 7.812,
+    "per_corner_errors": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "multi": 0,
+    "clean_double": 0,
+    "peak_delay": 218,
+    "min_width_margin": 13,
+    "stream_errors": 0,
+    "stream_timeouts": 0,
+    "words_checked": 6912
+  },
+  "set0d0": {
+    "area": 8.064,
+    "integrated_area": 8.568,
+    "per_corner_errors": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "multi": 0,
+    "clean_double": 0,
+    "peak_delay": 234,
+    "min_width_margin": 44,
+    "stream_errors": 0,
+    "stream_timeouts": 0,
+    "words_checked": 6912
+  },
+  "aset3d0": {
+    "area": 7.434,
+    "integrated_area": 7.938,
+    "per_corner_errors": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "multi": 0,
+    "clean_double": 0,
+    "peak_delay": 200,
+    "min_width_margin": 28,
+    "stream_errors": 0,
+    "stream_timeouts": 0,
+    "words_checked": 6912
+  },
+  "sete0p2": {
+    "area": 11.466,
+    "integrated_area": 11.97,
+    "per_corner_errors": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "multi": 0,
+    "clean_double": 0,
+    "peak_delay": 243,
+    "min_width_margin": 31,
+    "stream_errors": 0,
+    "stream_timeouts": 0,
+    "words_checked": 6912
+  },
+  "sete6p2": {
+    "area": 20.412,
+    "integrated_area": 20.916,
+    "per_corner_errors": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "multi": 0,
+    "clean_double": 0,
+    "peak_delay": 759,
+    "min_width_margin": 22,
+    "stream_errors": 0,
+    "stream_timeouts": 0,
+    "words_checked": 6912
+  }
+}

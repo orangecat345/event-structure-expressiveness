@@ -1,0 +1,1070 @@
+{
+ "finite_gap": {
+  "exceptions_below": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   17
+  ],
+  "first": 18,
+  "last": 65535
+ },
+ "formal": {
+  "Contracts": [
+   [
+    "Admission.left_times",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.right_times",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.start_eq",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.when_floor",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.at_floor",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.one_step",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.two_step",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.present",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.ready_run",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.steady",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.split_at_edge",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.end_bound",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.first_short",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.safe_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.sampled_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.allowed_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "Directed": [
+   [
+    "Directed.ready_mono",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.prepared",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.raw_run",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.together",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.split_when",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.stable_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.accept_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.panel_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.loop_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.pins2_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.combined",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.ties",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "Eleven": [
+   [
+    "Talk.cross",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Talk.lower",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Talk.eval_send",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Eleven.diagonal",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Eleven.different",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Eleven.need_eleven",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Eleven.early_bound",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Eleven.late_bound",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Eleven.early_suff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Eleven.late_suff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Eleven.strategy_ok",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Eleven.exact_cost",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "Entry": [
+   [
+    "Entry.step_good",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.guarantee",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.visible",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.raw_data",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.pulse",
+    []
+   ],
+   [
+    "Entry.reads",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.force_front",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.force_back",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.front_ready",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.back_ready",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.closedIn_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.pinsIn_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.both_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.conservative",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "Guard": [
+   [
+    "Separate.lane_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Separate.pass_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Separate.cutI",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Separate.cutJ",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Separate.pointI",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Separate.pointJ",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Separate.sameI_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Separate.sameJ_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Separate.factor",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Separate.sameTogether_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "Profiles": [
+   [
+    "Actual.use_f0I",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_f0J",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_f1I",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_f1J",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_f2I",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_f2J",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_f3I",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_f3J",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_b0I",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_b0J",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_b1I",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_b1J",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_b2I",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_b2J",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_b3I",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_b3J",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.closed_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.pins_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.both_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.floor_example",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.failure_examples",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "Talk": [],
+  "Threshold": [
+   [
+    "Threshold.reduce_one",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Threshold.reduction",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Threshold.into_family",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Threshold.realizes_all",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Threshold.count_columns",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Threshold.recoverDigits",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Threshold.vectors",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Threshold.inject",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Threshold.all_lower",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ]
+ },
+ "packets": [
+  {
+   "binary": 80,
+   "bits": 7,
+   "capacity": 84,
+   "columns": 78,
+   "n": 1,
+   "packets": 3,
+   "trit": 4
+  },
+  {
+   "binary": 240,
+   "bits": 8,
+   "capacity": 252,
+   "columns": 234,
+   "n": 2,
+   "packets": 7,
+   "trit": 12
+  },
+  {
+   "binary": 608,
+   "bits": 10,
+   "capacity": 640,
+   "columns": 552,
+   "n": 3,
+   "packets": 9,
+   "trit": 32
+  },
+  {
+   "binary": 1216,
+   "bits": 11,
+   "capacity": 1304,
+   "columns": 1206,
+   "n": 4,
+   "packets": 11,
+   "trit": 88
+  },
+  {
+   "binary": 2432,
+   "bits": 12,
+   "capacity": 2692,
+   "columns": 2568,
+   "n": 5,
+   "packets": 21,
+   "trit": 260
+  },
+  {
+   "binary": 4864,
+   "bits": 13,
+   "capacity": 5620,
+   "columns": 5454,
+   "n": 6,
+   "packets": 31,
+   "trit": 756
+  },
+  {
+   "binary": 9728,
+   "bits": 14,
+   "capacity": 11936,
+   "columns": 11712,
+   "n": 7,
+   "packets": 25,
+   "trit": 2208
+  },
+  {
+   "binary": 19456,
+   "bits": 15,
+   "capacity": 26064,
+   "columns": 25686,
+   "n": 8,
+   "packets": 51,
+   "trit": 6608
+  },
+  {
+   "binary": 38912,
+   "bits": 16,
+   "capacity": 58680,
+   "columns": 58008,
+   "n": 9,
+   "packets": 89,
+   "trit": 19768
+  },
+  {
+   "binary": 77824,
+   "bits": 18,
+   "capacity": 137016,
+   "columns": 135774,
+   "n": 10,
+   "packets": 147,
+   "trit": 59192
+  },
+  {
+   "binary": 155648,
+   "bits": 19,
+   "capacity": 333036,
+   "columns": 330672,
+   "n": 11,
+   "packets": 245,
+   "trit": 177388
+  },
+  {
+   "binary": 311296,
+   "bits": 20,
+   "capacity": 842836,
+   "columns": 838566,
+   "n": 12,
+   "packets": 103,
+   "trit": 531540
+  },
+  {
+   "binary": 622592,
+   "bits": 22,
+   "capacity": 2217180,
+   "columns": 2208648,
+   "n": 13,
+   "packets": 269,
+   "trit": 1594588
+  },
+  {
+   "binary": 1245184,
+   "bits": 23,
+   "capacity": 6028592,
+   "columns": 6011694,
+   "n": 14,
+   "packets": 443,
+   "trit": 4783408
+  },
+  {
+   "binary": 2490368,
+   "bits": 25,
+   "capacity": 16840408,
+   "columns": 16806432,
+   "n": 15,
+   "packets": 1137,
+   "trit": 14350040
+  },
+  {
+   "binary": 4980736,
+   "bits": 26,
+   "capacity": 48029524,
+   "columns": 47961846,
+   "n": 16,
+   "packets": 2071,
+   "trit": 43048788
+  },
+  {
+   "binary": 9961472,
+   "bits": 28,
+   "capacity": 139106284,
+   "columns": 138970488,
+   "n": 17,
+   "packets": 4653,
+   "trit": 129144812
+  }
+ ],
+ "quotients": {
+  "0": [
+   82,
+   82,
+   81
+  ],
+  "1": [
+   82,
+   82,
+   81
+  ],
+  "115": [
+   2032,
+   1967,
+   531
+  ],
+  "116": [
+   2097,
+   1967,
+   546
+  ],
+  "159": [
+   4892,
+   2612,
+   1191
+  ],
+  "160": [
+   4957,
+   2627,
+   1206
+  ],
+  "163": [
+   5152,
+   2672,
+   1251
+  ],
+  "164": [
+   5152,
+   2687,
+   1251
+  ],
+  "165": [
+   5152,
+   2687,
+   1251
+  ],
+  "166": [
+   5153,
+   2688,
+   1252
+  ],
+  "200": [
+   5187,
+   2722,
+   1286
+  ],
+  "84": [
+   82,
+   82,
+   81
+  ],
+  "85": [
+   82,
+   82,
+   81
+  ],
+  "86": [
+   147,
+   82,
+   96
+  ],
+  "87": [
+   212,
+   147,
+   111
+  ]
+ },
+ "sources": {
+  "code": {
+   "Eleven.lean": "9fbbb8625867528c032d09efb2652d1fa9c104d29c1521bba00566c8e3f6c7ec",
+   "Guard.lean": "d6bf97f9ab5d44ca77dd001822f59fb5402deee8f524daa85bed05503af6a154",
+   "Talk.lean": "0abe7bbb25dc58f506f56a27473c85f7c67fe6187dccb8644e0c1e1481afbcda",
+   "Threshold.lean": "0535d5bcc051694a6789db04a4e7b2a53fa1bac6c9146c40ee9e678dd28e6b0b",
+   "checks.py": "0d245e493a010770196d105749b1abb9154973b498054e71dbc9378f8ee68930",
+   "prefix.py": "58fa680ca1f6844cedbe225e9c2b52e7013c841ecba2f2039025c7f39d938d27",
+   "spectrum.py": "999c215750dc7662aec8ff86e3507bfc0d009f6be2e0a918990f253e9489b459",
+   "verify.py": "748032d52280dd3d3afe8d04708aaaac3ae3a21e8805a68599e016e580ceea49"
+  },
+  "upstream": "adf51f9ac2e7fa3f2a50e26d4fcf2cc3eddec632fdad258ffa05b3cc39a5bf72"
+ },
+ "tables": [
+  {
+   "cols": 78,
+   "n": 1,
+   "pairs": 6162,
+   "prefixes": 3,
+   "responses": 4175,
+   "rows": 79
+  },
+  {
+   "cols": 234,
+   "n": 2,
+   "pairs": 90090,
+   "prefixes": 7,
+   "responses": 20967,
+   "rows": 385
+  },
+  {
+   "cols": 552,
+   "n": 3,
+   "pairs": 802056,
+   "prefixes": 9,
+   "responses": 205447,
+   "rows": 1453
+  },
+  {
+   "cols": 1206,
+   "n": 4,
+   "one_return_bit": [
+    {
+     "cols": 276,
+     "rows": 927
+    },
+    {
+     "cols": 931,
+     "rows": 932
+    }
+   ],
+   "pairs": 5978142,
+   "prefixes": 11,
+   "responses": 943527,
+   "rows": 4957
+  }
+ ],
+ "trials": {
+  "blocked": 6054,
+  "no": 2351,
+  "yes": 2475
+ }
+}

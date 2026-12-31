@@ -1,0 +1,796 @@
+{
+ "constants": {
+  "gates": {
+   "back": [
+    {
+     "down": 78,
+     "high": 56,
+     "up": 52
+    },
+    {
+     "down": 56,
+     "high": 42,
+     "up": 32
+    },
+    {
+     "down": 29,
+     "high": 25,
+     "up": 17
+    },
+    {
+     "down": 28,
+     "high": 26,
+     "up": 15
+    }
+   ],
+   "front": [
+    {
+     "down": 77,
+     "high": 56,
+     "up": 47
+    },
+    {
+     "down": 56,
+     "high": 42,
+     "up": 32
+    },
+    {
+     "down": 35,
+     "high": 25,
+     "up": 17
+    },
+    {
+     "down": 33,
+     "high": 27,
+     "up": 14
+    }
+   ]
+  },
+  "profiles": "53e5a2adf83ca9fc26ceb55cf06486ac47d368955e8b37ed67e8cb3e6e8a480c"
+ },
+ "formal": {
+  "Contracts": [
+   [
+    "Admission.left_times",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.right_times",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.start_eq",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.when_floor",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.at_floor",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.one_step",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.two_step",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.present",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.ready_run",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.steady",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.split_at_edge",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.end_bound",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.first_short",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.safe_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.sampled_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Admission.allowed_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "Design": [
+   [
+    "Sizing.menu_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Sizing.pins_menu",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Sizing.loop_menu",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Sizing.common_menu",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Sizing.example_min_sum",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "Directed": [
+   [
+    "Directed.ready_mono",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.prepared",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.raw_run",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.together",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.split_when",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.stable_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.accept_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.panel_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.loop_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.pins2_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.combined",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Directed.ties",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "Entry": [
+   [
+    "Entry.step_good",
+    [
+     "propext",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.guarantee",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.visible",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.raw_data",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.pulse",
+    []
+   ],
+   [
+    "Entry.reads",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.force_front",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.force_back",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.front_ready",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.back_ready",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.closedIn_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.pinsIn_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.both_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Entry.conservative",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "Profiles": [
+   [
+    "Actual.use_f0I",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_f0J",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_f1I",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_f1J",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_f2I",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_f2J",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_f3I",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_f3J",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_b0I",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_b0J",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_b1I",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_b1J",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_b2I",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_b2J",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_b3I",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.use_b3J",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.closed_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.pins_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.both_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.floor_example",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Actual.failure_examples",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ],
+  "Widths": [
+   [
+    "Widths.band_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Widths.data_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Widths.signed_reach",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Widths.first_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Widths.second_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Widths.loop_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Widths.front_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ],
+   [
+    "Widths.common_iff",
+    [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   ]
+  ]
+ },
+ "menu": {
+  "both": {
+   "accepted": 3905,
+   "menu_points": 144000,
+   "queries": 78780,
+   "witnesses": 74875
+  },
+  "closed": {
+   "accepted": 5837,
+   "menu_points": 144000,
+   "queries": 78780,
+   "witnesses": 72943
+  },
+  "pins": {
+   "accepted": 8696,
+   "menu_points": 144000,
+   "queries": 78780,
+   "witnesses": 70084
+  }
+ },
+ "scores": {
+  "classified": [
+   {
+    "1": 34181,
+    "2": 2181,
+    "?": 10007,
+    "D": 1652,
+    "M": 1131
+   },
+   {
+    "1": 43788,
+    "?": 5364
+   },
+   {
+    "1": 31534,
+    "?": 4050,
+    "M": 13568
+   }
+  ],
+  "closed": {
+   "1": 19800,
+   "2": 2548,
+   "?": 1668
+  },
+  "original_extrapolated": {
+   "0": {
+    "1": 4416,
+    "?": 1472
+   },
+   "1": {
+    "1": 3968
+   },
+   "2": {
+    "1": 1984,
+    "?": 64
+   },
+   "3": {
+    "1": 1664
+   }
+  },
+  "overlap": [
+   114,
+   128,
+   61
+  ],
+  "traces": {
+   "flag": 6144,
+   "path": 6144,
+   "rows": 3072,
+   "trig": 6144
+  }
+ },
+ "sealed": {
+  "10": {
+   "captured": "39aaa7f728501a92ab64ab46909f9439ae80c55a0e7edbb2ecd15a5dcde0b754",
+   "focus": 2790,
+   "predicted": "5df27be080c1d215017f1789c82141a1f11cd16e78e0ec71141e865b42623267",
+   "sealed": "736f84655e9a7c05f652a4db085f06c0fe02d9a718accffc8bfc17666ad26a95",
+   "stimuli": "c3c534b309bd5c8696b1735be2f2317a54f7f8e2e1ba68b597b37a862853a8c9"
+  },
+  "11": {
+   "captured": "ebe553e7bd795733125d6afeaa11fdd763e7c2653d81932ebb8cf1654fd96e5d",
+   "focus": 2993,
+   "predicted": "514dfdcaf99a8ce4e0668814ea44de1c1daf3e5c8b46333101303402522de858",
+   "sealed": "f528ab936b1f3dddb62621cf69696cc23a4f77976534e9314782145c2772ada0",
+   "stimuli": "3e8f851248644493e1a8b8368d861ad2b5f5cd4373d470136cdc4b49d5979518"
+  },
+  "9": {
+   "captured": "06f4d180251084522808ee47196fd41034c08e53936bb45ef20b7adc161f192d",
+   "focus": 2451,
+   "predicted": "f38ef22e9c3bbb8dd9ea06991f187bcfec2a9302fd41c1f026e9082207911226",
+   "sealed": "3bb7d6c19783fce9eee36eef0bbebb0e51888fbbf937b9816736c846cc184cee",
+   "stimuli": "a7e2fb18b7aeaf6225ebaae8c707d58e756e738bea1b643044a20305c8681622"
+  }
+ },
+ "sources": {
+  "../evidence/checks.json": "7cd0c9b353debe22669669887c877f47da5b56c8d986168aa68bc4ce90775d4c",
+  "Contracts.lean": "58e1edd8ee443d685c52d76dd143761f8e5c067e335093cf9bd9b179026c8573",
+  "Design.lean": "575df1930b6d9ae12f85f84691ae0e65cef5e14ebd3fc139a31a95d168273b24",
+  "Directed.lean": "e402a8afe78a17002ed9f2e6fda31ee3773b620686bf8628829b8d0b953a2f21",
+  "Entry.lean": "b5f453dfb51facad26e6e52945c07b6197d9b1faf99d28b5d08a4279018cd61d",
+  "Profiles.lean": "53e5a2adf83ca9fc26ceb55cf06486ac47d368955e8b37ed67e8cb3e6e8a480c",
+  "Widths.lean": "d1278cfdfbdf830795f6d06653bbfde6c8ac51603df287ff56b98a35a8c5945c",
+  "admit.py": "e0b2f4562d8efe109199dc110fd9f307ff7af968aee2230517689cf47c36008a",
+  "checkentry.py": "94c469d5d88af9a5b672ceaf97f10748480a09c1709f2d32d7d520b651b7eeb2",
+  "checksweep.py": "f0eeee5387459945391f513fa8069735d54e06d5c44c88f58a407ac5d1d18a9b",
+  "checktilt.py": "ea3dcc4b80dc8b260928609c973141e5fb031a2296085a321a2951ccc7bccd6d",
+  "entry.py": "ca8f684421ceb911961adc0235f5ed5e9139a9f3943739571f8ca4674db1b62a",
+  "evidence/captured.json": "41ccf018dea82c67535f9ddfaddb4a73f9eb06cd699acd2cc87c57c42d6d0544",
+  "evidence/captured.jsonl.xz": "9976abab6b5af2e1542e7030d87312193f1c2b041d5a11412a3d0543f991b4a0",
+  "evidence/entry/captured.json": "ab3bfc927c5e2f2e20e59b6e605fba64c1179e5ee41a3b8bc30d7fd8b4bd9cb6",
+  "evidence/entry/captured.jsonl.xz": "11683a0511a1ac55043f926f6ad95cddc5ebbb4d2459ea358cbfe34b3f7567b6",
+  "evidence/entry/clocks.json": "55b9a007748d2d0af9edf600288a2241cf5f2cc07986480337f587da33c271a9",
+  "evidence/entry/planned.mem": "3e8f851248644493e1a8b8368d861ad2b5f5cd4373d470136cdc4b49d5979518",
+  "evidence/entry/predicted.jsonl.xz": "400a5728e539e9276184cbf28d150cd1f033a85f210a4fe4cdff6db2653126f8",
+  "evidence/entry/probes.jsonl.xz": "7fd2b90f7ecfdd3c173a0015c39c9bebab1c545fa03c2eac6de35ad992a5426f",
+  "evidence/entry/score.json": "ad4da2ff3076a074eb74a0f2cfb5a5c7adb0038f4b5b114c38af06a6a8830e59",
+  "evidence/entry/sealed.json": "f528ab936b1f3dddb62621cf69696cc23a4f77976534e9314782145c2772ada0",
+  "evidence/loop.json": "b7b6e084b058c67790f4e24d98c51e136a1bbc29a456a3b14b8eee64060970ad",
+  "evidence/planned.mem": "a7e2fb18b7aeaf6225ebaae8c707d58e756e738bea1b643044a20305c8681622",
+  "evidence/predicted.jsonl.xz": "27c048bcc9790ea98e6f5b1c35c49f133d15bc28cf197f0bb120c4477effc14a",
+  "evidence/score.json": "448ba9d55c17815afb9e9899f92d407fc42113437cd5da264b9203e6c6c93644",
+  "evidence/sealed.json": "3bb7d6c19783fce9eee36eef0bbebb0e51888fbbf937b9816736c846cc184cee",
+  "evidence/tilt/captured.json": "441986721b3dc5d2c33084d701c945370b4aa78f673448890c24ca02e62b1145",
+  "evidence/tilt/captured.jsonl.xz": "0cd7e5fb9b063b7300da2254a24e5db9edf4f599cd1e76a92f06fda029d8569b",
+  "evidence/tilt/planned.mem": "c3c534b309bd5c8696b1735be2f2317a54f7f8e2e1ba68b597b37a862853a8c9",
+  "evidence/tilt/predicted.jsonl.xz": "b23f59b4d89499b1ba509657367c3471718a008d65a4e9621c34de9fd34ff369",
+  "evidence/tilt/score.json": "2a777444c58f132ec7c3ba73cd692dafb0650c6d3536907fda9aed387a406a59",
+  "evidence/tilt/sealed.json": "736f84655e9a7c05f652a4db085f06c0fe02d9a718accffc8bfc17666ad26a95",
+  "frontier.py": "bdd899acd503d192fb40bd964ea214fc109478c1ec9c70d78eecd1fc9265477a",
+  "profiles.py": "d76a6f21796e7df5c33b2b51bf699c9d9a700f5cfd57ac768ca5dfea575feb69",
+  "tilt.py": "77803c33ffe2303f427c1877b164cc821bdd8ef91001c7ce578bdb77d8c55aa0",
+  "trial10.py": "337e5e53ef9e5c3d05a2620b3bd945d5d8421c4d0db8f89a07be3b99d37d4580",
+  "trial11.py": "a12e4e3c0064585941248e27c64d5b1ea01916f9e42cdb3a12781534371e0cd0",
+  "trial9.py": "8545a66ee651646d8e2b98338257466d9b8707721018ae49b3787f80a011c357",
+  "verify.py": "947b6d3d2e78d6d9cc6fc1edf8aa8f247436db3ff8ff321e9f43093c8c5193b9"
+ }
+}

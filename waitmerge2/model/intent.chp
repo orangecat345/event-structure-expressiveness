@@ -1,0 +1,6 @@
+port in I : word [width=1];
+port in J : word [width=1];
+port out O : word [width=1];
+var x : word = 0;
+var y : word = 0;
+process Project = *[ (I?(x) * J?(y)) ; O!(x) ]

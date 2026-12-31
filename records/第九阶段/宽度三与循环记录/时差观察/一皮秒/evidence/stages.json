@@ -1,0 +1,274 @@
+{
+ "back": [
+  {
+   "capture": [],
+   "minimum_high": 136,
+   "minimum_low": 109,
+   "sha256": "92d8c6a62ee7dac8debdb1fbff650af1183d9a68139881549c70a56c88d9c729",
+   "wires": [
+    {
+     "down": 537,
+     "fall": 74,
+     "marker": 147,
+     "minimum": 82,
+     "opening": 97,
+     "rise": 89,
+     "trigger": 52,
+     "up": 518
+    },
+    {
+     "down": 537,
+     "fall": 75,
+     "marker": 147,
+     "minimum": 82,
+     "opening": 97,
+     "rise": 89,
+     "trigger": 52,
+     "up": 517
+    }
+   ],
+   "zero_interconnects": 42
+  },
+  {
+   "capture": [],
+   "minimum_high": 112,
+   "minimum_low": 87,
+   "sha256": "c0943df0e5123b59f2ef8b85c860abcfb84e5554f622a7d67e7e8ce9826346a2",
+   "wires": [
+    {
+     "down": 427,
+     "fall": 61,
+     "marker": 106,
+     "minimum": 56,
+     "opening": 82,
+     "rise": 76,
+     "trigger": 32,
+     "up": 412
+    },
+    {
+     "down": 427,
+     "fall": 62,
+     "marker": 106,
+     "minimum": 56,
+     "opening": 82,
+     "rise": 77,
+     "trigger": 32,
+     "up": 411
+    }
+   ],
+   "zero_interconnects": 42
+  },
+  {
+   "capture": [],
+   "minimum_high": 62,
+   "minimum_low": 44,
+   "sha256": "978b3e7600b42b4ac0fd13b09c6221c5e81ed8316f35a448b0f96d87fa2d2885",
+   "wires": [
+    {
+     "down": 217,
+     "fall": 32,
+     "marker": 54,
+     "minimum": 29,
+     "opening": 46,
+     "rise": 42,
+     "trigger": 17,
+     "up": 215
+    },
+    {
+     "down": 217,
+     "fall": 33,
+     "marker": 55,
+     "minimum": 29,
+     "opening": 46,
+     "rise": 43,
+     "trigger": 17,
+     "up": 215
+    }
+   ],
+   "zero_interconnects": 42
+  },
+  {
+   "capture": [],
+   "minimum_high": 65,
+   "minimum_low": 47,
+   "sha256": "1b864d2b2406645b29c89cee192d3c90a1631d2354c22d65ae1e5bf069f32a2f",
+   "wires": [
+    {
+     "down": 216,
+     "fall": 33,
+     "marker": 52,
+     "minimum": 27,
+     "opening": 47,
+     "rise": 43,
+     "trigger": 15,
+     "up": 213
+    },
+    {
+     "down": 216,
+     "fall": 34,
+     "marker": 53,
+     "minimum": 27,
+     "opening": 47,
+     "rise": 44,
+     "trigger": 15,
+     "up": 213
+    }
+   ],
+   "zero_interconnects": 42
+  }
+ ],
+ "front": [
+  {
+   "capture": [
+    {
+     "hold": 3,
+     "setup": 28
+    },
+    {
+     "hold": -13,
+     "setup": 42
+    }
+   ],
+   "minimum_high": 139,
+   "minimum_low": 110,
+   "sha256": "c07b9bbec1d0c5e191b33b8919c9b68d5b61c7fca489e12e8af439343d45d6ba",
+   "wires": [
+    {
+     "down": 535,
+     "fall": 74,
+     "marker": 142,
+     "minimum": 76,
+     "opening": 98,
+     "rise": 90,
+     "trigger": 47,
+     "up": 512
+    },
+    {
+     "down": 535,
+     "fall": 75,
+     "marker": 142,
+     "minimum": 76,
+     "opening": 98,
+     "rise": 90,
+     "trigger": 47,
+     "up": 511
+    }
+   ],
+   "zero_interconnects": 34
+  },
+  {
+   "capture": [
+    {
+     "hold": -5,
+     "setup": 24
+    },
+    {
+     "hold": -11,
+     "setup": 30
+    }
+   ],
+   "minimum_high": 115,
+   "minimum_low": 88,
+   "sha256": "8335914ded3775e7a06b25c6d600e72bc65fd0342a5594717ede0211831e5633",
+   "wires": [
+    {
+     "down": 427,
+     "fall": 62,
+     "marker": 106,
+     "minimum": 55,
+     "opening": 83,
+     "rise": 77,
+     "trigger": 32,
+     "up": 411
+    },
+    {
+     "down": 427,
+     "fall": 63,
+     "marker": 106,
+     "minimum": 55,
+     "opening": 83,
+     "rise": 78,
+     "trigger": 32,
+     "up": 410
+    }
+   ],
+   "zero_interconnects": 34
+  },
+  {
+   "capture": [
+    {
+     "hold": -10,
+     "setup": 19
+    },
+    {
+     "hold": -6,
+     "setup": 15
+    }
+   ],
+   "minimum_high": 63,
+   "minimum_low": 45,
+   "sha256": "cf799d4e6ec8162c0616049eb29182f231ad1c498a09ff061c01be33949a8ce9",
+   "wires": [
+    {
+     "down": 224,
+     "fall": 33,
+     "marker": 55,
+     "minimum": 29,
+     "opening": 47,
+     "rise": 43,
+     "trigger": 17,
+     "up": 215
+    },
+    {
+     "down": 224,
+     "fall": 34,
+     "marker": 55,
+     "minimum": 29,
+     "opening": 47,
+     "rise": 44,
+     "trigger": 17,
+     "up": 215
+    }
+   ],
+   "zero_interconnects": 34
+  },
+  {
+   "capture": [
+    {
+     "hold": -8,
+     "setup": 16
+    },
+    {
+     "hold": -4,
+     "setup": 12
+    }
+   ],
+   "minimum_high": 66,
+   "minimum_low": 48,
+   "sha256": "ab8a24be17715efafea613f3bd6d00924eaceca4e1f601ea8f026b932fb0c43e",
+   "wires": [
+    {
+     "down": 220,
+     "fall": 34,
+     "marker": 52,
+     "minimum": 27,
+     "opening": 47,
+     "rise": 44,
+     "trigger": 14,
+     "up": 213
+    },
+    {
+     "down": 220,
+     "fall": 35,
+     "marker": 52,
+     "minimum": 27,
+     "opening": 48,
+     "rise": 45,
+     "trigger": 14,
+     "up": 213
+    }
+   ],
+   "zero_interconnects": 34
+  }
+ ]
+}

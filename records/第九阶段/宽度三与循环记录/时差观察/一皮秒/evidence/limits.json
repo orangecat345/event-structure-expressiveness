@@ -1,0 +1,610 @@
+{
+ "0": {
+  "ffg_v0p99_-40c": {
+   "binding": [
+    122,
+    122,
+    0
+   ],
+   "data": 239,
+   "data0": 239,
+   "data1": 243,
+   "fifo_failed": 664,
+   "gap_failed": 1932,
+   "pulse": 64,
+   "pulse-10000": 64,
+   "pulse0": 64,
+   "pulse10000": 64
+  },
+  "ffg_v0p99_125c": {
+   "binding": [
+    121,
+    121,
+    0
+   ],
+   "data": 241,
+   "data0": 241,
+   "data1": 245,
+   "fifo_failed": 648,
+   "gap_failed": 1920,
+   "pulse": 69,
+   "pulse-10000": 69,
+   "pulse0": 69,
+   "pulse10000": 69
+  },
+  "id": 0,
+  "id_fifo": 0,
+  "name": "raw",
+  "sha256": "f9260b91a2281f4ed091828e4cbce61b9856fd73bcb88a29b6a1b32af771e6fb",
+  "ssg_v0p81_-40c": {
+   "binding": [
+    292,
+    292,
+    0
+   ],
+   "data": 559,
+   "data0": 573,
+   "data1": 559,
+   "fifo_failed": 1600,
+   "gap_failed": 4752,
+   "pulse": 132,
+   "pulse-10000": 132,
+   "pulse0": 131,
+   "pulse10000": 130
+  },
+  "ssg_v0p81_125c": {
+   "binding": [
+    233,
+    233,
+    0
+   ],
+   "data": 458,
+   "data0": 464,
+   "data1": 458,
+   "fifo_failed": 1304,
+   "gap_failed": 3840,
+   "pulse": 114,
+   "pulse-10000": 114,
+   "pulse0": 114,
+   "pulse10000": 113
+  }
+ },
+ "1": {
+  "ffg_v0p99_-40c": {
+   "binding": [
+    122,
+    122,
+    0
+   ],
+   "data": 240,
+   "data0": 240,
+   "data1": 246,
+   "fifo_failed": 888,
+   "gap_failed": 2664,
+   "pulse": 50,
+   "pulse-10000": 50,
+   "pulse0": 50,
+   "pulse10000": 50
+  },
+  "ffg_v0p99_125c": {
+   "binding": [
+    121,
+    121,
+    0
+   ],
+   "data": 243,
+   "data0": 243,
+   "data1": 249,
+   "fifo_failed": 884,
+   "gap_failed": 2664,
+   "pulse": 50,
+   "pulse-10000": 50,
+   "pulse0": 50,
+   "pulse10000": 50
+  },
+  "id": 1,
+  "id_fifo": 1,
+  "name": "buf",
+  "sha256": "503c36d0143eae15cf0dd596346bb97d842c0276c3e2ff61a8e9883babd45257",
+  "ssg_v0p81_-40c": {
+   "binding": [
+    292,
+    292,
+    0
+   ],
+   "data": 565,
+   "data0": 578,
+   "data1": 565,
+   "fifo_failed": 1988,
+   "gap_failed": 5952,
+   "pulse": 76,
+   "pulse-10000": 76,
+   "pulse0": 76,
+   "pulse10000": 76
+  },
+  "ssg_v0p81_125c": {
+   "binding": [
+    233,
+    233,
+    0
+   ],
+   "data": 468,
+   "data0": 469,
+   "data1": 468,
+   "fifo_failed": 1656,
+   "gap_failed": 4944,
+   "pulse": 55,
+   "pulse-10000": 55,
+   "pulse0": 55,
+   "pulse10000": 55
+  }
+ },
+ "2": {
+  "ffg_v0p99_-40c": {
+   "binding": [
+    122,
+    122,
+    0
+   ],
+   "data": 382,
+   "data0": 382,
+   "data1": 389,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 502,
+   "min_width": 207,
+   "pulse": 121,
+   "pulse-10000": 121,
+   "pulse0": 121,
+   "pulse10000": 121
+  },
+  "ffg_v0p99_125c": {
+   "binding": [
+    120,
+    120,
+    0
+   ],
+   "data": 384,
+   "data0": 384,
+   "data1": 390,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 500,
+   "min_width": 210,
+   "pulse": 121,
+   "pulse-10000": 121,
+   "pulse0": 121,
+   "pulse10000": 121
+  },
+  "id": 2,
+  "id_fifo": 2,
+  "name": "phase",
+  "sha256": "785c01f2788486fb2b5ec9a86a93de4256e4af55ceb4e5048f98b26b04a8cc36",
+  "ssg_v0p81_-40c": {
+   "binding": [
+    292,
+    292,
+    0
+   ],
+   "data": 921,
+   "data0": 934,
+   "data1": 921,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 1216,
+   "min_width": 469,
+   "pulse": 128,
+   "pulse-10000": 128,
+   "pulse0": 128,
+   "pulse10000": 128
+  },
+  "ssg_v0p81_125c": {
+   "binding": [
+    234,
+    234,
+    0
+   ],
+   "data": 748,
+   "data0": 749,
+   "data1": 748,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 967,
+   "min_width": 392,
+   "pulse": 121,
+   "pulse-10000": 121,
+   "pulse0": 121,
+   "pulse10000": 121
+  }
+ },
+ "3": {
+  "ffg_v0p99_-40c": {
+   "binding": [
+    122,
+    122,
+    0
+   ],
+   "data": 71,
+   "data0": 71,
+   "data1": 77,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 196,
+   "min_width": 82,
+   "pulse": 121,
+   "pulse-10000": 121,
+   "pulse0": 121,
+   "pulse10000": 121
+  },
+  "ffg_v0p99_125c": {
+   "binding": [
+    121,
+    121,
+    0
+   ],
+   "data": 73,
+   "data0": 73,
+   "data1": 79,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 192,
+   "min_width": 79,
+   "pulse": 121,
+   "pulse-10000": 121,
+   "pulse0": 121,
+   "pulse10000": 121
+  },
+  "id": 3,
+  "id_fifo": 3,
+  "name": "set0d0",
+  "sha256": "c55d070141424f2793f7232bb7916c388fa4f7d63872dcd42493898194094109",
+  "ssg_v0p81_-40c": {
+   "binding": [
+    292,
+    292,
+    0
+   ],
+   "data": 168,
+   "data0": 181,
+   "data1": 168,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 470,
+   "min_width": 189,
+   "pulse": 181,
+   "pulse-10000": 178,
+   "pulse0": 174,
+   "pulse10000": 181
+  },
+  "ssg_v0p81_125c": {
+   "binding": [
+    233,
+    234,
+    -1
+   ],
+   "data": 141,
+   "data0": 142,
+   "data1": 141,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 368,
+   "min_width": 156,
+   "pulse": 142,
+   "pulse-10000": 139,
+   "pulse0": 135,
+   "pulse10000": 142
+  }
+ },
+ "6": {
+  "ffg_v0p99_-40c": {
+   "binding": [
+    122,
+    122,
+    0
+   ],
+   "data": 45,
+   "data0": 45,
+   "data1": 51,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 187,
+   "min_width": 96,
+   "pulse": 121,
+   "pulse-10000": 121,
+   "pulse0": 121,
+   "pulse10000": 121
+  },
+  "ffg_v0p99_125c": {
+   "binding": [
+    121,
+    121,
+    0
+   ],
+   "data": 45,
+   "data0": 45,
+   "data1": 51,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 183,
+   "min_width": 96,
+   "pulse": 121,
+   "pulse-10000": 121,
+   "pulse0": 121,
+   "pulse10000": 121
+  },
+  "id": 6,
+  "id_fifo": 4,
+  "name": "set3d0",
+  "sha256": "152f1849fffe9d04a210f0727f2e3e627ce8e7e164fbc3c85808413a8d0de8b4",
+  "ssg_v0p81_-40c": {
+   "binding": [
+    292,
+    292,
+    0
+   ],
+   "data": 107,
+   "data0": 120,
+   "data1": 107,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 453,
+   "min_width": 219,
+   "pulse": 128,
+   "pulse-10000": 128,
+   "pulse0": 128,
+   "pulse10000": 128
+  },
+  "ssg_v0p81_125c": {
+   "binding": [
+    233,
+    233,
+    0
+   ],
+   "data": 90,
+   "data0": 91,
+   "data1": 90,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 354,
+   "min_width": 182,
+   "pulse": 121,
+   "pulse-10000": 121,
+   "pulse0": 121,
+   "pulse10000": 121
+  }
+ },
+ "12": {
+  "ffg_v0p99_-40c": {
+   "binding": [
+    122,
+    122,
+    0
+   ],
+   "data": 74,
+   "data0": 74,
+   "data1": 81,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 193,
+   "min_width": 65,
+   "pulse": 121,
+   "pulse-10000": 121,
+   "pulse0": 121,
+   "pulse10000": 121
+  },
+  "ffg_v0p99_125c": {
+   "binding": [
+    120,
+    120,
+    0
+   ],
+   "data": 73,
+   "data0": 73,
+   "data1": 79,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 190,
+   "min_width": 66,
+   "pulse": 121,
+   "pulse-10000": 121,
+   "pulse0": 121,
+   "pulse10000": 121
+  },
+  "id": 12,
+  "id_fifo": 5,
+  "name": "sete0p2",
+  "sha256": "10ff4b981eebac582413a19362048cfcc8a697d234a45c4d1d7737d348eb7cc9",
+  "ssg_v0p81_-40c": {
+   "binding": [
+    292,
+    292,
+    0
+   ],
+   "data": 183,
+   "data0": 196,
+   "data1": 183,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 479,
+   "min_width": 130,
+   "pulse": 128,
+   "pulse-10000": 128,
+   "pulse0": 128,
+   "pulse10000": 128
+  },
+  "ssg_v0p81_125c": {
+   "binding": [
+    234,
+    234,
+    0
+   ],
+   "data": 149,
+   "data0": 150,
+   "data1": 149,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 367,
+   "min_width": 117,
+   "pulse": 121,
+   "pulse-10000": 121,
+   "pulse0": 121,
+   "pulse10000": 121
+  }
+ },
+ "13": {
+  "ffg_v0p99_-40c": {
+   "binding": [
+    122,
+    122,
+    0
+   ],
+   "data": 74,
+   "data0": 74,
+   "data1": 81,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 193,
+   "min_width": 100,
+   "pulse": 121,
+   "pulse-10000": 121,
+   "pulse0": 121,
+   "pulse10000": 121
+  },
+  "ffg_v0p99_125c": {
+   "binding": [
+    120,
+    120,
+    0
+   ],
+   "data": 73,
+   "data0": 73,
+   "data1": 79,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 190,
+   "min_width": 101,
+   "pulse": 121,
+   "pulse-10000": 121,
+   "pulse0": 121,
+   "pulse10000": 121
+  },
+  "id": 13,
+  "id_fifo": 6,
+  "name": "sete0p3",
+  "sha256": "ed5c1f4102ea34503cdfb3decec81530a8ffc30645b32e488ec5b962b501bbbb",
+  "ssg_v0p81_-40c": {
+   "binding": [
+    292,
+    292,
+    0
+   ],
+   "data": 183,
+   "data0": 196,
+   "data1": 183,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 479,
+   "min_width": 212,
+   "pulse": 128,
+   "pulse-10000": 128,
+   "pulse0": 128,
+   "pulse10000": 128
+  },
+  "ssg_v0p81_125c": {
+   "binding": [
+    234,
+    234,
+    0
+   ],
+   "data": 149,
+   "data0": 150,
+   "data1": 149,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 367,
+   "min_width": 184,
+   "pulse": 121,
+   "pulse-10000": 121,
+   "pulse0": 121,
+   "pulse10000": 121
+  }
+ },
+ "16": {
+  "ffg_v0p99_-40c": {
+   "binding": [
+    122,
+    122,
+    0
+   ],
+   "data": 294,
+   "data0": 294,
+   "data1": 300,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 413,
+   "min_width": 56,
+   "pulse": 121,
+   "pulse-10000": 121,
+   "pulse0": 121,
+   "pulse10000": 121
+  },
+  "ffg_v0p99_125c": {
+   "binding": [
+    120,
+    120,
+    0
+   ],
+   "data": 293,
+   "data0": 293,
+   "data1": 299,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 409,
+   "min_width": 57,
+   "pulse": 121,
+   "pulse-10000": 121,
+   "pulse0": 121,
+   "pulse10000": 121
+  },
+  "id": 16,
+  "id_fifo": 7,
+  "name": "sete6p2",
+  "sha256": "bd886afaef04668533231ce3d7aa0fc5c6eedeb7d9a04b0fdc3f62c0aacd11d7",
+  "ssg_v0p81_-40c": {
+   "binding": [
+    292,
+    292,
+    0
+   ],
+   "data": 701,
+   "data0": 714,
+   "data1": 701,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 995,
+   "min_width": 110,
+   "pulse": 128,
+   "pulse-10000": 128,
+   "pulse0": 128,
+   "pulse10000": 128
+  },
+  "ssg_v0p81_125c": {
+   "binding": [
+    234,
+    234,
+    0
+   ],
+   "data": 569,
+   "data0": 570,
+   "data1": 569,
+   "fifo_failed": 0,
+   "gap_failed": 0,
+   "max_take": 788,
+   "min_width": 99,
+   "pulse": 121,
+   "pulse-10000": 121,
+   "pulse0": 121,
+   "pulse10000": 121
+  }
+ }
+}

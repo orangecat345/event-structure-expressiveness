@@ -1,0 +1,246 @@
+{
+ "columns": [
+  "corner",
+  "design",
+  "row",
+  "mode",
+  "drive",
+  "skew",
+  "x",
+  "y",
+  "width",
+  "width1",
+  "lag",
+  "duration",
+  "lag2",
+  "duration2",
+  "rises",
+  "takes",
+  "outputs",
+  "returns",
+  "unknown",
+  "violation",
+  "bad"
+ ],
+ "decoded_sha256": "1cea3624bcbcf1faa6b65f3d2533d8d7084defdad1a6a98805f35679444a294e",
+ "inputs": {
+  "ffg_v0p99_-40c/scan.log": "53652be300a8d6d2d6b3ce7be8bbc3fac1de424e7c2fd7db73845aa241600cdd",
+  "ffg_v0p99_125c/scan.log": "ad70c0f99a94a8ce665b2382526c027da629f1a65cde14c04620963ffd00e390",
+  "guest.sha256": "a176792edb09e6f2aabc9639bc1fa807b42dc18d6f30d75042e45d9b41591982",
+  "map.json": "a9c1ed60e315df4f4fc1c2179b58020ac59210cd3d4b37ba875c30eb351a1c39",
+  "ssg_v0p81_-40c/example.log": "3288ccd7bdf4c259867811ad4de17c9012c7e91f66201c9facf37596288cedcd",
+  "ssg_v0p81_-40c/scan.log": "96edf8bf4c11c2d4457c5f4a2efd04fe09cbc53c0bc38901d782d3ec94255936",
+  "ssg_v0p81_-40c/wave.vcd": "e3d6d4c1528f283df4613d93dc914569284cb2a8af7a9088ee170a8eba8b4e7b",
+  "ssg_v0p81_125c/scan.log": "d6e757b4b7da161d5a347f9ff427b8cda3972583b89652c74cf64bdbc188aa68"
+ },
+ "raw_rows": 18432,
+ "vcd": {
+  "aset0d0": {
+   "row": 2,
+   "signals": {
+    "ack": [
+     [
+      61016,
+      63016
+     ]
+    ],
+    "notify": [
+     [
+      218,
+      404
+     ]
+    ],
+    "outgoing": [
+     [
+      1204,
+      1498
+     ]
+    ],
+    "req0": [
+     [
+      -500,
+      -208
+     ]
+    ],
+    "req1": [
+     [
+      0,
+      292
+     ]
+    ],
+    "returned": [
+     [
+      926,
+      1213
+     ]
+    ],
+    "take": [
+     [
+      470,
+      750
+     ]
+    ]
+   },
+   "zero": 183484
+  },
+  "raw": {
+   "row": 2,
+   "signals": {
+    "ack": [
+     [
+      61016,
+      63016
+     ]
+    ],
+    "notify": [
+     [
+      244,
+      403
+     ],
+     [
+      606,
+      904
+     ]
+    ],
+    "outgoing": [
+     [
+      1229,
+      1523
+     ],
+     [
+      61988,
+      62309
+     ]
+    ],
+    "req0": [
+     [
+      -500,
+      -208
+     ]
+    ],
+    "req1": [
+     [
+      0,
+      292
+     ]
+    ],
+    "returned": [
+     [
+      951,
+      1238
+     ],
+     [
+      61710,
+      62024
+     ]
+    ],
+    "take": [
+     [
+      495,
+      775
+     ],
+     [
+      61254,
+      61561
+     ]
+    ]
+   },
+   "zero": 183484
+  },
+  "set0d0": {
+   "row": 2,
+   "signals": {
+    "ack": [
+     [
+      61016,
+      63016
+     ]
+    ],
+    "notify": [
+     [
+      234,
+      425
+     ]
+    ],
+    "outgoing": [
+     [
+      1204,
+      1498
+     ]
+    ],
+    "req0": [
+     [
+      -500,
+      -208
+     ]
+    ],
+    "req1": [
+     [
+      0,
+      292
+     ]
+    ],
+    "returned": [
+     [
+      926,
+      1213
+     ]
+    ],
+    "take": [
+     [
+      470,
+      750
+     ]
+    ]
+   },
+   "zero": 183484
+  }
+ },
+ "witness": [
+  {
+   "check_t": 100769125,
+   "lag": 244,
+   "lag2": -1,
+   "n": 703,
+   "nout": 1,
+   "ntake": 1,
+   "offer_t": 100709338,
+   "ret_t": 100709060,
+   "sample_t": 100708604,
+   "t0": 100707734,
+   "t1": 100708109,
+   "w0": 292,
+   "w1": 292
+  },
+  {
+   "check_t": 103608000,
+   "lag": 244,
+   "lag2": 606,
+   "n": 723,
+   "nout": 2,
+   "ntake": 2,
+   "offer_t": 103608972,
+   "ret_t": 103608694,
+   "sample_t": 103608238,
+   "t0": 103546484,
+   "t1": 103546984,
+   "w0": 292,
+   "w1": 292
+  },
+  {
+   "check_t": 105880900,
+   "lag": 606,
+   "lag2": -1,
+   "n": 739,
+   "nout": 1,
+   "ntake": 1,
+   "offer_t": 105821475,
+   "ret_t": 105821197,
+   "sample_t": 105820741,
+   "t0": 105819284,
+   "t1": 105819884,
+   "w0": 292,
+   "w1": 292
+  }
+ ]
+}

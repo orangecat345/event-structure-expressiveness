@@ -1,0 +1,245 @@
+{
+  "code": {
+    "aset0d0": {
+      "ok": true,
+      "pairs": 85,
+      "physical_states": 85,
+      "abstract_states": 13,
+      "edges": 144,
+      "silent_edges": 96,
+      "max_pending_edges": 2,
+      "silent_cycle": false,
+      "table": "0000000000000111",
+      "sha256": "0a3570665bd9c58b5bf3d73d0a13c34f8aa02f50277b3c0f8eea175b40375206"
+    },
+    "aset1d0": {
+      "ok": true,
+      "pairs": 93,
+      "physical_states": 93,
+      "abstract_states": 13,
+      "edges": 164,
+      "silent_edges": 108,
+      "max_pending_edges": 2,
+      "silent_cycle": false,
+      "table": "0000000001010111",
+      "sha256": "8c41ad19db624411089deeb740ed213c2c5ed8834f5e8fcbe81bfc71dcacefb5"
+    },
+    "aset2d0": {
+      "ok": true,
+      "pairs": 93,
+      "physical_states": 93,
+      "abstract_states": 13,
+      "edges": 164,
+      "silent_edges": 108,
+      "max_pending_edges": 2,
+      "silent_cycle": false,
+      "table": "0000001100000111",
+      "sha256": "5f10e47aa1522444934583b63fd57868e74a70d8440d2b8f6c322435f478ddc0"
+    },
+    "aset3d0": {
+      "ok": true,
+      "pairs": 101,
+      "physical_states": 101,
+      "abstract_states": 13,
+      "edges": 184,
+      "silent_edges": 120,
+      "max_pending_edges": 2,
+      "silent_cycle": false,
+      "table": "0000001101010111",
+      "sha256": "407f38e26df94b6886b214c81741e3b87c1f58919ed96784f85e7aacb2b7fe7a"
+    },
+    "set0d0": {
+      "ok": true,
+      "pairs": 85,
+      "physical_states": 85,
+      "abstract_states": 13,
+      "edges": 144,
+      "silent_edges": 96,
+      "max_pending_edges": 2,
+      "silent_cycle": false,
+      "table": "0000000000000111",
+      "sha256": "c55d070141424f2793f7232bb7916c388fa4f7d63872dcd42493898194094109"
+    },
+    "set1d0": {
+      "ok": true,
+      "pairs": 93,
+      "physical_states": 93,
+      "abstract_states": 13,
+      "edges": 164,
+      "silent_edges": 108,
+      "max_pending_edges": 2,
+      "silent_cycle": false,
+      "table": "0000000001010111",
+      "sha256": "11df4ba9d357e2491a625ce35f629992f0bbf2103d73b8a2c0b8e7864a6ba227"
+    },
+    "set2d0": {
+      "ok": true,
+      "pairs": 93,
+      "physical_states": 93,
+      "abstract_states": 13,
+      "edges": 164,
+      "silent_edges": 108,
+      "max_pending_edges": 2,
+      "silent_cycle": false,
+      "table": "0000001100000111",
+      "sha256": "9874dcf74e25a3c03c36de361e462a7eb5f803139aeb7a4378020e1915dbc8df"
+    },
+    "set3d0": {
+      "ok": true,
+      "pairs": 101,
+      "physical_states": 101,
+      "abstract_states": 13,
+      "edges": 184,
+      "silent_edges": 120,
+      "max_pending_edges": 2,
+      "silent_cycle": false,
+      "table": "0000001101010111",
+      "sha256": "152f1849fffe9d04a210f0727f2e3e627ce8e7e164fbc3c85808413a8d0de8b4"
+    }
+  },
+  "mutations": {
+    "swapped_output": {
+      "ok": false,
+      "reason": "illegal visible step (2, 1)",
+      "prefix": [
+        [
+          0,
+          0
+        ],
+        "mark0",
+        [
+          1,
+          1
+        ],
+        "mark1"
+      ],
+      "state": {
+        "lanes": [
+          2,
+          2
+        ],
+        "data": [
+          0,
+          1
+        ],
+        "pipe": [
+          1
+        ],
+        "o": 0,
+        "sent": false,
+        "ack": false
+      },
+      "spec": [
+        3,
+        0,
+        1
+      ]
+    },
+    "lost_short_pulse": {
+      "ok": false,
+      "reason": "missing visible steps [(2, 0)]",
+      "prefix": [
+        [
+          0,
+          0
+        ],
+        "lost0",
+        [
+          1,
+          0
+        ]
+      ],
+      "state": {
+        "lanes": [
+          4,
+          1
+        ],
+        "data": [
+          0,
+          0
+        ],
+        "pipe": [],
+        "o": 0,
+        "sent": false,
+        "ack": false
+      },
+      "spec": [
+        3,
+        0,
+        0
+      ]
+    },
+    "ignore_J": {
+      "ok": false,
+      "reason": "illegal visible step (2, 0)",
+      "prefix": [
+        [
+          0,
+          0
+        ],
+        "mark0"
+      ],
+      "state": {
+        "lanes": [
+          2,
+          0
+        ],
+        "data": [
+          0,
+          -1
+        ],
+        "pipe": [
+          1
+        ],
+        "o": 0,
+        "sent": false,
+        "ack": false
+      },
+      "spec": [
+        1,
+        0,
+        -1
+      ]
+    },
+    "no_fall": {
+      "ok": false,
+      "reason": "missing visible steps [(3, -1)]",
+      "prefix": [
+        [
+          0,
+          0
+        ],
+        "mark0",
+        [
+          1,
+          0
+        ],
+        "mark1",
+        [
+          2,
+          0
+        ]
+      ],
+      "state": {
+        "lanes": [
+          2,
+          2
+        ],
+        "data": [
+          0,
+          0
+        ],
+        "pipe": [],
+        "o": 1,
+        "sent": true,
+        "ack": false
+      },
+      "spec": [
+        4,
+        0,
+        0
+      ]
+    }
+  },
+  "forced_rows": 2048
+}

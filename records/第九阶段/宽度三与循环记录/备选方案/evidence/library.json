@@ -1,0 +1,644 @@
+{
+  "catalogues": {
+    "both": {
+      "feasible": 168,
+      "minimal": [
+        [
+          2
+        ]
+      ],
+      "necessary_for_exact": [
+        2,
+        3,
+        6,
+        12,
+        16
+      ],
+      "pool": [
+        2,
+        3,
+        6,
+        12,
+        13,
+        16
+      ],
+      "prices": [
+        {
+          "capacity": 1,
+          "extra": {
+            "attainers": [
+              {
+                "columns": [
+                  2
+                ],
+                "example": [
+                  "both",
+                  181,
+                  -1
+                ],
+                "selected": 2
+              }
+            ],
+            "value": "6363/250"
+          },
+          "feasible": 1,
+          "ratio": {
+            "attainers": [
+              {
+                "columns": [
+                  2
+                ],
+                "example": [
+                  "both",
+                  181,
+                  -1
+                ],
+                "selected": 2
+              }
+            ],
+            "value": "133/32"
+          }
+        },
+        {
+          "capacity": 2,
+          "extra": {
+            "attainers": [
+              {
+                "columns": [
+                  2,
+                  16
+                ],
+                "example": [
+                  "both",
+                  181,
+                  -1
+                ],
+                "selected": 16
+              }
+            ],
+            "value": "3087/250"
+          },
+          "feasible": 6,
+          "ratio": {
+            "attainers": [
+              {
+                "columns": [
+                  2,
+                  12
+                ],
+                "example": [
+                  "both",
+                  128,
+                  74
+                ],
+                "selected": 2
+              },
+              {
+                "columns": [
+                  2,
+                  13
+                ],
+                "example": [
+                  "both",
+                  128,
+                  74
+                ],
+                "selected": 2
+              }
+            ],
+            "value": "133/81"
+          }
+        },
+        {
+          "capacity": 3,
+          "extra": {
+            "attainers": [
+              {
+                "columns": [
+                  2,
+                  12,
+                  16
+                ],
+                "example": [
+                  "both",
+                  181,
+                  -1
+                ],
+                "selected": 12
+              }
+            ],
+            "value": "1701/500"
+          },
+          "feasible": 16,
+          "ratio": {
+            "attainers": [
+              {
+                "columns": [
+                  2,
+                  12,
+                  16
+                ],
+                "example": [
+                  "both",
+                  181,
+                  -1
+                ],
+                "selected": 12
+              }
+            ],
+            "value": "91/64"
+          }
+        },
+        {
+          "capacity": 4,
+          "extra": {
+            "attainers": [
+              {
+                "columns": [
+                  2,
+                  3,
+                  12,
+                  16
+                ],
+                "example": [
+                  "both",
+                  180,
+                  -1
+                ],
+                "selected": 12
+              }
+            ],
+            "value": "819/250"
+          },
+          "feasible": 26,
+          "ratio": {
+            "attainers": [
+              {
+                "columns": [
+                  2,
+                  3,
+                  12,
+                  16
+                ],
+                "example": [
+                  "both",
+                  180,
+                  -1
+                ],
+                "selected": 12
+              }
+            ],
+            "value": "7/5"
+          }
+        },
+        {
+          "capacity": 5,
+          "extra": {
+            "attainers": [
+              {
+                "columns": [
+                  2,
+                  3,
+                  6,
+                  12,
+                  16
+                ],
+                "example": [
+                  "both",
+                  128,
+                  -1
+                ],
+                "selected": 12
+              }
+            ],
+            "value": "0"
+          },
+          "feasible": 31,
+          "ratio": {
+            "attainers": [
+              {
+                "columns": [
+                  2,
+                  3,
+                  6,
+                  12,
+                  16
+                ],
+                "example": [
+                  "both",
+                  128,
+                  -1
+                ],
+                "selected": 12
+              }
+            ],
+            "value": "1"
+          }
+        }
+      ],
+      "requirements": 6
+    },
+    "joint": {
+      "feasible": 215,
+      "minimal": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          6
+        ]
+      ],
+      "necessary_for_exact": [
+        2,
+        3,
+        6,
+        12,
+        16
+      ],
+      "pool": [
+        2,
+        3,
+        6,
+        12,
+        13,
+        16
+      ],
+      "prices": [
+        {
+          "capacity": 1,
+          "feasible": 0
+        },
+        {
+          "capacity": 2,
+          "feasible": 0
+        },
+        {
+          "capacity": 3,
+          "extra": {
+            "attainers": [
+              {
+                "columns": [
+                  2,
+                  3,
+                  6
+                ],
+                "example": [
+                  "both",
+                  128,
+                  -1
+                ],
+                "selected": 2
+              }
+            ],
+            "value": "441/20"
+          },
+          "feasible": 1,
+          "ratio": {
+            "attainers": [
+              {
+                "columns": [
+                  2,
+                  3,
+                  6
+                ],
+                "example": [
+                  "both",
+                  128,
+                  -1
+                ],
+                "selected": 2
+              }
+            ],
+            "value": "38/13"
+          }
+        },
+        {
+          "capacity": 4,
+          "extra": {
+            "attainers": [
+              {
+                "columns": [
+                  2,
+                  3,
+                  6,
+                  16
+                ],
+                "example": [
+                  "both",
+                  128,
+                  -1
+                ],
+                "selected": 16
+              }
+            ],
+            "value": "4473/500"
+          },
+          "feasible": 4,
+          "ratio": {
+            "attainers": [
+              {
+                "columns": [
+                  2,
+                  3,
+                  6,
+                  12
+                ],
+                "example": [
+                  "both",
+                  128,
+                  74
+                ],
+                "selected": 2
+              },
+              {
+                "columns": [
+                  2,
+                  3,
+                  6,
+                  13
+                ],
+                "example": [
+                  "both",
+                  128,
+                  74
+                ],
+                "selected": 2
+              }
+            ],
+            "value": "133/81"
+          }
+        },
+        {
+          "capacity": 5,
+          "extra": {
+            "attainers": [
+              {
+                "columns": [
+                  2,
+                  3,
+                  6,
+                  12,
+                  16
+                ],
+                "example": [
+                  "both",
+                  128,
+                  -1
+                ],
+                "selected": 12
+              }
+            ],
+            "value": "0"
+          },
+          "feasible": 7,
+          "ratio": {
+            "attainers": [
+              {
+                "columns": [
+                  2,
+                  3,
+                  6,
+                  12,
+                  16
+                ],
+                "example": [
+                  "both",
+                  128,
+                  -1
+                ],
+                "selected": 12
+              }
+            ],
+            "value": "1"
+          }
+        }
+      ],
+      "requirements": 9
+    },
+    "plus_replay": {
+      "feasible": 47,
+      "minimal": [
+        [
+          3
+        ],
+        [
+          6
+        ]
+      ],
+      "necessary_for_exact": [
+        3,
+        6
+      ],
+      "pool": [
+        3,
+        6
+      ],
+      "prices": [
+        {
+          "capacity": 1,
+          "feasible": 0
+        },
+        {
+          "capacity": 2,
+          "extra": {
+            "attainers": [
+              {
+                "columns": [
+                  3,
+                  6
+                ],
+                "example": [
+                  "plus_replay",
+                  180,
+                  -1
+                ],
+                "selected": 6
+              }
+            ],
+            "value": "0"
+          },
+          "feasible": 1,
+          "ratio": {
+            "attainers": [
+              {
+                "columns": [
+                  3,
+                  6
+                ],
+                "example": [
+                  "plus_replay",
+                  180,
+                  -1
+                ],
+                "selected": 6
+              }
+            ],
+            "value": "1"
+          }
+        }
+      ],
+      "requirements": 3
+    }
+  },
+  "columns": {
+    "0": {
+      "area": "26.334",
+      "eligible_base": false,
+      "fifo_max": null,
+      "margin": -52,
+      "name": "raw",
+      "replay_failures": 4148
+    },
+    "1": {
+      "area": "27.09",
+      "eligible_base": false,
+      "fifo_max": null,
+      "margin": -13,
+      "name": "buf",
+      "replay_failures": 5408
+    },
+    "12": {
+      "area": "11.466",
+      "eligible_base": true,
+      "fifo_max": 479,
+      "margin": 31,
+      "name": "sete0p2",
+      "replay_failures": 6004
+    },
+    "13": {
+      "area": "12.978",
+      "eligible_base": true,
+      "fifo_max": 479,
+      "margin": 66,
+      "name": "sete0p3",
+      "replay_failures": 6004
+    },
+    "16": {
+      "area": "20.412",
+      "eligible_base": true,
+      "fifo_max": 995,
+      "margin": 22,
+      "name": "sete6p2",
+      "replay_failures": 6004
+    },
+    "2": {
+      "area": "33.516",
+      "eligible_base": true,
+      "fifo_max": 1216,
+      "margin": 173,
+      "name": "phase",
+      "replay_failures": 6004
+    },
+    "3": {
+      "area": "8.064",
+      "eligible_base": true,
+      "fifo_max": 470,
+      "margin": 44,
+      "name": "set0d0",
+      "replay_failures": 0
+    },
+    "6": {
+      "area": "8.19",
+      "eligible_base": true,
+      "fifo_max": 453,
+      "margin": 61,
+      "name": "set3d0",
+      "replay_failures": 0
+    }
+  },
+  "lane_names": [
+    "set0d0",
+    "set3d0",
+    "sete0p2",
+    "sete0p3"
+  ],
+  "pairs": {
+    "01": {
+      "B": 9,
+      "D": 20,
+      "M": 0,
+      "P": 181,
+      "columns": [
+        3,
+        6
+      ],
+      "names": [
+        "set0d0",
+        "set3d0"
+      ]
+    },
+    "02": {
+      "B": 12,
+      "D": 71,
+      "M": 0,
+      "P": 181,
+      "columns": [
+        3,
+        12
+      ],
+      "names": [
+        "set0d0",
+        "sete0p2"
+      ]
+    },
+    "03": {
+      "B": 13,
+      "D": 71,
+      "M": 40,
+      "P": 181,
+      "columns": [
+        3,
+        13
+      ],
+      "names": [
+        "set0d0",
+        "sete0p3"
+      ]
+    },
+    "12": {
+      "B": 12,
+      "D": 20,
+      "M": 0,
+      "P": 180,
+      "columns": [
+        6,
+        12
+      ],
+      "names": [
+        "set3d0",
+        "sete0p2"
+      ]
+    },
+    "13": {
+      "B": 13,
+      "D": 20,
+      "M": 40,
+      "P": 180,
+      "columns": [
+        6,
+        13
+      ],
+      "names": [
+        "set3d0",
+        "sete0p3"
+      ]
+    },
+    "23": {
+      "B": 13,
+      "D": 72,
+      "M": 0,
+      "P": 181,
+      "columns": [
+        12,
+        13
+      ],
+      "names": [
+        "sete0p2",
+        "sete0p3"
+      ]
+    }
+  }
+}

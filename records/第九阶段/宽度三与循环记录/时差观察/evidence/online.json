@@ -1,0 +1,1388 @@
+{
+ "binary": {
+  "changing": {
+   "at_zero": 30000,
+   "conclusive": {
+    "at_zero": 29711,
+    "critical": [
+     "pin",
+     "ffg_v0p99_125c",
+     6155,
+     0,
+     2000,
+     2000,
+     1,
+     0,
+     245,
+     "1",
+     257
+    ],
+    "fail_labels": {},
+    "fail_strict": 0,
+    "max_tau": 570,
+    "min_lead": 12
+   },
+   "corners": {
+    "ffg_v0p99_-40c": {
+     "at_zero": 7500,
+     "critical": [
+      "pin",
+      "ffg_v0p99_-40c",
+      6153,
+      0,
+      2000,
+      2000,
+      1,
+      0,
+      240,
+      "1",
+      258
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 240,
+     "min_lead": 18
+    },
+    "ffg_v0p99_125c": {
+     "at_zero": 7500,
+     "critical": [
+      "pin",
+      "ffg_v0p99_125c",
+      6155,
+      0,
+      2000,
+      2000,
+      1,
+      0,
+      245,
+      "1",
+      257
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 245,
+     "min_lead": 12
+    },
+    "ssg_v0p81_-40c": {
+     "at_zero": 7500,
+     "critical": [
+      "pin",
+      "ssg_v0p81_-40c",
+      6286,
+      0,
+      2000,
+      2000,
+      0,
+      1,
+      570,
+      "1",
+      601
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 570,
+     "min_lead": 31
+    },
+    "ssg_v0p81_125c": {
+     "at_zero": 7500,
+     "critical": [
+      "pin",
+      "ssg_v0p81_125c",
+      6242,
+      0,
+      2000,
+      2000,
+      0,
+      1,
+      460,
+      "1",
+      488
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 460,
+     "min_lead": 28
+    }
+   },
+   "critical": [
+    "pin",
+    "ffg_v0p99_125c",
+    6155,
+    0,
+    2000,
+    2000,
+    1,
+    0,
+    245,
+    "1",
+    257
+   ],
+   "example": [
+    [
+     "pin",
+     "ffg_v0p99_125c",
+     6155,
+     0,
+     2000,
+     2000,
+     1,
+     0,
+     245,
+     "1",
+     257
+    ],
+    [
+     "pin",
+     "ffg_v0p99_125c",
+     6157,
+     0,
+     2000,
+     2000,
+     1,
+     0,
+     250,
+     "?",
+     257
+    ],
+    245
+   ],
+   "fail_labels": {},
+   "fail_strict": 0,
+   "max_tau": 570,
+   "min_lead": 12,
+   "same_prefix_lead": 12
+  },
+  "delay": {
+   "at_zero": 31920,
+   "conclusive": {
+    "at_zero": 31605,
+    "critical": [
+     "fifo",
+     "ffg_v0p99_125c",
+     609,
+     -200,
+     121,
+     121,
+     0,
+     0,
+     0,
+     "2",
+     99
+    ],
+    "fail_labels": {},
+    "fail_strict": 0,
+    "max_tau": 130,
+    "min_lead": 99
+   },
+   "corners": {
+    "ffg_v0p99_-40c": {
+     "at_zero": 7980,
+     "critical": [
+      "fifo",
+      "ffg_v0p99_-40c",
+      605,
+      -225,
+      122,
+      122,
+      0,
+      0,
+      0,
+      "?",
+      100
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 60,
+     "min_lead": 100
+    },
+    "ffg_v0p99_125c": {
+     "at_zero": 7980,
+     "critical": [
+      "fifo",
+      "ffg_v0p99_125c",
+      605,
+      -225,
+      121,
+      121,
+      0,
+      0,
+      0,
+      "?",
+      99
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 65,
+     "min_lead": 99
+    },
+    "ssg_v0p81_-40c": {
+     "at_zero": 7980,
+     "critical": [
+      "pin",
+      "ssg_v0p81_-40c",
+      741,
+      -750,
+      500,
+      500,
+      0,
+      0,
+      0,
+      "?",
+      240
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 130,
+     "min_lead": 240
+    },
+    "ssg_v0p81_125c": {
+     "at_zero": 7980,
+     "critical": [
+      "fifo",
+      "ssg_v0p81_125c",
+      569,
+      -450,
+      233,
+      233,
+      0,
+      0,
+      0,
+      "?",
+      188
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 110,
+     "min_lead": 188
+    }
+   },
+   "critical": [
+    "fifo",
+    "ffg_v0p99_125c",
+    605,
+    -225,
+    121,
+    121,
+    0,
+    0,
+    0,
+    "?",
+    99
+   ],
+   "example": [
+    [
+     "fifo",
+     "ffg_v0p99_125c",
+     642,
+     0,
+     121,
+     121,
+     1,
+     0,
+     0,
+     "1",
+     256
+    ],
+    [
+     "pin",
+     "ffg_v0p99_125c",
+     5796,
+     0,
+     65,
+     65,
+     1,
+     0,
+     0,
+     "?",
+     257
+    ],
+    65
+   ],
+   "fail_labels": {},
+   "fail_strict": 0,
+   "max_tau": 130,
+   "min_lead": 99,
+   "same_prefix_lead": 191
+  },
+  "intent": {
+   "at_zero": 30000,
+   "conclusive": {
+    "at_zero": 29711,
+    "critical": [
+     "pin",
+     "ffg_v0p99_125c",
+     6155,
+     0,
+     2000,
+     2000,
+     1,
+     0,
+     245,
+     "1",
+     257
+    ],
+    "fail_labels": {},
+    "fail_strict": 0,
+    "max_tau": 570,
+    "min_lead": 12
+   },
+   "corners": {
+    "ffg_v0p99_-40c": {
+     "at_zero": 7500,
+     "critical": [
+      "pin",
+      "ffg_v0p99_-40c",
+      6153,
+      0,
+      2000,
+      2000,
+      1,
+      0,
+      240,
+      "1",
+      258
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 240,
+     "min_lead": 18
+    },
+    "ffg_v0p99_125c": {
+     "at_zero": 7500,
+     "critical": [
+      "pin",
+      "ffg_v0p99_125c",
+      6155,
+      0,
+      2000,
+      2000,
+      1,
+      0,
+      245,
+      "1",
+      257
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 245,
+     "min_lead": 12
+    },
+    "ssg_v0p81_-40c": {
+     "at_zero": 7500,
+     "critical": [
+      "pin",
+      "ssg_v0p81_-40c",
+      6286,
+      0,
+      2000,
+      2000,
+      0,
+      1,
+      570,
+      "1",
+      601
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 570,
+     "min_lead": 31
+    },
+    "ssg_v0p81_125c": {
+     "at_zero": 7500,
+     "critical": [
+      "pin",
+      "ssg_v0p81_125c",
+      6242,
+      0,
+      2000,
+      2000,
+      0,
+      1,
+      460,
+      "1",
+      488
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 460,
+     "min_lead": 28
+    }
+   },
+   "critical": [
+    "pin",
+    "ffg_v0p99_125c",
+    6155,
+    0,
+    2000,
+    2000,
+    1,
+    0,
+    245,
+    "1",
+    257
+   ],
+   "example": [
+    [
+     "pin",
+     "ffg_v0p99_125c",
+     6155,
+     0,
+     2000,
+     2000,
+     1,
+     0,
+     245,
+     "1",
+     257
+    ],
+    [
+     "pin",
+     "ffg_v0p99_125c",
+     6157,
+     0,
+     2000,
+     2000,
+     1,
+     0,
+     250,
+     "?",
+     257
+    ],
+    245
+   ],
+   "fail_labels": {},
+   "fail_strict": 0,
+   "max_tau": 570,
+   "min_lead": 12,
+   "same_prefix_lead": 12
+  },
+  "none": {
+   "at_zero": 29948,
+   "conclusive": {
+    "at_zero": 29659,
+    "critical": [
+     "pin",
+     "ffg_v0p99_125c",
+     4657,
+     0,
+     2000,
+     2000,
+     0,
+     0,
+     0,
+     "1",
+     257
+    ],
+    "fail_labels": {
+     "1": 31,
+     "D": 1282
+    },
+    "fail_strict": 1313,
+    "max_tau": 1200,
+    "min_lead": -943
+   },
+   "corners": {
+    "ffg_v0p99_-40c": {
+     "at_zero": 7487,
+     "critical": [
+      "pin",
+      "ffg_v0p99_-40c",
+      4657,
+      0,
+      2000,
+      2000,
+      0,
+      0,
+      0,
+      "1",
+      258
+     ],
+     "fail_labels": {
+      "1": 9,
+      "D": 378
+     },
+     "fail_strict": 387,
+     "max_tau": 1200,
+     "min_lead": -942
+    },
+    "ffg_v0p99_125c": {
+     "at_zero": 7487,
+     "critical": [
+      "pin",
+      "ffg_v0p99_125c",
+      4657,
+      0,
+      2000,
+      2000,
+      0,
+      0,
+      0,
+      "1",
+      257
+     ],
+     "fail_labels": {
+      "1": 9,
+      "D": 378
+     },
+     "fail_strict": 387,
+     "max_tau": 1200,
+     "min_lead": -943
+    },
+    "ssg_v0p81_-40c": {
+     "at_zero": 7487,
+     "critical": [
+      "pin",
+      "ssg_v0p81_-40c",
+      4657,
+      0,
+      2000,
+      2000,
+      0,
+      0,
+      0,
+      "1",
+      601
+     ],
+     "fail_labels": {
+      "1": 4,
+      "D": 240
+     },
+     "fail_strict": 244,
+     "max_tau": 1200,
+     "min_lead": -599
+    },
+    "ssg_v0p81_125c": {
+     "at_zero": 7487,
+     "critical": [
+      "pin",
+      "ssg_v0p81_125c",
+      4657,
+      0,
+      2000,
+      2000,
+      0,
+      0,
+      0,
+      "1",
+      488
+     ],
+     "fail_labels": {
+      "1": 9,
+      "D": 286
+     },
+     "fail_strict": 295,
+     "max_tau": 1200,
+     "min_lead": -712
+    }
+   },
+   "critical": [
+    "pin",
+    "ffg_v0p99_125c",
+    4657,
+    0,
+    2000,
+    2000,
+    0,
+    0,
+    0,
+    "1",
+    257
+   ],
+   "example": [
+    [
+     "pin",
+     "ffg_v0p99_125c",
+     4657,
+     0,
+     2000,
+     2000,
+     0,
+     0,
+     0,
+     "1",
+     257
+    ],
+    [
+     "pin",
+     "ffg_v0p99_125c",
+     6537,
+     0,
+     2000,
+     2000,
+     1,
+     0,
+     1200,
+     "D",
+     257
+    ],
+    1200
+   ],
+   "fail_labels": {
+    "1": 31,
+    "D": 1282
+   },
+   "fail_strict": 1313,
+   "max_tau": 1200,
+   "min_lead": -943,
+   "same_prefix_lead": -943
+  },
+  "pairs": 104300,
+  "unrestricted": [
+   {
+    "lead": 0,
+    "lower": [
+     [
+      "pin",
+      "ffg_v0p99_125c",
+      4657,
+      0,
+      2000,
+      2000,
+      0,
+      0,
+      0,
+      "1",
+      257
+     ],
+     [
+      "pin",
+      "ffg_v0p99_125c",
+      6537,
+      0,
+      2000,
+      2000,
+      1,
+      0,
+      1200,
+      "D",
+      257
+     ]
+    ],
+    "path": [
+     "pin",
+     "ffg_v0p99_125c",
+     4657
+    ],
+    "price": 2
+   }
+  ]
+ },
+ "fine": {
+  "changing": {
+   "at_zero": 30000,
+   "conclusive": {
+    "at_zero": 29711,
+    "critical": [
+     "pin",
+     "ssg_v0p81_-40c",
+     6300,
+     0,
+     2000,
+     2000,
+     0,
+     1,
+     605,
+     "D",
+     601
+    ],
+    "fail_labels": {},
+    "fail_strict": 0,
+    "max_tau": 600,
+    "min_lead": 1
+   },
+   "corners": {
+    "ffg_v0p99_-40c": {
+     "at_zero": 7500,
+     "critical": [
+      "pin",
+      "ffg_v0p99_-40c",
+      6157,
+      0,
+      2000,
+      2000,
+      1,
+      0,
+      250,
+      "?",
+      258
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 250,
+     "min_lead": 8
+    },
+    "ffg_v0p99_125c": {
+     "at_zero": 7500,
+     "critical": [
+      "pin",
+      "ffg_v0p99_125c",
+      6157,
+      0,
+      2000,
+      2000,
+      1,
+      0,
+      250,
+      "?",
+      257
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 250,
+     "min_lead": 7
+    },
+    "ssg_v0p81_-40c": {
+     "at_zero": 7500,
+     "critical": [
+      "pin",
+      "ssg_v0p81_-40c",
+      6298,
+      0,
+      2000,
+      2000,
+      0,
+      1,
+      600,
+      "?",
+      601
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 600,
+     "min_lead": 1
+    },
+    "ssg_v0p81_125c": {
+     "at_zero": 7500,
+     "critical": [
+      "pin",
+      "ssg_v0p81_125c",
+      6250,
+      0,
+      2000,
+      2000,
+      0,
+      1,
+      480,
+      "?",
+      488
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 480,
+     "min_lead": 8
+    }
+   },
+   "critical": [
+    "pin",
+    "ssg_v0p81_-40c",
+    6298,
+    0,
+    2000,
+    2000,
+    0,
+    1,
+    600,
+    "?",
+    601
+   ],
+   "example": [
+    [
+     "pin",
+     "ssg_v0p81_-40c",
+     6298,
+     0,
+     2000,
+     2000,
+     0,
+     1,
+     600,
+     "?",
+     601
+    ],
+    [
+     "pin",
+     "ssg_v0p81_-40c",
+     6300,
+     0,
+     2000,
+     2000,
+     0,
+     1,
+     605,
+     "D",
+     601
+    ],
+    600
+   ],
+   "fail_labels": {},
+   "fail_strict": 0,
+   "max_tau": 600,
+   "min_lead": 1,
+   "same_prefix_lead": 1
+  },
+  "delay": {
+   "at_zero": 31920,
+   "conclusive": {
+    "at_zero": 31605,
+    "critical": [
+     "fifo",
+     "ffg_v0p99_125c",
+     609,
+     -200,
+     121,
+     121,
+     0,
+     0,
+     0,
+     "2",
+     99
+    ],
+    "fail_labels": {},
+    "fail_strict": 0,
+    "max_tau": 130,
+    "min_lead": 99
+   },
+   "corners": {
+    "ffg_v0p99_-40c": {
+     "at_zero": 7980,
+     "critical": [
+      "fifo",
+      "ffg_v0p99_-40c",
+      605,
+      -225,
+      122,
+      122,
+      0,
+      0,
+      0,
+      "?",
+      100
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 60,
+     "min_lead": 100
+    },
+    "ffg_v0p99_125c": {
+     "at_zero": 7980,
+     "critical": [
+      "fifo",
+      "ffg_v0p99_125c",
+      605,
+      -225,
+      121,
+      121,
+      0,
+      0,
+      0,
+      "?",
+      99
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 65,
+     "min_lead": 99
+    },
+    "ssg_v0p81_-40c": {
+     "at_zero": 7980,
+     "critical": [
+      "pin",
+      "ssg_v0p81_-40c",
+      741,
+      -750,
+      500,
+      500,
+      0,
+      0,
+      0,
+      "?",
+      240
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 130,
+     "min_lead": 240
+    },
+    "ssg_v0p81_125c": {
+     "at_zero": 7980,
+     "critical": [
+      "fifo",
+      "ssg_v0p81_125c",
+      569,
+      -450,
+      233,
+      233,
+      0,
+      0,
+      0,
+      "?",
+      188
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 110,
+     "min_lead": 188
+    }
+   },
+   "critical": [
+    "fifo",
+    "ffg_v0p99_125c",
+    605,
+    -225,
+    121,
+    121,
+    0,
+    0,
+    0,
+    "?",
+    99
+   ],
+   "example": [
+    [
+     "fifo",
+     "ffg_v0p99_125c",
+     642,
+     0,
+     121,
+     121,
+     1,
+     0,
+     0,
+     "1",
+     256
+    ],
+    [
+     "pin",
+     "ffg_v0p99_125c",
+     5796,
+     0,
+     65,
+     65,
+     1,
+     0,
+     0,
+     "?",
+     257
+    ],
+    65
+   ],
+   "fail_labels": {},
+   "fail_strict": 0,
+   "max_tau": 130,
+   "min_lead": 99,
+   "same_prefix_lead": 191
+  },
+  "intent": {
+   "at_zero": 30000,
+   "conclusive": {
+    "at_zero": 29711,
+    "critical": [
+     "pin",
+     "ssg_v0p81_-40c",
+     6300,
+     0,
+     2000,
+     2000,
+     0,
+     1,
+     605,
+     "D",
+     601
+    ],
+    "fail_labels": {},
+    "fail_strict": 0,
+    "max_tau": 600,
+    "min_lead": 1
+   },
+   "corners": {
+    "ffg_v0p99_-40c": {
+     "at_zero": 7500,
+     "critical": [
+      "pin",
+      "ffg_v0p99_-40c",
+      6157,
+      0,
+      2000,
+      2000,
+      1,
+      0,
+      250,
+      "?",
+      258
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 250,
+     "min_lead": 8
+    },
+    "ffg_v0p99_125c": {
+     "at_zero": 7500,
+     "critical": [
+      "pin",
+      "ffg_v0p99_125c",
+      6157,
+      0,
+      2000,
+      2000,
+      1,
+      0,
+      250,
+      "?",
+      257
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 250,
+     "min_lead": 7
+    },
+    "ssg_v0p81_-40c": {
+     "at_zero": 7500,
+     "critical": [
+      "pin",
+      "ssg_v0p81_-40c",
+      6298,
+      0,
+      2000,
+      2000,
+      0,
+      1,
+      600,
+      "?",
+      601
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 600,
+     "min_lead": 1
+    },
+    "ssg_v0p81_125c": {
+     "at_zero": 7500,
+     "critical": [
+      "pin",
+      "ssg_v0p81_125c",
+      6250,
+      0,
+      2000,
+      2000,
+      0,
+      1,
+      480,
+      "?",
+      488
+     ],
+     "fail_labels": {},
+     "fail_strict": 0,
+     "max_tau": 480,
+     "min_lead": 8
+    }
+   },
+   "critical": [
+    "pin",
+    "ssg_v0p81_-40c",
+    6298,
+    0,
+    2000,
+    2000,
+    0,
+    1,
+    600,
+    "?",
+    601
+   ],
+   "example": [
+    [
+     "pin",
+     "ssg_v0p81_-40c",
+     6298,
+     0,
+     2000,
+     2000,
+     0,
+     1,
+     600,
+     "?",
+     601
+    ],
+    [
+     "pin",
+     "ssg_v0p81_-40c",
+     6300,
+     0,
+     2000,
+     2000,
+     0,
+     1,
+     605,
+     "D",
+     601
+    ],
+    600
+   ],
+   "fail_labels": {},
+   "fail_strict": 0,
+   "max_tau": 600,
+   "min_lead": 1,
+   "same_prefix_lead": 1
+  },
+  "none": {
+   "at_zero": 29948,
+   "conclusive": {
+    "at_zero": 29659,
+    "critical": [
+     "pin",
+     "ffg_v0p99_125c",
+     4657,
+     0,
+     2000,
+     2000,
+     0,
+     0,
+     0,
+     "1",
+     257
+    ],
+    "fail_labels": {
+     "1": 31,
+     "D": 1282
+    },
+    "fail_strict": 1313,
+    "max_tau": 1200,
+    "min_lead": -943
+   },
+   "corners": {
+    "ffg_v0p99_-40c": {
+     "at_zero": 7487,
+     "critical": [
+      "pin",
+      "ffg_v0p99_-40c",
+      4657,
+      0,
+      2000,
+      2000,
+      0,
+      0,
+      0,
+      "1",
+      258
+     ],
+     "fail_labels": {
+      "1": 9,
+      "D": 378
+     },
+     "fail_strict": 387,
+     "max_tau": 1200,
+     "min_lead": -942
+    },
+    "ffg_v0p99_125c": {
+     "at_zero": 7487,
+     "critical": [
+      "pin",
+      "ffg_v0p99_125c",
+      4657,
+      0,
+      2000,
+      2000,
+      0,
+      0,
+      0,
+      "1",
+      257
+     ],
+     "fail_labels": {
+      "1": 9,
+      "D": 378
+     },
+     "fail_strict": 387,
+     "max_tau": 1200,
+     "min_lead": -943
+    },
+    "ssg_v0p81_-40c": {
+     "at_zero": 7487,
+     "critical": [
+      "pin",
+      "ssg_v0p81_-40c",
+      4657,
+      0,
+      2000,
+      2000,
+      0,
+      0,
+      0,
+      "1",
+      601
+     ],
+     "fail_labels": {
+      "1": 4,
+      "D": 240
+     },
+     "fail_strict": 244,
+     "max_tau": 1200,
+     "min_lead": -599
+    },
+    "ssg_v0p81_125c": {
+     "at_zero": 7487,
+     "critical": [
+      "pin",
+      "ssg_v0p81_125c",
+      4657,
+      0,
+      2000,
+      2000,
+      0,
+      0,
+      0,
+      "1",
+      488
+     ],
+     "fail_labels": {
+      "1": 9,
+      "D": 286
+     },
+     "fail_strict": 295,
+     "max_tau": 1200,
+     "min_lead": -712
+    }
+   },
+   "critical": [
+    "pin",
+    "ffg_v0p99_125c",
+    4657,
+    0,
+    2000,
+    2000,
+    0,
+    0,
+    0,
+    "1",
+    257
+   ],
+   "example": [
+    [
+     "pin",
+     "ffg_v0p99_125c",
+     4657,
+     0,
+     2000,
+     2000,
+     0,
+     0,
+     0,
+     "1",
+     257
+    ],
+    [
+     "pin",
+     "ffg_v0p99_125c",
+     6537,
+     0,
+     2000,
+     2000,
+     1,
+     0,
+     1200,
+     "D",
+     257
+    ],
+    1200
+   ],
+   "fail_labels": {
+    "1": 31,
+    "D": 1282
+   },
+   "fail_strict": 1313,
+   "max_tau": 1200,
+   "min_lead": -943,
+   "same_prefix_lead": -943
+  },
+  "pairs": 108153,
+  "unrestricted": [
+   {
+    "lead": 0,
+    "lower": [
+     [
+      "pin",
+      "ffg_v0p99_125c",
+      4657,
+      0,
+      2000,
+      2000,
+      0,
+      0,
+      0,
+      "1",
+      257
+     ],
+     [
+      "pin",
+      "ffg_v0p99_125c",
+      6537,
+      0,
+      2000,
+      2000,
+      1,
+      0,
+      1200,
+      "D",
+      257
+     ]
+    ],
+    "path": [
+     "pin",
+     "ffg_v0p99_125c",
+     4657
+    ],
+    "price": 2
+   },
+   {
+    "lead": 2,
+    "lower": [
+     [
+      "pin",
+      "ssg_v0p81_-40c",
+      2732,
+      0,
+      1000,
+      1000,
+      1,
+      1,
+      0,
+      "1",
+      601
+     ],
+     [
+      "pin",
+      "ssg_v0p81_-40c",
+      6298,
+      0,
+      2000,
+      2000,
+      0,
+      1,
+      600,
+      "?",
+      601
+     ],
+     [
+      "pin",
+      "ssg_v0p81_-40c",
+      6458,
+      0,
+      2000,
+      2000,
+      0,
+      1,
+      1000,
+      "D",
+      601
+     ]
+    ],
+    "path": [
+     "pin",
+     "ssg_v0p81_-40c",
+     2732
+    ],
+    "price": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "ges": {
+  "V": {
+   "I.payload": "word",
+   "J.payload": "word",
+   "O.payload": "word",
+   "x": "word",
+   "y": "word"
+  },
+  "choices": [],
+  "delay_units": {},
+  "domains": {},
+  "ebes": {
+   "bundles": [
+    {
+     "alternatives": [
+      "p0"
+     ],
+     "target": "p2"
+    },
+    {
+     "alternatives": [
+      "p1"
+     ],
+     "target": "p2"
+    },
+    {
+     "alternatives": [
+      "p2"
+     ],
+     "target": "p3"
+    }
+   ],
+   "disabling": [],
+   "events": [
+    {
+     "channel": "I",
+     "id": "p0",
+     "label": "recv",
+     "process": "Project",
+     "tokens": [
+      53,
+      57
+     ]
+    },
+    {
+     "channel": "J",
+     "id": "p1",
+     "label": "recv",
+     "process": "Project",
+     "tokens": [
+      59,
+      63
+     ]
+    },
+    {
+     "id": "p2",
+     "label": "barrier",
+     "process": "Project",
+     "tokens": [
+      52,
+      64
+     ]
+    },
+    {
+     "channel": "O",
+     "id": "p3",
+     "label": "send",
+     "process": "Project",
+     "tokens": [
+      66,
+      70
+     ]
+    }
+   ]
+  },
+  "entry": [
+   "p0",
+   "p1"
+  ],
+  "exit_clauses": [
+   [
+    "p3"
+   ]
+  ],
+  "guards": {
+   "p0": true,
+   "p1": true,
+   "p2": true,
+   "p3": true
+  },
+  "name": "Project",
+  "normalization": {
+   "applied": false,
+   "decomposed_chp": "port in I : word [width=1];\nport in J : word [width=1];\nport out O : word [width=1];\nvar x : word = 0;\nvar y : word = 0;\nprocess Project = *[ (I?(x) * J?(y)) ; O!(x) ]\n\n",
+   "diagnostics": [],
+   "main_process": "Project",
+   "physical_invariants": [],
+   "rules_applied": [],
+   "sub_processes": []
+  },
+  "nu_0": {
+   "I.payload": 0,
+   "J.payload": 0,
+   "O.payload": 0,
+   "x": 0,
+   "y": 0
+  },
+  "ports": {
+   "I": [
+    "in",
+    "word",
+    1
+   ],
+   "J": [
+    "in",
+    "word",
+    1
+   ],
+   "O": [
+    "out",
+    "word",
+    1
+   ]
+  },
+  "processes": [
+   {
+    "activation": "root",
+    "entry": [
+     "p0",
+     "p1"
+    ],
+    "exit_clauses": [
+     [
+      "p3"
+     ]
+    ],
+    "name": "Project",
+    "restart": true
+   }
+  ],
+  "raw_guards": {
+   "p0": "true",
+   "p1": "true",
+   "p2": "true",
+   "p3": "true"
+  },
+  "raw_updates": {
+   "p0": {
+    "x": "I.payload"
+   },
+   "p1": {
+    "y": "J.payload"
+   },
+   "p2": {},
+   "p3": {
+    "O.payload": "x"
+   }
+  },
+  "rounds": 1,
+  "schema": "finite_process_ges_v1",
+  "updates": {
+   "p0": {
+    "x": {
+     "var": "I.payload"
+    }
+   },
+   "p1": {
+    "y": {
+     "var": "J.payload"
+    }
+   },
+   "p2": {},
+   "p3": {
+    "O.payload": {
+     "var": "x"
+    }
+   }
+  }
+ },
+ "matrix": [
+  [
+   1,
+   2,
+   -1,
+   -1
+  ],
+  [
+   -1,
+   3,
+   -1,
+   -1
+  ],
+  [
+   3,
+   -1,
+   -1,
+   -1
+  ],
+  [
+   -1,
+   -1,
+   4,
+   -1
+  ],
+  [
+   -1,
+   -1,
+   -1,
+   0
+  ]
+ ],
+ "selector": 0,
+ "sha256": {
+  "intent.chp": "265bd81e7bcd5886905a85ca275240fc981562d809b44edd21486e751077e777",
+  "roles.json": "ca40e4730a6b6baa13f07965d5155d1d02af33c7db9f5275f505343fcbe97ddb",
+  "source.ges.json": "999454123b853606187be09f4bd5ae8dc50b4da06df2646e10de403ba680d3cd"
+ },
+ "source": "port in I : word [width=1];\nport in J : word [width=1];\nport out O : word [width=1];\nvar x : word = 0;\nvar y : word = 0;\nprocess Project = *[ (I?(x) * J?(y)) ; O!(x) ]\n",
+ "values": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   1,
+   0
+  ],
+  [
+   1,
+   0,
+   1
+  ],
+  [
+   1,
+   1,
+   1
+  ]
+ ]
+}

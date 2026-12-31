@@ -1,0 +1,442 @@
+{
+ "chp": "port in P0 : word [width=8];\nport in P1 : word [width=8];\nport in P2 : word [width=8];\nport in P3 : word [width=8];\nport in P4 : word [width=8];\nport in P5 : word [width=8];\nport in P6 : word [width=8];\nport in P7 : word [width=8];\nport in P8 : word [width=8];\nport out O : word [width=8];\nvar x0 : word = 0;\nvar x1 : word = 0;\nvar x2 : word = 0;\nvar x3 : word = 0;\nvar x4 : word = 0;\nvar x5 : word = 0;\nvar x6 : word = 0;\nvar x7 : word = 0;\nvar x8 : word = 0;\nprocess Gather = *[ (P0?(x0) * P1?(x1) * P2?(x2) * P3?(x3) * P4?(x4) * P5?(x5) * P6?(x6) * P7?(x7) * P8?(x8)) ; O!(x0) ]\n",
+ "frontend": "0c18476514e2af6859a14f5af43658962f80eed1e9367742d5865e9a50c0ecef",
+ "ges": {
+  "V": {
+   "O.payload": "word",
+   "P0.payload": "word",
+   "P1.payload": "word",
+   "P2.payload": "word",
+   "P3.payload": "word",
+   "P4.payload": "word",
+   "P5.payload": "word",
+   "P6.payload": "word",
+   "P7.payload": "word",
+   "P8.payload": "word",
+   "x0": "word",
+   "x1": "word",
+   "x2": "word",
+   "x3": "word",
+   "x4": "word",
+   "x5": "word",
+   "x6": "word",
+   "x7": "word",
+   "x8": "word"
+  },
+  "choices": [],
+  "delay_units": {},
+  "domains": {},
+  "ebes": {
+   "bundles": [
+    {
+     "alternatives": [
+      "p0"
+     ],
+     "target": "p9"
+    },
+    {
+     "alternatives": [
+      "p1"
+     ],
+     "target": "p9"
+    },
+    {
+     "alternatives": [
+      "p2"
+     ],
+     "target": "p9"
+    },
+    {
+     "alternatives": [
+      "p3"
+     ],
+     "target": "p9"
+    },
+    {
+     "alternatives": [
+      "p4"
+     ],
+     "target": "p9"
+    },
+    {
+     "alternatives": [
+      "p5"
+     ],
+     "target": "p9"
+    },
+    {
+     "alternatives": [
+      "p6"
+     ],
+     "target": "p9"
+    },
+    {
+     "alternatives": [
+      "p7"
+     ],
+     "target": "p9"
+    },
+    {
+     "alternatives": [
+      "p8"
+     ],
+     "target": "p9"
+    },
+    {
+     "alternatives": [
+      "p9"
+     ],
+     "target": "p10"
+    }
+   ],
+   "disabling": [],
+   "events": [
+    {
+     "channel": "P0",
+     "id": "p0",
+     "label": "recv",
+     "process": "Gather",
+     "tokens": [
+      179,
+      183
+     ]
+    },
+    {
+     "channel": "P1",
+     "id": "p1",
+     "label": "recv",
+     "process": "Gather",
+     "tokens": [
+      185,
+      189
+     ]
+    },
+    {
+     "channel": "P2",
+     "id": "p2",
+     "label": "recv",
+     "process": "Gather",
+     "tokens": [
+      191,
+      195
+     ]
+    },
+    {
+     "channel": "P3",
+     "id": "p3",
+     "label": "recv",
+     "process": "Gather",
+     "tokens": [
+      197,
+      201
+     ]
+    },
+    {
+     "channel": "P4",
+     "id": "p4",
+     "label": "recv",
+     "process": "Gather",
+     "tokens": [
+      203,
+      207
+     ]
+    },
+    {
+     "channel": "P5",
+     "id": "p5",
+     "label": "recv",
+     "process": "Gather",
+     "tokens": [
+      209,
+      213
+     ]
+    },
+    {
+     "channel": "P6",
+     "id": "p6",
+     "label": "recv",
+     "process": "Gather",
+     "tokens": [
+      215,
+      219
+     ]
+    },
+    {
+     "channel": "P7",
+     "id": "p7",
+     "label": "recv",
+     "process": "Gather",
+     "tokens": [
+      221,
+      225
+     ]
+    },
+    {
+     "channel": "P8",
+     "id": "p8",
+     "label": "recv",
+     "process": "Gather",
+     "tokens": [
+      227,
+      231
+     ]
+    },
+    {
+     "id": "p9",
+     "label": "barrier",
+     "process": "Gather",
+     "tokens": [
+      178,
+      232
+     ]
+    },
+    {
+     "channel": "O",
+     "id": "p10",
+     "label": "send",
+     "process": "Gather",
+     "tokens": [
+      234,
+      238
+     ]
+    }
+   ]
+  },
+  "entry": [
+   "p0",
+   "p1",
+   "p2",
+   "p3",
+   "p4",
+   "p5",
+   "p6",
+   "p7",
+   "p8"
+  ],
+  "exit_clauses": [
+   [
+    "p10"
+   ]
+  ],
+  "guards": {
+   "p0": true,
+   "p1": true,
+   "p10": true,
+   "p2": true,
+   "p3": true,
+   "p4": true,
+   "p5": true,
+   "p6": true,
+   "p7": true,
+   "p8": true,
+   "p9": true
+  },
+  "name": "Gather",
+  "normalization": {
+   "applied": false,
+   "decomposed_chp": "port in P0 : word [width=8];\nport in P1 : word [width=8];\nport in P2 : word [width=8];\nport in P3 : word [width=8];\nport in P4 : word [width=8];\nport in P5 : word [width=8];\nport in P6 : word [width=8];\nport in P7 : word [width=8];\nport in P8 : word [width=8];\nport out O : word [width=8];\nvar x0 : word = 0;\nvar x1 : word = 0;\nvar x2 : word = 0;\nvar x3 : word = 0;\nvar x4 : word = 0;\nvar x5 : word = 0;\nvar x6 : word = 0;\nvar x7 : word = 0;\nvar x8 : word = 0;\nprocess Gather = *[ (P0?(x0) * P1?(x1) * P2?(x2) * P3?(x3) * P4?(x4) * P5?(x5) * P6?(x6) * P7?(x7) * P8?(x8)) ; O!(x0) ]\n",
+   "diagnostics": [],
+   "main_process": "Gather",
+   "physical_invariants": [],
+   "rules_applied": [],
+   "sub_processes": []
+  },
+  "nu_0": {
+   "O.payload": 0,
+   "P0.payload": 0,
+   "P1.payload": 0,
+   "P2.payload": 0,
+   "P3.payload": 0,
+   "P4.payload": 0,
+   "P5.payload": 0,
+   "P6.payload": 0,
+   "P7.payload": 0,
+   "P8.payload": 0,
+   "x0": 0,
+   "x1": 0,
+   "x2": 0,
+   "x3": 0,
+   "x4": 0,
+   "x5": 0,
+   "x6": 0,
+   "x7": 0,
+   "x8": 0
+  },
+  "ports": {
+   "O": [
+    "out",
+    "word",
+    8
+   ],
+   "P0": [
+    "in",
+    "word",
+    8
+   ],
+   "P1": [
+    "in",
+    "word",
+    8
+   ],
+   "P2": [
+    "in",
+    "word",
+    8
+   ],
+   "P3": [
+    "in",
+    "word",
+    8
+   ],
+   "P4": [
+    "in",
+    "word",
+    8
+   ],
+   "P5": [
+    "in",
+    "word",
+    8
+   ],
+   "P6": [
+    "in",
+    "word",
+    8
+   ],
+   "P7": [
+    "in",
+    "word",
+    8
+   ],
+   "P8": [
+    "in",
+    "word",
+    8
+   ]
+  },
+  "processes": [
+   {
+    "activation": "root",
+    "entry": [
+     "p0",
+     "p1",
+     "p2",
+     "p3",
+     "p4",
+     "p5",
+     "p6",
+     "p7",
+     "p8"
+    ],
+    "exit_clauses": [
+     [
+      "p10"
+     ]
+    ],
+    "name": "Gather",
+    "restart": true
+   }
+  ],
+  "raw_guards": {
+   "p0": "true",
+   "p1": "true",
+   "p10": "true",
+   "p2": "true",
+   "p3": "true",
+   "p4": "true",
+   "p5": "true",
+   "p6": "true",
+   "p7": "true",
+   "p8": "true",
+   "p9": "true"
+  },
+  "raw_updates": {
+   "p0": {
+    "x0": "P0.payload"
+   },
+   "p1": {
+    "x1": "P1.payload"
+   },
+   "p10": {
+    "O.payload": "x0"
+   },
+   "p2": {
+    "x2": "P2.payload"
+   },
+   "p3": {
+    "x3": "P3.payload"
+   },
+   "p4": {
+    "x4": "P4.payload"
+   },
+   "p5": {
+    "x5": "P5.payload"
+   },
+   "p6": {
+    "x6": "P6.payload"
+   },
+   "p7": {
+    "x7": "P7.payload"
+   },
+   "p8": {
+    "x8": "P8.payload"
+   },
+   "p9": {}
+  },
+  "rounds": 1,
+  "schema": "finite_process_ges_v1",
+  "updates": {
+   "p0": {
+    "x0": {
+     "var": "P0.payload"
+    }
+   },
+   "p1": {
+    "x1": {
+     "var": "P1.payload"
+    }
+   },
+   "p10": {
+    "O.payload": {
+     "var": "x0"
+    }
+   },
+   "p2": {
+    "x2": {
+     "var": "P2.payload"
+    }
+   },
+   "p3": {
+    "x3": {
+     "var": "P3.payload"
+    }
+   },
+   "p4": {
+    "x4": {
+     "var": "P4.payload"
+    }
+   },
+   "p5": {
+    "x5": {
+     "var": "P5.payload"
+    }
+   },
+   "p6": {
+    "x6": {
+     "var": "P6.payload"
+    }
+   },
+   "p7": {
+    "x7": {
+     "var": "P7.payload"
+    }
+   },
+   "p8": {
+    "x8": {
+     "var": "P8.payload"
+    }
+   },
+   "p9": {}
+  }
+ }
+}

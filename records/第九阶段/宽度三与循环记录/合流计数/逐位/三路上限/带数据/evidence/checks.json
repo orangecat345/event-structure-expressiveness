@@ -1,0 +1,5863 @@
+{
+ "binding": {
+  "cases": [
+   [
+    2,
+    1,
+    false,
+    {
+     "K": 3,
+     "R": 2,
+     "after": 1,
+     "kind": "pair",
+     "pre": 3,
+     "total": 4
+    }
+   ],
+   [
+    2,
+    1,
+    false,
+    {
+     "K": 4,
+     "R": 2,
+     "after": 1,
+     "kind": "private",
+     "pre": 4,
+     "total": 5
+    }
+   ],
+   [
+    2,
+    1,
+    true,
+    {
+     "K": 3,
+     "R": 2,
+     "after": 1,
+     "kind": "pair",
+     "pre": 3,
+     "total": 4
+    }
+   ],
+   [
+    2,
+    1,
+    true,
+    {
+     "K": 4,
+     "R": 2,
+     "after": 1,
+     "kind": "private",
+     "pre": 4,
+     "total": 5
+    }
+   ],
+   [
+    2,
+    2,
+    false,
+    {
+     "K": 3,
+     "R": 2,
+     "after": 2,
+     "kind": "pair",
+     "pre": 5,
+     "total": 7
+    }
+   ],
+   [
+    2,
+    2,
+    false,
+    {
+     "K": 4,
+     "R": 2,
+     "after": 2,
+     "kind": "private",
+     "pre": 6,
+     "total": 8
+    }
+   ],
+   [
+    2,
+    2,
+    true,
+    {
+     "K": 3,
+     "R": 2,
+     "after": 1,
+     "kind": "pair",
+     "pre": 5,
+     "total": 6
+    }
+   ],
+   [
+    2,
+    2,
+    true,
+    {
+     "K": 4,
+     "R": 2,
+     "after": 1,
+     "kind": "private",
+     "pre": 6,
+     "total": 7
+    }
+   ],
+   [
+    2,
+    4,
+    false,
+    {
+     "K": 3,
+     "R": 2,
+     "after": 4,
+     "kind": "pair",
+     "pre": 9,
+     "total": 13
+    }
+   ],
+   [
+    2,
+    4,
+    false,
+    {
+     "K": 4,
+     "R": 2,
+     "after": 4,
+     "kind": "private",
+     "pre": 10,
+     "total": 14
+    }
+   ],
+   [
+    2,
+    4,
+    true,
+    {
+     "K": 3,
+     "R": 2,
+     "after": 1,
+     "kind": "pair",
+     "pre": 9,
+     "total": 10
+    }
+   ],
+   [
+    2,
+    4,
+    true,
+    {
+     "K": 4,
+     "R": 2,
+     "after": 1,
+     "kind": "private",
+     "pre": 10,
+     "total": 11
+    }
+   ],
+   [
+    2,
+    256,
+    false,
+    {
+     "K": 3,
+     "R": 2,
+     "after": 256,
+     "kind": "pair",
+     "pre": 513,
+     "total": 769
+    }
+   ],
+   [
+    2,
+    256,
+    false,
+    {
+     "K": 4,
+     "R": 2,
+     "after": 256,
+     "kind": "private",
+     "pre": 514,
+     "total": 770
+    }
+   ],
+   [
+    2,
+    256,
+    true,
+    {
+     "K": 3,
+     "R": 2,
+     "after": 1,
+     "kind": "pair",
+     "pre": 513,
+     "total": 514
+    }
+   ],
+   [
+    2,
+    256,
+    true,
+    {
+     "K": 4,
+     "R": 2,
+     "after": 1,
+     "kind": "private",
+     "pre": 514,
+     "total": 515
+    }
+   ],
+   [
+    6,
+    1,
+    false,
+    {
+     "K": 25,
+     "R": 20,
+     "after": 1,
+     "kind": "triple",
+     "pre": 25,
+     "total": 26
+    }
+   ],
+   [
+    6,
+    1,
+    false,
+    {
+     "K": 27,
+     "R": 18,
+     "after": 1,
+     "kind": "pair",
+     "pre": 27,
+     "total": 28
+    }
+   ],
+   [
+    6,
+    1,
+    false,
+    {
+     "K": 30,
+     "R": 15,
+     "after": 1,
+     "kind": "private",
+     "pre": 30,
+     "total": 31
+    }
+   ],
+   [
+    6,
+    1,
+    true,
+    {
+     "K": 25,
+     "R": 20,
+     "after": 1,
+     "kind": "triple",
+     "pre": 25,
+     "total": 26
+    }
+   ],
+   [
+    6,
+    1,
+    true,
+    {
+     "K": 27,
+     "R": 18,
+     "after": 1,
+     "kind": "pair",
+     "pre": 27,
+     "total": 28
+    }
+   ],
+   [
+    6,
+    1,
+    true,
+    {
+     "K": 30,
+     "R": 15,
+     "after": 1,
+     "kind": "private",
+     "pre": 30,
+     "total": 31
+    }
+   ],
+   [
+    6,
+    2,
+    false,
+    {
+     "K": 25,
+     "R": 20,
+     "after": 2,
+     "kind": "triple",
+     "pre": 45,
+     "total": 47
+    }
+   ],
+   [
+    6,
+    2,
+    false,
+    {
+     "K": 27,
+     "R": 18,
+     "after": 2,
+     "kind": "pair",
+     "pre": 45,
+     "total": 47
+    }
+   ],
+   [
+    6,
+    2,
+    false,
+    {
+     "K": 30,
+     "R": 15,
+     "after": 2,
+     "kind": "private",
+     "pre": 45,
+     "total": 47
+    }
+   ],
+   [
+    6,
+    2,
+    true,
+    {
+     "K": 25,
+     "R": 20,
+     "after": 1,
+     "kind": "triple",
+     "pre": 45,
+     "total": 46
+    }
+   ],
+   [
+    6,
+    2,
+    true,
+    {
+     "K": 27,
+     "R": 18,
+     "after": 1,
+     "kind": "pair",
+     "pre": 45,
+     "total": 46
+    }
+   ],
+   [
+    6,
+    2,
+    true,
+    {
+     "K": 30,
+     "R": 15,
+     "after": 1,
+     "kind": "private",
+     "pre": 45,
+     "total": 46
+    }
+   ],
+   [
+    6,
+    4,
+    false,
+    {
+     "K": 25,
+     "R": 20,
+     "after": 4,
+     "kind": "triple",
+     "pre": 85,
+     "total": 89
+    }
+   ],
+   [
+    6,
+    4,
+    false,
+    {
+     "K": 27,
+     "R": 18,
+     "after": 4,
+     "kind": "pair",
+     "pre": 81,
+     "total": 85
+    }
+   ],
+   [
+    6,
+    4,
+    false,
+    {
+     "K": 30,
+     "R": 15,
+     "after": 4,
+     "kind": "private",
+     "pre": 75,
+     "total": 79
+    }
+   ],
+   [
+    6,
+    4,
+    true,
+    {
+     "K": 25,
+     "R": 20,
+     "after": 1,
+     "kind": "triple",
+     "pre": 85,
+     "total": 86
+    }
+   ],
+   [
+    6,
+    4,
+    true,
+    {
+     "K": 27,
+     "R": 18,
+     "after": 1,
+     "kind": "pair",
+     "pre": 81,
+     "total": 82
+    }
+   ],
+   [
+    6,
+    4,
+    true,
+    {
+     "K": 30,
+     "R": 15,
+     "after": 1,
+     "kind": "private",
+     "pre": 75,
+     "total": 76
+    }
+   ],
+   [
+    6,
+    256,
+    false,
+    {
+     "K": 25,
+     "R": 20,
+     "after": 256,
+     "kind": "triple",
+     "pre": 5125,
+     "total": 5381
+    }
+   ],
+   [
+    6,
+    256,
+    false,
+    {
+     "K": 27,
+     "R": 18,
+     "after": 256,
+     "kind": "pair",
+     "pre": 4617,
+     "total": 4873
+    }
+   ],
+   [
+    6,
+    256,
+    false,
+    {
+     "K": 30,
+     "R": 15,
+     "after": 256,
+     "kind": "private",
+     "pre": 3855,
+     "total": 4111
+    }
+   ],
+   [
+    6,
+    256,
+    true,
+    {
+     "K": 25,
+     "R": 20,
+     "after": 1,
+     "kind": "triple",
+     "pre": 5125,
+     "total": 5126
+    }
+   ],
+   [
+    6,
+    256,
+    true,
+    {
+     "K": 27,
+     "R": 18,
+     "after": 1,
+     "kind": "pair",
+     "pre": 4617,
+     "total": 4618
+    }
+   ],
+   [
+    6,
+    256,
+    true,
+    {
+     "K": 30,
+     "R": 15,
+     "after": 1,
+     "kind": "private",
+     "pre": 3855,
+     "total": 3856
+    }
+   ],
+   [
+    9,
+    1,
+    false,
+    {
+     "K": 125,
+     "R": 100,
+     "after": 1,
+     "kind": "triple",
+     "pre": 125,
+     "total": 126
+    }
+   ],
+   [
+    9,
+    1,
+    false,
+    {
+     "K": 135,
+     "R": 90,
+     "after": 1,
+     "kind": "pair",
+     "pre": 135,
+     "total": 136
+    }
+   ],
+   [
+    9,
+    1,
+    false,
+    {
+     "K": 150,
+     "R": 75,
+     "after": 1,
+     "kind": "private",
+     "pre": 150,
+     "total": 151
+    }
+   ],
+   [
+    9,
+    1,
+    true,
+    {
+     "K": 125,
+     "R": 100,
+     "after": 1,
+     "kind": "triple",
+     "pre": 125,
+     "total": 126
+    }
+   ],
+   [
+    9,
+    1,
+    true,
+    {
+     "K": 135,
+     "R": 90,
+     "after": 1,
+     "kind": "pair",
+     "pre": 135,
+     "total": 136
+    }
+   ],
+   [
+    9,
+    1,
+    true,
+    {
+     "K": 150,
+     "R": 75,
+     "after": 1,
+     "kind": "private",
+     "pre": 150,
+     "total": 151
+    }
+   ],
+   [
+    9,
+    2,
+    false,
+    {
+     "K": 125,
+     "R": 100,
+     "after": 2,
+     "kind": "triple",
+     "pre": 225,
+     "total": 227
+    }
+   ],
+   [
+    9,
+    2,
+    false,
+    {
+     "K": 135,
+     "R": 90,
+     "after": 2,
+     "kind": "pair",
+     "pre": 225,
+     "total": 227
+    }
+   ],
+   [
+    9,
+    2,
+    false,
+    {
+     "K": 150,
+     "R": 75,
+     "after": 2,
+     "kind": "private",
+     "pre": 225,
+     "total": 227
+    }
+   ],
+   [
+    9,
+    2,
+    true,
+    {
+     "K": 125,
+     "R": 100,
+     "after": 1,
+     "kind": "triple",
+     "pre": 225,
+     "total": 226
+    }
+   ],
+   [
+    9,
+    2,
+    true,
+    {
+     "K": 135,
+     "R": 90,
+     "after": 1,
+     "kind": "pair",
+     "pre": 225,
+     "total": 226
+    }
+   ],
+   [
+    9,
+    2,
+    true,
+    {
+     "K": 150,
+     "R": 75,
+     "after": 1,
+     "kind": "private",
+     "pre": 225,
+     "total": 226
+    }
+   ],
+   [
+    9,
+    4,
+    false,
+    {
+     "K": 125,
+     "R": 100,
+     "after": 4,
+     "kind": "triple",
+     "pre": 425,
+     "total": 429
+    }
+   ],
+   [
+    9,
+    4,
+    false,
+    {
+     "K": 135,
+     "R": 90,
+     "after": 4,
+     "kind": "pair",
+     "pre": 405,
+     "total": 409
+    }
+   ],
+   [
+    9,
+    4,
+    false,
+    {
+     "K": 150,
+     "R": 75,
+     "after": 4,
+     "kind": "private",
+     "pre": 375,
+     "total": 379
+    }
+   ],
+   [
+    9,
+    4,
+    true,
+    {
+     "K": 125,
+     "R": 100,
+     "after": 1,
+     "kind": "triple",
+     "pre": 425,
+     "total": 426
+    }
+   ],
+   [
+    9,
+    4,
+    true,
+    {
+     "K": 135,
+     "R": 90,
+     "after": 1,
+     "kind": "pair",
+     "pre": 405,
+     "total": 406
+    }
+   ],
+   [
+    9,
+    4,
+    true,
+    {
+     "K": 150,
+     "R": 75,
+     "after": 1,
+     "kind": "private",
+     "pre": 375,
+     "total": 376
+    }
+   ],
+   [
+    9,
+    256,
+    false,
+    {
+     "K": 125,
+     "R": 100,
+     "after": 256,
+     "kind": "triple",
+     "pre": 25625,
+     "total": 25881
+    }
+   ],
+   [
+    9,
+    256,
+    false,
+    {
+     "K": 135,
+     "R": 90,
+     "after": 256,
+     "kind": "pair",
+     "pre": 23085,
+     "total": 23341
+    }
+   ],
+   [
+    9,
+    256,
+    false,
+    {
+     "K": 150,
+     "R": 75,
+     "after": 256,
+     "kind": "private",
+     "pre": 19275,
+     "total": 19531
+    }
+   ],
+   [
+    9,
+    256,
+    true,
+    {
+     "K": 125,
+     "R": 100,
+     "after": 1,
+     "kind": "triple",
+     "pre": 25625,
+     "total": 25626
+    }
+   ],
+   [
+    9,
+    256,
+    true,
+    {
+     "K": 135,
+     "R": 90,
+     "after": 1,
+     "kind": "pair",
+     "pre": 23085,
+     "total": 23086
+    }
+   ],
+   [
+    9,
+    256,
+    true,
+    {
+     "K": 150,
+     "R": 75,
+     "after": 1,
+     "kind": "private",
+     "pre": 19275,
+     "total": 19276
+    }
+   ]
+  ],
+  "controls": {
+   "rejected": [
+    "choice",
+    "guard",
+    "causality",
+    "local read",
+    "result"
+   ],
+   "relocated": [
+    [
+     "reset",
+     "000000",
+     0,
+     false,
+     false
+    ],
+    [
+     "P4",
+     "100000",
+     3,
+     false,
+     false
+    ],
+    [
+     "P0",
+     "111000",
+     3,
+     false,
+     false
+    ],
+    [
+     "P3",
+     "111111",
+     3,
+     false,
+     false
+    ],
+    [
+     "P2",
+     "111011",
+     3,
+     false,
+     false
+    ],
+    [
+     "P5",
+     "111001",
+     3,
+     false,
+     false
+    ],
+    [
+     "P1",
+     "101001",
+     3,
+     true,
+     false
+    ],
+    [
+     "F",
+     "101001",
+     0,
+     false,
+     true
+    ],
+    [
+     "B",
+     "000000",
+     0,
+     false,
+     false
+    ]
+   ]
+  },
+  "inputs": [
+   {
+    "binary_valuations": 4,
+    "cuts": 6,
+    "edges": 6,
+    "roles": {
+     "barrier": "p2",
+     "bits": 1,
+     "inputs": [
+      "I",
+      "J"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p3",
+     "starts": [
+      "p0",
+      "p1"
+     ]
+    },
+    "selected_words": 2
+   },
+   {
+    "binary_valuations": 4,
+    "cuts": 6,
+    "edges": 6,
+    "roles": {
+     "barrier": "p2",
+     "bits": 2,
+     "inputs": [
+      "I",
+      "J"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p3",
+     "starts": [
+      "p0",
+      "p1"
+     ]
+    },
+    "selected_words": 4
+   },
+   {
+    "binary_valuations": 4,
+    "cuts": 6,
+    "edges": 6,
+    "roles": {
+     "barrier": "p2",
+     "bits": 8,
+     "inputs": [
+      "I",
+      "J"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p3",
+     "starts": [
+      "p0",
+      "p1"
+     ]
+    },
+    "selected_words": 256
+   },
+   {
+    "binary_valuations": 8,
+    "cuts": 10,
+    "edges": 14,
+    "roles": {
+     "barrier": "p3",
+     "bits": 1,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p4",
+     "starts": [
+      "p0",
+      "p1",
+      "p2"
+     ]
+    },
+    "selected_words": 2
+   },
+   {
+    "binary_valuations": 8,
+    "cuts": 10,
+    "edges": 14,
+    "roles": {
+     "barrier": "p3",
+     "bits": 2,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p4",
+     "starts": [
+      "p0",
+      "p1",
+      "p2"
+     ]
+    },
+    "selected_words": 4
+   },
+   {
+    "binary_valuations": 8,
+    "cuts": 10,
+    "edges": 14,
+    "roles": {
+     "barrier": "p3",
+     "bits": 8,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p4",
+     "starts": [
+      "p0",
+      "p1",
+      "p2"
+     ]
+    },
+    "selected_words": 256
+   },
+   {
+    "binary_valuations": 16,
+    "cuts": 18,
+    "edges": 34,
+    "roles": {
+     "barrier": "p4",
+     "bits": 1,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p5",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3"
+     ]
+    },
+    "selected_words": 2
+   },
+   {
+    "binary_valuations": 16,
+    "cuts": 18,
+    "edges": 34,
+    "roles": {
+     "barrier": "p4",
+     "bits": 2,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p5",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3"
+     ]
+    },
+    "selected_words": 4
+   },
+   {
+    "binary_valuations": 16,
+    "cuts": 18,
+    "edges": 34,
+    "roles": {
+     "barrier": "p4",
+     "bits": 8,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p5",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3"
+     ]
+    },
+    "selected_words": 256
+   },
+   {
+    "binary_valuations": 32,
+    "cuts": 34,
+    "edges": 82,
+    "roles": {
+     "barrier": "p5",
+     "bits": 1,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p6",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    "selected_words": 2
+   },
+   {
+    "binary_valuations": 32,
+    "cuts": 34,
+    "edges": 82,
+    "roles": {
+     "barrier": "p5",
+     "bits": 2,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p6",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    "selected_words": 4
+   },
+   {
+    "binary_valuations": 32,
+    "cuts": 34,
+    "edges": 82,
+    "roles": {
+     "barrier": "p5",
+     "bits": 8,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p6",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4"
+     ]
+    },
+    "selected_words": 256
+   },
+   {
+    "binary_valuations": 64,
+    "cuts": 66,
+    "edges": 194,
+    "roles": {
+     "barrier": "p6",
+     "bits": 1,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p7",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+     ]
+    },
+    "selected_words": 2
+   },
+   {
+    "binary_valuations": 64,
+    "cuts": 66,
+    "edges": 194,
+    "roles": {
+     "barrier": "p6",
+     "bits": 2,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p7",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+     ]
+    },
+    "selected_words": 4
+   },
+   {
+    "binary_valuations": 64,
+    "cuts": 66,
+    "edges": 194,
+    "roles": {
+     "barrier": "p6",
+     "bits": 8,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p7",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+     ]
+    },
+    "selected_words": 256
+   },
+   {
+    "binary_valuations": 128,
+    "cuts": 130,
+    "edges": 450,
+    "roles": {
+     "barrier": "p7",
+     "bits": 1,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p8",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6"
+     ]
+    },
+    "selected_words": 2
+   },
+   {
+    "binary_valuations": 128,
+    "cuts": 130,
+    "edges": 450,
+    "roles": {
+     "barrier": "p7",
+     "bits": 2,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p8",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6"
+     ]
+    },
+    "selected_words": 4
+   },
+   {
+    "binary_valuations": 128,
+    "cuts": 130,
+    "edges": 450,
+    "roles": {
+     "barrier": "p7",
+     "bits": 8,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p8",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6"
+     ]
+    },
+    "selected_words": 256
+   },
+   {
+    "binary_valuations": 256,
+    "cuts": 258,
+    "edges": 1026,
+    "roles": {
+     "barrier": "p8",
+     "bits": 1,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p9",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7"
+     ]
+    },
+    "selected_words": 2
+   },
+   {
+    "binary_valuations": 256,
+    "cuts": 258,
+    "edges": 1026,
+    "roles": {
+     "barrier": "p8",
+     "bits": 2,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p9",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7"
+     ]
+    },
+    "selected_words": 4
+   },
+   {
+    "binary_valuations": 256,
+    "cuts": 258,
+    "edges": 1026,
+    "roles": {
+     "barrier": "p8",
+     "bits": 8,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p9",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7"
+     ]
+    },
+    "selected_words": 256
+   },
+   {
+    "binary_valuations": 512,
+    "cuts": 514,
+    "edges": 2306,
+    "roles": {
+     "barrier": "p9",
+     "bits": 1,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p10",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8"
+     ]
+    },
+    "selected_words": 2
+   },
+   {
+    "binary_valuations": 512,
+    "cuts": 514,
+    "edges": 2306,
+    "roles": {
+     "barrier": "p9",
+     "bits": 2,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p10",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8"
+     ]
+    },
+    "selected_words": 4
+   },
+   {
+    "binary_valuations": 512,
+    "cuts": 514,
+    "edges": 2306,
+    "roles": {
+     "barrier": "p9",
+     "bits": 8,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p10",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8"
+     ]
+    },
+    "selected_words": 256
+   },
+   {
+    "binary_valuations": 1024,
+    "cuts": 1026,
+    "edges": 5122,
+    "roles": {
+     "barrier": "p10",
+     "bits": 1,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p11",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9"
+     ]
+    },
+    "selected_words": 2
+   },
+   {
+    "binary_valuations": 1024,
+    "cuts": 1026,
+    "edges": 5122,
+    "roles": {
+     "barrier": "p10",
+     "bits": 2,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p11",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9"
+     ]
+    },
+    "selected_words": 4
+   },
+   {
+    "binary_valuations": 1024,
+    "cuts": 1026,
+    "edges": 5122,
+    "roles": {
+     "barrier": "p10",
+     "bits": 8,
+     "inputs": [
+      "P0",
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p11",
+     "starts": [
+      "p0",
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9"
+     ]
+    },
+    "selected_words": 256
+   },
+   {
+    "binary_valuations": 2048,
+    "cuts": 2050,
+    "edges": 11266,
+    "roles": {
+     "barrier": "p11",
+     "bits": 1,
+     "inputs": [
+      "P0",
+      "P1",
+      "P10",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p12",
+     "starts": [
+      "p0",
+      "p1",
+      "p10",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9"
+     ]
+    },
+    "selected_words": 2
+   },
+   {
+    "binary_valuations": 2048,
+    "cuts": 2050,
+    "edges": 11266,
+    "roles": {
+     "barrier": "p11",
+     "bits": 2,
+     "inputs": [
+      "P0",
+      "P1",
+      "P10",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p12",
+     "starts": [
+      "p0",
+      "p1",
+      "p10",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9"
+     ]
+    },
+    "selected_words": 4
+   },
+   {
+    "binary_valuations": 2048,
+    "cuts": 2050,
+    "edges": 11266,
+    "roles": {
+     "barrier": "p11",
+     "bits": 8,
+     "inputs": [
+      "P0",
+      "P1",
+      "P10",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9"
+     ],
+     "out": "O",
+     "selected": 0,
+     "send": "p12",
+     "starts": [
+      "p0",
+      "p1",
+      "p10",
+      "p2",
+      "p3",
+      "p4",
+      "p5",
+      "p6",
+      "p7",
+      "p8",
+      "p9"
+     ]
+    },
+    "selected_words": 256
+   }
+  ]
+ },
+ "links": {
+  "cases": [
+   [
+    1,
+    6,
+    6,
+    6,
+    0
+   ],
+   [
+    2,
+    52,
+    23,
+    15,
+    0
+   ],
+   [
+    3,
+    464,
+    26,
+    5,
+    1
+   ]
+  ],
+  "four": [
+   [
+    "22 AD,AE,BD,BE",
+    "1"
+   ],
+   [
+    "23 AD,BD,DE,DF",
+    "1"
+   ]
+  ],
+  "joint": [
+   [
+    "3 AB,AC,BC",
+    "1"
+   ]
+  ],
+  "remaining": [
+   "22 AD,AE,BD",
+   "23 AD,AE,AF",
+   "23 AD,BD,DE",
+   "23 AD,DE,DF",
+   "3 AB,AC,BC"
+  ]
+ },
+ "more": [
+  {
+   "frontier": [
+    [
+     225,
+     150
+    ],
+    [
+     250,
+     125
+    ]
+   ],
+   "histogram": [
+    [
+     225,
+     150,
+     1
+    ],
+    [
+     240,
+     150,
+     2
+    ],
+    [
+     243,
+     162,
+     1
+    ],
+    [
+     250,
+     125,
+     2
+    ],
+    [
+     250,
+     150,
+     1
+    ],
+    [
+     250,
+     200,
+     5
+    ]
+   ],
+   "n": 10,
+   "stats": {
+    "labelled": 77150110,
+    "nodes": 4942,
+    "orbits": 877,
+    "tried": 404
+   },
+   "witnesses": [
+    [
+     [
+      225,
+      150
+     ],
+     [
+      6,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        40
+       ],
+       [
+        "x",
+        192
+       ],
+       [
+        "x",
+        768
+       ],
+       [
+        "o",
+        192
+       ],
+       [
+        "o",
+        768
+       ],
+       [
+        "o",
+        7
+       ],
+       [
+        "o",
+        56
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      250,
+      125
+     ],
+     [
+      8,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        40
+       ],
+       [
+        "x",
+        192
+       ],
+       [
+        "x",
+        832
+       ],
+       [
+        "o",
+        768
+       ],
+       [
+        "o",
+        7
+       ],
+       [
+        "o",
+        56
+       ],
+       [
+        "o",
+        448
+       ],
+       [
+        "o",
+        704
+       ]
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "frontier": [
+    [
+     375,
+     250
+    ],
+    [
+     450,
+     225
+    ]
+   ],
+   "histogram": [
+    [
+     375,
+     250,
+     1
+    ],
+    [
+     400,
+     250,
+     2
+    ],
+    [
+     405,
+     270,
+     1
+    ],
+    [
+     420,
+     250,
+     1
+    ],
+    [
+     420,
+     280,
+     1
+    ],
+    [
+     425,
+     250,
+     4
+    ],
+    [
+     432,
+     270,
+     2
+    ],
+    [
+     436,
+     250,
+     1
+    ],
+    [
+     448,
+     280,
+     2
+    ],
+    [
+     450,
+     225,
+     3
+    ],
+    [
+     450,
+     250,
+     1
+    ],
+    [
+     450,
+     270,
+     1
+    ],
+    [
+     450,
+     280,
+     4
+    ],
+    [
+     450,
+     300,
+     16
+    ]
+   ],
+   "n": 11,
+   "stats": {
+    "labelled": 1890280593,
+    "nodes": 22740,
+    "orbits": 1938,
+    "tried": 989
+   },
+   "witnesses": [
+    [
+     [
+      375,
+      250
+     ],
+     [
+      9,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        40
+       ],
+       [
+        "x",
+        192
+       ],
+       [
+        "x",
+        320
+       ],
+       [
+        "x",
+        1536
+       ],
+       [
+        "o",
+        1536
+       ],
+       [
+        "o",
+        7
+       ],
+       [
+        "o",
+        56
+       ],
+       [
+        "o",
+        448
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      450,
+      225
+     ],
+     [
+      9,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        96
+       ],
+       [
+        "x",
+        384
+       ],
+       [
+        "x",
+        1544
+       ],
+       [
+        "o",
+        96
+       ],
+       [
+        "o",
+        384
+       ],
+       [
+        "o",
+        1536
+       ],
+       [
+        "o",
+        7
+       ],
+       [
+        "o",
+        536
+       ],
+       [
+        "o",
+        1048
+       ]
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "numbers": {
+  "forbidden": [
+   [
+    3,
+    [
+     6
+    ]
+   ],
+   [
+    4,
+    [
+     10
+    ]
+   ],
+   [
+    5,
+    [
+     18,
+     18,
+     19
+    ],
+    [
+     12,
+     13,
+     14,
+     13
+    ],
+    12
+   ],
+   [
+    6,
+    [
+     30,
+     30,
+     30
+    ],
+    [
+     22,
+     21,
+     21,
+     21
+    ],
+    20
+   ],
+   [
+    7,
+    [
+     50,
+     54,
+     50
+    ],
+    [
+     36,
+     35,
+     38,
+     35
+    ],
+    35
+   ],
+   [
+    8,
+    [
+     90,
+     90,
+     90
+    ],
+    [
+     60,
+     63,
+     62,
+     62
+    ],
+    60
+   ],
+   [
+    9,
+    [
+     150,
+     150,
+     150
+    ],
+    [
+     108,
+     105,
+     105,
+     105
+    ],
+    100
+   ],
+   [
+    10,
+    [
+     250,
+     270,
+     250
+    ],
+    [
+     180,
+     175,
+     181,
+     175
+    ],
+    175
+   ],
+   [
+    11,
+    [
+     450,
+     450,
+     450
+    ],
+    [
+     300,
+     315,
+     310,
+     310
+    ],
+    300
+   ],
+   [
+    12,
+    [
+     750,
+     750,
+     750
+    ],
+    [
+     540,
+     525,
+     525,
+     525
+    ],
+    500
+   ],
+   [
+    13,
+    [
+     1250,
+     1350,
+     1250
+    ],
+    [
+     900,
+     875,
+     905,
+     875
+    ],
+    875
+   ],
+   [
+    14,
+    [
+     2250,
+     2250,
+     2250
+    ],
+    [
+     1500,
+     1575,
+     1550,
+     1550
+    ],
+    1500
+   ]
+  ],
+  "formula": [
+   [
+    1,
+    {
+     "private": [
+      2,
+      1
+     ]
+    },
+    [
+     2,
+     3,
+     4,
+     5,
+     257
+    ]
+   ],
+   [
+    2,
+    {
+     "pair": [
+      3,
+      2
+     ],
+     "private": [
+      4,
+      2
+     ]
+    },
+    [
+     3,
+     5,
+     7,
+     9,
+     513
+    ]
+   ],
+   [
+    3,
+    {
+     "pair": [
+      6,
+      4
+     ],
+     "private": [
+      6,
+      3
+     ],
+     "triple": [
+      5,
+      4
+     ]
+    },
+    [
+     5,
+     9,
+     12,
+     15,
+     771
+    ]
+   ],
+   [
+    4,
+    {
+     "pair": [
+      9,
+      6
+     ],
+     "private": [
+      10,
+      5
+     ],
+     "triple": [
+      10,
+      8
+     ]
+    },
+    [
+     9,
+     15,
+     20,
+     25,
+     1285
+    ]
+   ],
+   [
+    5,
+    {
+     "pair": [
+      15,
+      10
+     ],
+     "private": [
+      18,
+      9
+     ],
+     "triple": [
+      15,
+      12
+     ]
+    },
+    [
+     15,
+     25,
+     35,
+     45,
+     2313
+    ]
+   ],
+   [
+    6,
+    {
+     "pair": [
+      27,
+      18
+     ],
+     "private": [
+      30,
+      15
+     ],
+     "triple": [
+      25,
+      20
+     ]
+    },
+    [
+     25,
+     45,
+     60,
+     75,
+     3855
+    ]
+   ],
+   [
+    7,
+    {
+     "pair": [
+      45,
+      30
+     ],
+     "private": [
+      50,
+      25
+     ],
+     "triple": [
+      45,
+      36
+     ]
+    },
+    [
+     45,
+     75,
+     100,
+     125,
+     6425
+    ]
+   ],
+   [
+    8,
+    {
+     "pair": [
+      75,
+      50
+     ],
+     "private": [
+      90,
+      45
+     ],
+     "triple": [
+      75,
+      60
+     ]
+    },
+    [
+     75,
+     125,
+     175,
+     225,
+     11565
+    ]
+   ],
+   [
+    9,
+    {
+     "pair": [
+      135,
+      90
+     ],
+     "private": [
+      150,
+      75
+     ],
+     "triple": [
+      125,
+      100
+     ]
+    },
+    [
+     125,
+     225,
+     300,
+     375,
+     19275
+    ]
+   ],
+   [
+    10,
+    {
+     "pair": [
+      225,
+      150
+     ],
+     "private": [
+      250,
+      125
+     ],
+     "triple": [
+      225,
+      180
+     ]
+    },
+    [
+     225,
+     375,
+     500,
+     625,
+     32125
+    ]
+   ],
+   [
+    11,
+    {
+     "pair": [
+      375,
+      250
+     ],
+     "private": [
+      450,
+      225
+     ],
+     "triple": [
+      375,
+      300
+     ]
+    },
+    [
+     375,
+     625,
+     875,
+     1125,
+     57825
+    ]
+   ],
+   [
+    12,
+    {
+     "pair": [
+      675,
+      450
+     ],
+     "private": [
+      750,
+      375
+     ],
+     "triple": [
+      625,
+      500
+     ]
+    },
+    [
+     625,
+     1125,
+     1500,
+     1875,
+     96375
+    ]
+   ]
+  ],
+  "tall": [
+   [
+    4,
+    [
+     16
+    ]
+   ],
+   [
+    5,
+    [
+     27,
+     27
+    ]
+   ],
+   [
+    6,
+    [
+     45,
+     45,
+     46
+    ]
+   ],
+   [
+    7,
+    [
+     79,
+     81,
+     80
+    ]
+   ],
+   [
+    8,
+    [
+     135,
+     135,
+     138
+    ],
+    130,
+    19,
+    [
+     133,
+     45,
+     30,
+     20
+    ]
+   ],
+   [
+    9,
+    [
+     225,
+     225,
+     230
+    ],
+    220,
+    32
+   ],
+   [
+    10,
+    [
+     395,
+     405,
+     400
+    ],
+    385,
+    55
+   ],
+   [
+    11,
+    [
+     675,
+     675,
+     690
+    ],
+    650,
+    95,
+    [
+     655,
+     225,
+     150,
+     100
+    ]
+   ],
+   [
+    12,
+    [
+     1125,
+     1125,
+     1150
+    ],
+    1100,
+    160
+   ],
+   [
+    13,
+    [
+     1975,
+     2025,
+     2000
+    ],
+    1925,
+    275
+   ],
+   [
+    14,
+    [
+     3375,
+     3375,
+     3450
+    ],
+    3250,
+    475,
+    [
+     3275,
+     1125,
+     750,
+     500
+    ]
+   ],
+   [
+    15,
+    [
+     5625,
+     5625,
+     5750
+    ],
+    5500,
+    800
+   ],
+   [
+    16,
+    [
+     9875,
+     10125,
+     10000
+    ],
+    9625,
+    1375
+   ]
+  ]
+ },
+ "price": [
+  [
+   "Charge.unbill",
+   []
+  ],
+  [
+   "Charge.rebill",
+   []
+  ],
+  [
+   "Charge.pattern",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "Charge.split",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "Charge.private_fee",
+   [
+    "propext",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "Charge.huge_fee",
+   [
+    "propext",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "Charge.middle_fee",
+   [
+    "propext",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "Charge.double_fee",
+   []
+  ],
+  [
+   "Charge.envelope",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "slices": [
+  [
+   "GuardedPrice.partialCharge",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "GuardedPrice.first",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "GuardedPrice.second",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "GuardedPrice.shared",
+   [
+    "propext",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "GuardedPrice.endcases",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "GuardedPrice.sharp",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ],
+  [
+   "GuardedPrice.joined",
+   [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ]
+  ]
+ ],
+ "small": [
+  {
+   "frontier": [
+    [
+     2,
+     1
+    ]
+   ],
+   "histogram": [
+    [
+     2,
+     1,
+     1
+    ]
+   ],
+   "n": 1,
+   "stats": {
+    "labelled": 2,
+    "nodes": 1,
+    "orbits": 2,
+    "tried": 1
+   },
+   "witnesses": [
+    [
+     [
+      2,
+      1
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        1
+       ]
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "frontier": [
+    [
+     3,
+     2
+    ]
+   ],
+   "histogram": [
+    [
+     3,
+     2,
+     1
+    ]
+   ],
+   "n": 2,
+   "stats": {
+    "labelled": 5,
+    "nodes": 2,
+    "orbits": 4,
+    "tried": 1
+   },
+   "witnesses": [
+    [
+     [
+      3,
+      2
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "o",
+        3
+       ]
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "frontier": [
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "histogram": [
+    [
+     5,
+     4,
+     1
+    ],
+    [
+     6,
+     3,
+     2
+    ],
+    [
+     6,
+     4,
+     3
+    ]
+   ],
+   "n": 3,
+   "stats": {
+    "labelled": 16,
+    "nodes": 11,
+    "orbits": 8,
+    "tried": 3
+   },
+   "witnesses": [
+    [
+     [
+      5,
+      4
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "o",
+        7
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      6,
+      3
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        7
+       ],
+       [
+        "o",
+        3
+       ],
+       [
+        "o",
+        5
+       ],
+       [
+        "o",
+        6
+       ]
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "frontier": [
+    [
+     9,
+     6
+    ],
+    [
+     10,
+     5
+    ]
+   ],
+   "histogram": [
+    [
+     9,
+     6,
+     1
+    ],
+    [
+     10,
+     5,
+     2
+    ],
+    [
+     10,
+     6,
+     1
+    ],
+    [
+     10,
+     8,
+     4
+    ]
+   ],
+   "n": 4,
+   "stats": {
+    "labelled": 66,
+    "nodes": 21,
+    "orbits": 15,
+    "tried": 6
+   },
+   "witnesses": [
+    [
+     [
+      9,
+      6
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        12
+       ],
+       [
+        "o",
+        3
+       ],
+       [
+        "o",
+        12
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      10,
+      5
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        12
+       ],
+       [
+        "x",
+        7
+       ],
+       [
+        "o",
+        3
+       ],
+       [
+        "o",
+        13
+       ],
+       [
+        "o",
+        14
+       ]
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "frontier": [
+    [
+     15,
+     10
+    ],
+    [
+     18,
+     9
+    ]
+   ],
+   "histogram": [
+    [
+     15,
+     10,
+     1
+    ],
+    [
+     16,
+     10,
+     2
+    ],
+    [
+     17,
+     10,
+     4
+    ],
+    [
+     18,
+     9,
+     2
+    ],
+    [
+     18,
+     10,
+     1
+    ],
+    [
+     18,
+     12,
+     4
+    ]
+   ],
+   "n": 5,
+   "stats": {
+    "labelled": 353,
+    "nodes": 53,
+    "orbits": 28,
+    "tried": 12
+   },
+   "witnesses": [
+    [
+     [
+      15,
+      10
+     ],
+     [
+      3,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "o",
+        24
+       ],
+       [
+        "o",
+        7
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      18,
+      9
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        7
+       ],
+       [
+        "o",
+        3
+       ],
+       [
+        "o",
+        5
+       ],
+       [
+        "o",
+        6
+       ],
+       [
+        "o",
+        24
+       ]
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "frontier": [
+    [
+     25,
+     20
+    ],
+    [
+     27,
+     18
+    ],
+    [
+     30,
+     15
+    ]
+   ],
+   "histogram": [
+    [
+     25,
+     20,
+     1
+    ],
+    [
+     27,
+     18,
+     1
+    ],
+    [
+     28,
+     20,
+     1
+    ],
+    [
+     30,
+     15,
+     3
+    ],
+    [
+     30,
+     18,
+     1
+    ],
+    [
+     30,
+     20,
+     11
+    ]
+   ],
+   "n": 6,
+   "stats": {
+    "labelled": 2462,
+    "nodes": 138,
+    "orbits": 54,
+    "tried": 20
+   },
+   "witnesses": [
+    [
+     [
+      25,
+      20
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        40
+       ],
+       [
+        "o",
+        7
+       ],
+       [
+        "o",
+        56
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      27,
+      18
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        12
+       ],
+       [
+        "x",
+        48
+       ],
+       [
+        "o",
+        3
+       ],
+       [
+        "o",
+        12
+       ],
+       [
+        "o",
+        48
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      30,
+      15
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        12
+       ],
+       [
+        "x",
+        48
+       ],
+       [
+        "x",
+        19
+       ],
+       [
+        "o",
+        3
+       ],
+       [
+        "o",
+        12
+       ],
+       [
+        "o",
+        49
+       ],
+       [
+        "o",
+        50
+       ]
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "frontier": [
+    [
+     45,
+     30
+    ],
+    [
+     50,
+     25
+    ]
+   ],
+   "histogram": [
+    [
+     45,
+     30,
+     1
+    ],
+    [
+     48,
+     30,
+     2
+    ],
+    [
+     50,
+     25,
+     2
+    ],
+    [
+     50,
+     30,
+     1
+    ],
+    [
+     50,
+     40,
+     5
+    ]
+   ],
+   "n": 7,
+   "stats": {
+    "labelled": 22286,
+    "nodes": 316,
+    "orbits": 104,
+    "tried": 43
+   },
+   "witnesses": [
+    [
+     [
+      45,
+      30
+     ],
+     [
+      3,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        96
+       ],
+       [
+        "o",
+        24
+       ],
+       [
+        "o",
+        96
+       ],
+       [
+        "o",
+        7
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      50,
+      25
+     ],
+     [
+      5,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        104
+       ],
+       [
+        "o",
+        96
+       ],
+       [
+        "o",
+        7
+       ],
+       [
+        "o",
+        56
+       ],
+       [
+        "o",
+        88
+       ]
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "frontier": [
+    [
+     75,
+     50
+    ],
+    [
+     90,
+     45
+    ]
+   ],
+   "histogram": [
+    [
+     75,
+     50,
+     1
+    ],
+    [
+     80,
+     50,
+     2
+    ],
+    [
+     81,
+     54,
+     1
+    ],
+    [
+     84,
+     50,
+     1
+    ],
+    [
+     84,
+     56,
+     1
+    ],
+    [
+     85,
+     50,
+     4
+    ],
+    [
+     90,
+     45,
+     3
+    ],
+    [
+     90,
+     50,
+     1
+    ],
+    [
+     90,
+     54,
+     1
+    ],
+    [
+     90,
+     56,
+     4
+    ],
+    [
+     90,
+     60,
+     12
+    ]
+   ],
+   "n": 8,
+   "stats": {
+    "labelled": 261447,
+    "nodes": 780,
+    "orbits": 204,
+    "tried": 92
+   },
+   "witnesses": [
+    [
+     [
+      75,
+      50
+     ],
+     [
+      6,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        40
+       ],
+       [
+        "x",
+        192
+       ],
+       [
+        "o",
+        192
+       ],
+       [
+        "o",
+        7
+       ],
+       [
+        "o",
+        56
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      90,
+      45
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        12
+       ],
+       [
+        "x",
+        48
+       ],
+       [
+        "x",
+        192
+       ],
+       [
+        "x",
+        67
+       ],
+       [
+        "o",
+        3
+       ],
+       [
+        "o",
+        12
+       ],
+       [
+        "o",
+        48
+       ],
+       [
+        "o",
+        193
+       ],
+       [
+        "o",
+        194
+       ]
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "frontier": [
+    [
+     125,
+     100
+    ],
+    [
+     135,
+     90
+    ],
+    [
+     150,
+     75
+    ]
+   ],
+   "histogram": [
+    [
+     125,
+     100,
+     1
+    ],
+    [
+     135,
+     90,
+     1
+    ],
+    [
+     140,
+     100,
+     1
+    ],
+    [
+     144,
+     90,
+     2
+    ],
+    [
+     150,
+     75,
+     3
+    ],
+    [
+     150,
+     90,
+     1
+    ],
+    [
+     150,
+     100,
+     15
+    ]
+   ],
+   "n": 9,
+   "stats": {
+    "labelled": 3975324,
+    "nodes": 2175,
+    "orbits": 416,
+    "tried": 203
+   },
+   "witnesses": [
+    [
+     [
+      125,
+      100
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        40
+       ],
+       [
+        "x",
+        192
+       ],
+       [
+        "x",
+        320
+       ],
+       [
+        "o",
+        7
+       ],
+       [
+        "o",
+        56
+       ],
+       [
+        "o",
+        448
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      135,
+      90
+     ],
+     [
+      3,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        96
+       ],
+       [
+        "x",
+        384
+       ],
+       [
+        "o",
+        24
+       ],
+       [
+        "o",
+        96
+       ],
+       [
+        "o",
+        384
+       ],
+       [
+        "o",
+        7
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      150,
+      75
+     ],
+     [
+      7,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        96
+       ],
+       [
+        "x",
+        392
+       ],
+       [
+        "o",
+        96
+       ],
+       [
+        "o",
+        384
+       ],
+       [
+        "o",
+        7
+       ],
+       [
+        "o",
+        152
+       ],
+       [
+        "o",
+        280
+       ]
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "sources": {
+  "../../../evidence/intent.json": "e6efbc19b0d2fcd7d7025f1a16f02570c09b377a62a657f9f8344981a77f7bd1",
+  "../../../join.py": "0df3ab3040fd39acf2ac1618735cef94cec646b7b0d907519c0c680b7cbd2382",
+  "../../binary.py": "03c32ae1431bd7f4f362b43ced846ad381ed7c5154792a3c249310b9722b664b",
+  "../../evidence/checks.json": "cef4931acc1ae29c4205be76bc8947a0addc924c8b186c27503037efc50eeca0",
+  "../../exact.py": "33d0bb9b8cda82732e273d7864765a88cfccc39df841df7a975fff6d45ac49d8",
+  "../../loss.py": "9bcab9a7fe2f2952f6f015354909a5828fdbea006ef619c86ce9e8146124224b",
+  "../../profiles.py": "93b825810611b49efaec2fc33a034a0e7ef08efdcd19d008bc71ef686e04e68d",
+  "../../stars.py": "755423999033336291a8379c48a213a7a996f00f8a101971cecea4ca0df48506",
+  "../evidence/checks.json": "e6174ba8970eba792d40b05bf6fcd9e46e819b520bea4af6ec22f7245a738483",
+  "../gap.py": "4879e56ab202737c8bfd8c2702fd6767de748d366b939800d451d923ad7f74c6",
+  "../tiers.py": "b0c1c67aad336b004894060f8231ea0c03a5408978b3752be5728c72f2be9333",
+  "Price.lean": "f2ebbcf5325da8728f0a3315fb6d00372412a8fd8bb120680936946b250aa677",
+  "Slices.lean": "d69d6d42f44164c1cbcabd7ad6d7537b32cc2863824ddc63e8d337c1ab46562e",
+  "bounds.py": "383f5fe1a1a91b1635617622fc6a43f4d30811f5f6f97b4c5bfce27fe3f0e5d0",
+  "bridge.py": "cf1afaf95b267b02a505cf87966f9044d36e3bcca7aa82cc54634de9fecbb99c",
+  "evidence/input10-w2.json": "30e796c4b7cc3905500f66ba309b1708418892ee8e0055560bc1c9130d0108fd",
+  "evidence/input10-w8.json": "e13679165e7366faa6f93bf9149058c601da23f03e259f8056219da6b17c6e07",
+  "evidence/input10.json": "190de6d3992eb706daf4913a67b4d592f0e82e6168cca6394cc464e1539fee40",
+  "evidence/input11-w2.json": "45a4f7bf2f904d9697c2fc296a88a38da5871147c0d05ac8db8ee84a27e732c3",
+  "evidence/input11-w8.json": "a27e54a42374ed9be348bb166bd5e6ace7e6eeb76e64fcc1fe245c338836fd9d",
+  "evidence/input11.json": "56312cc8b211762759d49c6652cffc941a5d1dd518b4a09806b0c80ac79ba736",
+  "evidence/input2-w2.json": "30e43f255a20f5d494c23bd9a5c81f48a0f9dac9a23b6fcbc3b2da70ee17f87d",
+  "evidence/input2-w8.json": "cc573d9c8d2331fdd65dcc11a188604aa4770c135e8e72c56498ac454096e815",
+  "evidence/input3-w2.json": "4f3ab71de1ab7d42b8d5b7ca7b477c0a753133f9831d967856948f569f668a64",
+  "evidence/input3-w8.json": "4fee6436a1fe9b79792492e87f62e73f25efa16055718423ff26dd6de8ad936b",
+  "evidence/input3.json": "108b45221e236855e4e68e7dd54b38b3760ab653cb0623639d71568039c456d5",
+  "evidence/input4-w2.json": "bca952e9b406c2426d3ce0bc2670a5008348dee9a49123d2aa828eb222082d22",
+  "evidence/input4-w8.json": "af1862a23b73b7e5cb71a46ee34e1a516098f5a831bae0f32b694a669a26c01a",
+  "evidence/input4.json": "2c726b5a963ba2222a22256fb6f1e206e3f9f949060b99367e5456aa457b55f7",
+  "evidence/input5-w2.json": "8cf5777f4c07da1c7a9542e23333b3d72759c92ebcc62b7aab3be6f14b5c4af8",
+  "evidence/input5-w8.json": "a82a1ecf816c6d05859874e0bc057074e36298019850fd54c5b79f4b95664467",
+  "evidence/input5.json": "3ea61fb85b95d172670be91e6f94328e3071ce3991610d14794de0a3242a21e9",
+  "evidence/input6-w2.json": "88b3b8f2fd7b5f1e177c08498f99e464dd5dccb6468ac353ef4dbb21bd1bdff9",
+  "evidence/input6-w8.json": "dc3153dd8126e39ca090cf36ec7811640225db0d6638c69490d117854bb95e0a",
+  "evidence/input6.json": "57776a959a9938a3371e777778906d5a7d550456e465be5852a790bd9bb4d82d",
+  "evidence/input7-w2.json": "1edebb6507270e1203cee0fb7feceb3057022ac163ee88f021d9ea16e8760bd6",
+  "evidence/input7-w8.json": "5783bbb0f8816786bd106a6023ee64226e2decb33c5c8a31f351adef9a738693",
+  "evidence/input7.json": "6675392b2ebb7f26143b320d466e593b5bc5f0961981cbd4f585a4c8741e1dda",
+  "evidence/input8-w2.json": "aa55d295fab3a1ba736a93b042fbeb3c96c28d4304f17e0d7e1290b2add97a51",
+  "evidence/input8-w8.json": "ae7d0574b3da1819d9f252173d83817dcf953a37ac2b6dd45162cc2f76b4eb96",
+  "evidence/input8.json": "bace3e7d3ce8e4126c9b26c65ff22da63b9b1ee562f4b8c571f23d6e0ec91aac",
+  "evidence/input9-w2.json": "92832258fd25f179a2cb4acededc81f945f86475d36c3f483e46fdb22c260afc",
+  "evidence/input9-w8.json": "75da21d382e663029f9127973ed44dfe7901eeb0878cbd0d33680c359dae19ab",
+  "evidence/input9.json": "db9448cde128524b6aee775aa4b701de5d3320f912d52579cd24bbcc6f324549",
+  "gather.steps.sv": "4c7d044a7f2f82181d5f22c931558e6031c8985e66b74b5493f4c3612ae77633",
+  "payload.py": "349c40a4c13b9de00558d373e57b3e10f190dfaa2782d1efeb631bc65e4c8e4e",
+  "smallor.py": "03c3f6e16c74b7720f6762df0d54c634598f33a1cb3de069f37e26673190f482",
+  "source.py": "ead17fb5c5de376441da107c2c6975ce2623e22118ce40b3d7832f2ebab3828c",
+  "steps.py": "3464d15a68f29dca0db72e0e97f57ebb49f65c26787973dee16547a502cee8ff",
+  "touch.py": "263679fbd09243cf31834185ba2f4ca3aa84a07bee36077ec2eeed12748c2a8e",
+  "verify.py": "c4b6d1aee0d4a067dff3936321f8565885dc93fd90fdba2936f74ab1c994493d"
+ },
+ "sparse": {
+  "cutoff": "34012224/9765625",
+  "kept": [
+   [
+    0,
+    1,
+    1,
+    0,
+    3,
+    "16777216/9765625"
+   ],
+   [
+    0,
+    1,
+    1,
+    1,
+    3,
+    "24137569/9765625"
+   ],
+   [
+    0,
+    2,
+    2,
+    0,
+    6,
+    "281474976710656/95367431640625"
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    2,
+    "1771561/1000000"
+   ],
+   [
+    1,
+    2,
+    0,
+    0,
+    8,
+    "121740744925904896/59604644775390625"
+   ],
+   [
+    1,
+    2,
+    0,
+    1,
+    8,
+    "175149776384856064/59604644775390625"
+   ],
+   [
+    1,
+    1,
+    1,
+    0,
+    5,
+    "464404086784/152587890625"
+   ],
+   [
+    2,
+    0,
+    0,
+    0,
+    4,
+    "3138428376721/1000000000000"
+   ]
+  ],
+  "scan": [
+   [
+    2,
+    0,
+    0,
+    []
+   ],
+   [
+    3,
+    1,
+    1,
+    [
+     [
+      [
+       7,
+       26,
+       28
+      ],
+      17,
+      6
+     ]
+    ]
+   ],
+   [
+    4,
+    0,
+    2,
+    [
+     [
+      [
+       7,
+       56,
+       25,
+       38
+      ],
+      37,
+      33
+     ],
+     [
+      [
+       7,
+       25,
+       42,
+       52
+      ],
+      35,
+      33
+     ]
+    ]
+   ],
+   [
+    5,
+    1,
+    4,
+    [
+     [
+      [
+       7,
+       56,
+       200,
+       208,
+       38
+      ],
+      95,
+      28
+     ],
+     [
+      [
+       7,
+       56,
+       200,
+       194,
+       52
+      ],
+      103,
+      14
+     ],
+     [
+      [
+       7,
+       56,
+       200,
+       82,
+       164
+      ],
+      102,
+      162
+     ],
+     [
+      [
+       7,
+       56,
+       88,
+       194,
+       164
+      ],
+      103,
+      100
+     ]
+    ]
+   ],
+   [
+    6,
+    2,
+    21,
+    [
+     [
+      [
+       7,
+       56,
+       448,
+       704,
+       776,
+       52
+      ],
+      386,
+      140
+     ],
+     [
+      [
+       7,
+       56,
+       448,
+       704,
+       536,
+       292
+      ],
+      359,
+      148
+     ],
+     [
+      [
+       7,
+       56,
+       448,
+       584,
+       656,
+       292
+      ],
+      411,
+      140
+     ],
+     [
+      [
+       7,
+       56,
+       448,
+       584,
+       400,
+       548
+      ],
+      424,
+      84
+     ],
+     [
+      [
+       13,
+       50,
+       448,
+       704,
+       784,
+       44
+      ],
+      356,
+      152
+     ],
+     [
+      [
+       13,
+       50,
+       448,
+       704,
+       560,
+       268
+      ],
+      338,
+      168
+     ],
+     [
+      [
+       13,
+       50,
+       448,
+       592,
+       672,
+       268
+      ],
+      384,
+      152
+     ],
+     [
+      [
+       13,
+       50,
+       448,
+       592,
+       416,
+       524
+      ],
+      395,
+      104
+     ],
+     [
+      [
+       13,
+       50,
+       448,
+       704,
+       532,
+       296
+      ],
+      386,
+      164
+     ],
+     [
+      [
+       13,
+       50,
+       448,
+       592,
+       644,
+       296
+      ],
+      418,
+      276
+     ],
+     [
+      [
+       13,
+       50,
+       448,
+       592,
+       388,
+       552
+      ],
+      415,
+      100
+     ],
+     [
+      [
+       13,
+       50,
+       208,
+       800,
+       772,
+       200
+      ],
+      389,
+      536
+     ],
+     [
+      [
+       13,
+       50,
+       208,
+       800,
+       324,
+       648
+      ],
+      416,
+      532
+     ],
+     [
+      [
+       13,
+       50,
+       208,
+       352,
+       772,
+       648
+      ],
+      408,
+      280
+     ],
+     [
+      [
+       13,
+       50,
+       208,
+       224,
+       772,
+       776
+      ],
+      289,
+      60
+     ],
+     [
+      [
+       13,
+       22,
+       224,
+       800,
+       832,
+       152
+      ],
+      378,
+      644
+     ],
+     [
+      [
+       13,
+       22,
+       224,
+       800,
+       784,
+       200
+      ],
+      421,
+      56
+     ],
+     [
+      [
+       13,
+       22,
+       224,
+       800,
+       336,
+       648
+      ],
+      410,
+      580
+     ],
+     [
+      [
+       13,
+       22,
+       224,
+       352,
+       784,
+       648
+      ],
+      421,
+      388
+     ],
+     [
+      [
+       13,
+       14,
+       112,
+       896,
+       400,
+       608
+      ],
+      407,
+      536
+     ],
+     [
+      [
+       13,
+       14,
+       112,
+       400,
+       672,
+       832
+      ],
+      385,
+      536
+     ]
+    ]
+   ],
+   [
+    8,
+    0,
+    170555,
+    "perfect"
+   ]
+  ]
+ },
+ "special": {
+  "H": [
+   7,
+   26,
+   28
+  ],
+  "chosen": [
+   0,
+   1,
+   2,
+   3,
+   8,
+   9,
+   10,
+   11,
+   7,
+   15,
+   23,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31
+  ],
+  "one": [
+   [
+    1,
+    12,
+    11,
+    34
+   ],
+   [
+    2,
+    14,
+    10,
+    41
+   ],
+   [
+    3,
+    8,
+    5,
+    37
+   ],
+   [
+    4,
+    14,
+    10,
+    41
+   ],
+   [
+    5,
+    8,
+    5,
+    37
+   ],
+   [
+    6,
+    8,
+    8,
+    37
+   ],
+   [
+    8,
+    13,
+    10,
+    39
+   ],
+   [
+    9,
+    8,
+    8,
+    34
+   ],
+   [
+    10,
+    8,
+    8,
+    37
+   ],
+   [
+    12,
+    8,
+    8,
+    37
+   ],
+   [
+    16,
+    13,
+    10,
+    39
+   ],
+   [
+    17,
+    8,
+    8,
+    38
+   ],
+   [
+    18,
+    8,
+    8,
+    37
+   ],
+   [
+    20,
+    8,
+    8,
+    37
+   ],
+   [
+    24,
+    8,
+    5,
+    34
+   ]
+  ],
+  "two": [
+   45,
+   12
+  ]
+ },
+ "sv": {
+  "mutations": {
+   "held": "mismatch",
+   "lamp": "mismatch",
+   "new": "mismatch",
+   "port": "mismatch"
+  },
+  "runs": [
+   [
+    2,
+    "pair",
+    1,
+    0,
+    22
+   ],
+   [
+    2,
+    "pair",
+    1,
+    1,
+    22
+   ],
+   [
+    2,
+    "pair",
+    2,
+    0,
+    44
+   ],
+   [
+    2,
+    "pair",
+    2,
+    1,
+    44
+   ],
+   [
+    2,
+    "pair",
+    8,
+    0,
+    2816
+   ],
+   [
+    2,
+    "pair",
+    8,
+    1,
+    2816
+   ],
+   [
+    2,
+    "private",
+    1,
+    0,
+    22
+   ],
+   [
+    2,
+    "private",
+    1,
+    1,
+    22
+   ],
+   [
+    2,
+    "private",
+    2,
+    0,
+    44
+   ],
+   [
+    2,
+    "private",
+    2,
+    1,
+    44
+   ],
+   [
+    2,
+    "private",
+    8,
+    0,
+    2816
+   ],
+   [
+    2,
+    "private",
+    8,
+    1,
+    2816
+   ],
+   [
+    6,
+    "triple",
+    1,
+    0,
+    518
+   ],
+   [
+    6,
+    "triple",
+    1,
+    1,
+    518
+   ],
+   [
+    6,
+    "triple",
+    2,
+    0,
+    1036
+   ],
+   [
+    6,
+    "triple",
+    2,
+    1,
+    1036
+   ],
+   [
+    6,
+    "triple",
+    8,
+    0,
+    66304
+   ],
+   [
+    6,
+    "triple",
+    8,
+    1,
+    66304
+   ],
+   [
+    6,
+    "pair",
+    1,
+    0,
+    518
+   ],
+   [
+    6,
+    "pair",
+    1,
+    1,
+    518
+   ],
+   [
+    6,
+    "pair",
+    2,
+    0,
+    1036
+   ],
+   [
+    6,
+    "pair",
+    2,
+    1,
+    1036
+   ],
+   [
+    6,
+    "pair",
+    8,
+    0,
+    66304
+   ],
+   [
+    6,
+    "pair",
+    8,
+    1,
+    66304
+   ],
+   [
+    6,
+    "private",
+    1,
+    0,
+    518
+   ],
+   [
+    6,
+    "private",
+    1,
+    1,
+    518
+   ],
+   [
+    6,
+    "private",
+    2,
+    0,
+    1036
+   ],
+   [
+    6,
+    "private",
+    2,
+    1,
+    1036
+   ],
+   [
+    6,
+    "private",
+    8,
+    0,
+    66304
+   ],
+   [
+    6,
+    "private",
+    8,
+    1,
+    66304
+   ],
+   [
+    9,
+    "triple",
+    1,
+    0,
+    5638
+   ],
+   [
+    9,
+    "triple",
+    1,
+    1,
+    5638
+   ],
+   [
+    9,
+    "triple",
+    2,
+    0,
+    11276
+   ],
+   [
+    9,
+    "triple",
+    2,
+    1,
+    11276
+   ],
+   [
+    9,
+    "triple",
+    8,
+    0,
+    721664
+   ],
+   [
+    9,
+    "triple",
+    8,
+    1,
+    721664
+   ],
+   [
+    9,
+    "pair",
+    1,
+    0,
+    5638
+   ],
+   [
+    9,
+    "pair",
+    1,
+    1,
+    5638
+   ],
+   [
+    9,
+    "pair",
+    2,
+    0,
+    11276
+   ],
+   [
+    9,
+    "pair",
+    2,
+    1,
+    11276
+   ],
+   [
+    9,
+    "pair",
+    8,
+    0,
+    721664
+   ],
+   [
+    9,
+    "pair",
+    8,
+    1,
+    721664
+   ],
+   [
+    9,
+    "private",
+    1,
+    0,
+    5638
+   ],
+   [
+    9,
+    "private",
+    1,
+    1,
+    5638
+   ],
+   [
+    9,
+    "private",
+    2,
+    0,
+    11276
+   ],
+   [
+    9,
+    "private",
+    2,
+    1,
+    11276
+   ],
+   [
+    9,
+    "private",
+    8,
+    0,
+    721664
+   ],
+   [
+    9,
+    "private",
+    8,
+    1,
+    721664
+   ]
+  ],
+  "total": 4850144
+ },
+ "wide": [
+  {
+   "frontier": [
+    [
+     9,
+     6
+    ],
+    [
+     10,
+     5
+    ]
+   ],
+   "histogram": [
+    [
+     9,
+     6,
+     1
+    ],
+    [
+     10,
+     5,
+     2
+    ],
+    [
+     10,
+     6,
+     1
+    ],
+    [
+     10,
+     8,
+     4
+    ]
+   ],
+   "n": 4,
+   "stats": {
+    "labelled": 67,
+    "nodes": 25,
+    "orbits": 16,
+    "tried": 7
+   },
+   "witnesses": [
+    [
+     [
+      9,
+      6
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        12
+       ],
+       [
+        "o",
+        3
+       ],
+       [
+        "o",
+        12
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      10,
+      5
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        12
+       ],
+       [
+        "x",
+        7
+       ],
+       [
+        "o",
+        3
+       ],
+       [
+        "o",
+        13
+       ],
+       [
+        "o",
+        14
+       ]
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "frontier": [
+    [
+     15,
+     10
+    ],
+    [
+     18,
+     9
+    ]
+   ],
+   "histogram": [
+    [
+     15,
+     10,
+     1
+    ],
+    [
+     16,
+     10,
+     2
+    ],
+    [
+     17,
+     10,
+     4
+    ],
+    [
+     18,
+     9,
+     2
+    ],
+    [
+     18,
+     10,
+     1
+    ],
+    [
+     18,
+     12,
+     4
+    ]
+   ],
+   "n": 5,
+   "stats": {
+    "labelled": 374,
+    "nodes": 64,
+    "orbits": 32,
+    "tried": 15
+   },
+   "witnesses": [
+    [
+     [
+      15,
+      10
+     ],
+     [
+      3,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "o",
+        24
+       ],
+       [
+        "o",
+        7
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      18,
+      9
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        7
+       ],
+       [
+        "o",
+        3
+       ],
+       [
+        "o",
+        5
+       ],
+       [
+        "o",
+        6
+       ],
+       [
+        "o",
+        24
+       ]
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "frontier": [
+    [
+     25,
+     20
+    ],
+    [
+     27,
+     18
+    ],
+    [
+     30,
+     15
+    ]
+   ],
+   "histogram": [
+    [
+     25,
+     20,
+     1
+    ],
+    [
+     27,
+     18,
+     1
+    ],
+    [
+     28,
+     20,
+     1
+    ],
+    [
+     30,
+     15,
+     3
+    ],
+    [
+     30,
+     18,
+     1
+    ],
+    [
+     30,
+     20,
+     11
+    ]
+   ],
+   "n": 6,
+   "stats": {
+    "labelled": 2825,
+    "nodes": 181,
+    "orbits": 68,
+    "tried": 30
+   },
+   "witnesses": [
+    [
+     [
+      25,
+      20
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        40
+       ],
+       [
+        "o",
+        7
+       ],
+       [
+        "o",
+        56
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      27,
+      18
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        12
+       ],
+       [
+        "x",
+        48
+       ],
+       [
+        "o",
+        3
+       ],
+       [
+        "o",
+        12
+       ],
+       [
+        "o",
+        48
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      30,
+      15
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        12
+       ],
+       [
+        "x",
+        48
+       ],
+       [
+        "x",
+        19
+       ],
+       [
+        "o",
+        3
+       ],
+       [
+        "o",
+        12
+       ],
+       [
+        "o",
+        49
+       ],
+       [
+        "o",
+        50
+       ]
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "frontier": [
+    [
+     45,
+     30
+    ],
+    [
+     50,
+     25
+    ]
+   ],
+   "histogram": [
+    [
+     45,
+     30,
+     1
+    ],
+    [
+     48,
+     30,
+     2
+    ],
+    [
+     50,
+     25,
+     2
+    ],
+    [
+     50,
+     30,
+     1
+    ],
+    [
+     50,
+     32,
+     3
+    ],
+    [
+     50,
+     40,
+     5
+    ]
+   ],
+   "n": 7,
+   "stats": {
+    "labelled": 29212,
+    "nodes": 561,
+    "orbits": 148,
+    "tried": 73
+   },
+   "witnesses": [
+    [
+     [
+      45,
+      30
+     ],
+     [
+      3,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        96
+       ],
+       [
+        "o",
+        24
+       ],
+       [
+        "o",
+        96
+       ],
+       [
+        "o",
+        7
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      50,
+      25
+     ],
+     [
+      5,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        104
+       ],
+       [
+        "o",
+        96
+       ],
+       [
+        "o",
+        7
+       ],
+       [
+        "o",
+        56
+       ],
+       [
+        "o",
+        88
+       ]
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "frontier": [
+    [
+     75,
+     50
+    ],
+    [
+     90,
+     45
+    ]
+   ],
+   "histogram": [
+    [
+     75,
+     50,
+     1
+    ],
+    [
+     80,
+     50,
+     2
+    ],
+    [
+     81,
+     54,
+     1
+    ],
+    [
+     84,
+     50,
+     1
+    ],
+    [
+     84,
+     56,
+     1
+    ],
+    [
+     85,
+     50,
+     4
+    ],
+    [
+     86,
+     56,
+     2
+    ],
+    [
+     90,
+     45,
+     3
+    ],
+    [
+     90,
+     50,
+     1
+    ],
+    [
+     90,
+     54,
+     1
+    ],
+    [
+     90,
+     56,
+     4
+    ],
+    [
+     90,
+     60,
+     13
+    ]
+   ],
+   "n": 8,
+   "stats": {
+    "labelled": 417199,
+    "nodes": 2296,
+    "orbits": 342,
+    "tried": 186
+   },
+   "witnesses": [
+    [
+     [
+      75,
+      50
+     ],
+     [
+      6,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        40
+       ],
+       [
+        "x",
+        192
+       ],
+       [
+        "o",
+        192
+       ],
+       [
+        "o",
+        7
+       ],
+       [
+        "o",
+        56
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      90,
+      45
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        12
+       ],
+       [
+        "x",
+        48
+       ],
+       [
+        "x",
+        192
+       ],
+       [
+        "x",
+        67
+       ],
+       [
+        "o",
+        3
+       ],
+       [
+        "o",
+        12
+       ],
+       [
+        "o",
+        48
+       ],
+       [
+        "o",
+        193
+       ],
+       [
+        "o",
+        194
+       ]
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "frontier": [
+    [
+     125,
+     100
+    ],
+    [
+     135,
+     90
+    ],
+    [
+     150,
+     75
+    ]
+   ],
+   "histogram": [
+    [
+     125,
+     100,
+     1
+    ],
+    [
+     135,
+     90,
+     1
+    ],
+    [
+     140,
+     100,
+     1
+    ],
+    [
+     144,
+     90,
+     2
+    ],
+    [
+     146,
+     100,
+     1
+    ],
+    [
+     150,
+     75,
+     3
+    ],
+    [
+     150,
+     90,
+     1
+    ],
+    [
+     150,
+     96,
+     3
+    ],
+    [
+     150,
+     100,
+     16
+    ]
+   ],
+   "n": 9,
+   "stats": {
+    "labelled": 8283458,
+    "nodes": 7825,
+    "orbits": 848,
+    "tried": 497
+   },
+   "witnesses": [
+    [
+     [
+      125,
+      100
+     ],
+     [
+      0,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        40
+       ],
+       [
+        "x",
+        192
+       ],
+       [
+        "x",
+        320
+       ],
+       [
+        "o",
+        7
+       ],
+       [
+        "o",
+        56
+       ],
+       [
+        "o",
+        448
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      135,
+      90
+     ],
+     [
+      3,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        96
+       ],
+       [
+        "x",
+        384
+       ],
+       [
+        "o",
+        24
+       ],
+       [
+        "o",
+        96
+       ],
+       [
+        "o",
+        384
+       ],
+       [
+        "o",
+        7
+       ]
+      ]
+     ]
+    ],
+    [
+     [
+      150,
+      75
+     ],
+     [
+      7,
+      [
+       [
+        "x",
+        3
+       ],
+       [
+        "x",
+        5
+       ],
+       [
+        "x",
+        24
+       ],
+       [
+        "x",
+        96
+       ],
+       [
+        "x",
+        392
+       ],
+       [
+        "o",
+        96
+       ],
+       [
+        "o",
+        384
+       ],
+       [
+        "o",
+        7
+       ],
+       [
+        "o",
+        152
+       ],
+       [
+        "o",
+        280
+       ]
+      ]
+     ]
+    ]
+   ]
+  }
+ ]
+}

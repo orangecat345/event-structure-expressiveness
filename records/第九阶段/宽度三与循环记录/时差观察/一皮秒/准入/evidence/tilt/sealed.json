@@ -1,0 +1,110 @@
+{
+ "assumptions": [
+  "X,Y>=76",
+  "I may lead by U, J may lead by V, including simultaneous arrival",
+  "one change on I no later than D or stable"
+ ],
+ "corners": [
+  "ssg_v0p81_-40c",
+  "ssg_v0p81_125c",
+  "ffg_v0p99_-40c",
+  "ffg_v0p99_125c"
+ ],
+ "counts": [
+  {
+   "admit": {
+    "1": 3072
+   },
+   "setup": {
+    "1": 3072
+   },
+   "split": {
+    "1": 3072
+   },
+   "ties": {
+    "1": 1980,
+    "?": 1092
+   }
+  },
+  {
+   "admit": {
+    "1": 3072
+   },
+   "setup": {
+    "1": 3072
+   },
+   "split": {
+    "1": 3072
+   },
+   "ties": {
+    "1": 2640,
+    "?": 432
+   }
+  },
+  {
+   "admit": {
+    "1": 3072
+   },
+   "setup": {
+    "1": 2304,
+    "?": 768
+   },
+   "split": {
+    "1": 3072
+   },
+   "ties": {
+    "1": 3072
+   }
+  },
+  {
+   "admit": {
+    "1": 3072
+   },
+   "setup": {
+    "1": 3072
+   },
+   "split": {
+    "?": 3072
+   },
+   "ties": {
+    "1": 3072
+   }
+  }
+ ],
+ "criterion": [
+  "Y>=131 or X>=132 or (X>=131 and U==0)",
+  "U<=X+40",
+  "V<=Y+41",
+  "D<=min(max(79,239-U),max(80,240-V))"
+ ],
+ "design": "raw",
+ "files": {
+  "../blind.py": "3183bf88a92c711f959481eecedb27bc464afba157fb3cf1a050a82348742464",
+  "../blind.steps.sv": "38015a79e9c6945d12991be2e5a6eb4a424e19453ac77b9d243b5b67c30d6a57",
+  "../dynamics.py": "6549d05b4e387961e684870634109b3937c3bf094640fd56b03a1d709cbdfb47",
+  "../evidence/stages.json": "8ae800e79c932ac17846c34b3351f8df07bed1767575a05c90ebe70d03fbf7a3",
+  "../window.py": "93d66bef3ad037d0cc491919df5deaab57d38a2c0957e23e32732cbda2b318d3",
+  "Contracts.lean": "58e1edd8ee443d685c52d76dd143761f8e5c067e335093cf9bd9b179026c8573",
+  "Directed.lean": "e402a8afe78a17002ed9f2e6fda31ee3773b620686bf8628829b8d0b953a2f21",
+  "Profiles.lean": "53e5a2adf83ca9fc26ceb55cf06486ac47d368955e8b37ed67e8cb3e6e8a480c",
+  "profiles.py": "d76a6f21796e7df5c33b2b51bf699c9d9a700f5cfd57ac768ca5dfea575feb69",
+  "tilt.py": "77803c33ffe2303f427c1877b164cc821bdd8ef91001c7ce578bdb77d8c55aa0"
+ },
+ "goals": [
+  "Compare exact labels and all notification segments. Report all differences.",
+  "For any row whose full directed box qualifies: pass on every corner.",
+  "At c0 stable 131/130 passes at 0 and fails at I leading by 1.",
+  "Every split stimulus: c3 fails with two segments.",
+  "Setup section: c2 with final I=0 passes at cap and fails at cap+1."
+ ],
+ "groups": {
+  "admit": 3072,
+  "setup": 3072,
+  "split": 3072,
+  "ties": 3072
+ },
+ "memory": "c3c534b309bd5c8696b1735be2f2317a54f7f8e2e1ba68b597b37a862853a8c9",
+ "predictions": "5df27be080c1d215017f1789c82141a1f11cd16e78e0ec71141e865b42623267",
+ "scope": "pin platform only. Integer ps. One cold transaction per stimulus.",
+ "version": 1
+}

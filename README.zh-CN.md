@@ -8,6 +8,14 @@
 
 **[IEEE 双栏稿目录](paper/ieee/README.md)** · [打包下载全部双栏 PDF、独立 TeX 源码和许可](paper/ieee/event-structures-ieee.zip)。下表保留原阅读版。
 
+## 《分析事件结构》研究校订本与最新结果
+
+[课本 PDF，320 页](records/第九阶段/宽度三与循环记录/校订本/output/pdf/分析事件结构.pdf) · [随书练习纸，42 页](records/第九阶段/宽度三与循环记录/校订本/output/pdf/随书练习纸.pdf) · [下载互动读本和教材全套](https://github.com/orangecat345/event-structure-expressiveness/raw/refs/heads/main/records/downloads/analysis-of-event-structures.zip) · [研究导航](records/README.md) · [下载 18 组研究复算包](https://github.com/orangecat345/event-structure-expressiveness/raw/refs/heads/main/records/downloads/research-replay.zip)
+
+**三台控制器共用 17 位时，能忘掉跨模块的先后吗？** 在[循环许可模型](records/第九阶段/宽度三与循环记录/README.md)中，若每个切面最多用三个码，最少共需 **130,832** 个可达码。若再要求各台动作日志分别相同就必须同码，最少需要 **135,200** 个，超过 17 位的容量。把宽度上限放宽到四，就已有 130,000 码且能忘掉先后的实现。
+
+[五份恰好 243 码](records/第九阶段/宽度三与循环记录/单起点/五份恰好243码.md) · [六路合流为什么分两组三路](records/第九阶段/宽度三与循环记录/合流计数/逐位/三路上限/README.md) · [一路带数据时的变化](records/第九阶段/宽度三与循环记录/合流计数/逐位/三路上限/带数据/README.md) · [两路 WaitMerge 从 GES 到 RTL](waitmerge2/README.md) · [公开副本说明](records/PROVENANCE.md)
+
 ## 循环控制与结构子选择
 
 [同价最优实现的记录宽度能否相差指数倍](controllers/optimal.md) · [验证时可以合并哪些历史](controllers/design.md) · [Lean 证书宽度定理](controllers/ControllerAudit.lean) · [研究结果与复核入口](controllers/README.md) · [32 组复核](controllers/第九阶段/事件结构谱分类/合成算术上同调/总复核.md)。给定循环许可合同，允许历史与强制同切面同码的代价分别为 50、52 码。三份共用 17 位时，同切面至少需要容纳三种内部码，且三种足够。公开版通过两份导出表独立核对有限模型。
@@ -26,7 +34,7 @@
 
 [中文分离证明与有理数估计器](spectrum/selector.md) · [Lean 离散引理](spectrum/Selector.lean) · [复核记录](spectrum/results.txt)
 
-五环和四事件系统都存在严格分离。四事件系统 $X$ 的单起点增长率现已证明大于 **2.5627**，上界为 3。熵论证是纸面证明。各篇均为讨论稿。使用 Python 和 pdfLaTeX 在根目录运行 `python -B paper/check_series.py` 重建，`--exact` 要求 PDF 逐字节一致。
+五环和四事件系统都存在严格分离。四事件系统 $X$ 的单起点增长率现已证明大于 [**2.56309246**](records/第九阶段/宽度三与循环记录/恢复边界/README.md)，上界为 3。熵论证是纸面证明。各篇均为讨论稿。使用 Python 和 pdfLaTeX 在根目录运行 `python -B paper/check_series.py` 重建，`--exact` 要求 PDF 逐字节一致。
 
 ## 研究续稿
 
@@ -68,7 +76,7 @@
 
 **[同步与独立实例的混合乘积](lift/mixed.md)** 四份以内严格汇合恰需 $3^p4^q$ 个码，其中 $p$ 是 $X,Y$ 总数，$q$ 是同步实例 $Z$ 的份数。两份 $Z$ 配一份 $X$ 和一份 $Y$ 时，保留或删除 $Z$ 的指定方形使最优值分别为 144 和 81。[Lean](lift/Mixed.lean) · [双枚举复核](lift/mixed.txt)。
 
-**[四份严格汇合恰好 81 码](lift/README.md)** 任意共享编码的 $X,Y$ 混合也适用。两个枚举器独立复核双份有限引理。[五份下界](lift/five.md)进一步提高到 223，直积上界 243。[Lean](lift/Lift.lean) · [常规检查](lift/results.txt) · [扩展复核](lift/extended.txt)。
+**[四份严格汇合恰好 81 码](lift/README.md)** 任意共享编码的 $X,Y$ 混合也适用。两个枚举器独立复核双份有限引理。[五份的精确值](records/第九阶段/宽度三与循环记录/单起点/五份恰好243码.md)为 243，封闭了[原先的区间](lift/five.md)。[Lean](lift/Lift.lean) · [常规检查](lift/results.txt) · [扩展复核](lift/extended.txt)。
 
 **[两份系统保留两个起点像](recovery/pair.md)** 任意联合编码下 $XX,XZ,ZZ$ 恰需 15、20、28 码。[两份余数定理](recovery/residues.md)给出任意两份 $X,Y$ 的精确费用 $M_{4j+r}=25j+(0,9,15,21)_r$。[饱和切片与奇偶性](recovery/saturation.md)排除了最后一类中的少一码方案，实际起点数不限。
 

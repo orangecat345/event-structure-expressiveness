@@ -1,0 +1,70 @@
+{
+ "assumptions": [
+  "the trigger OR has inertial delay",
+  "both markers required",
+  "independent width minima X,Y, early I skew U and early J skew V"
+ ],
+ "corners": [
+  "ssg_v0p81_-40c",
+  "ssg_v0p81_125c",
+  "ffg_v0p99_-40c",
+  "ffg_v0p99_125c"
+ ],
+ "counts": {
+  "0": {
+   "1": 5346,
+   "?": 1054,
+   "M": 5888
+  },
+  "1": {
+   "1": 8320,
+   "M": 3968
+  },
+  "2": {
+   "1": 9148,
+   "?": 1092,
+   "M": 2048
+  },
+  "3": {
+   "1": 8720,
+   "?": 1904,
+   "M": 1664
+  }
+ },
+ "criterion": [
+  "min(X,Y)>=47",
+  "Y>=131 or X>=132 or (X>=131 and U==0 and Y>=76)",
+  "U<=X+40 and V<=Y+41",
+  "D<=min(max(79,239-U),max(80,240-V))"
+ ],
+ "files": {
+  "../blind.py": "3183bf88a92c711f959481eecedb27bc464afba157fb3cf1a050a82348742464",
+  "../blind.steps.sv": "38015a79e9c6945d12991be2e5a6eb4a424e19453ac77b9d243b5b67c30d6a57",
+  "../dynamics.py": "6549d05b4e387961e684870634109b3937c3bf094640fd56b03a1d709cbdfb47",
+  "../evidence/stages.json": "8ae800e79c932ac17846c34b3351f8df07bed1767575a05c90ebe70d03fbf7a3",
+  "../window.py": "93d66bef3ad037d0cc491919df5deaab57d38a2c0957e23e32732cbda2b318d3",
+  "Contracts.lean": "58e1edd8ee443d685c52d76dd143761f8e5c067e335093cf9bd9b179026c8573",
+  "Directed.lean": "e402a8afe78a17002ed9f2e6fda31ee3773b620686bf8628829b8d0b953a2f21",
+  "Profiles.lean": "53e5a2adf83ca9fc26ceb55cf06486ac47d368955e8b37ed67e8cb3e6e8a480c",
+  "entry.py": "ca8f684421ceb911961adc0235f5ed5e9139a9f3943739571f8ca4674db1b62a",
+  "evidence/entry/clocks.json": "55b9a007748d2d0af9edf600288a2241cf5f2cc07986480337f587da33c271a9",
+  "profiles.py": "d76a6f21796e7df5c33b2b51bf699c9d9a700f5cfd57ac768ca5dfea575feb69",
+  "tilt.py": "77803c33ffe2303f427c1877b164cc821bdd8ef91001c7ce578bdb77d8c55aa0"
+ },
+ "goal": [
+  "Predict every segment and label. Preserve every disagreement.",
+  "Compare original model and gated model per same stimulus.",
+  "At coincident requests, test the first rise of each trigger, flag and delayed pulse path in VCD.",
+  "For every admitted envelope: expect every contained measurement to pass."
+ ],
+ "memory": "3e8f851248644493e1a8b8368d861ad2b5f5cd4373d470136cdc4b49d5979518",
+ "predictions": "514dfdcaf99a8ce4e0668814ea44de1c1daf3e5c8b46333101303402522de858",
+ "scope": "one cold pulse pair, front, raw, integer ps. All other inputs as in trials 08-10.",
+ "thresholds": [
+  47,
+  32,
+  17,
+  14
+ ],
+ "version": 1
+}

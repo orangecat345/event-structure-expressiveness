@@ -1,0 +1,192 @@
+{
+ "answers": {
+  "1": 26021,
+  "2": 6288,
+  "?": 11081,
+  "D": 5467,
+  "M": 295
+ },
+ "details": {
+  "late": {
+   "11": 4426,
+   "22": 2195,
+   "??": 4293,
+   "DD": 5467,
+   "MM": 3
+  },
+  "stable": {
+   "11": 11402,
+   "22": 2583,
+   "??": 2399
+  },
+  "thin": {
+   "11": 10193,
+   "22": 1510,
+   "??": 4389,
+   "MM": 292
+  }
+ },
+ "errors": [],
+ "scores": {
+  "0": {
+   "both": 12288,
+   "category": 12288,
+   "total": 12288,
+   "unresolved": 2047,
+   "warnings": 4076,
+   "wave": 12288
+  },
+  "0 late": {
+   "both": 4096,
+   "category": 4096,
+   "total": 4096,
+   "unresolved": 789,
+   "warnings": 1358,
+   "wave": 4096
+  },
+  "0 stable": {
+   "both": 4096,
+   "category": 4096,
+   "total": 4096,
+   "unresolved": 400,
+   "warnings": 800,
+   "wave": 4096
+  },
+  "0 thin": {
+   "both": 4096,
+   "category": 4096,
+   "total": 4096,
+   "unresolved": 858,
+   "warnings": 1918,
+   "wave": 4096
+  },
+  "1": {
+   "both": 12288,
+   "category": 12288,
+   "total": 12288,
+   "unresolved": 2484,
+   "warnings": 5386,
+   "wave": 12288
+  },
+  "1 late": {
+   "both": 4096,
+   "category": 4096,
+   "total": 4096,
+   "unresolved": 787,
+   "warnings": 1446,
+   "wave": 4096
+  },
+  "1 stable": {
+   "both": 4096,
+   "category": 4096,
+   "total": 4096,
+   "unresolved": 446,
+   "warnings": 892,
+   "wave": 4096
+  },
+  "1 thin": {
+   "both": 4096,
+   "category": 4096,
+   "total": 4096,
+   "unresolved": 1251,
+   "warnings": 3048,
+   "wave": 4096
+  },
+  "2": {
+   "both": 12288,
+   "category": 12288,
+   "total": 12288,
+   "unresolved": 2929,
+   "warnings": 5596,
+   "wave": 12288
+  },
+  "2 late": {
+   "both": 4096,
+   "category": 4096,
+   "total": 4096,
+   "unresolved": 1292,
+   "warnings": 2118,
+   "wave": 4096
+  },
+  "2 stable": {
+   "both": 4096,
+   "category": 4096,
+   "total": 4096,
+   "unresolved": 642,
+   "warnings": 1284,
+   "wave": 4096
+  },
+  "2 thin": {
+   "both": 4096,
+   "category": 4096,
+   "total": 4096,
+   "unresolved": 995,
+   "warnings": 2194,
+   "wave": 4096
+  },
+  "3": {
+   "both": 12288,
+   "category": 12288,
+   "total": 12288,
+   "unresolved": 3621,
+   "warnings": 7412,
+   "wave": 12288
+  },
+  "3 late": {
+   "both": 4096,
+   "category": 4096,
+   "total": 4096,
+   "unresolved": 1425,
+   "warnings": 2640,
+   "wave": 4096
+  },
+  "3 stable": {
+   "both": 4096,
+   "category": 4096,
+   "total": 4096,
+   "unresolved": 911,
+   "warnings": 1822,
+   "wave": 4096
+  },
+  "3 thin": {
+   "both": 4096,
+   "category": 4096,
+   "total": 4096,
+   "unresolved": 1285,
+   "warnings": 2950,
+   "wave": 4096
+  },
+  "all": {
+   "both": 49152,
+   "category": 49152,
+   "total": 49152,
+   "unresolved": 11081,
+   "warnings": 22470,
+   "wave": 49152
+  },
+  "late": {
+   "both": 16384,
+   "category": 16384,
+   "total": 16384,
+   "unresolved": 4293,
+   "warnings": 7562,
+   "wave": 16384
+  },
+  "stable": {
+   "both": 16384,
+   "category": 16384,
+   "total": 16384,
+   "unresolved": 2399,
+   "warnings": 4798,
+   "wave": 16384
+  },
+  "thin": {
+   "both": 16384,
+   "category": 16384,
+   "total": 16384,
+   "unresolved": 4389,
+   "warnings": 10110,
+   "wave": 16384
+  }
+ }
+}

@@ -1,0 +1,12302 @@
+{
+ "binary": {
+  "return_channel": [
+   {
+    "end": 12,
+    "options": [
+     {
+      "groups": [
+       "0123"
+      ],
+      "price": 2
+     },
+     {
+      "groups": [
+       "0",
+       "123"
+      ],
+      "price": 2
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "23"
+      ],
+      "price": 2
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "price": 2
+     }
+    ],
+    "start": 0
+   },
+   {
+    "end": 18,
+    "options": [
+     {
+      "groups": [
+       "0123"
+      ],
+      "price": 3
+     },
+     {
+      "groups": [
+       "0",
+       "123"
+      ],
+      "price": 3
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "23"
+      ],
+      "price": 3
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "price": 3
+     }
+    ],
+    "start": 13
+   },
+   {
+    "end": 28,
+    "options": [
+     {
+      "groups": [
+       "0123"
+      ],
+      "price": 4
+     },
+     {
+      "groups": [
+       "012",
+       "3"
+      ],
+      "price": 3
+     },
+     {
+      "groups": [
+       "0",
+       "12",
+       "3"
+      ],
+      "price": 3
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "price": 3
+     }
+    ],
+    "start": 19
+   },
+   {
+    "end": 31,
+    "options": [
+     {
+      "groups": [
+       "0123"
+      ],
+      "price": 5
+     },
+     {
+      "groups": [
+       "01",
+       "23"
+      ],
+      "price": 4
+     },
+     {
+      "groups": [
+       "01",
+       "2",
+       "3"
+      ],
+      "price": 3
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "price": 3
+     }
+    ],
+    "start": 29
+   },
+   {
+    "end": 33,
+    "options": [
+     {
+      "groups": [
+       "0123"
+      ],
+      "price": 6
+     },
+     {
+      "groups": [
+       "01",
+       "23"
+      ],
+      "price": 4
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "23"
+      ],
+      "price": 4
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "price": 3
+     }
+    ],
+    "start": 32
+   },
+   {
+    "end": 46,
+    "options": [
+     {
+      "groups": [
+       "0123"
+      ],
+      "price": 7
+     },
+     {
+      "groups": [
+       "01",
+       "23"
+      ],
+      "price": 4
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "23"
+      ],
+      "price": 4
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "price": 3
+     }
+    ],
+    "start": 34
+   },
+   {
+    "end": 99,
+    "options": [
+     {
+      "groups": [
+       "0123"
+      ],
+      "price": 8
+     },
+     {
+      "groups": [
+       "01",
+       "23"
+      ],
+      "price": 5
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "23"
+      ],
+      "price": 4
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "price": 3
+     }
+    ],
+    "start": 47
+   }
+  ],
+  "steps": {
+   "00": [
+    601,
+    [
+     560
+    ]
+   ],
+   "01": [
+    601,
+    [
+     575
+    ]
+   ],
+   "10": [
+    488,
+    [
+     460
+    ]
+   ],
+   "11": [
+    488,
+    [
+     465
+    ]
+   ],
+   "20": [
+    258,
+    [
+     245
+    ]
+   ],
+   "21": [
+    258,
+    [
+     240
+    ]
+   ],
+   "30": [
+    257,
+    [
+     250
+    ]
+   ],
+   "31": [
+    257,
+    [
+     245
+    ]
+   ]
+  },
+  "tariffs": {
+   "0": [
+    {
+     "clique": [
+      0,
+      605
+     ],
+     "cuts": [
+      575
+     ],
+     "end": 31,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6299
+       ],
+       "corner": 0,
+       "deadline": 601,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      570,
+      575
+     ],
+     "cuts": [
+      560,
+      575
+     ],
+     "end": 99,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6285,
+        6287
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6288
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      }
+     ],
+     "start": 32
+    }
+   ],
+   "01": [
+    {
+     "clique": [
+      0,
+      490
+     ],
+     "cuts": [
+      465
+     ],
+     "end": 28,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6253
+       ],
+       "corner": 1,
+       "deadline": 488,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      460,
+      465
+     ],
+     "cuts": [
+      460,
+      465
+     ],
+     "end": 31,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6241,
+        6243
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6244
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      }
+     ],
+     "start": 29
+    },
+    {
+     "clique": [
+      0,
+      460,
+      570,
+      575
+     ],
+     "cuts": [
+      460,
+      465,
+      575
+     ],
+     "end": 46,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6241,
+        6285,
+        6287
+       ],
+       "corner": 1,
+       "deadline": 456,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6286,
+        6288
+       ],
+       "corner": 1,
+       "deadline": 456,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6288
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      }
+     ],
+     "start": 32
+    },
+    {
+     "clique": [
+      0,
+      460,
+      555,
+      570,
+      575
+     ],
+     "cuts": [
+      460,
+      465,
+      560,
+      575
+     ],
+     "end": 99,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6241,
+        6279,
+        6285,
+        6287
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6280,
+        6286,
+        6288
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6285,
+        6287
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 555,
+       "source": 6279
+      },
+      {
+       "bigger": [
+        6288
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      }
+     ],
+     "start": 47
+    }
+   ],
+   "012": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      245
+     ],
+     "end": 18,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 2,
+       "deadline": 258,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245
+     ],
+     "cuts": [
+      240,
+      245
+     ],
+     "end": 28,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      }
+     ],
+     "start": 19
+    },
+    {
+     "clique": [
+      0,
+      240,
+      460,
+      465
+     ],
+     "cuts": [
+      240,
+      245,
+      465
+     ],
+     "end": 31,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6242,
+        6244
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6241,
+        6243
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6244
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      }
+     ],
+     "start": 29
+    },
+    {
+     "clique": [
+      0,
+      240,
+      460,
+      570,
+      575
+     ],
+     "cuts": [
+      240,
+      245,
+      465,
+      575
+     ],
+     "end": 33,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6242,
+        6286,
+        6288
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6241,
+        6285,
+        6287
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6286,
+        6288
+       ],
+       "corner": 1,
+       "deadline": 456,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6288
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      }
+     ],
+     "start": 32
+    },
+    {
+     "clique": [
+      0,
+      240,
+      455,
+      460,
+      570,
+      575
+     ],
+     "cuts": [
+      240,
+      245,
+      460,
+      465,
+      575
+     ],
+     "end": 46,
+     "price": 6,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6240,
+        6242,
+        6286,
+        6288
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6239,
+        6241,
+        6285,
+        6287
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6241,
+        6285,
+        6287
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 0,
+       "smaller": 455,
+       "source": 6239
+      },
+      {
+       "bigger": [
+        6286,
+        6288
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6288
+       ],
+       "corner": 0,
+       "deadline": 567,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      }
+     ],
+     "start": 34
+    },
+    {
+     "clique": [
+      0,
+      240,
+      455,
+      460,
+      555,
+      570,
+      575
+     ],
+     "cuts": [
+      240,
+      245,
+      460,
+      465,
+      560,
+      575
+     ],
+     "end": 99,
+     "price": 7,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6240,
+        6242,
+        6280,
+        6286,
+        6288
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6239,
+        6241,
+        6279,
+        6285,
+        6287
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6241,
+        6279,
+        6285,
+        6287
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 0,
+       "smaller": 455,
+       "source": 6239
+      },
+      {
+       "bigger": [
+        6280,
+        6286,
+        6288
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6285,
+        6287
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 555,
+       "source": 6279
+      },
+      {
+       "bigger": [
+        6288
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      }
+     ],
+     "start": 47
+    }
+   ],
+   "0123": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      250
+     ],
+     "end": 12,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 2,
+       "deadline": 258,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250
+     ],
+     "cuts": [
+      245,
+      250
+     ],
+     "end": 18,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      }
+     ],
+     "start": 13
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250
+     ],
+     "cuts": [
+      240,
+      245,
+      250
+     ],
+     "end": 28,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6157
+       ],
+       "corner": 3,
+       "deadline": 238,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      }
+     ],
+     "start": 19
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      460,
+      465
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      465
+     ],
+     "end": 31,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6242,
+        6244
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6241,
+        6243
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6241,
+        6243
+       ],
+       "corner": 3,
+       "deadline": 228,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6244
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      }
+     ],
+     "start": 29
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      460,
+      570,
+      575
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      465,
+      575
+     ],
+     "end": 33,
+     "price": 6,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6242,
+        6286,
+        6288
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6241,
+        6285,
+        6287
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6241,
+        6285,
+        6287
+       ],
+       "corner": 3,
+       "deadline": 225,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6286,
+        6288
+       ],
+       "corner": 1,
+       "deadline": 456,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6288
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      }
+     ],
+     "start": 32
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      455,
+      460,
+      570,
+      575
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      460,
+      465,
+      575
+     ],
+     "end": 46,
+     "price": 7,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6240,
+        6242,
+        6286,
+        6288
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6239,
+        6241,
+        6285,
+        6287
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6239,
+        6241,
+        6285,
+        6287
+       ],
+       "corner": 3,
+       "deadline": 223,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6241,
+        6285,
+        6287
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 0,
+       "smaller": 455,
+       "source": 6239
+      },
+      {
+       "bigger": [
+        6286,
+        6288
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6288
+       ],
+       "corner": 0,
+       "deadline": 567,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      }
+     ],
+     "start": 34
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      455,
+      460,
+      555,
+      570,
+      575
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      460,
+      465,
+      560,
+      575
+     ],
+     "end": 99,
+     "price": 8,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6240,
+        6242,
+        6280,
+        6286,
+        6288
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6239,
+        6241,
+        6279,
+        6285,
+        6287
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6239,
+        6241,
+        6279,
+        6285,
+        6287
+       ],
+       "corner": 3,
+       "deadline": 210,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6241,
+        6279,
+        6285,
+        6287
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 0,
+       "smaller": 455,
+       "source": 6239
+      },
+      {
+       "bigger": [
+        6280,
+        6286,
+        6288
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6285,
+        6287
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 555,
+       "source": 6279
+      },
+      {
+       "bigger": [
+        6288
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      }
+     ],
+     "start": 47
+    }
+   ],
+   "013": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      250
+     ],
+     "end": 12,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 3,
+       "deadline": 257,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250
+     ],
+     "cuts": [
+      245,
+      250
+     ],
+     "end": 28,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      }
+     ],
+     "start": 13
+    },
+    {
+     "clique": [
+      0,
+      245,
+      460,
+      465
+     ],
+     "cuts": [
+      245,
+      250,
+      465
+     ],
+     "end": 31,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6242,
+        6244
+       ],
+       "corner": 3,
+       "deadline": 228,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6241,
+        6243
+       ],
+       "corner": 3,
+       "deadline": 228,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6244
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      }
+     ],
+     "start": 29
+    },
+    {
+     "clique": [
+      0,
+      245,
+      460,
+      570,
+      575
+     ],
+     "cuts": [
+      245,
+      250,
+      465,
+      575
+     ],
+     "end": 33,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6242,
+        6286,
+        6288
+       ],
+       "corner": 3,
+       "deadline": 225,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6241,
+        6285,
+        6287
+       ],
+       "corner": 3,
+       "deadline": 225,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6286,
+        6288
+       ],
+       "corner": 1,
+       "deadline": 456,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6288
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      }
+     ],
+     "start": 32
+    },
+    {
+     "clique": [
+      0,
+      245,
+      455,
+      460,
+      570,
+      575
+     ],
+     "cuts": [
+      245,
+      250,
+      460,
+      465,
+      575
+     ],
+     "end": 46,
+     "price": 6,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6240,
+        6242,
+        6286,
+        6288
+       ],
+       "corner": 3,
+       "deadline": 223,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6239,
+        6241,
+        6285,
+        6287
+       ],
+       "corner": 3,
+       "deadline": 223,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6241,
+        6285,
+        6287
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 0,
+       "smaller": 455,
+       "source": 6239
+      },
+      {
+       "bigger": [
+        6286,
+        6288
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6288
+       ],
+       "corner": 0,
+       "deadline": 567,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      }
+     ],
+     "start": 34
+    },
+    {
+     "clique": [
+      0,
+      245,
+      455,
+      460,
+      555,
+      570,
+      575
+     ],
+     "cuts": [
+      245,
+      250,
+      460,
+      465,
+      560,
+      575
+     ],
+     "end": 99,
+     "price": 7,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6240,
+        6242,
+        6280,
+        6286,
+        6288
+       ],
+       "corner": 3,
+       "deadline": 210,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6239,
+        6241,
+        6279,
+        6285,
+        6287
+       ],
+       "corner": 3,
+       "deadline": 210,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6241,
+        6279,
+        6285,
+        6287
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 0,
+       "smaller": 455,
+       "source": 6239
+      },
+      {
+       "bigger": [
+        6280,
+        6286,
+        6288
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6285,
+        6287
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 555,
+       "source": 6279
+      },
+      {
+       "bigger": [
+        6288
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      }
+     ],
+     "start": 47
+    }
+   ],
+   "02": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      245
+     ],
+     "end": 18,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 2,
+       "deadline": 258,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245
+     ],
+     "cuts": [
+      240,
+      245
+     ],
+     "end": 31,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      }
+     ],
+     "start": 19
+    },
+    {
+     "clique": [
+      0,
+      240,
+      570,
+      575
+     ],
+     "cuts": [
+      240,
+      245,
+      575
+     ],
+     "end": 46,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6286,
+        6288
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6285,
+        6287
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6288
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      }
+     ],
+     "start": 32
+    },
+    {
+     "clique": [
+      0,
+      240,
+      555,
+      570,
+      575
+     ],
+     "cuts": [
+      240,
+      245,
+      560,
+      575
+     ],
+     "end": 99,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6280,
+        6286,
+        6288
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6279,
+        6285,
+        6287
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6285,
+        6287
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 555,
+       "source": 6279
+      },
+      {
+       "bigger": [
+        6288
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      }
+     ],
+     "start": 47
+    }
+   ],
+   "023": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      250
+     ],
+     "end": 12,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 2,
+       "deadline": 258,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250
+     ],
+     "cuts": [
+      245,
+      250
+     ],
+     "end": 18,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      }
+     ],
+     "start": 13
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250
+     ],
+     "cuts": [
+      240,
+      245,
+      250
+     ],
+     "end": 31,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6157
+       ],
+       "corner": 3,
+       "deadline": 238,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      }
+     ],
+     "start": 19
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      570,
+      575
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      575
+     ],
+     "end": 46,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6286,
+        6288
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6285,
+        6287
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6285,
+        6287
+       ],
+       "corner": 3,
+       "deadline": 225,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6288
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      }
+     ],
+     "start": 32
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      555,
+      570,
+      575
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      560,
+      575
+     ],
+     "end": 99,
+     "price": 6,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6280,
+        6286,
+        6288
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6279,
+        6285,
+        6287
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6279,
+        6285,
+        6287
+       ],
+       "corner": 3,
+       "deadline": 210,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6285,
+        6287
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 555,
+       "source": 6279
+      },
+      {
+       "bigger": [
+        6288
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      }
+     ],
+     "start": 47
+    }
+   ],
+   "03": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      250
+     ],
+     "end": 12,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 3,
+       "deadline": 257,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250
+     ],
+     "cuts": [
+      245,
+      250
+     ],
+     "end": 31,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      }
+     ],
+     "start": 13
+    },
+    {
+     "clique": [
+      0,
+      245,
+      570,
+      575
+     ],
+     "cuts": [
+      245,
+      250,
+      575
+     ],
+     "end": 46,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6286,
+        6288
+       ],
+       "corner": 3,
+       "deadline": 225,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6285,
+        6287
+       ],
+       "corner": 3,
+       "deadline": 225,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6288
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      }
+     ],
+     "start": 32
+    },
+    {
+     "clique": [
+      0,
+      245,
+      555,
+      570,
+      575
+     ],
+     "cuts": [
+      245,
+      250,
+      560,
+      575
+     ],
+     "end": 99,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6280,
+        6286,
+        6288
+       ],
+       "corner": 3,
+       "deadline": 210,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6279,
+        6285,
+        6287
+       ],
+       "corner": 3,
+       "deadline": 210,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6285,
+        6287
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 555,
+       "source": 6279
+      },
+      {
+       "bigger": [
+        6288
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      }
+     ],
+     "start": 47
+    }
+   ],
+   "1": [
+    {
+     "clique": [
+      0,
+      490
+     ],
+     "cuts": [
+      465
+     ],
+     "end": 28,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6253
+       ],
+       "corner": 1,
+       "deadline": 488,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      460,
+      465
+     ],
+     "cuts": [
+      460,
+      465
+     ],
+     "end": 99,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6241,
+        6243
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6244
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      }
+     ],
+     "start": 29
+    }
+   ],
+   "12": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      245
+     ],
+     "end": 18,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 2,
+       "deadline": 258,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245
+     ],
+     "cuts": [
+      240,
+      245
+     ],
+     "end": 28,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      }
+     ],
+     "start": 19
+    },
+    {
+     "clique": [
+      0,
+      240,
+      460,
+      465
+     ],
+     "cuts": [
+      240,
+      245,
+      465
+     ],
+     "end": 33,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6242,
+        6244
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6241,
+        6243
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6244
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      }
+     ],
+     "start": 29
+    },
+    {
+     "clique": [
+      0,
+      240,
+      455,
+      460,
+      465
+     ],
+     "cuts": [
+      240,
+      245,
+      460,
+      465
+     ],
+     "end": 99,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6240,
+        6242,
+        6244
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6239,
+        6241,
+        6243
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6241,
+        6243
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 0,
+       "smaller": 455,
+       "source": 6239
+      },
+      {
+       "bigger": [
+        6244
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      }
+     ],
+     "start": 34
+    }
+   ],
+   "123": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      250
+     ],
+     "end": 12,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 2,
+       "deadline": 258,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250
+     ],
+     "cuts": [
+      245,
+      250
+     ],
+     "end": 18,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      }
+     ],
+     "start": 13
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250
+     ],
+     "cuts": [
+      240,
+      245,
+      250
+     ],
+     "end": 28,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6157
+       ],
+       "corner": 3,
+       "deadline": 238,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      }
+     ],
+     "start": 19
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      460,
+      465
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      465
+     ],
+     "end": 33,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6242,
+        6244
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6241,
+        6243
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6241,
+        6243
+       ],
+       "corner": 3,
+       "deadline": 228,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6244
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      }
+     ],
+     "start": 29
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      455,
+      460,
+      465
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      460,
+      465
+     ],
+     "end": 99,
+     "price": 6,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6240,
+        6242,
+        6244
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6239,
+        6241,
+        6243
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6239,
+        6241,
+        6243
+       ],
+       "corner": 3,
+       "deadline": 223,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6241,
+        6243
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 0,
+       "smaller": 455,
+       "source": 6239
+      },
+      {
+       "bigger": [
+        6244
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      }
+     ],
+     "start": 34
+    }
+   ],
+   "13": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      250
+     ],
+     "end": 12,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 3,
+       "deadline": 257,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250
+     ],
+     "cuts": [
+      245,
+      250
+     ],
+     "end": 28,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      }
+     ],
+     "start": 13
+    },
+    {
+     "clique": [
+      0,
+      245,
+      460,
+      465
+     ],
+     "cuts": [
+      245,
+      250,
+      465
+     ],
+     "end": 33,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6242,
+        6244
+       ],
+       "corner": 3,
+       "deadline": 228,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6241,
+        6243
+       ],
+       "corner": 3,
+       "deadline": 228,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6244
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      }
+     ],
+     "start": 29
+    },
+    {
+     "clique": [
+      0,
+      245,
+      455,
+      460,
+      465
+     ],
+     "cuts": [
+      245,
+      250,
+      460,
+      465
+     ],
+     "end": 99,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6240,
+        6242,
+        6244
+       ],
+       "corner": 3,
+       "deadline": 223,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6239,
+        6241,
+        6243
+       ],
+       "corner": 3,
+       "deadline": 223,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6241,
+        6243
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 0,
+       "smaller": 455,
+       "source": 6239
+      },
+      {
+       "bigger": [
+        6244
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      }
+     ],
+     "start": 34
+    }
+   ],
+   "2": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      245
+     ],
+     "end": 18,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 2,
+       "deadline": 258,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245
+     ],
+     "cuts": [
+      240,
+      245
+     ],
+     "end": 99,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      }
+     ],
+     "start": 19
+    }
+   ],
+   "23": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      250
+     ],
+     "end": 12,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 2,
+       "deadline": 258,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250
+     ],
+     "cuts": [
+      245,
+      250
+     ],
+     "end": 18,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      }
+     ],
+     "start": 13
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250
+     ],
+     "cuts": [
+      240,
+      245,
+      250
+     ],
+     "end": 99,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6157
+       ],
+       "corner": 3,
+       "deadline": 238,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      }
+     ],
+     "start": 19
+    }
+   ],
+   "3": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      250
+     ],
+     "end": 12,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 3,
+       "deadline": 257,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250
+     ],
+     "cuts": [
+      245,
+      250
+     ],
+     "end": 99,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      }
+     ],
+     "start": 13
+    }
+   ]
+  }
+ },
+ "fine": {
+  "return_channel": [
+   {
+    "end": 1,
+    "options": [
+     {
+      "groups": [
+       "0123"
+      ],
+      "price": 2
+     },
+     {
+      "groups": [
+       "0",
+       "123"
+      ],
+      "price": 2
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "23"
+      ],
+      "price": 2
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "price": 2
+     }
+    ],
+    "start": 0
+   },
+   {
+    "end": 7,
+    "options": [
+     {
+      "groups": [
+       "0123"
+      ],
+      "price": 3
+     },
+     {
+      "groups": [
+       "0",
+       "123"
+      ],
+      "price": 3
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "23"
+      ],
+      "price": 3
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "price": 3
+     }
+    ],
+    "start": 2
+   },
+   {
+    "end": 8,
+    "options": [
+     {
+      "groups": [
+       "0123"
+      ],
+      "price": 4
+     },
+     {
+      "groups": [
+       "0",
+       "123"
+      ],
+      "price": 3
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "23"
+      ],
+      "price": 3
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "price": 3
+     }
+    ],
+    "start": 8
+   },
+   {
+    "end": 12,
+    "options": [
+     {
+      "groups": [
+       "0123"
+      ],
+      "price": 5
+     },
+     {
+      "groups": [
+       "0",
+       "123"
+      ],
+      "price": 4
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "23"
+      ],
+      "price": 3
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "price": 3
+     }
+    ],
+    "start": 9
+   },
+   {
+    "end": 13,
+    "options": [
+     {
+      "groups": [
+       "0123"
+      ],
+      "price": 6
+     },
+     {
+      "groups": [
+       "01",
+       "23"
+      ],
+      "price": 4
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "23"
+      ],
+      "price": 4
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "price": 4
+     }
+    ],
+    "start": 13
+   },
+   {
+    "end": 16,
+    "options": [
+     {
+      "groups": [
+       "0123"
+      ],
+      "price": 7
+     },
+     {
+      "groups": [
+       "01",
+       "23"
+      ],
+      "price": 5
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "23"
+      ],
+      "price": 4
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "price": 4
+     }
+    ],
+    "start": 14
+   },
+   {
+    "end": 18,
+    "options": [
+     {
+      "groups": [
+       "0123"
+      ],
+      "price": 8
+     },
+     {
+      "groups": [
+       "0",
+       "123"
+      ],
+      "price": 6
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "23"
+      ],
+      "price": 4
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "price": 4
+     }
+    ],
+    "start": 17
+   },
+   {
+    "end": 28,
+    "options": [
+     {
+      "groups": [
+       "0123"
+      ],
+      "price": 9
+     },
+     {
+      "groups": [
+       "01",
+       "23"
+      ],
+      "price": 6
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "23"
+      ],
+      "price": 5
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "price": 5
+     }
+    ],
+    "start": 19
+   },
+   {
+    "end": 31,
+    "options": [
+     {
+      "groups": [
+       "0123"
+      ],
+      "price": 10
+     },
+     {
+      "groups": [
+       "01",
+       "23"
+      ],
+      "price": 7
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "23"
+      ],
+      "price": 5
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "price": 5
+     }
+    ],
+    "start": 29
+   },
+   {
+    "end": 33,
+    "options": [
+     {
+      "groups": [
+       "0123"
+      ],
+      "price": 11
+     },
+     {
+      "groups": [
+       "0",
+       "123"
+      ],
+      "price": 8
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "23"
+      ],
+      "price": 5
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "price": 5
+     }
+    ],
+    "start": 32
+   },
+   {
+    "end": 46,
+    "options": [
+     {
+      "groups": [
+       "0123"
+      ],
+      "price": 12
+     },
+     {
+      "groups": [
+       "01",
+       "23"
+      ],
+      "price": 8
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "23"
+      ],
+      "price": 5
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "price": 5
+     }
+    ],
+    "start": 34
+   },
+   {
+    "end": 99,
+    "options": [
+     {
+      "groups": [
+       "0123"
+      ],
+      "price": 13
+     },
+     {
+      "groups": [
+       "0",
+       "123"
+      ],
+      "price": 9
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "23"
+      ],
+      "price": 5
+     },
+     {
+      "groups": [
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      "price": 5
+     }
+    ],
+    "start": 47
+   }
+  ],
+  "steps": {
+   "00": [
+    601,
+    [
+     560,
+     590
+    ]
+   ],
+   "01": [
+    601,
+    [
+     575,
+     605
+    ]
+   ],
+   "10": [
+    488,
+    [
+     460,
+     480
+    ]
+   ],
+   "11": [
+    488,
+    [
+     465,
+     485
+    ]
+   ],
+   "20": [
+    258,
+    [
+     245,
+     255
+    ]
+   ],
+   "21": [
+    258,
+    [
+     240,
+     250
+    ]
+   ],
+   "30": [
+    257,
+    [
+     250,
+     255
+    ]
+   ],
+   "31": [
+    257,
+    [
+     245,
+     250
+    ]
+   ]
+  },
+  "tariffs": {
+   "0": [
+    {
+     "clique": [
+      0,
+      605
+     ],
+     "cuts": [
+      605
+     ],
+     "end": 1,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6299
+       ],
+       "corner": 0,
+       "deadline": 601,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      600,
+      605
+     ],
+     "cuts": [
+      590,
+      605
+     ],
+     "end": 16,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 599,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 599,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 2
+    },
+    {
+     "clique": [
+      0,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      575,
+      590,
+      605
+     ],
+     "end": 31,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 584,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 584,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 584,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 17
+    },
+    {
+     "clique": [
+      0,
+      570,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      560,
+      575,
+      590,
+      605
+     ],
+     "end": 99,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 32
+    }
+   ],
+   "01": [
+    {
+     "clique": [
+      0,
+      490
+     ],
+     "cuts": [
+      490
+     ],
+     "end": 1,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6253
+       ],
+       "corner": 1,
+       "deadline": 488,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      600,
+      605
+     ],
+     "cuts": [
+      485,
+      605
+     ],
+     "end": 8,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 599,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 599,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 2
+    },
+    {
+     "clique": [
+      0,
+      480,
+      600,
+      605
+     ],
+     "cuts": [
+      480,
+      485,
+      605
+     ],
+     "end": 13,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 479,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 479,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 592,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 9
+    },
+    {
+     "clique": [
+      0,
+      475,
+      480,
+      600,
+      605
+     ],
+     "cuts": [
+      475,
+      480,
+      485,
+      605
+     ],
+     "end": 16,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6247,
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 474,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 474,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 474,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 587,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 14
+    },
+    {
+     "clique": [
+      0,
+      475,
+      480,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      465,
+      480,
+      485,
+      590,
+      605
+     ],
+     "end": 28,
+     "price": 6,
+     "proof": [
+      {
+       "bigger": [
+        6247,
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 471,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 471,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 471,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 584,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 584,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 17
+    },
+    {
+     "clique": [
+      0,
+      460,
+      475,
+      480,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      460,
+      465,
+      480,
+      485,
+      590,
+      605
+     ],
+     "end": 31,
+     "price": 7,
+     "proof": [
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 572,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 572,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 29
+    },
+    {
+     "clique": [
+      0,
+      460,
+      475,
+      480,
+      570,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      460,
+      465,
+      480,
+      485,
+      575,
+      590,
+      605
+     ],
+     "end": 46,
+     "price": 8,
+     "proof": [
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 456,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 456,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 456,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 456,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 32
+    },
+    {
+     "clique": [
+      0,
+      460,
+      475,
+      480,
+      555,
+      570,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      460,
+      465,
+      480,
+      485,
+      560,
+      575,
+      590,
+      605
+     ],
+     "end": 99,
+     "price": 9,
+     "proof": [
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6280,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6280,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 555,
+       "source": 6279
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 47
+    }
+   ],
+   "012": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      260
+     ],
+     "end": 1,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 2,
+       "deadline": 258,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      600,
+      605
+     ],
+     "cuts": [
+      255,
+      605
+     ],
+     "end": 8,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 599,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 599,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 2
+    },
+    {
+     "clique": [
+      0,
+      250,
+      480,
+      600,
+      605
+     ],
+     "cuts": [
+      250,
+      255,
+      485,
+      605
+     ],
+     "end": 13,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6157,
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 479,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 592,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 9
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      475,
+      480,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      480,
+      485,
+      605
+     ],
+     "end": 16,
+     "price": 7,
+     "proof": [
+      {
+       "bigger": [
+        6155,
+        6157,
+        6247,
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6158,
+        6248,
+        6250,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6247,
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 474,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 474,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 587,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 14
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      475,
+      480,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      480,
+      485,
+      590,
+      605
+     ],
+     "end": 18,
+     "price": 8,
+     "proof": [
+      {
+       "bigger": [
+        6155,
+        6157,
+        6247,
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 241,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6158,
+        6248,
+        6250,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 241,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6247,
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 241,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 471,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 471,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 584,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 584,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 17
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      475,
+      480,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      480,
+      485,
+      590,
+      605
+     ],
+     "end": 28,
+     "price": 9,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6248,
+        6250,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6247,
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6248,
+        6250,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6247,
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 469,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 469,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 582,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 582,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 19
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      460,
+      475,
+      480,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      465,
+      480,
+      485,
+      590,
+      605
+     ],
+     "end": 31,
+     "price": 10,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6242,
+        6248,
+        6250,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6241,
+        6247,
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6242,
+        6248,
+        6250,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 572,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 572,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 29
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      460,
+      475,
+      480,
+      570,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      465,
+      480,
+      485,
+      575,
+      590,
+      605
+     ],
+     "end": 33,
+     "price": 11,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6242,
+        6248,
+        6250,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6241,
+        6247,
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6242,
+        6248,
+        6250,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 456,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 456,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 456,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 32
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      455,
+      460,
+      475,
+      480,
+      570,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      460,
+      465,
+      480,
+      485,
+      575,
+      590,
+      605
+     ],
+     "end": 46,
+     "price": 12,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6240,
+        6242,
+        6248,
+        6250,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6239,
+        6241,
+        6247,
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6240,
+        6242,
+        6248,
+        6250,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6239,
+        6241,
+        6247,
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 0,
+       "smaller": 455,
+       "source": 6239
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 0,
+       "deadline": 567,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 567,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 567,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 34
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      455,
+      460,
+      475,
+      480,
+      555,
+      570,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      460,
+      465,
+      480,
+      485,
+      560,
+      575,
+      590,
+      605
+     ],
+     "end": 99,
+     "price": 13,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6240,
+        6242,
+        6248,
+        6250,
+        6280,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6239,
+        6241,
+        6247,
+        6249,
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6240,
+        6242,
+        6248,
+        6250,
+        6280,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6239,
+        6241,
+        6247,
+        6249,
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 0,
+       "smaller": 455,
+       "source": 6239
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6280,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6280,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 555,
+       "source": 6279
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 47
+    }
+   ],
+   "0123": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      260
+     ],
+     "end": 1,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 2,
+       "deadline": 258,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      600,
+      605
+     ],
+     "cuts": [
+      255,
+      605
+     ],
+     "end": 7,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 599,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 599,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 2
+    },
+    {
+     "clique": [
+      0,
+      250,
+      600,
+      605
+     ],
+     "cuts": [
+      250,
+      255,
+      605
+     ],
+     "end": 8,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6157,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 593,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 8
+    },
+    {
+     "clique": [
+      0,
+      250,
+      480,
+      600,
+      605
+     ],
+     "cuts": [
+      250,
+      255,
+      485,
+      605
+     ],
+     "end": 12,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6157,
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 479,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 592,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 9
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      480,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      485,
+      605
+     ],
+     "end": 13,
+     "price": 6,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6250,
+        6298,
+        6300
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 245,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 475,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 588,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 13
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      475,
+      480,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      480,
+      485,
+      605
+     ],
+     "end": 16,
+     "price": 7,
+     "proof": [
+      {
+       "bigger": [
+        6155,
+        6157,
+        6247,
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6158,
+        6248,
+        6250,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6247,
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 474,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 474,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 587,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 14
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      475,
+      480,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      480,
+      485,
+      590,
+      605
+     ],
+     "end": 18,
+     "price": 8,
+     "proof": [
+      {
+       "bigger": [
+        6155,
+        6157,
+        6247,
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 241,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6158,
+        6248,
+        6250,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 241,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6247,
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 241,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 471,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 471,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 584,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 584,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 17
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      475,
+      480,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      480,
+      485,
+      590,
+      605
+     ],
+     "end": 28,
+     "price": 9,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6248,
+        6250,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6247,
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6248,
+        6250,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6247,
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 469,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 469,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 582,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 582,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 19
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      460,
+      475,
+      480,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      465,
+      480,
+      485,
+      590,
+      605
+     ],
+     "end": 31,
+     "price": 10,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6242,
+        6248,
+        6250,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6241,
+        6247,
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6242,
+        6248,
+        6250,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 572,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 572,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 29
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      460,
+      475,
+      480,
+      570,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      465,
+      480,
+      485,
+      575,
+      590,
+      605
+     ],
+     "end": 33,
+     "price": 11,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6242,
+        6248,
+        6250,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6241,
+        6247,
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6242,
+        6248,
+        6250,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 456,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 456,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 456,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 32
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      455,
+      460,
+      475,
+      480,
+      570,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      460,
+      465,
+      480,
+      485,
+      575,
+      590,
+      605
+     ],
+     "end": 46,
+     "price": 12,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6240,
+        6242,
+        6248,
+        6250,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6239,
+        6241,
+        6247,
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6240,
+        6242,
+        6248,
+        6250,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6239,
+        6241,
+        6247,
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 0,
+       "smaller": 455,
+       "source": 6239
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 0,
+       "deadline": 567,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 567,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 567,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 34
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      455,
+      460,
+      475,
+      480,
+      555,
+      570,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      460,
+      465,
+      480,
+      485,
+      560,
+      575,
+      590,
+      605
+     ],
+     "end": 99,
+     "price": 13,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6240,
+        6242,
+        6248,
+        6250,
+        6280,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6239,
+        6241,
+        6247,
+        6249,
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6240,
+        6242,
+        6248,
+        6250,
+        6280,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6239,
+        6241,
+        6247,
+        6249,
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 0,
+       "smaller": 455,
+       "source": 6239
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6280,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6280,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 555,
+       "source": 6279
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 47
+    }
+   ],
+   "013": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      260
+     ],
+     "end": 1,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 3,
+       "deadline": 257,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      600,
+      605
+     ],
+     "cuts": [
+      255,
+      605
+     ],
+     "end": 7,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 599,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 599,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 2
+    },
+    {
+     "clique": [
+      0,
+      250,
+      600,
+      605
+     ],
+     "cuts": [
+      250,
+      255,
+      605
+     ],
+     "end": 8,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6157,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 593,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 8
+    },
+    {
+     "clique": [
+      0,
+      250,
+      480,
+      600,
+      605
+     ],
+     "cuts": [
+      250,
+      255,
+      485,
+      605
+     ],
+     "end": 12,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6157,
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 248,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 248,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 479,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 592,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 9
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      480,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      485,
+      605
+     ],
+     "end": 13,
+     "price": 6,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6250,
+        6298,
+        6300
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 475,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 588,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 13
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      475,
+      480,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      480,
+      485,
+      605
+     ],
+     "end": 16,
+     "price": 7,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6248,
+        6250,
+        6298,
+        6300
+       ],
+       "corner": 3,
+       "deadline": 243,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6247,
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 243,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6247,
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 243,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6249,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 474,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 474,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 587,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 14
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      475,
+      480,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      480,
+      485,
+      590,
+      605
+     ],
+     "end": 28,
+     "price": 8,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6248,
+        6250,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 3,
+       "deadline": 240,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6247,
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 240,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6247,
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 240,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 471,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 471,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 584,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 584,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 17
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      460,
+      475,
+      480,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      465,
+      480,
+      485,
+      590,
+      605
+     ],
+     "end": 31,
+     "price": 9,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6242,
+        6248,
+        6250,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 3,
+       "deadline": 228,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6241,
+        6247,
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 228,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 228,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 572,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 572,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 29
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      460,
+      475,
+      480,
+      570,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      465,
+      480,
+      485,
+      575,
+      590,
+      605
+     ],
+     "end": 33,
+     "price": 10,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6242,
+        6248,
+        6250,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 3,
+       "deadline": 225,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6241,
+        6247,
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 225,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 225,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 456,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 456,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 456,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 32
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      455,
+      460,
+      475,
+      480,
+      570,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      460,
+      465,
+      480,
+      485,
+      575,
+      590,
+      605
+     ],
+     "end": 46,
+     "price": 11,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6240,
+        6242,
+        6248,
+        6250,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 3,
+       "deadline": 223,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6239,
+        6241,
+        6247,
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 223,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6239,
+        6241,
+        6247,
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 223,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 0,
+       "smaller": 455,
+       "source": 6239
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 0,
+       "deadline": 567,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 567,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 567,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 34
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      455,
+      460,
+      475,
+      480,
+      555,
+      570,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      460,
+      465,
+      480,
+      485,
+      560,
+      575,
+      590,
+      605
+     ],
+     "end": 99,
+     "price": 12,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6240,
+        6242,
+        6248,
+        6250,
+        6280,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 3,
+       "deadline": 210,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6239,
+        6241,
+        6247,
+        6249,
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 210,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6239,
+        6241,
+        6247,
+        6249,
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 210,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 0,
+       "smaller": 455,
+       "source": 6239
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6280,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6280,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 1,
+       "deadline": 441,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      },
+      {
+       "bigger": [
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 555,
+       "source": 6279
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 47
+    }
+   ],
+   "02": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      260
+     ],
+     "end": 1,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 2,
+       "deadline": 258,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      600,
+      605
+     ],
+     "cuts": [
+      255,
+      605
+     ],
+     "end": 8,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 599,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 599,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 2
+    },
+    {
+     "clique": [
+      0,
+      250,
+      600,
+      605
+     ],
+     "cuts": [
+      250,
+      255,
+      605
+     ],
+     "end": 13,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6157,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 592,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 9
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      605
+     ],
+     "end": 16,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6155,
+        6157,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6158,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 587,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 14
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      590,
+      605
+     ],
+     "end": 18,
+     "price": 6,
+     "proof": [
+      {
+       "bigger": [
+        6155,
+        6157,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 241,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6158,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 241,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 241,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 584,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 584,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 17
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      590,
+      605
+     ],
+     "end": 31,
+     "price": 7,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 582,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 582,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 19
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      570,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      575,
+      590,
+      605
+     ],
+     "end": 46,
+     "price": 8,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 32
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      555,
+      570,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      560,
+      575,
+      590,
+      605
+     ],
+     "end": 99,
+     "price": 9,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6280,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6280,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 555,
+       "source": 6279
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 47
+    }
+   ],
+   "023": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      260
+     ],
+     "end": 1,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 2,
+       "deadline": 258,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      600,
+      605
+     ],
+     "cuts": [
+      255,
+      605
+     ],
+     "end": 7,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 599,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 599,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 2
+    },
+    {
+     "clique": [
+      0,
+      250,
+      600,
+      605
+     ],
+     "cuts": [
+      250,
+      255,
+      605
+     ],
+     "end": 12,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6157,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 593,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 8
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      605
+     ],
+     "end": 16,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6298,
+        6300
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 245,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 588,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 13
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      590,
+      605
+     ],
+     "end": 18,
+     "price": 6,
+     "proof": [
+      {
+       "bigger": [
+        6155,
+        6157,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 241,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6158,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 241,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 241,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 584,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 584,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 17
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      590,
+      605
+     ],
+     "end": 31,
+     "price": 7,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 582,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 582,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 19
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      570,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      575,
+      590,
+      605
+     ],
+     "end": 46,
+     "price": 8,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 226,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 32
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      555,
+      570,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      560,
+      575,
+      590,
+      605
+     ],
+     "end": 99,
+     "price": 9,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6280,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6280,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 2,
+       "deadline": 211,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 555,
+       "source": 6279
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 47
+    }
+   ],
+   "03": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      260
+     ],
+     "end": 1,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 3,
+       "deadline": 257,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      600,
+      605
+     ],
+     "cuts": [
+      255,
+      605
+     ],
+     "end": 7,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 599,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 599,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 2
+    },
+    {
+     "clique": [
+      0,
+      250,
+      600,
+      605
+     ],
+     "cuts": [
+      250,
+      255,
+      605
+     ],
+     "end": 12,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6157,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 593,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 8
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      605
+     ],
+     "end": 16,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6298,
+        6300
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 588,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 13
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      590,
+      605
+     ],
+     "end": 31,
+     "price": 6,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 3,
+       "deadline": 240,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 240,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 240,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 584,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 584,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 17
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      570,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      575,
+      590,
+      605
+     ],
+     "end": 46,
+     "price": 7,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 3,
+       "deadline": 225,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 225,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 225,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 569,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 32
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      555,
+      570,
+      585,
+      600,
+      605
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      560,
+      575,
+      590,
+      605
+     ],
+     "end": 99,
+     "price": 8,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6280,
+        6286,
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 3,
+       "deadline": 210,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 210,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6279,
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 3,
+       "deadline": 210,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6285,
+        6291,
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 555,
+       "source": 6279
+      },
+      {
+       "bigger": [
+        6292,
+        6298,
+        6300
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 570,
+       "source": 6286
+      },
+      {
+       "bigger": [
+        6297,
+        6299
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 0,
+       "smaller": 585,
+       "source": 6291
+      },
+      {
+       "bigger": [
+        6300
+       ],
+       "corner": 0,
+       "deadline": 554,
+       "initial": 1,
+       "smaller": 600,
+       "source": 6298
+      }
+     ],
+     "start": 47
+    }
+   ],
+   "1": [
+    {
+     "clique": [
+      0,
+      490
+     ],
+     "cuts": [
+      485
+     ],
+     "end": 8,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6253
+       ],
+       "corner": 1,
+       "deadline": 488,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      480,
+      485
+     ],
+     "cuts": [
+      480,
+      485
+     ],
+     "end": 13,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6249,
+        6251
+       ],
+       "corner": 1,
+       "deadline": 479,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6252
+       ],
+       "corner": 1,
+       "deadline": 479,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      }
+     ],
+     "start": 9
+    },
+    {
+     "clique": [
+      0,
+      475,
+      480,
+      485
+     ],
+     "cuts": [
+      465,
+      480,
+      485
+     ],
+     "end": 28,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 1,
+       "deadline": 474,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6249,
+        6251
+       ],
+       "corner": 1,
+       "deadline": 474,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6252
+       ],
+       "corner": 1,
+       "deadline": 474,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      }
+     ],
+     "start": 14
+    },
+    {
+     "clique": [
+      0,
+      460,
+      475,
+      480,
+      485
+     ],
+     "cuts": [
+      460,
+      465,
+      480,
+      485
+     ],
+     "end": 99,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6251
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6252
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      }
+     ],
+     "start": 29
+    }
+   ],
+   "12": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      255
+     ],
+     "end": 8,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 2,
+       "deadline": 258,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      250,
+      480,
+      485
+     ],
+     "cuts": [
+      250,
+      255,
+      485
+     ],
+     "end": 13,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6157,
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6252
+       ],
+       "corner": 1,
+       "deadline": 479,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      }
+     ],
+     "start": 9
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      475,
+      480,
+      485
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      480,
+      485
+     ],
+     "end": 18,
+     "price": 6,
+     "proof": [
+      {
+       "bigger": [
+        6155,
+        6157,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6158,
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 2,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6249,
+        6251
+       ],
+       "corner": 1,
+       "deadline": 474,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6252
+       ],
+       "corner": 1,
+       "deadline": 474,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      }
+     ],
+     "start": 14
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      475,
+      480,
+      485
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      480,
+      485
+     ],
+     "end": 28,
+     "price": 7,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6249,
+        6251
+       ],
+       "corner": 1,
+       "deadline": 469,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6252
+       ],
+       "corner": 1,
+       "deadline": 469,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      }
+     ],
+     "start": 19
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      460,
+      475,
+      480,
+      485
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      465,
+      480,
+      485
+     ],
+     "end": 33,
+     "price": 8,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6242,
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6241,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6242,
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6251
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6252
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      }
+     ],
+     "start": 29
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      455,
+      460,
+      475,
+      480,
+      485
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      460,
+      465,
+      480,
+      485
+     ],
+     "end": 99,
+     "price": 9,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6240,
+        6242,
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6239,
+        6241,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6240,
+        6242,
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6239,
+        6241,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 0,
+       "smaller": 455,
+       "source": 6239
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6251
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6252
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      }
+     ],
+     "start": 34
+    }
+   ],
+   "123": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      255
+     ],
+     "end": 7,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 2,
+       "deadline": 258,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      250,
+      255
+     ],
+     "cuts": [
+      250,
+      255
+     ],
+     "end": 8,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6157,
+        6159
+       ],
+       "corner": 3,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6159
+       ],
+       "corner": 3,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      }
+     ],
+     "start": 8
+    },
+    {
+     "clique": [
+      0,
+      250,
+      480,
+      485
+     ],
+     "cuts": [
+      250,
+      255,
+      485
+     ],
+     "end": 12,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6157,
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6252
+       ],
+       "corner": 1,
+       "deadline": 479,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      }
+     ],
+     "start": 9
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      480,
+      485
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      485
+     ],
+     "end": 13,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6250,
+        6252
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6249,
+        6251
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 245,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6252
+       ],
+       "corner": 1,
+       "deadline": 475,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      }
+     ],
+     "start": 13
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      475,
+      480,
+      485
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      480,
+      485
+     ],
+     "end": 18,
+     "price": 6,
+     "proof": [
+      {
+       "bigger": [
+        6155,
+        6157,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6158,
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 2,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6249,
+        6251
+       ],
+       "corner": 1,
+       "deadline": 474,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6252
+       ],
+       "corner": 1,
+       "deadline": 474,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      }
+     ],
+     "start": 14
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      475,
+      480,
+      485
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      480,
+      485
+     ],
+     "end": 28,
+     "price": 7,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6249,
+        6251
+       ],
+       "corner": 1,
+       "deadline": 469,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6252
+       ],
+       "corner": 1,
+       "deadline": 469,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      }
+     ],
+     "start": 19
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      460,
+      475,
+      480,
+      485
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      465,
+      480,
+      485
+     ],
+     "end": 33,
+     "price": 8,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6242,
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6241,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6242,
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 229,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6251
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6252
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      }
+     ],
+     "start": 29
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      455,
+      460,
+      475,
+      480,
+      485
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255,
+      460,
+      465,
+      480,
+      485
+     ],
+     "end": 99,
+     "price": 9,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6240,
+        6242,
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6239,
+        6241,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6240,
+        6242,
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6239,
+        6241,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 2,
+       "deadline": 224,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 0,
+       "smaller": 455,
+       "source": 6239
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6251
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6252
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      }
+     ],
+     "start": 34
+    }
+   ],
+   "13": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      255
+     ],
+     "end": 7,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 3,
+       "deadline": 257,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      250,
+      255
+     ],
+     "cuts": [
+      250,
+      255
+     ],
+     "end": 8,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6157,
+        6159
+       ],
+       "corner": 3,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6159
+       ],
+       "corner": 3,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      }
+     ],
+     "start": 8
+    },
+    {
+     "clique": [
+      0,
+      250,
+      480,
+      485
+     ],
+     "cuts": [
+      250,
+      255,
+      485
+     ],
+     "end": 12,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6157,
+        6249,
+        6251
+       ],
+       "corner": 3,
+       "deadline": 248,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6249,
+        6251
+       ],
+       "corner": 3,
+       "deadline": 248,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6252
+       ],
+       "corner": 1,
+       "deadline": 479,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      }
+     ],
+     "start": 9
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      480,
+      485
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      485
+     ],
+     "end": 13,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6250,
+        6252
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6249,
+        6251
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6249,
+        6251
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6252
+       ],
+       "corner": 1,
+       "deadline": 475,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      }
+     ],
+     "start": 13
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      475,
+      480,
+      485
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      480,
+      485
+     ],
+     "end": 28,
+     "price": 6,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 3,
+       "deadline": 243,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 3,
+       "deadline": 243,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 3,
+       "deadline": 243,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6249,
+        6251
+       ],
+       "corner": 1,
+       "deadline": 474,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6252
+       ],
+       "corner": 1,
+       "deadline": 474,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      }
+     ],
+     "start": 14
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      460,
+      475,
+      480,
+      485
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      465,
+      480,
+      485
+     ],
+     "end": 33,
+     "price": 7,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6242,
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 3,
+       "deadline": 228,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6241,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 3,
+       "deadline": 228,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 3,
+       "deadline": 228,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6251
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6252
+       ],
+       "corner": 1,
+       "deadline": 459,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      }
+     ],
+     "start": 29
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      455,
+      460,
+      475,
+      480,
+      485
+     ],
+     "cuts": [
+      245,
+      250,
+      255,
+      460,
+      465,
+      480,
+      485
+     ],
+     "end": 99,
+     "price": 8,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6240,
+        6242,
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 3,
+       "deadline": 223,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6239,
+        6241,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 3,
+       "deadline": 223,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6239,
+        6241,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 3,
+       "deadline": 223,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      },
+      {
+       "bigger": [
+        6241,
+        6247,
+        6249,
+        6251
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 0,
+       "smaller": 455,
+       "source": 6239
+      },
+      {
+       "bigger": [
+        6248,
+        6250,
+        6252
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 1,
+       "smaller": 460,
+       "source": 6242
+      },
+      {
+       "bigger": [
+        6249,
+        6251
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 0,
+       "smaller": 475,
+       "source": 6247
+      },
+      {
+       "bigger": [
+        6252
+       ],
+       "corner": 1,
+       "deadline": 454,
+       "initial": 1,
+       "smaller": 480,
+       "source": 6250
+      }
+     ],
+     "start": 34
+    }
+   ],
+   "2": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      255
+     ],
+     "end": 8,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 2,
+       "deadline": 258,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      250,
+      255
+     ],
+     "cuts": [
+      250,
+      255
+     ],
+     "end": 13,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6157,
+        6159
+       ],
+       "corner": 2,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6159
+       ],
+       "corner": 2,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      }
+     ],
+     "start": 9
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      255
+     ],
+     "cuts": [
+      245,
+      250,
+      255
+     ],
+     "end": 18,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6155,
+        6157,
+        6159
+       ],
+       "corner": 2,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6158,
+        6160
+       ],
+       "corner": 2,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6159
+       ],
+       "corner": 2,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      }
+     ],
+     "start": 14
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      255
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255
+     ],
+     "end": 99,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6160
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6159
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6160
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6159
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      }
+     ],
+     "start": 19
+    }
+   ],
+   "23": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      255
+     ],
+     "end": 7,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 2,
+       "deadline": 258,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      250,
+      255
+     ],
+     "cuts": [
+      250,
+      255
+     ],
+     "end": 12,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6157,
+        6159
+       ],
+       "corner": 3,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6159
+       ],
+       "corner": 3,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      }
+     ],
+     "start": 8
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      255
+     ],
+     "cuts": [
+      245,
+      250,
+      255
+     ],
+     "end": 18,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6160
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6159
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6159
+       ],
+       "corner": 2,
+       "deadline": 245,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      }
+     ],
+     "start": 13
+    },
+    {
+     "clique": [
+      0,
+      240,
+      245,
+      250,
+      255
+     ],
+     "cuts": [
+      240,
+      245,
+      250,
+      255
+     ],
+     "end": 99,
+     "price": 5,
+     "proof": [
+      {
+       "bigger": [
+        6154,
+        6156,
+        6158,
+        6160
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6155,
+        6157,
+        6159
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 240,
+       "source": 6153
+      },
+      {
+       "bigger": [
+        6158,
+        6160
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 1,
+       "smaller": 245,
+       "source": 6156
+      },
+      {
+       "bigger": [
+        6159
+       ],
+       "corner": 2,
+       "deadline": 239,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      }
+     ],
+     "start": 19
+    }
+   ],
+   "3": [
+    {
+     "clique": [
+      0,
+      260
+     ],
+     "cuts": [
+      255
+     ],
+     "end": 7,
+     "price": 2,
+     "proof": [
+      {
+       "bigger": [
+        6161
+       ],
+       "corner": 3,
+       "deadline": 257,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      }
+     ],
+     "start": 0
+    },
+    {
+     "clique": [
+      0,
+      250,
+      255
+     ],
+     "cuts": [
+      250,
+      255
+     ],
+     "end": 12,
+     "price": 3,
+     "proof": [
+      {
+       "bigger": [
+        6157,
+        6159
+       ],
+       "corner": 3,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 0,
+       "source": 4657
+      },
+      {
+       "bigger": [
+        6159
+       ],
+       "corner": 3,
+       "deadline": 249,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      }
+     ],
+     "start": 8
+    },
+    {
+     "clique": [
+      0,
+      245,
+      250,
+      255
+     ],
+     "cuts": [
+      245,
+      250,
+      255
+     ],
+     "end": 99,
+     "price": 4,
+     "proof": [
+      {
+       "bigger": [
+        6156,
+        6158,
+        6160
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 1,
+       "smaller": 0,
+       "source": 4660
+      },
+      {
+       "bigger": [
+        6157,
+        6159
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 245,
+       "source": 6155
+      },
+      {
+       "bigger": [
+        6159
+       ],
+       "corner": 3,
+       "deadline": 244,
+       "initial": 0,
+       "smaller": 250,
+       "source": 6157
+      }
+     ],
+     "start": 13
+    }
+   ]
+  }
+ }
+}

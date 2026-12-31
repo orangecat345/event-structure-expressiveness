@@ -1,0 +1,286 @@
+{
+  "bills": [
+    [
+      4161150,
+      64890,
+      960
+    ],
+    [
+      4168710,
+      63378,
+      2880
+    ],
+    [
+      4176270,
+      61866,
+      2880
+    ],
+    [
+      4183830,
+      60354,
+      640
+    ],
+    [
+      4194918,
+      60102,
+      960
+    ],
+    [
+      4195926,
+      59976,
+      960
+    ],
+    [
+      4217598,
+      58842,
+      1920
+    ],
+    [
+      4245318,
+      58590,
+      480
+    ],
+    [
+      4245570,
+      58464,
+      120
+    ]
+  ],
+  "direct84": [
+    [
+      [
+        6,
+        9,
+        4,
+        9,
+        6,
+        6,
+        9,
+        10
+      ],
+      9,
+      1215,
+      756
+    ],
+    [
+      [
+        7,
+        8,
+        3,
+        9,
+        6,
+        6,
+        9,
+        10
+      ],
+      9,
+      378,
+      324
+    ],
+    [
+      [
+        6,
+        9,
+        3,
+        10,
+        6,
+        6,
+        9,
+        10
+      ],
+      9,
+      891,
+      756
+    ],
+    [
+      [
+        7,
+        8,
+        2,
+        10,
+        6,
+        6,
+        9,
+        10
+      ],
+      9,
+      324,
+      324
+    ],
+    [
+      [
+        8,
+        8,
+        2,
+        9,
+        6,
+        6,
+        9,
+        10
+      ],
+      0,
+      0,
+      0
+    ]
+  ],
+  "formal": [
+    [
+      "Cells.minimum12",
+      [
+        "propext",
+        "Quot.sound"
+      ]
+    ],
+    [
+      "Cells.strip",
+      [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    ],
+    [
+      "Cells.noLoss35",
+      [
+        "propext",
+        "Quot.sound"
+      ]
+    ],
+    [
+      "Cells.lastPair",
+      [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    ],
+    [
+      "Cells.expansionCost",
+      []
+    ],
+    [
+      "Cells.labelCost",
+      []
+    ]
+  ],
+  "lifts": [
+    18,
+    230022,
+    12,
+    8599633920
+  ],
+  "sources": {
+    "../evidence/representatives.txt": "f63c4dcb079140857318358e4f50bce9c7c0c529eaa4857db4616a1cde16cc31",
+    "../layers.py": "563260d0f752bf6d6dabb9f9745394fb1e576470716e7ec6709bbf0cc6449895",
+    "../plans.py": "5ebba86bf3d2288870e3ef45f1ee2a952a37e86d15457da7bb6a088f6301c058",
+    "../七十六/evidence/checks.json": "e87e9cf4edb3a8df0012707304d17ea7841cae8f7de2248f792d6bdf2d67f617",
+    "../七十六/evidence/cost85.txt": "55839027642d689cc07b7eaf1633adbba3799b1b0cf2a6e00c90e597f9b11792",
+    "../七十六/evidence/margins.txt": "bdaa3a4b52d626e2e929c8aeffe51bdce432577d96e26fa75319a6944c1cac4a",
+    "../七十六/evidence/minimal38.txt": "5ad4bdb82d2e0644b7e7ac413703825e1c743779c04454f9fc876c9ea7c2125e",
+    "../七十六/scores.py": "21b29fd33484b6c39fc8cd5b08ecd45de59ad62793aa87f10ffc010ab321af32",
+    "../七十六/survey.py": "30e40d93b9bb4b2fcc6929ea5358f8481f587b2c3085cb2e0cf28090274d2d36",
+    "../七十六/upper.py": "99d43fd5500a45966f3390b1e13e866c174c7a96f4d06eb69af144aa63f5042a",
+    "../七十六/verify.py": "c6f224c4d841c68b323a59a96184ba66d954defab085565ad57b31bc23cc0a44",
+    "Cells.lean": "ede2455dbad0b148e5e56ce5e43fb771582c16c802916012ba18163a9f9140f0",
+    "evidence/last.txt": "371a1166b25af1388d48fdf70d5d33725c1de7dae2c432f537e0b61b33070945",
+    "evidence/matrices.txt": "3ab1ca43c6ad40507dc4c2f49160b9f738d4886359a46b42e65a38ed107ef951",
+    "evidence/price.txt": "094786c90a82132e68eabeca986afcf61bb509b87b149c229df84736c479fe40",
+    "evidence/strips.txt": "0996550f12f0467528babcd139bbb0c335826e8f15545939e6d0b9ba875b4fe3",
+    "evidence/types.json": "c8ee5d2f418587e6f67baf446aceb62ca7b0c5f552537d43697331fdd06e8468",
+    "fill.cpp": "8efa9fa4bceb3712876592d5509fe3406c4d8aa6c0b67c6f6600926751e4e094",
+    "grid.cpp": "54f3b4d5dbe4b29c77d14a2f15d10ce327877162a649e0ba5634e03a1bdfe198",
+    "holes.py": "da5d6bdec68702ed764c2ddb85949a9236860523c7560304a7c766c1fa3ae6bc",
+    "price.cpp": "7f38e05714af80366764a36100db8956b304a1af3494e10591f580ad2b433242",
+    "shapes.py": "b14cc5bf77f150a0d993d97fd05e8835b6976160404a529467bb4e466353bfac",
+    "steps.py": "7ac943ee1044102a302e8ae3137b23e394fc48e50abf847eb3ae12c0e9d7745e",
+    "strips.cpp": "9a7c15104e96cea2652dd681a4c071189bc2e7e0443d1bad8fccdafe195b59b7",
+    "twelve.py": "86f3f3c28a6f86ccceb8f8d5be66916440445da74101dd30d504f7484d38f93a",
+    "verify.py": "b22f460da1743c40a6f55eb83de95b916630e553e2f5076d01f8e8aeef1e60a6"
+  },
+  "strips": {
+    "allowed": [
+      [
+        9,
+        6,
+        1,
+        6,
+        9,
+        9,
+        10,
+        10
+      ]
+    ],
+    "groups": 44,
+    "size": {
+      "83": [
+        0,
+        0,
+        []
+      ],
+      "84": [
+        10,
+        5,
+        []
+      ],
+      "85": [
+        151,
+        44,
+        [
+          [
+            9,
+            6,
+            9,
+            1,
+            6,
+            10,
+            9,
+            0,
+            9,
+            9,
+            6,
+            0,
+            1,
+            0,
+            0,
+            10
+          ]
+        ]
+      ]
+    },
+    "sums": [
+      2118,
+      2117,
+      328586,
+      40285,
+      8154,
+      73,
+      334240,
+      14024985,
+      1,
+      0
+    ]
+  },
+  "tables": [
+    [
+      83,
+      75187,
+      0,
+      0,
+      0
+    ],
+    [
+      84,
+      272075,
+      25,
+      25,
+      10
+    ],
+    [
+      85,
+      852339,
+      377,
+      377,
+      151
+    ]
+  ]
+}

@@ -1,0 +1,75 @@
+"""第 39 至 42 页与第 315 至 318 页配合。"""
+def part(c):
+    from workbook import X,MW,PW,header_sheet,template
+    from typeset import printtext,para,line,rect,TEAL,SKY,INK,DIM,PALE,GRAY,WHITE
+    def head(i,name):
+        k='part'+str(i)
+        c.bookmarkPage(k);c.addOutlineEntry(name,k,0)
+        header_sheet(c,name,'接线与选卡 '+str(i))
+    def cap(y,t):printtext(c,X,y,t,12.5,TEAL,'Head')
+    def intro(y,t):para(c,X,y,t,MW,12.1,19.6)
+    def lines(y,n=1):
+        for i in range(n):line(c,X,y+32*i,PW-X,y+32*i,DIM,.55)
+    def given(x,y,t):printtext(c,X+x,y,t,11.7,INK,'Head')
+    def end(s,n=316):
+        printtext(c,X,764,'课本第 '+s+' 页    /    先留着自己的判断，再对照第 '+str(n)+' 页。',10.7,DIM)
+        c.showPage()
+    head(1,'翻一张纸片，试两种玩法')
+    intro(108,'找一张硬纸片，正面写 0，背面写 1。从 0 开始，旧值为 1 时来票就敲一下，每次来票都翻面。只在第一次真正收齐时才应该敲。')
+    cap(171,'一　I，I，J。允许重复。填完请圈出发生错误的行。')
+    template(c,X,191,MW,['来票','翻面前','翻面后','敲了吗','应该敲吗','哪里不对'],[.7,1,1,1,1.2,1.6],3,37)
+    for j,t in enumerate('IIJ'):given(19,244+j*37,t)
+    cap(373,'二　把规则改成每人只来一次。两行各从零开始。')
+    template(c,X,396,MW,['来票','第一次之后','第二次之后','哪一步敲','停下来能判齐吗'],[.9,1.2,1.2,1.1,1.6],2,44)
+    for j,t in enumerate(['I、J','J、I']):given(14,449+j*44,t)
+    cap(545,'三　把同一张 I 票送到两个旧场面，画出结果。')
+    for i,t in enumerate(['先前只来 I','先前只来 J']):
+        y=592+i*48;given(0,y,t);given(105,y,'再来 I');given(213,y,'允许吗');given(351,y,'该敲吗')
+        line(c,X+268,y+8,X+332,y+8,DIM,.6);line(c,X+407,y+8,PW-X,y+8,DIM,.6)
+    cap(686,'四　为什么有一条不允许的路，就不能用这次试验作反证？')
+    lines(728);end('278、279、282')
+    head(2,'用三张票找出五码')
+    intro(108,'每轮各人至多来一次。从全零起步。前两格轮到自己人就翻面，末格谁来都写 1。每一行都从空桌重新开始。')
+    cap(167,'一　把相同的完整码连起来。停下来时，哪一行该亮灯？')
+    template(c,X,188,MW,['已到','A、B 翻','B、C 翻','三人置一','完整码','亮灯吗'],[1.1,1.2,1.2,1.3,1.2,1.1],8,32)
+    for j,t in enumerate(['空','A','B','C','AB','AC','BC','ABC']):given(18,235+j*32,t)
+    cap(508,'二　先交 B，再交 C，最后交 A。依次写出整张纸。')
+    for i,s in enumerate(['起初','B 后','C 后','A 后']):
+        x=X+i*126
+        printtext(c,x+48,552,s,11.5,SKY,'Head','center')
+        for k in range(3):rect(c,x+32*k,569,30,36,None,DIM,2,.65)
+    cap(639,'三　加一格让 A、C 翻面。前两格都是 1，新格是多少？')
+    lines(681)
+    cap(709,'四　为什么加了这格，整机也不多一个码？')
+    lines(742);end('285、286、290')
+    head(3,'送出一张写着数的纸条')
+    intro(107,'六路留灯。I 送 0、1、2、3 中的一个数，其他路的内容不用交付。K 为不同控制码数，R 为其中有可能在 I 已到时出现的码数。')
+    cap(165,'一　先查每组，再乘余下的人。把最省的一行圈出来。')
+    template(c,X,187,MW,['I 在几人组','余下码数','K','R','K 加 3 倍 R','K 加 255 倍 R'],[1.4,1.2,.7,.7,1.5,1.8],3,40)
+    for j,s in enumerate(['三人','两人','一人']):given(21,239+j*40,s)
+    cap(373,'二　取数以前的最低价是多少？把取数以后多出的数加上去。')
+    template(c,X,396,MW,['保管到何时','原来有几种','多几种','一共几种'],[2,1.3,1,1.2],2,39)
+    for j,t in enumerate(['取走就清','归还再清']):given(17,447+j*39,t)
+    cap(551,'三　纸条改成八位，十二位能给几种照片编号？哪一行装得下？')
+    lines(592,2)
+    cap(659,'四　九路只看控制，七位编号和七个独立小格能分别做到吗？')
+    lines(698,2);end('291 至 297')
+    head(4,'从两份名单查回一张卡')
+    intro(109,'先拿末两份名单 12、03。列出四个组合。对照下面四行，把能用的两位字圈出来。想想怎样把一道五路题交给一本四路册子。')
+    cap(168,'一　倒着查末字')
+    template(c,X,188,MW,['新末字','可以换成','与订单相符','送给四路册子的名单'],[1,1.7,1.5,2.2],4,32)
+    for j,t in enumerate(['00、11、22','01、12、20','02、10、21','33']):
+        given(29,235+j*32,str(j));given(93,235+j*32,t)
+    cap(378,'二　两张丙各放哪里？横竖合计一样，画两种可能。')
+    for i in range(2):
+        x=X+45+i*253
+        for j in range(2):
+            printtext(c,x+42+82*j,414,['甲乙丙','丙丁'][j],10.8,SKY,'Head','center')
+            printtext(c,x-5,447+39*j,['甲乙丙','待填'][j],10.5,TEAL,'Head','right')
+            for k in range(2):rect(c,x+82*j,428+39*k,81,38,None,DIM,1,.65)
+    cap(538,'三　84 张的库，若某对路只占十二格，能签字吗？')
+    lines(574)
+    cap(600,'四　照第 307 页，写出两次改动各自的差额和单位。')
+    lines(636)
+    cap(668,'五　交换两份 01，卡 102 与 113 各会怎样？')
+    lines(710,1);end('301 至 308',318)

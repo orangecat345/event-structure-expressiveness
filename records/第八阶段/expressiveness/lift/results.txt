@@ -1,0 +1,31 @@
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Lift.basic' does not depend on any axioms
+'Lift.flip' does not depend on any axioms
+'Lift.back' does not depend on any axioms
+'Lift.fixed_point' does not depend on any axioms
+'Lift.transport' does not depend on any axioms
+'Lift.strong_or_two' depends on axioms: [propext]
+'Lift.transfer' depends on axioms: [propext, Quot.sound]
+'Lift.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lift.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lift.step' depends on axioms: [propext, Quot.sound]
+'Lift.four' depends on axioms: [propext, Quot.sound]
+rank, tables, no persistent triple [(3, 15, 0), (4, 111, 0), (5, 174, 8), (6, 90, 20), (7, 17, 9), (8, 1, 1)]
+full product upper bounds n=1..4, 14 mixtures, prefix tuples 44680
+grids control checked independently: 14 codes, persistent clique 8
+grids DONE cap=10 clique<=8 cases=741 nodes=6715
+grids DONE cap=12 clique<=7 cases=741 nodes=20992
+grids DONE cap=14 clique<=6 cases=741 nodes=62477
+grids DONE cap=16 clique<=5 cases=741 nodes=128687
+grids DONE cap=18 clique<=4 cases=741 nodes=660131
+second control checked independently: 14 codes, persistent clique 8
+second DONE cap=10 clique<=8 cases=741 nodes=6960
+second DONE cap=12 clique<=7 cases=741 nodes=23093
+second DONE cap=14 clique<=6 cases=741 nodes=89328
+second DONE cap=16 clique<=5 cases=741 nodes=166912
+second DONE cap=18 clique<=4 cases=741 nodes=501889
+reduced two-copy count + twice the persistent clique >= 27
+strict four-copy bounds 81 81
+basic n 3 minimum cost 27 separation at that cost >= 27 sum >= 54
+basic n 4 minimum cost 81 separation at that cost >= 68 sum >= 135
+five-copy lower 221 upper 243

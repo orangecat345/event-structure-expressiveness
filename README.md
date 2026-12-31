@@ -10,6 +10,14 @@ A research draft with reproducible proofs and finite experiments. No arXiv submi
 
 **[IEEE conference layout](paper/ieee/README.md)** · [All two-column PDFs, TeX sources and license in a ZIP](paper/ieee/event-structures-ieee.zip). The table below links to the reading editions.
 
+## Revised textbook and new results
+
+[《分析事件结构》 · Chinese textbook, 320 pages](records/第九阶段/宽度三与循环记录/校订本/output/pdf/分析事件结构.pdf) · [Interactive book and worksheets (ZIP)](https://github.com/orangecat345/event-structure-expressiveness/raw/refs/heads/main/records/downloads/analysis-of-event-structures.zip) · [Research guide](records/README.md#english-guide) · [18 replay suites (ZIP)](https://github.com/orangecat345/event-structure-expressiveness/raw/refs/heads/main/records/downloads/research-replay.zip)
+
+Do three concurrent controllers have to remember how their actions interleaved? For the [cyclic permission contract](records/第九阶段/宽度三与循环记录/README.md), allow at most three codes at any one cut. The exact minimum is **130,832** reachable codes. Requiring a common code for all interleavings of fixed local histories raises the minimum to **135,200**. Only the first fits in 17 bits. The distinction depends on the width cap.
+
+[Five-copy exact cost](records/第九阶段/宽度三与循环记录/单起点/五份恰好243码.md) · [Six-input join and data storage](records/第九阶段/宽度三与循环记录/合流计数/逐位/三路上限/带数据/README.md) · [WaitMerge from exported GES to RTL](waitmerge2/README.md) · [Public archive notes](records/PROVENANCE.md)
+
 ## Finite controller experiments
 
 [Optimal controllers with exponentially different record widths](controllers/optimal.md#english-summary) · [When can a checker merge histories?](controllers/design.md#summary) · [Lean certificate theorem](controllers/ControllerAudit.lean) · [Concurrent control and memory](controllers/README.md) · [32 replay suites](controllers/第九阶段/事件结构谱分类/合成算术上同调/总复核.md). One cyclic permission contract costs 50 codes with history or 52 with one code per cut. At three copies the minimum same-cut width under 17 bits is three. The public replay checks two exported finite tables in place of the local compiler and interpreter.
@@ -26,7 +34,7 @@ A research draft with reproducible proofs and finite experiments. No arXiv submi
 | VI. The price of a read link in a concurrent controller | All retained prices of a prime family follow from minimax covers. Every strict spectral point gives the exact bit budget. Two raw-flag menus have strict multiplicativity through five factors. | [PDF](paper/wires.pdf) · [Source](paper/wires.tex) |
 | VII. When is a minimum memory rate first attained? | The same integer optimum $m+1$ is first achieved at $2m^2$ or at two surviving starts, depending on the write inputs. A twenty-event example separates 128 from two. | [PDF](paper/attainment.pdf) · [Source](paper/attainment.tex) |
 
-The pentagon and the four-event system both exhibit a gap. For the four-event system the one-start rate now exceeds **2.5627** and is at most 3. The entropy proofs are on paper. [Pentagon](spectrum/selector.md) · [Four-event proof](recovery/README.md) · [Rational certificate](recovery/certificate.py).
+The pentagon and the four-event system both exhibit a gap. For the four-event system the one-start rate now exceeds [**2.56309246**](records/第九阶段/宽度三与循环记录/恢复边界/README.md) and is at most 3. The entropy proofs are on paper. [Pentagon](spectrum/selector.md) · [Four-event proof](recovery/README.md) · [Rational certificate](recovery/certificate.py).
 
 Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to require byte-identical output with the same fonts and compiler. Run `python -B spectrum/rate.py spectrum/pentagon.json` for the general rational estimate. The specialized predictor in Article III gives a stronger pentagon bound. Each article includes the repository licence.
 
@@ -70,7 +78,7 @@ Run `python -B paper/check_series.py` with pdfLaTeX on PATH. Append `--exact` to
 
 **[Mixed products with a synchronising component](lift/mixed.md)** For up to four factors the exact strict cost is $3^p4^q$ for $p$ copies of $X,Y$ combined and $q$ copies of $Z$. Preserving or dropping the two local squares of the synchronising components in $XYZZ$ costs 144 or 81 codes respectively. [Lean](lift/Mixed.lean) · [Independent checks](lift/mixed.txt).
 
-**[Four copies cost exactly 81 codes](lift/README.md)** The result holds for arbitrary joint encoding of $X,Y$ mixtures under strict convergence. Two independent searches test a two-copy inequality on the 741 remaining axis pairs. [Five copies](lift/five.md) need 223 to 243 codes. [Lean lemmas](lift/Lift.lean) · [Standard checks](lift/results.txt) · [Extended checks](lift/extended.txt).
+**[Four copies cost exactly 81 codes](lift/README.md)** The result holds for arbitrary joint encoding of $X,Y$ mixtures under strict convergence. Two independent searches test a two-copy inequality on the 741 remaining axis pairs. [Five copies](records/第九阶段/宽度三与循环记录/单起点/五份恰好243码.md) require exactly 243 codes, closing the [earlier interval](lift/five.md). [Lean lemmas](lift/Lift.lean) · [Standard checks](lift/results.txt) · [Extended checks](lift/extended.txt).
 
 **[Two systems with two surviving starts](recovery/pair.md)** Arbitrary joint codes require 15, 20 and 28 states for $XX,XZ,ZZ$. The [exact formula](recovery/residues.md) for any pair from $X,Y$ is $M_{4j+r}=25j+(0,9,15,21)_r$. [Saturation and parity](recovery/saturation.md) rule out the last missing cost, even with extra starts.
 

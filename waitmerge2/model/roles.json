@@ -1,0 +1,615 @@
+{
+  "projection": {
+    "ports": [
+      "I",
+      "J",
+      "O"
+    ],
+    "widths": [
+      1,
+      1,
+      1
+    ],
+    "rows": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "visible_masks": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "matrix": [
+      [
+        1,
+        2,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        3,
+        -1,
+        -1
+      ],
+      [
+        3,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        4,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        0
+      ]
+    ],
+    "aggregate_valued_checks": {
+      "nodes": 24,
+      "edges": 24,
+      "diamonds": 4
+    },
+    "sources": {
+      "第九阶段/WaitMerge无模板推导/left.chp": "da2394209709705d88c2cb3488e525985194c1a0c5bfff5f3fc3e8a1a2cecc45",
+      "第六阶段/v3_verifier_and_compiler_workbench/chp_rges_rtl_compiler.py": "0c18476514e2af6859a14f5af43658962f80eed1e9367742d5865e9a50c0ecef"
+    }
+  },
+  "full": {
+    "inputs": [
+      0,
+      1
+    ],
+    "post": 2,
+    "release": 3,
+    "early": [],
+    "states": 5,
+    "edges": 6,
+    "squares": 1,
+    "bits": 3,
+    "intervals": 5,
+    "bases": 6,
+    "private_bit_cuts": [
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "graph": [
+      [
+        1,
+        2,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        3,
+        -1,
+        -1
+      ],
+      [
+        3,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        4,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        0
+      ]
+    ],
+    "regions": {
+      "states": 5,
+      "edges": 6,
+      "deltas": [
+        [
+          0,
+          0,
+          1,
+          -1
+        ],
+        [
+          0,
+          1,
+          -1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1
+        ]
+      ],
+      "codes": [
+        0,
+        24,
+        6,
+        30,
+        21
+      ],
+      "smallest_bases": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "guards": [
+        {
+          "constants": [
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "minimum_tests": [
+            [
+              4
+            ]
+          ]
+        },
+        {
+          "constants": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "minimum_tests": [
+            [
+              2
+            ]
+          ]
+        },
+        {
+          "constants": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "minimum_tests": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        {
+          "constants": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "minimum_tests": [
+            [
+              0
+            ]
+          ]
+        }
+      ],
+      "square_counts": [
+        [
+          0,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "decode": [
+      {
+        "arrived": [],
+        "busy": 0
+      },
+      {
+        "arrived": [
+          0
+        ],
+        "busy": 0
+      },
+      {
+        "arrived": [
+          1
+        ],
+        "busy": 0
+      },
+      {
+        "arrived": [
+          0,
+          1
+        ],
+        "busy": 0
+      },
+      {
+        "arrived": [],
+        "busy": 1
+      }
+    ]
+  },
+  "permutations": 576,
+  "private": {
+    "ready": [
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "marks": [
+      [
+        0,
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      [
+        1,
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ]
+    ],
+    "search": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "optimal": [
+      {
+        "owners": [
+          0,
+          1
+        ],
+        "codes": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "read": {
+          "00": 0,
+          "10": 0,
+          "01": 0,
+          "11": 1
+        }
+      }
+    ]
+  },
+  "pulse": {
+    "order": [
+      "q0",
+      "q1",
+      "i_drive0",
+      "i_drive1"
+    ],
+    "settled": [
+      [
+        "0000",
+        0
+      ],
+      [
+        "0001",
+        null
+      ],
+      [
+        "0010",
+        null
+      ],
+      [
+        "0011",
+        null
+      ],
+      [
+        "0100",
+        0
+      ],
+      [
+        "0101",
+        0
+      ],
+      [
+        "0110",
+        null
+      ],
+      [
+        "0111",
+        null
+      ],
+      [
+        "1000",
+        0
+      ],
+      [
+        "1001",
+        null
+      ],
+      [
+        "1010",
+        0
+      ],
+      [
+        "1011",
+        null
+      ],
+      [
+        "1100",
+        0
+      ],
+      [
+        "1101",
+        1
+      ],
+      [
+        "1110",
+        1
+      ],
+      [
+        "1111",
+        1
+      ]
+    ],
+    "essential": {
+      "q0": [
+        5,
+        13
+      ],
+      "q1": [
+        10,
+        14
+      ],
+      "i_drive0": [
+        12,
+        14
+      ],
+      "i_drive1": [
+        12,
+        13
+      ]
+    },
+    "search": [
+      [
+        0,
+        4,
+        0
+      ],
+      [
+        1,
+        12,
+        0
+      ],
+      [
+        2,
+        32,
+        0
+      ],
+      [
+        3,
+        52,
+        4
+      ]
+    ],
+    "functions": [
+      {
+        "expression": "(((i_drive0 | i_drive1) & q0) & q1)",
+        "bits": "0000000000000111",
+        "strict": true,
+        "exchange_symmetric": true
+      },
+      {
+        "expression": "(((i_drive0 & q1) | i_drive1) & q0)",
+        "bits": "0000000001010111",
+        "strict": false,
+        "exchange_symmetric": false
+      },
+      {
+        "expression": "(((i_drive1 & q0) | i_drive0) & q1)",
+        "bits": "0000001100000111",
+        "strict": false,
+        "exchange_symmetric": false
+      },
+      {
+        "expression": "((i_drive0 & q1) | (i_drive1 & q0))",
+        "bits": "0000001101010111",
+        "strict": false,
+        "exchange_symmetric": true
+      }
+    ]
+  },
+  "selected_data": 0,
+  "controls": {
+    "rejections": {
+      "sequential": "not a multi-input fork of arrivals with two remaining roles",
+      "missing cause": "port actions fail to commute in source",
+      "data-dependent absence": "dead configuration before output",
+      "unstable alternatives": "incompatible alternatives required for a stable bundle",
+      "corrupted diamond": "a root is not an obligation at the common action"
+    },
+    "chain_states": 4,
+    "renamed": true,
+    "guard_instead_of_causal_bundles": true
+  },
+  "other_data": 1,
+  "source_hashes": {
+    "第九阶段/WaitMerge无模板推导/source.py": "d295a3b3b98b90fbdcb01c5f5055bf332de773a7f24be7c7f3d85417fc433dc4",
+    "第九阶段/WaitMerge无模板推导/common.py": "28f2c8abe8c3fe3cd48d3114d63ad6d25af32d61bf5e225b65069a2368a7c11f",
+    "第九阶段/WaitMerge无模板推导/recover.py": "bac3c3e59d54c57ab48632a8c1e8d30ef2ddc95bf1a60a949aa8d5fae54d39ad",
+    "第九阶段/WaitMerge无模板推导/kernel.py": "eff0baebf15659edd3f9fe60c87b7147a765da4d31da513d89416c18c16dc912",
+    "第九阶段/WaitMerge无模板推导/right.chp": "ab85b9094ca465a4a7666dece310c389fb5dddca21b38fe4397827ac12cdcc82"
+  }
+}

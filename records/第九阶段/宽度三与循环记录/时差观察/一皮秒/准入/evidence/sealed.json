@@ -1,0 +1,126 @@
+{
+ "conditions": [
+  "min(wI,wJ)>=131",
+  "abs(skew)<=min(wI,wJ)+40",
+  "change<=max(79,239-abs(skew))"
+ ],
+ "corners": [
+  "ssg_v0p81_-40c",
+  "ssg_v0p81_125c",
+  "ffg_v0p99_-40c",
+  "ffg_v0p99_125c"
+ ],
+ "counts": {
+  "0": {
+   "gap": {
+    "1": 1536
+   },
+   "inside": {
+    "1": 4096
+   },
+   "late": {
+    "1": 1536
+   },
+   "local": {
+    "1": 1767,
+    "2": 68,
+    "?": 1130,
+    "M": 1131
+   },
+   "short": {
+    "?": 1024
+   }
+  },
+  "1": {
+   "gap": {
+    "1": 1536
+   },
+   "inside": {
+    "1": 4096
+   },
+   "late": {
+    "1": 1536
+   },
+   "local": {
+    "1": 1669,
+    "2": 594,
+    "?": 1502,
+    "D": 331
+   },
+   "short": {
+    "1": 1024
+   }
+  },
+  "2": {
+   "gap": {
+    "1": 1536
+   },
+   "inside": {
+    "1": 4096
+   },
+   "late": {
+    "?": 1536
+   },
+   "local": {
+    "1": 1035,
+    "2": 857,
+    "?": 1505,
+    "D": 699
+   },
+   "short": {
+    "1": 1024
+   }
+  },
+  "3": {
+   "gap": {
+    "?": 1536
+   },
+   "inside": {
+    "1": 4096
+   },
+   "late": {
+    "1": 1536
+   },
+   "local": {
+    "1": 1038,
+    "2": 662,
+    "?": 1774,
+    "D": 622
+   },
+   "short": {
+    "1": 1024
+   }
+  }
+ },
+ "design": "raw",
+ "files": {
+  "../blind.py": "3183bf88a92c711f959481eecedb27bc464afba157fb3cf1a050a82348742464",
+  "../blind.steps.sv": "38015a79e9c6945d12991be2e5a6eb4a424e19453ac77b9d243b5b67c30d6a57",
+  "../dynamics.py": "6549d05b4e387961e684870634109b3937c3bf094640fd56b03a1d709cbdfb47",
+  "../evidence/stages.json": "8ae800e79c932ac17846c34b3351f8df07bed1767575a05c90ebe70d03fbf7a3",
+  "../window.py": "93d66bef3ad037d0cc491919df5deaab57d38a2c0957e23e32732cbda2b318d3",
+  "Contracts.lean": "58e1edd8ee443d685c52d76dd143761f8e5c067e335093cf9bd9b179026c8573",
+  "Profiles.lean": "53e5a2adf83ca9fc26ceb55cf06486ac47d368955e8b37ed67e8cb3e6e8a480c",
+  "frontier.py": "bdd899acd503d192fb40bd964ea214fc109478c1ec9c70d78eecd1fc9265477a",
+  "profiles.py": "d76a6f21796e7df5c33b2b51bf699c9d9a700f5cfd57ac768ca5dfea575feb69"
+ },
+ "groups": {
+  "gap": 1536,
+  "inside": 4096,
+  "late": 1536,
+  "local": 4096,
+  "short": 1024
+ },
+ "memory": "a7e2fb18b7aeaf6225ebaae8c707d58e756e738bea1b643044a20305c8681622",
+ "predictions": "f38ef22e9c3bbb8dd9ea06991f187bcfec2a9302fd41c1f026e9082207911226",
+ "scope": "raw pin platform, one cold pulse per input, preexisting four SDFs",
+ "score": "five labels and ordered times of every notification. Keep all misses.",
+ "tests": [
+  "all inside rows pass every corner",
+  "short all fail c0",
+  "gap all fail c3",
+  "late all fail c2",
+  "test remaining rows at each profile boundary"
+ ],
+ "version": 1
+}

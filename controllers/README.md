@@ -13,7 +13,7 @@
 |合同与预算|可用结论|选型含义|
 |---|---|---|
 |[一份循环](第九阶段/事件结构谱分类/合成算术上同调/循环接口/README.md)|允许保留历史的最小 $M$ 为 50，强制 $W=1$ 为 52。两者都需 6 位。|若只比固定位宽，可以先评估 52 码方案。|
-|[三份循环联合编码](第九阶段/事件结构谱分类/合成算术上同调/全表与共同归还/README.md)|$W=1$ 时 140,608 码，$W\le 2$ 时 134,056 码，$W\le 3$ 时已有 130,832 码构造。|17 位可用 131,072 码。所需最小 $W$ 恰为 3。尚未确定 $W\le3$ 的精确最低码数。|
+|[三份循环联合编码](第九阶段/事件结构谱分类/合成算术上同调/全表与共同归还/README.md)|$W=1$ 时 140,608 码，$W\le 2$ 时 134,056 码，$W\le 3$ 时[最少 130,832 码](../records/第九阶段/宽度三与循环记录/最后一面.md)。|17 位可用 131,072 码。所需最小 $W$ 恰为 3。在 $W\le3$ 下，若[跨模块交换必须同码](../records/第九阶段/宽度三与循环记录/跨模块的先后.md)，最低需要 135,200 码。|
 |[三份的最低总码数](第九阶段/事件结构谱分类/合成算术上同调/回程与记忆/README.md)|125,000 码时，$W$ 最小为 8。|最少码与限制历史分裂是两个目标。|
 |[额外报告归还身份](第九阶段/事件结构谱分类/合成算术上同调/循环接口/观察公式.md)|增加一个指定归还的待还位后，同一新合同下两种最低价相同。|比较前固定输出。要求报告与免费提供传感器有不同的成本。|
 |[单归还 WaitMerge](第九阶段/WaitMerge无模板推导/读线与写入.md)|在固定读集、所有动作许可、单步单翻转的模型中，最少读位关联为 $3n+3+[E=I]$。|等号给出独立写入位置与 Muller 一致性更新。外部确认、延时和门电路需要另查。|
@@ -44,6 +44,6 @@ python -B controllers/replay.py --full
 
 [Optimal separation](optimal.md#english-summary) · [Design audit](design.md#summary) · [Direct certificate theorem](ControllerAudit.lean) · Run `python -B controllers/verify_design.py` to check the new results separately.
 
-The unit of cost is a reachable controller code. With legal named inputs, no free cut sensor, and only registration and publication permissions as outputs, one cyclic example admits 50 codes with history and needs 52 with one code per cut. For three copies under 17 bits the minimum number of codes permitted at the same cut is exactly three. The exact cost under that width cap remains open.
+The unit of cost is a reachable controller code. With legal named inputs, no free cut sensor, and only registration and publication permissions as outputs, one cyclic example admits 50 codes with history and needs 52 with one code per cut. For three copies under 17 bits the minimum number of codes permitted at the same cut is exactly three. Under that width cap the [exact minimum](../records/第九阶段/宽度三与循环记录/README.md) is 130,832 reachable codes. Requiring all interleavings of fixed local histories to have the same code raises it to 135,200.
 
 Run `python -B controllers/replay.py` for a quick check or add `--full` for the extended checks and Lean 4.34.1. The public cycle check reconstructs a finite observation and compares it to two exports. The 15 local compiler and interpreter source hashes are provenance only. The remaining 31 suites use their original verifiers. The experiments establish specific behavioral and coding claims, with separate assumptions for the single-return read-set theorem, finite implementation evidence, and reset-sensitive costs.
